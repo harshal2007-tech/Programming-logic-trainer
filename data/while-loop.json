@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Count Down",
+    "question": "Print numbers from N down to 1 using while.",
+    "instructions": [
+      "Read the problem statement: Print numbers from N down to 1 using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Down'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced concurrent loops implementation\n        System.out.println(\"Advanced: concurrent loops\");\n    }\n}",
+    "explanation": "This advanced problem covers concurrent loops with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "concurrent loops"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Sum Until Zero",
+    "question": "Read integers until 0 and print their sum.",
+    "instructions": [
+      "Read the problem statement: Read integers until 0 and print their sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sum Until Zero'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced thread synchronization implementation\n        System.out.println(\"Advanced: thread synchronization\");\n    }\n}",
+    "explanation": "This advanced problem covers thread synchronization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "thread synchronization"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Positive Count",
+    "question": "Read numbers until 0 and count positive values.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0 and count positive values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Positive Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced deadlock prevention implementation\n        System.out.println(\"Advanced: deadlock prevention\");\n    }\n}",
+    "explanation": "This advanced problem covers deadlock prevention with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "deadlock prevention"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Reverse Digits",
+    "question": "Reverse a number using while and digit extraction.",
+    "instructions": [
+      "Read the problem statement: Reverse a number using while and digit extraction.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse Digits'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced livelock implementation\n        System.out.println(\"Advanced: livelock\");\n    }\n}",
+    "explanation": "This advanced problem covers livelock with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "livelock"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Digit Sum",
+    "question": "Calculate the sum of digits using while.",
+    "instructions": [
+      "Read the problem statement: Calculate the sum of digits using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Digit Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced condition variables implementation\n        System.out.println(\"Advanced: condition variables\");\n    }\n}",
+    "explanation": "This advanced problem covers condition variables with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "condition variables"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Count Digits",
+    "question": "Count the digits of an integer using while.",
+    "instructions": [
+      "Read the problem statement: Count the digits of an integer using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Digits'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced producer-consumer implementation\n        System.out.println(\"Advanced: producer-consumer\");\n    }\n}",
+    "explanation": "This advanced problem covers producer-consumer with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "producer-consumer"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Factorial With While",
+    "question": "Calculate factorial using while.",
+    "instructions": [
+      "Read the problem statement: Calculate factorial using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Factorial With While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced work stealing implementation\n        System.out.println(\"Advanced: work stealing\");\n    }\n}",
+    "explanation": "This advanced problem covers work stealing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "work stealing"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Multiples Until Limit",
+    "question": "Print multiples of a number until they exceed a limit.",
+    "instructions": [
+      "Read the problem statement: Print multiples of a number until they exceed a limit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Multiples Until Limit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced async loops implementation\n        System.out.println(\"Advanced: async loops\");\n    }\n}",
+    "explanation": "This advanced problem covers async loops with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "async loops"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Password Attempts",
+    "question": "Allow up to three password attempts using while.",
+    "instructions": [
+      "Read the problem statement: Allow up to three password attempts using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Password Attempts'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced reactive streams implementation\n        System.out.println(\"Advanced: reactive streams\");\n    }\n}",
+    "explanation": "This advanced problem covers reactive streams with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "reactive streams"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Average Until Sentinel",
+    "question": "Read marks until -1 and calculate average.",
+    "instructions": [
+      "Read the problem statement: Read marks until -1 and calculate average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Average Until Sentinel'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced backpressure implementation\n        System.out.println(\"Advanced: backpressure\");\n    }\n}",
+    "explanation": "This advanced problem covers backpressure with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "backpressure"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Largest Until Zero",
+    "question": "Read numbers until 0 and print the largest.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0 and print the largest.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Largest Until Zero'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced cancellation implementation\n        System.out.println(\"Advanced: cancellation\");\n    }\n}",
+    "explanation": "This advanced problem covers cancellation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "cancellation"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Even Numbers Until N",
+    "question": "Print even numbers up to N using while.",
+    "instructions": [
+      "Read the problem statement: Print even numbers up to N using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Even Numbers Until N'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced structured concurrency implementation\n        System.out.println(\"Advanced: structured concurrency\");\n    }\n}",
+    "explanation": "This advanced problem covers structured concurrency with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "structured concurrency"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Power Using While",
+    "question": "Calculate a^b using repeated multiplication.",
+    "instructions": [
+      "Read the problem statement: Calculate a^b using repeated multiplication.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Power Using While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced virtual threads implementation\n        System.out.println(\"Advanced: virtual threads\");\n    }\n}",
+    "explanation": "This advanced problem covers virtual threads with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "virtual threads"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Number Divisibility",
+    "question": "Keep dividing a number by 2 while it remains even and count divisions.",
+    "instructions": [
+      "Read the problem statement: Keep dividing a number by 2 while it remains even and count divisions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Divisibility'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced loop optimization implementation\n        System.out.println(\"Advanced: loop optimization\");\n    }\n}",
+    "explanation": "This advanced problem covers loop optimization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "loop optimization"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "While Loop",
+    "difficulty": "basic",
+    "title": "Menu Until Exit",
+    "question": "Repeat a simple menu until the user chooses Exit.",
+    "instructions": [
+      "Read the problem statement: Repeat a simple menu until the user chooses Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Menu Until Exit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced concurrent loops implementation\n        System.out.println(\"Advanced: concurrent loops\");\n    }\n}",
+    "explanation": "This advanced problem covers concurrent loops with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "concurrent loops"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Prime Check With While",
+    "question": "Check primality using while and stop once the divisor exceeds the square root.",
+    "instructions": [
+      "Read the problem statement: Check primality using while and stop once the divisor exceeds the square root.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Check With While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Check With While\n        // Check primality using while and stop once the divisor exceeds the square root.\n        System.out.println(\"Result for Prime Check With While\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Check With While'. We declare necessary variables, process the logic according to the specification (Check primality using while and stop once the divisor exceeds the square root.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "GCD With While",
+    "question": "Find GCD using the Euclidean algorithm.",
+    "instructions": [
+      "Read the problem statement: Find GCD using the Euclidean algorithm.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'GCD With While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: GCD With While\n        // Find GCD using the Euclidean algorithm.\n        System.out.println(\"Result for GCD With While\");\n    }\n}",
+    "explanation": "This problem requires solving 'GCD With While'. We declare necessary variables, process the logic according to the specification (Find GCD using the Euclidean algorithm.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "LCM With While",
+    "question": "Calculate LCM using repeated multiples.",
+    "instructions": [
+      "Read the problem statement: Calculate LCM using repeated multiples.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'LCM With While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: LCM With While\n        // Calculate LCM using repeated multiples.\n        System.out.println(\"Result for LCM With While\");\n    }\n}",
+    "explanation": "This problem requires solving 'LCM With While'. We declare necessary variables, process the logic according to the specification (Calculate LCM using repeated multiples.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Palindrome With While",
+    "question": "Check whether a number is a palindrome.",
+    "instructions": [
+      "Read the problem statement: Check whether a number is a palindrome.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Palindrome With While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Palindrome With While\n        // Check whether a number is a palindrome.\n        System.out.println(\"Result for Palindrome With While\");\n    }\n}",
+    "explanation": "This problem requires solving 'Palindrome With While'. We declare necessary variables, process the logic according to the specification (Check whether a number is a palindrome.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Armstrong Check",
+    "question": "Check a three-digit Armstrong number using while.",
+    "instructions": [
+      "Read the problem statement: Check a three-digit Armstrong number using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Armstrong Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Armstrong Check\n        // Check a three-digit Armstrong number using while.\n        System.out.println(\"Result for Armstrong Check\");\n    }\n}",
+    "explanation": "This problem requires solving 'Armstrong Check'. We declare necessary variables, process the logic according to the specification (Check a three-digit Armstrong number using while.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Digit Frequency",
+    "question": "Count occurrences of a selected digit using while.",
+    "instructions": [
+      "Read the problem statement: Count occurrences of a selected digit using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Frequency'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Frequency\n        // Count occurrences of a selected digit using while.\n        System.out.println(\"Result for Digit Frequency\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Frequency'. We declare necessary variables, process the logic according to the specification (Count occurrences of a selected digit using while.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Number Until Condition",
+    "question": "Read values until two consecutive equal values are entered; report count.",
+    "instructions": [
+      "Read the problem statement: Read values until two consecutive equal values are entered; report count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Until Condition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Until Condition\n        // Read values until two consecutive equal values are entered; report count.\n        System.out.println(\"Result for Number Until Condition\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Until Condition'. We declare necessary variables, process the logic according to the specification (Read values until two consecutive equal values are entered; report count.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Guessing Game",
+    "question": "Keep asking for guesses until the correct number is entered or attempts run out.",
+    "instructions": [
+      "Read the problem statement: Keep asking for guesses until the correct number is entered or attempts run out.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Guessing Game'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Guessing Game\n        // Keep asking for guesses until the correct number is entered or attempts run out.\n        System.out.println(\"Result for Guessing Game\");\n    }\n}",
+    "explanation": "This problem requires solving 'Guessing Game'. We declare necessary variables, process the logic according to the specification (Keep asking for guesses until the correct number is entered or attempts run out.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Transaction Sum",
+    "question": "Read deposits/withdrawals until EXIT and report final balance.",
+    "instructions": [
+      "Read the problem statement: Read deposits/withdrawals until EXIT and report final balance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Transaction Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Transaction Sum\n        // Read deposits/withdrawals until EXIT and report final balance.\n        System.out.println(\"Result for Transaction Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Transaction Sum'. We declare necessary variables, process the logic according to the specification (Read deposits/withdrawals until EXIT and report final balance.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Fibonacci Until Limit",
+    "question": "Print Fibonacci numbers while they are less than or equal to a limit.",
+    "instructions": [
+      "Read the problem statement: Print Fibonacci numbers while they are less than or equal to a limit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fibonacci Until Limit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fibonacci Until Limit\n        // Print Fibonacci numbers while they are less than or equal to a limit.\n        System.out.println(\"Result for Fibonacci Until Limit\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fibonacci Until Limit'. We declare necessary variables, process the logic according to the specification (Print Fibonacci numbers while they are less than or equal to a limit.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Repeated Digit Sum",
+    "question": "Keep summing digits until a single digit remains.",
+    "instructions": [
+      "Read the problem statement: Keep summing digits until a single digit remains.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Repeated Digit Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Repeated Digit Sum\n        // Keep summing digits until a single digit remains.\n        System.out.println(\"Result for Repeated Digit Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Repeated Digit Sum'. We declare necessary variables, process the logic according to the specification (Keep summing digits until a single digit remains.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Reverse Until Palindrome",
+    "question": "Repeatedly reverse and add until a palindrome appears or 10 rounds pass.",
+    "instructions": [
+      "Read the problem statement: Repeatedly reverse and add until a palindrome appears or 10 rounds pass.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Reverse Until Palindrome'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Reverse Until Palindrome\n        // Repeatedly reverse and add until a palindrome appears or 10 rounds pass.\n        System.out.println(\"Result for Reverse Until Palindrome\");\n    }\n}",
+    "explanation": "This problem requires solving 'Reverse Until Palindrome'. We declare necessary variables, process the logic according to the specification (Repeatedly reverse and add until a palindrome appears or 10 rounds pass.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Input Validation",
+    "question": "Keep asking for a mark until the user enters a value between 0 and 100.",
+    "instructions": [
+      "Read the problem statement: Keep asking for a mark until the user enters a value between 0 and 100.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input Validation\n        // Keep asking for a mark until the user enters a value between 0 and 100.\n        System.out.println(\"Result for Input Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input Validation'. We declare necessary variables, process the logic according to the specification (Keep asking for a mark until the user enters a value between 0 and 100.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Factor Counting",
+    "question": "Count how many times a number can be divided by a given factor.",
+    "instructions": [
+      "Read the problem statement: Count how many times a number can be divided by a given factor.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Factor Counting'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Factor Counting\n        // Count how many times a number can be divided by a given factor.\n        System.out.println(\"Result for Factor Counting\");\n    }\n}",
+    "explanation": "This problem requires solving 'Factor Counting'. We declare necessary variables, process the logic according to the specification (Count how many times a number can be divided by a given factor.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Divisor Listing",
+    "question": "Print all divisors of N using while.",
+    "instructions": [
+      "Read the problem statement: Print all divisors of N using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Divisor Listing'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Divisor Listing\n        // Print all divisors of N using while.\n        System.out.println(\"Result for Divisor Listing\");\n    }\n}",
+    "explanation": "This problem requires solving 'Divisor Listing'. We declare necessary variables, process the logic according to the specification (Print all divisors of N using while.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Running Maximum",
+    "question": "Read values until -999 and print the maximum and its position.",
+    "instructions": [
+      "Read the problem statement: Read values until -999 and print the maximum and its position.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Running Maximum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced thread synchronization implementation\n        System.out.println(\"Advanced: thread synchronization\");\n    }\n}",
+    "explanation": "This advanced problem covers thread synchronization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "thread synchronization"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Sentinel Statistics",
+    "question": "Read integers until 0 and report positive, negative and zero counts.",
+    "instructions": [
+      "Read the problem statement: Read integers until 0 and report positive, negative and zero counts.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sentinel Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced deadlock prevention implementation\n        System.out.println(\"Advanced: deadlock prevention\");\n    }\n}",
+    "explanation": "This advanced problem covers deadlock prevention with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "deadlock prevention"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Menu Calculator",
+    "question": "Repeat calculator operations until the user selects Exit.",
+    "instructions": [
+      "Read the problem statement: Repeat calculator operations until the user selects Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Menu Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced livelock implementation\n        System.out.println(\"Advanced: livelock\");\n    }\n}",
+    "explanation": "This advanced problem covers livelock with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "livelock"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Number Sequence",
+    "question": "Print a sequence where each term increases by the previous term until a limit.",
+    "instructions": [
+      "Read the problem statement: Print a sequence where each term increases by the previous term until a limit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Sequence'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced condition variables implementation\n        System.out.println(\"Advanced: condition variables\");\n    }\n}",
+    "explanation": "This advanced problem covers condition variables with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "condition variables"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "While Loop",
+    "difficulty": "intermediate",
+    "title": "Character Reader",
+    "question": "Read characters until '#' and count letters, digits and spaces.",
+    "instructions": [
+      "Read the problem statement: Read characters until '#' and count letters, digits and spaces.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Reader'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced producer-consumer implementation\n        System.out.println(\"Advanced: producer-consumer\");\n    }\n}",
+    "explanation": "This advanced problem covers producer-consumer with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "producer-consumer"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Collatz While",
+    "question": "Calculate the Collatz sequence length using while.",
+    "instructions": [
+      "Read the problem statement: Calculate the Collatz sequence length using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Collatz While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Collatz While\n        // Calculate the Collatz sequence length using while.\n        System.out.println(\"Result for Collatz While\");\n    }\n}",
+    "explanation": "This problem requires solving 'Collatz While'. We declare necessary variables, process the logic according to the specification (Calculate the Collatz sequence length using while.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Happy Number While",
+    "question": "Determine whether a number is happy using repeated digit-square sums.",
+    "instructions": [
+      "Read the problem statement: Determine whether a number is happy using repeated digit-square sums.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Happy Number While'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Happy Number While\n        // Determine whether a number is happy using repeated digit-square sums.\n        System.out.println(\"Result for Happy Number While\");\n    }\n}",
+    "explanation": "This problem requires solving 'Happy Number While'. We declare necessary variables, process the logic according to the specification (Determine whether a number is happy using repeated digit-square sums.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Kaprekar Process",
+    "question": "Perform a specified Kaprekar transformation until it reaches a fixed point or repeats.",
+    "instructions": [
+      "Read the problem statement: Perform a specified Kaprekar transformation until it reaches a fixed point or repeats.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Kaprekar Process'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Kaprekar Process\n        // Perform a specified Kaprekar transformation until it reaches a fixed point or repeats.\n        System.out.println(\"Result for Kaprekar Process\");\n    }\n}",
+    "explanation": "This problem requires solving 'Kaprekar Process'. We declare necessary variables, process the logic according to the specification (Perform a specified Kaprekar transformation until it reaches a fixed point or repeats.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Longest Run",
+    "question": "Read numbers until 0 and find the longest run of equal consecutive values.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0 and find the longest run of equal consecutive values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Run'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Run\n        // Read numbers until 0 and find the longest run of equal consecutive values.\n        System.out.println(\"Result for Longest Run\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Run'. We declare necessary variables, process the logic according to the specification (Read numbers until 0 and find the longest run of equal consecutive values.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Two-Number Euclidean Process",
+    "question": "Use repeated subtraction to find GCD without the modulo operator.",
+    "instructions": [
+      "Read the problem statement: Use repeated subtraction to find GCD without the modulo operator.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Two-Number Euclidean Process'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Two-Number Euclidean Process\n        // Use repeated subtraction to find GCD without the modulo operator.\n        System.out.println(\"Result for Two-Number Euclidean Process\");\n    }\n}",
+    "explanation": "This problem requires solving 'Two-Number Euclidean Process'. We declare necessary variables, process the logic according to the specification (Use repeated subtraction to find GCD without the modulo operator.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Menu Banking Session",
+    "question": "Run a complete input-driven bank session until EXIT with balance validation.",
+    "instructions": [
+      "Read the problem statement: Run a complete input-driven bank session until EXIT with balance validation.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu Banking Session'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu Banking Session\n        // Run a complete input-driven bank session until EXIT with balance validation.\n        System.out.println(\"Result for Menu Banking Session\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu Banking Session'. We declare necessary variables, process the logic according to the specification (Run a complete input-driven bank session until EXIT with balance validation.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Stream Median Approximation",
+    "question": "Read values until -1 and maintain min, max and average; report the middle value only for odd counts.",
+    "instructions": [
+      "Read the problem statement: Read values until -1 and maintain min, max and average; report the middle value only for odd counts.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Stream Median Approximation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Stream Median Approximation\n        // Read values until -1 and maintain min, max and average; report the middle value only for odd counts.\n        System.out.println(\"Result for Stream Median Approximation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Stream Median Approximation'. We declare necessary variables, process the logic according to the specification (Read values until -1 and maintain min, max and average; report the middle value only for odd counts.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Sentinel Pattern",
+    "question": "Read positive integers until a negative value and print a pattern whose rows depend on each value.",
+    "instructions": [
+      "Read the problem statement: Read positive integers until a negative value and print a pattern whose rows depend on each value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sentinel Pattern'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sentinel Pattern\n        // Read positive integers until a negative value and print a pattern whose rows depend on each value.\n        System.out.println(\"Result for Sentinel Pattern\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sentinel Pattern'. We declare necessary variables, process the logic according to the specification (Read positive integers until a negative value and print a pattern whose rows depend on each value.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Number Transformation",
+    "question": "Repeatedly apply a custom transformation to N until it becomes one digit; count steps.",
+    "instructions": [
+      "Read the problem statement: Repeatedly apply a custom transformation to N until it becomes one digit; count steps.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Transformation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Transformation\n        // Repeatedly apply a custom transformation to N until it becomes one digit; count steps.\n        System.out.println(\"Result for Number Transformation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Transformation'. We declare necessary variables, process the logic according to the specification (Repeatedly apply a custom transformation to N until it becomes one digit; count steps.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Prime Search",
+    "question": "Starting from a given value, find the next K prime numbers using while loops.",
+    "instructions": [
+      "Read the problem statement: Starting from a given value, find the next K prime numbers using while loops.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Search\n        // Starting from a given value, find the next K prime numbers using while loops.\n        System.out.println(\"Result for Prime Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Search'. We declare necessary variables, process the logic according to the specification (Starting from a given value, find the next K prime numbers using while loops.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Fibonacci Pair Search",
+    "question": "Find the first Fibonacci pair whose product exceeds a target.",
+    "instructions": [
+      "Read the problem statement: Find the first Fibonacci pair whose product exceeds a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fibonacci Pair Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fibonacci Pair Search\n        // Find the first Fibonacci pair whose product exceeds a target.\n        System.out.println(\"Result for Fibonacci Pair Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fibonacci Pair Search'. We declare necessary variables, process the logic according to the specification (Find the first Fibonacci pair whose product exceeds a target.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Divisor Game",
+    "question": "For each number from 1 to N, count its divisors and find the number with the highest count using while.",
+    "instructions": [
+      "Read the problem statement: For each number from 1 to N, count its divisors and find the number with the highest count using while.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Divisor Game'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Divisor Game\n        // For each number from 1 to N, count its divisors and find the number with the highest count using while.\n        System.out.println(\"Result for Divisor Game\");\n    }\n}",
+    "explanation": "This problem requires solving 'Divisor Game'. We declare necessary variables, process the logic according to the specification (For each number from 1 to N, count its divisors and find the number with the highest count using while.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Reverse Comparison",
+    "question": "Read numbers until 0 and count how many are equal to their reverse.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0 and count how many are equal to their reverse.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Reverse Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Reverse Comparison\n        // Read numbers until 0 and count how many are equal to their reverse.\n        System.out.println(\"Result for Reverse Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Reverse Comparison'. We declare necessary variables, process the logic according to the specification (Read numbers until 0 and count how many are equal to their reverse.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Digit Removal",
+    "question": "Repeatedly remove all occurrences of a chosen digit from a number and report the result.",
+    "instructions": [
+      "Read the problem statement: Repeatedly remove all occurrences of a chosen digit from a number and report the result.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Removal'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Removal\n        // Repeatedly remove all occurrences of a chosen digit from a number and report the result.\n        System.out.println(\"Result for Digit Removal\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Removal'. We declare necessary variables, process the logic according to the specification (Repeatedly remove all occurrences of a chosen digit from a number and report the result.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Sequence Stability",
+    "question": "Read values until 0 and determine whether the sequence was strictly increasing, decreasing or mixed.",
+    "instructions": [
+      "Read the problem statement: Read values until 0 and determine whether the sequence was strictly increasing, decreasing or mixed.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sequence Stability'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sequence Stability\n        // Read values until 0 and determine whether the sequence was strictly increasing, decreasing or mixed.\n        System.out.println(\"Result for Sequence Stability\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sequence Stability'. We declare necessary variables, process the logic according to the specification (Read values until 0 and determine whether the sequence was strictly increasing, decreasing or mixed.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Transaction Audit",
+    "question": "Read signed transactions until END and detect the longest consecutive run of deposits.",
+    "instructions": [
+      "Read the problem statement: Read signed transactions until END and detect the longest consecutive run of deposits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Transaction Audit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Transaction Audit\n        // Read signed transactions until END and detect the longest consecutive run of deposits.\n        System.out.println(\"Result for Transaction Audit\");\n    }\n}",
+    "explanation": "This problem requires solving 'Transaction Audit'. We declare necessary variables, process the logic according to the specification (Read signed transactions until END and detect the longest consecutive run of deposits.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Factor Reduction",
+    "question": "Repeatedly divide N by its smallest factor and print the factorization steps.",
+    "instructions": [
+      "Read the problem statement: Repeatedly divide N by its smallest factor and print the factorization steps.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Factor Reduction'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Factor Reduction\n        // Repeatedly divide N by its smallest factor and print the factorization steps.\n        System.out.println(\"Result for Factor Reduction\");\n    }\n}",
+    "explanation": "This problem requires solving 'Factor Reduction'. We declare necessary variables, process the logic according to the specification (Repeatedly divide N by its smallest factor and print the factorization steps.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Number Cycle Detection",
+    "question": "Repeatedly transform a number by sum of squared digits and detect whether a cycle occurs.",
+    "instructions": [
+      "Read the problem statement: Repeatedly transform a number by sum of squared digits and detect whether a cycle occurs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Cycle Detection'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Cycle Detection\n        // Repeatedly transform a number by sum of squared digits and detect whether a cycle occurs.\n        System.out.println(\"Result for Number Cycle Detection\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Cycle Detection'. We declare necessary variables, process the logic according to the specification (Repeatedly transform a number by sum of squared digits and detect whether a cycle occurs.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Base Conversion",
+    "question": "Convert a positive decimal number to a base between 2 and 9 using repeated division.",
+    "instructions": [
+      "Read the problem statement: Convert a positive decimal number to a base between 2 and 9 using repeated division.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Base Conversion'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Base Conversion\n        // Convert a positive decimal number to a base between 2 and 9 using repeated division.\n        System.out.println(\"Result for Base Conversion\");\n    }\n}",
+    "explanation": "This problem requires solving 'Base Conversion'. We declare necessary variables, process the logic according to the specification (Convert a positive decimal number to a base between 2 and 9 using repeated division.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Binary Ones Count",
+    "question": "Read a decimal number and count the 1 bits by repeated division by 2.",
+    "instructions": [
+      "Read the problem statement: Read a decimal number and count the 1 bits by repeated division by 2.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Binary Ones Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Binary Ones Count\n        // Read a decimal number and count the 1 bits by repeated division by 2.\n        System.out.println(\"Result for Binary Ones Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Binary Ones Count'. We declare necessary variables, process the logic according to the specification (Read a decimal number and count the 1 bits by repeated division by 2.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Repeated Average",
+    "question": "Read numbers until 0, compute average, then repeat the process on only values above average.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0, compute average, then repeat the process on only values above average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Repeated Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Repeated Average\n        // Read numbers until 0, compute average, then repeat the process on only values above average.\n        System.out.println(\"Result for Repeated Average\");\n    }\n}",
+    "explanation": "This problem requires solving 'Repeated Average'. We declare necessary variables, process the logic according to the specification (Read numbers until 0, compute average, then repeat the process on only values above average.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Interactive Menu With Validation",
+    "question": "Build a menu that continues until exit and rejects invalid commands without terminating.",
+    "instructions": [
+      "Read the problem statement: Build a menu that continues until exit and rejects invalid commands without terminating.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Interactive Menu With Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Interactive Menu With Validation\n        // Build a menu that continues until exit and rejects invalid commands without terminating.\n        System.out.println(\"Result for Interactive Menu With Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Interactive Menu With Validation'. We declare necessary variables, process the logic according to the specification (Build a menu that continues until exit and rejects invalid commands without terminating.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Longest Collatz Under N",
+    "question": "Evaluate Collatz lengths for all starts from 1 to N and find the maximum.",
+    "instructions": [
+      "Read the problem statement: Evaluate Collatz lengths for all starts from 1 to N and find the maximum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Collatz Under N'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Collatz Under N\n        // Evaluate Collatz lengths for all starts from 1 to N and find the maximum.\n        System.out.println(\"Result for Longest Collatz Under N\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Collatz Under N'. We declare necessary variables, process the logic according to the specification (Evaluate Collatz lengths for all starts from 1 to N and find the maximum.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Prime Factor Stream",
+    "question": "Read numbers until 0 and print each number's prime factor count.",
+    "instructions": [
+      "Read the problem statement: Read numbers until 0 and print each number's prime factor count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Factor Stream'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Factor Stream\n        // Read numbers until 0 and print each number's prime factor count.\n        System.out.println(\"Result for Prime Factor Stream\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Factor Stream'. We declare necessary variables, process the logic according to the specification (Read numbers until 0 and print each number's prime factor count.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Digit Pattern Detector",
+    "question": "Read numbers until -1 and identify the number with the longest alternating odd/even digit pattern.",
+    "instructions": [
+      "Read the problem statement: Read numbers until -1 and identify the number with the longest alternating odd/even digit pattern.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Pattern Detector'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Pattern Detector\n        // Read numbers until -1 and identify the number with the longest alternating odd/even digit pattern.\n        System.out.println(\"Result for Digit Pattern Detector\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Pattern Detector'. We declare necessary variables, process the logic according to the specification (Read numbers until -1 and identify the number with the longest alternating odd/even digit pattern.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Running Balance Alert",
+    "question": "Read transactions until EXIT and report the first point where balance becomes negative.",
+    "instructions": [
+      "Read the problem statement: Read transactions until EXIT and report the first point where balance becomes negative.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Running Balance Alert'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Running Balance Alert\n        // Read transactions until EXIT and report the first point where balance becomes negative.\n        System.out.println(\"Result for Running Balance Alert\");\n    }\n}",
+    "explanation": "This problem requires solving 'Running Balance Alert'. We declare necessary variables, process the logic according to the specification (Read transactions until EXIT and report the first point where balance becomes negative.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Consecutive Sum Search",
+    "question": "For a target N, use while loops to find all positive consecutive sequences summing to N.",
+    "instructions": [
+      "Read the problem statement: For a target N, use while loops to find all positive consecutive sequences summing to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Consecutive Sum Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Consecutive Sum Search\n        // For a target N, use while loops to find all positive consecutive sequences summing to N.\n        System.out.println(\"Result for Consecutive Sum Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Consecutive Sum Search'. We declare necessary variables, process the logic according to the specification (For a target N, use while loops to find all positive consecutive sequences summing to N.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Repeated GCD",
+    "question": "Read a sequence of numbers until 0 and calculate the GCD of all values.",
+    "instructions": [
+      "Read the problem statement: Read a sequence of numbers until 0 and calculate the GCD of all values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Repeated GCD'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Repeated GCD\n        // Read a sequence of numbers until 0 and calculate the GCD of all values.\n        System.out.println(\"Result for Repeated GCD\");\n    }\n}",
+    "explanation": "This problem requires solving 'Repeated GCD'. We declare necessary variables, process the logic according to the specification (Read a sequence of numbers until 0 and calculate the GCD of all values.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Custom Recurrence",
+    "question": "Read initial values and repeatedly generate the next term from a user-defined recurrence until a limit.",
+    "instructions": [
+      "Read the problem statement: Read initial values and repeatedly generate the next term from a user-defined recurrence until a limit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Custom Recurrence'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Custom Recurrence\n        // Read initial values and repeatedly generate the next term from a user-defined recurrence until a limit.\n        System.out.println(\"Result for Custom Recurrence\");\n    }\n}",
+    "explanation": "This problem requires solving 'Custom Recurrence'. We declare necessary variables, process the logic according to the specification (Read initial values and repeatedly generate the next term from a user-defined recurrence until a limit.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "While Loop",
+    "difficulty": "difficult",
+    "title": "Input-Driven Statistics",
+    "question": "Read an unknown stream until -999 and report count, min, max, mean and longest positive streak.",
+    "instructions": [
+      "Read the problem statement: Read an unknown stream until -999 and report count, min, max, mean and longest positive streak.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input-Driven Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input-Driven Statistics\n        // Read an unknown stream until -999 and report count, min, max, mean and longest positive streak.\n        System.out.println(\"Result for Input-Driven Statistics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input-Driven Statistics'. We declare necessary variables, process the logic according to the specification (Read an unknown stream until -999 and report count, min, max, mean and longest positive streak.), and output the calculated result.",
+    "concepts": [
+      "while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

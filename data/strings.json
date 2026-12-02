@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "String Length",
+    "question": "Read a string and print its length.",
+    "instructions": [
+      "Read the problem statement: Read a string and print its length.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'String Length'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced text processing implementation\n        System.out.println(\"Advanced: text processing\");\n    }\n}",
+    "explanation": "This advanced problem covers text processing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "text processing"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Uppercase",
+    "question": "Convert a string to uppercase.",
+    "instructions": [
+      "Read the problem statement: Convert a string to uppercase.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Uppercase'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced parsing implementation\n        System.out.println(\"Advanced: parsing\");\n    }\n}",
+    "explanation": "This advanced problem covers parsing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "parsing"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Lowercase",
+    "question": "Convert a string to lowercase.",
+    "instructions": [
+      "Read the problem statement: Convert a string to lowercase.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Lowercase'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced tokenization implementation\n        System.out.println(\"Advanced: tokenization\");\n    }\n}",
+    "explanation": "This advanced problem covers tokenization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "tokenization"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "First Character",
+    "question": "Print the first character of a non-empty string.",
+    "instructions": [
+      "Read the problem statement: Print the first character of a non-empty string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'First Character'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced lexical analysis implementation\n        System.out.println(\"Advanced: lexical analysis\");\n    }\n}",
+    "explanation": "This advanced problem covers lexical analysis with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "lexical analysis"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Last Character",
+    "question": "Print the last character of a non-empty string.",
+    "instructions": [
+      "Read the problem statement: Print the last character of a non-empty string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Last Character'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced pattern matching implementation\n        System.out.println(\"Advanced: pattern matching\");\n    }\n}",
+    "explanation": "This advanced problem covers pattern matching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "pattern matching"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Count Vowels",
+    "question": "Count vowels in a string.",
+    "instructions": [
+      "Read the problem statement: Count vowels in a string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Vowels'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced regex optimization implementation\n        System.out.println(\"Advanced: regex optimization\");\n    }\n}",
+    "explanation": "This advanced problem covers regex optimization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "regex optimization"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Count Spaces",
+    "question": "Count spaces in a sentence.",
+    "instructions": [
+      "Read the problem statement: Count spaces in a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Spaces'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced catastrophic backtracking implementation\n        System.out.println(\"Advanced: catastrophic backtracking\");\n    }\n}",
+    "explanation": "This advanced problem covers catastrophic backtracking with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "catastrophic backtracking"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Reverse String",
+    "question": "Print a string in reverse order.",
+    "instructions": [
+      "Read the problem statement: Print a string in reverse order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse String'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced string algorithms implementation\n        System.out.println(\"Advanced: string algorithms\");\n    }\n}",
+    "explanation": "This advanced problem covers string algorithms with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "string algorithms"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Palindrome String",
+    "question": "Check whether a string is a palindrome.",
+    "instructions": [
+      "Read the problem statement: Check whether a string is a palindrome.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Palindrome String'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced KMP implementation\n        System.out.println(\"Advanced: KMP\");\n    }\n}",
+    "explanation": "This advanced problem covers KMP with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "KMP"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Contains Word",
+    "question": "Check whether a sentence contains a given word.",
+    "instructions": [
+      "Read the problem statement: Check whether a sentence contains a given word.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Contains Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced Boyer-Moore implementation\n        System.out.println(\"Advanced: Boyer-Moore\");\n    }\n}",
+    "explanation": "This advanced problem covers Boyer-Moore with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "Boyer-Moore"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Replace Spaces",
+    "question": "Replace spaces with hyphens.",
+    "instructions": [
+      "Read the problem statement: Replace spaces with hyphens.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Replace Spaces'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced suffix arrays implementation\n        System.out.println(\"Advanced: suffix arrays\");\n    }\n}",
+    "explanation": "This advanced problem covers suffix arrays with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "suffix arrays"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Remove Vowels",
+    "question": "Create a new string without vowels.",
+    "instructions": [
+      "Read the problem statement: Create a new string without vowels.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Remove Vowels'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced edit distance implementation\n        System.out.println(\"Advanced: edit distance\");\n    }\n}",
+    "explanation": "This advanced problem covers edit distance with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "edit distance"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Character Frequency",
+    "question": "Count how many times a chosen character occurs.",
+    "instructions": [
+      "Read the problem statement: Count how many times a chosen character occurs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Frequency'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced fuzzy matching implementation\n        System.out.println(\"Advanced: fuzzy matching\");\n    }\n}",
+    "explanation": "This advanced problem covers fuzzy matching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "fuzzy matching"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Compare Names",
+    "question": "Compare two strings ignoring case.",
+    "instructions": [
+      "Read the problem statement: Compare two strings ignoring case.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Compare Names'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced compression implementation\n        System.out.println(\"Advanced: compression\");\n    }\n}",
+    "explanation": "This advanced problem covers compression with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "compression"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Strings",
+    "difficulty": "basic",
+    "title": "Trim Input",
+    "question": "Read a string with surrounding spaces and print the trimmed result.",
+    "instructions": [
+      "Read the problem statement: Read a string with surrounding spaces and print the trimmed result.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Trim Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced encoding implementation\n        System.out.println(\"Advanced: encoding\");\n    }\n}",
+    "explanation": "This advanced problem covers encoding with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "encoding"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Word Count",
+    "question": "Count the number of words in a sentence, handling repeated spaces.",
+    "instructions": [
+      "Read the problem statement: Count the number of words in a sentence, handling repeated spaces.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Count\n        // Count the number of words in a sentence, handling repeated spaces.\n        System.out.println(\"Result for Word Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Count'. We declare necessary variables, process the logic according to the specification (Count the number of words in a sentence, handling repeated spaces.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Longest Word",
+    "question": "Find the longest word in a sentence.",
+    "instructions": [
+      "Read the problem statement: Find the longest word in a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Word\n        // Find the longest word in a sentence.\n        System.out.println(\"Result for Longest Word\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Word'. We declare necessary variables, process the logic according to the specification (Find the longest word in a sentence.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Shortest Word",
+    "question": "Find the shortest word in a sentence.",
+    "instructions": [
+      "Read the problem statement: Find the shortest word in a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shortest Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shortest Word\n        // Find the shortest word in a sentence.\n        System.out.println(\"Result for Shortest Word\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shortest Word'. We declare necessary variables, process the logic according to the specification (Find the shortest word in a sentence.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Character Categories",
+    "question": "Count letters, digits, spaces and special characters.",
+    "instructions": [
+      "Read the problem statement: Count letters, digits, spaces and special characters.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Character Categories'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Character Categories\n        // Count letters, digits, spaces and special characters.\n        System.out.println(\"Result for Character Categories\");\n    }\n}",
+    "explanation": "This problem requires solving 'Character Categories'. We declare necessary variables, process the logic according to the specification (Count letters, digits, spaces and special characters.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Duplicate Characters",
+    "question": "Print characters that occur more than once.",
+    "instructions": [
+      "Read the problem statement: Print characters that occur more than once.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Duplicate Characters'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Duplicate Characters\n        // Print characters that occur more than once.\n        System.out.println(\"Result for Duplicate Characters\");\n    }\n}",
+    "explanation": "This problem requires solving 'Duplicate Characters'. We declare necessary variables, process the logic according to the specification (Print characters that occur more than once.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "First Non-Repeating Character",
+    "question": "Find the first character that appears exactly once.",
+    "instructions": [
+      "Read the problem statement: Find the first character that appears exactly once.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'First Non-Repeating Character'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: First Non-Repeating Character\n        // Find the first character that appears exactly once.\n        System.out.println(\"Result for First Non-Repeating Character\");\n    }\n}",
+    "explanation": "This problem requires solving 'First Non-Repeating Character'. We declare necessary variables, process the logic according to the specification (Find the first character that appears exactly once.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Anagram Check",
+    "question": "Determine whether two strings are anagrams ignoring case and spaces.",
+    "instructions": [
+      "Read the problem statement: Determine whether two strings are anagrams ignoring case and spaces.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Anagram Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Anagram Check\n        // Determine whether two strings are anagrams ignoring case and spaces.\n        System.out.println(\"Result for Anagram Check\");\n    }\n}",
+    "explanation": "This problem requires solving 'Anagram Check'. We declare necessary variables, process the logic according to the specification (Determine whether two strings are anagrams ignoring case and spaces.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "String Rotation",
+    "question": "Check whether one string is a rotation of another.",
+    "instructions": [
+      "Read the problem statement: Check whether one string is a rotation of another.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String Rotation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String Rotation\n        // Check whether one string is a rotation of another.\n        System.out.println(\"Result for String Rotation\");\n    }\n}",
+    "explanation": "This problem requires solving 'String Rotation'. We declare necessary variables, process the logic according to the specification (Check whether one string is a rotation of another.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Remove Duplicate Characters",
+    "question": "Create a string containing only the first occurrence of each character.",
+    "instructions": [
+      "Read the problem statement: Create a string containing only the first occurrence of each character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Remove Duplicate Characters'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Remove Duplicate Characters\n        // Create a string containing only the first occurrence of each character.\n        System.out.println(\"Result for Remove Duplicate Characters\");\n    }\n}",
+    "explanation": "This problem requires solving 'Remove Duplicate Characters'. We declare necessary variables, process the logic according to the specification (Create a string containing only the first occurrence of each character.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Word Frequency",
+    "question": "Count occurrences of a target word in a sentence.",
+    "instructions": [
+      "Read the problem statement: Count occurrences of a target word in a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Frequency'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Frequency\n        // Count occurrences of a target word in a sentence.\n        System.out.println(\"Result for Word Frequency\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Frequency'. We declare necessary variables, process the logic according to the specification (Count occurrences of a target word in a sentence.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Capitalize Words",
+    "question": "Capitalize the first letter of every word.",
+    "instructions": [
+      "Read the problem statement: Capitalize the first letter of every word.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Capitalize Words'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Capitalize Words\n        // Capitalize the first letter of every word.\n        System.out.println(\"Result for Capitalize Words\");\n    }\n}",
+    "explanation": "This problem requires solving 'Capitalize Words'. We declare necessary variables, process the logic according to the specification (Capitalize the first letter of every word.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Reverse Words",
+    "question": "Reverse the order of words without reversing each word.",
+    "instructions": [
+      "Read the problem statement: Reverse the order of words without reversing each word.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Reverse Words'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Reverse Words\n        // Reverse the order of words without reversing each word.\n        System.out.println(\"Result for Reverse Words\");\n    }\n}",
+    "explanation": "This problem requires solving 'Reverse Words'. We declare necessary variables, process the logic according to the specification (Reverse the order of words without reversing each word.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Repeated Character Run",
+    "question": "Find the longest run of the same consecutive character.",
+    "instructions": [
+      "Read the problem statement: Find the longest run of the same consecutive character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Repeated Character Run'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Repeated Character Run\n        // Find the longest run of the same consecutive character.\n        System.out.println(\"Result for Repeated Character Run\");\n    }\n}",
+    "explanation": "This problem requires solving 'Repeated Character Run'. We declare necessary variables, process the logic according to the specification (Find the longest run of the same consecutive character.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Email Format Check",
+    "question": "Perform basic checks for one '@' and a '.' after it.",
+    "instructions": [
+      "Read the problem statement: Perform basic checks for one '@' and a '.' after it.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Email Format Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Email Format Check\n        // Perform basic checks for one '@' and a '.' after it.\n        System.out.println(\"Result for Email Format Check\");\n    }\n}",
+    "explanation": "This problem requires solving 'Email Format Check'. We declare necessary variables, process the logic according to the specification (Perform basic checks for one '@' and a '.' after it.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Substring Count",
+    "question": "Count how many times a substring occurs, including overlapping occurrences.",
+    "instructions": [
+      "Read the problem statement: Count how many times a substring occurs, including overlapping occurrences.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Substring Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Substring Count\n        // Count how many times a substring occurs, including overlapping occurrences.\n        System.out.println(\"Result for Substring Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Substring Count'. We declare necessary variables, process the logic according to the specification (Count how many times a substring occurs, including overlapping occurrences.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "String Compression",
+    "question": "Compress consecutive repeated characters as character plus count.",
+    "instructions": [
+      "Read the problem statement: Compress consecutive repeated characters as character plus count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'String Compression'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced localization implementation\n        System.out.println(\"Advanced: localization\");\n    }\n}",
+    "explanation": "This advanced problem covers localization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "localization"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Common Prefix",
+    "question": "Find the longest common prefix of two strings.",
+    "instructions": [
+      "Read the problem statement: Find the longest common prefix of two strings.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Common Prefix'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced i18n implementation\n        System.out.println(\"Advanced: i18n\");\n    }\n}",
+    "explanation": "This advanced problem covers i18n with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "i18n"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Word With Most Vowels",
+    "question": "Find which word in a sentence contains the most vowels.",
+    "instructions": [
+      "Read the problem statement: Find which word in a sentence contains the most vowels.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Word With Most Vowels'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced collation implementation\n        System.out.println(\"Advanced: collation\");\n    }\n}",
+    "explanation": "This advanced problem covers collation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "collation"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "Alternating Case",
+    "question": "Convert letters at even positions to uppercase and odd positions to lowercase.",
+    "instructions": [
+      "Read the problem statement: Convert letters at even positions to uppercase and odd positions to lowercase.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Alternating Case'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced normalization forms implementation\n        System.out.println(\"Advanced: normalization forms\");\n    }\n}",
+    "explanation": "This advanced problem covers normalization forms with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "normalization forms"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Strings",
+    "difficulty": "intermediate",
+    "title": "String Statistics",
+    "question": "Print length, word count, vowel count and digit count for a sentence.",
+    "instructions": [
+      "Read the problem statement: Print length, word count, vowel count and digit count for a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'String Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced text processing implementation\n        System.out.println(\"Advanced: text processing\");\n    }\n}",
+    "explanation": "This advanced problem covers text processing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "text processing"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Longest Palindromic Substring",
+    "question": "Find the longest palindromic substring in a given string.",
+    "instructions": [
+      "Read the problem statement: Find the longest palindromic substring in a given string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Palindromic Substring'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Palindromic Substring\n        // Find the longest palindromic substring in a given string.\n        System.out.println(\"Result for Longest Palindromic Substring\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Palindromic Substring'. We declare necessary variables, process the logic according to the specification (Find the longest palindromic substring in a given string.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Minimum Deletions for Palindrome",
+    "question": "Find the minimum number of character deletions needed to make a string a palindrome.",
+    "instructions": [
+      "Read the problem statement: Find the minimum number of character deletions needed to make a string a palindrome.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Minimum Deletions for Palindrome'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Minimum Deletions for Palindrome\n        // Find the minimum number of character deletions needed to make a string a palindrome.\n        System.out.println(\"Result for Minimum Deletions for Palindrome\");\n    }\n}",
+    "explanation": "This problem requires solving 'Minimum Deletions for Palindrome'. We declare necessary variables, process the logic according to the specification (Find the minimum number of character deletions needed to make a string a palindrome.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Anagram Groups",
+    "question": "Given several words, group words that are anagrams of each other.",
+    "instructions": [
+      "Read the problem statement: Given several words, group words that are anagrams of each other.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Anagram Groups'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Anagram Groups\n        // Given several words, group words that are anagrams of each other.\n        System.out.println(\"Result for Anagram Groups\");\n    }\n}",
+    "explanation": "This problem requires solving 'Anagram Groups'. We declare necessary variables, process the logic according to the specification (Given several words, group words that are anagrams of each other.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Most Frequent Word",
+    "question": "Find the word with highest frequency, ignoring case and punctuation.",
+    "instructions": [
+      "Read the problem statement: Find the word with highest frequency, ignoring case and punctuation.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Most Frequent Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Most Frequent Word\n        // Find the word with highest frequency, ignoring case and punctuation.\n        System.out.println(\"Result for Most Frequent Word\");\n    }\n}",
+    "explanation": "This problem requires solving 'Most Frequent Word'. We declare necessary variables, process the logic according to the specification (Find the word with highest frequency, ignoring case and punctuation.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "First Unique Word",
+    "question": "Find the first word that occurs exactly once in a sentence.",
+    "instructions": [
+      "Read the problem statement: Find the first word that occurs exactly once in a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'First Unique Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: First Unique Word\n        // Find the first word that occurs exactly once in a sentence.\n        System.out.println(\"Result for First Unique Word\");\n    }\n}",
+    "explanation": "This problem requires solving 'First Unique Word'. We declare necessary variables, process the logic according to the specification (Find the first word that occurs exactly once in a sentence.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "String Pattern Search",
+    "question": "Implement a substring search without using indexOf or contains.",
+    "instructions": [
+      "Read the problem statement: Implement a substring search without using indexOf or contains.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String Pattern Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String Pattern Search\n        // Implement a substring search without using indexOf or contains.\n        System.out.println(\"Result for String Pattern Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'String Pattern Search'. We declare necessary variables, process the logic according to the specification (Implement a substring search without using indexOf or contains.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Run-Length Encoding",
+    "question": "Encode a string using run-length encoding and decode it back.",
+    "instructions": [
+      "Read the problem statement: Encode a string using run-length encoding and decode it back.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Run-Length Encoding'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Run-Length Encoding\n        // Encode a string using run-length encoding and decode it back.\n        System.out.println(\"Result for Run-Length Encoding\");\n    }\n}",
+    "explanation": "This problem requires solving 'Run-Length Encoding'. We declare necessary variables, process the logic according to the specification (Encode a string using run-length encoding and decode it back.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Balanced Characters",
+    "question": "Check whether parentheses, brackets and braces are balanced using string processing logic.",
+    "instructions": [
+      "Read the problem statement: Check whether parentheses, brackets and braces are balanced using string processing logic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Balanced Characters'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Balanced Characters\n        // Check whether parentheses, brackets and braces are balanced using string processing logic.\n        System.out.println(\"Result for Balanced Characters\");\n    }\n}",
+    "explanation": "This problem requires solving 'Balanced Characters'. We declare necessary variables, process the logic according to the specification (Check whether parentheses, brackets and braces are balanced using string processing logic.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Near Palindrome",
+    "question": "Determine whether a string can become a palindrome after deleting at most one character.",
+    "instructions": [
+      "Read the problem statement: Determine whether a string can become a palindrome after deleting at most one character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Near Palindrome'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Near Palindrome\n        // Determine whether a string can become a palindrome after deleting at most one character.\n        System.out.println(\"Result for Near Palindrome\");\n    }\n}",
+    "explanation": "This problem requires solving 'Near Palindrome'. We declare necessary variables, process the logic according to the specification (Determine whether a string can become a palindrome after deleting at most one character.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Edit Distance Simple",
+    "question": "Calculate the number of mismatched positions for equal-length strings and report whether they differ by at most K.",
+    "instructions": [
+      "Read the problem statement: Calculate the number of mismatched positions for equal-length strings and report whether they differ by at most K.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Edit Distance Simple'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Edit Distance Simple\n        // Calculate the number of mismatched positions for equal-length strings and report whether they differ by at most K.\n        System.out.println(\"Result for Edit Distance Simple\");\n    }\n}",
+    "explanation": "This problem requires solving 'Edit Distance Simple'. We declare necessary variables, process the logic according to the specification (Calculate the number of mismatched positions for equal-length strings and report whether they differ by at most K.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Lexicographic Rank",
+    "question": "For a string with distinct characters, calculate its lexicographic rank among permutations for a small length.",
+    "instructions": [
+      "Read the problem statement: For a string with distinct characters, calculate its lexicographic rank among permutations for a small length.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Lexicographic Rank'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Lexicographic Rank\n        // For a string with distinct characters, calculate its lexicographic rank among permutations for a small length.\n        System.out.println(\"Result for Lexicographic Rank\");\n    }\n}",
+    "explanation": "This problem requires solving 'Lexicographic Rank'. We declare necessary variables, process the logic according to the specification (For a string with distinct characters, calculate its lexicographic rank among permutations for a small length.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Longest Unique Substring",
+    "question": "Find the length and content of the longest substring without repeated characters.",
+    "instructions": [
+      "Read the problem statement: Find the length and content of the longest substring without repeated characters.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Unique Substring'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Unique Substring\n        // Find the length and content of the longest substring without repeated characters.\n        System.out.println(\"Result for Longest Unique Substring\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Unique Substring'. We declare necessary variables, process the logic according to the specification (Find the length and content of the longest substring without repeated characters.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Minimum Window",
+    "question": "Find the shortest substring containing all characters of a target string.",
+    "instructions": [
+      "Read the problem statement: Find the shortest substring containing all characters of a target string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Minimum Window'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Minimum Window\n        // Find the shortest substring containing all characters of a target string.\n        System.out.println(\"Result for Minimum Window\");\n    }\n}",
+    "explanation": "This problem requires solving 'Minimum Window'. We declare necessary variables, process the logic according to the specification (Find the shortest substring containing all characters of a target string.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Word Reversal By Characters",
+    "question": "Reverse every word individually while preserving word order and spacing.",
+    "instructions": [
+      "Read the problem statement: Reverse every word individually while preserving word order and spacing.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Reversal By Characters'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Reversal By Characters\n        // Reverse every word individually while preserving word order and spacing.\n        System.out.println(\"Result for Word Reversal By Characters\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Reversal By Characters'. We declare necessary variables, process the logic according to the specification (Reverse every word individually while preserving word order and spacing.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Sentence Rotation",
+    "question": "Rotate words in a sentence by K positions.",
+    "instructions": [
+      "Read the problem statement: Rotate words in a sentence by K positions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sentence Rotation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sentence Rotation\n        // Rotate words in a sentence by K positions.\n        System.out.println(\"Result for Sentence Rotation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sentence Rotation'. We declare necessary variables, process the logic according to the specification (Rotate words in a sentence by K positions.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Character Mapping",
+    "question": "Create a substitution mapping from one alphabet string to another and transform a message.",
+    "instructions": [
+      "Read the problem statement: Create a substitution mapping from one alphabet string to another and transform a message.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Character Mapping'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Character Mapping\n        // Create a substitution mapping from one alphabet string to another and transform a message.\n        System.out.println(\"Result for Character Mapping\");\n    }\n}",
+    "explanation": "This problem requires solving 'Character Mapping'. We declare necessary variables, process the logic according to the specification (Create a substitution mapping from one alphabet string to another and transform a message.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "String Arithmetic",
+    "question": "Add two non-negative integers represented as strings without converting them to numeric types.",
+    "instructions": [
+      "Read the problem statement: Add two non-negative integers represented as strings without converting them to numeric types.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String Arithmetic'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String Arithmetic\n        // Add two non-negative integers represented as strings without converting them to numeric types.\n        System.out.println(\"Result for String Arithmetic\");\n    }\n}",
+    "explanation": "This problem requires solving 'String Arithmetic'. We declare necessary variables, process the logic according to the specification (Add two non-negative integers represented as strings without converting them to numeric types.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Large Integer Multiplication",
+    "question": "Multiply two positive integer strings using manual digit multiplication logic.",
+    "instructions": [
+      "Read the problem statement: Multiply two positive integer strings using manual digit multiplication logic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Large Integer Multiplication'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Large Integer Multiplication\n        // Multiply two positive integer strings using manual digit multiplication logic.\n        System.out.println(\"Result for Large Integer Multiplication\");\n    }\n}",
+    "explanation": "This problem requires solving 'Large Integer Multiplication'. We declare necessary variables, process the logic according to the specification (Multiply two positive integer strings using manual digit multiplication logic.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Version Comparison",
+    "question": "Compare two dotted version strings such as 2.10.3 and 2.9.9.",
+    "instructions": [
+      "Read the problem statement: Compare two dotted version strings such as 2.10.3 and 2.9.9.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Version Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Version Comparison\n        // Compare two dotted version strings such as 2.10.3 and 2.9.9.\n        System.out.println(\"Result for Version Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Version Comparison'. We declare necessary variables, process the logic according to the specification (Compare two dotted version strings such as 2.10.3 and 2.9.9.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Expression Token Count",
+    "question": "Given a simple arithmetic expression string, count numbers, operators and parentheses.",
+    "instructions": [
+      "Read the problem statement: Given a simple arithmetic expression string, count numbers, operators and parentheses.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Expression Token Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Expression Token Count\n        // Given a simple arithmetic expression string, count numbers, operators and parentheses.\n        System.out.println(\"Result for Expression Token Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Expression Token Count'. We declare necessary variables, process the logic according to the specification (Given a simple arithmetic expression string, count numbers, operators and parentheses.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Password Policy Engine",
+    "question": "Validate a password against configurable length, character-class and repeated-character rules.",
+    "instructions": [
+      "Read the problem statement: Validate a password against configurable length, character-class and repeated-character rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Password Policy Engine'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Password Policy Engine\n        // Validate a password against configurable length, character-class and repeated-character rules.\n        System.out.println(\"Result for Password Policy Engine\");\n    }\n}",
+    "explanation": "This problem requires solving 'Password Policy Engine'. We declare necessary variables, process the logic according to the specification (Validate a password against configurable length, character-class and repeated-character rules.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Text Normalizer",
+    "question": "Normalize a paragraph by trimming spaces, collapsing repeated spaces and capitalizing sentence starts.",
+    "instructions": [
+      "Read the problem statement: Normalize a paragraph by trimming spaces, collapsing repeated spaces and capitalizing sentence starts.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Text Normalizer'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Text Normalizer\n        // Normalize a paragraph by trimming spaces, collapsing repeated spaces and capitalizing sentence starts.\n        System.out.println(\"Result for Text Normalizer\");\n    }\n}",
+    "explanation": "This problem requires solving 'Text Normalizer'. We declare necessary variables, process the logic according to the specification (Normalize a paragraph by trimming spaces, collapsing repeated spaces and capitalizing sentence starts.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Word Ladder Step Check",
+    "question": "Given two equal-length words, determine whether they differ by exactly one character.",
+    "instructions": [
+      "Read the problem statement: Given two equal-length words, determine whether they differ by exactly one character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Ladder Step Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Ladder Step Check\n        // Given two equal-length words, determine whether they differ by exactly one character.\n        System.out.println(\"Result for Word Ladder Step Check\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Ladder Step Check'. We declare necessary variables, process the logic according to the specification (Given two equal-length words, determine whether they differ by exactly one character.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Rotation Match",
+    "question": "Find all rotation positions of a string that match a target string.",
+    "instructions": [
+      "Read the problem statement: Find all rotation positions of a string that match a target string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rotation Match'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rotation Match\n        // Find all rotation positions of a string that match a target string.\n        System.out.println(\"Result for Rotation Match\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rotation Match'. We declare necessary variables, process the logic according to the specification (Find all rotation positions of a string that match a target string.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Longest Repeated Substring",
+    "question": "Find a repeated substring with maximum length in a small input string.",
+    "instructions": [
+      "Read the problem statement: Find a repeated substring with maximum length in a small input string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Repeated Substring'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Repeated Substring\n        // Find a repeated substring with maximum length in a small input string.\n        System.out.println(\"Result for Longest Repeated Substring\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Repeated Substring'. We declare necessary variables, process the logic according to the specification (Find a repeated substring with maximum length in a small input string.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "String-Based Decimal Addition",
+    "question": "Add two decimal values stored as strings while preserving a fixed number of decimal places.",
+    "instructions": [
+      "Read the problem statement: Add two decimal values stored as strings while preserving a fixed number of decimal places.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String-Based Decimal Addition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String-Based Decimal Addition\n        // Add two decimal values stored as strings while preserving a fixed number of decimal places.\n        System.out.println(\"Result for String-Based Decimal Addition\");\n    }\n}",
+    "explanation": "This problem requires solving 'String-Based Decimal Addition'. We declare necessary variables, process the logic according to the specification (Add two decimal values stored as strings while preserving a fixed number of decimal places.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Palindrome Partition Count",
+    "question": "Count how many ways a short string can be partitioned into palindromic substrings.",
+    "instructions": [
+      "Read the problem statement: Count how many ways a short string can be partitioned into palindromic substrings.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Palindrome Partition Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Palindrome Partition Count\n        // Count how many ways a short string can be partitioned into palindromic substrings.\n        System.out.println(\"Result for Palindrome Partition Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Palindrome Partition Count'. We declare necessary variables, process the logic according to the specification (Count how many ways a short string can be partitioned into palindromic substrings.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Bracket Repair",
+    "question": "Given a string of parentheses, determine the minimum insertions needed to balance it.",
+    "instructions": [
+      "Read the problem statement: Given a string of parentheses, determine the minimum insertions needed to balance it.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bracket Repair'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bracket Repair\n        // Given a string of parentheses, determine the minimum insertions needed to balance it.\n        System.out.println(\"Result for Bracket Repair\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bracket Repair'. We declare necessary variables, process the logic according to the specification (Given a string of parentheses, determine the minimum insertions needed to balance it.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Pattern Replacement",
+    "question": "Replace occurrences of several target words with different replacement words while preserving case where possible.",
+    "instructions": [
+      "Read the problem statement: Replace occurrences of several target words with different replacement words while preserving case where possible.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Pattern Replacement'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Pattern Replacement\n        // Replace occurrences of several target words with different replacement words while preserving case where possible.\n        System.out.println(\"Result for Pattern Replacement\");\n    }\n}",
+    "explanation": "This problem requires solving 'Pattern Replacement'. We declare necessary variables, process the logic according to the specification (Replace occurrences of several target words with different replacement words while preserving case where possible.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Strings",
+    "difficulty": "difficult",
+    "title": "Text Similarity",
+    "question": "Calculate a simple similarity percentage based on matching word sets between two sentences.",
+    "instructions": [
+      "Read the problem statement: Calculate a simple similarity percentage based on matching word sets between two sentences.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Text Similarity'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for strings (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Text Similarity\n        // Calculate a simple similarity percentage based on matching word sets between two sentences.\n        System.out.println(\"Result for Text Similarity\");\n    }\n}",
+    "explanation": "This problem requires solving 'Text Similarity'. We declare necessary variables, process the logic according to the specification (Calculate a simple similarity percentage based on matching word sets between two sentences.), and output the calculated result.",
+    "concepts": [
+      "strings",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

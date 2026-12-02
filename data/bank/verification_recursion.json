@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T05:05:10.586Z",
+ "files": {
+  "cpp/recursion.json": {
+   "topic": "cpp-recursion",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-recursion-l1-01-string-length",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-02-uppercase-count",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-03-count-zeros",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-04-max-digit",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-05-even-index-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-06-count-negatives",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-07-integer-log2",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l1-08-char-occurrences",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-01-remove-zeros",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-02-replace-character",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-03-first-occurrence",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-04-sorted-check",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-05-prime",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-recursion-l2-06-collatz-steps",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l2-07-count-set-bits",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-recursion-l3-01-base-conversion",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-recursion-l3-02-grid-paths",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-recursion-l3-03-array-gcd",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l3-04-josephus",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-recursion-l3-05-substring-count",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}

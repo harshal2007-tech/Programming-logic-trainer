@@ -1,0 +1,1836 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-functions",
+    "name": "Functions",
+    "description": "C++ functions: prototypes, definitions, parameters, return values, void functions, pass-by-value versus pass-by-reference, default arguments, overloading, const array parameters, static locals, function pointers and lambdas.",
+    "sort_order": 10
+  },
+  "questions": [
+    {
+      "id": "cpp-functions-l1-01-prototype-sum",
+      "title": "Prototype Sum",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Declare a function before main and define it after.",
+      "concept": "A prototype tells the compiler the signature so a definition can appear later.",
+      "statement": "Write a function add(a, b) that returns their sum. Declare it as a prototype before main and define it after main.\n\nRead two integers and print:\nSum: <value>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: prototype for add here */\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    /* TODO: call add and print Sum: */\n\n    return 0;\n}\n\n/* TODO: define add after main */\n",
+      "examples": [
+        {
+          "input": "3 4",
+          "output": "Sum: 7",
+          "explanation": "The prototype lets main call add before seeing its body."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 4",
+          "output": "Sum: 7",
+          "hidden": false
+        },
+        {
+          "input": "-2 5",
+          "output": "Sum: 3",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "Sum: 0",
+          "hidden": true
+        },
+        {
+          "input": "10 -3",
+          "output": "Sum: 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The prototype ends with a semicolon.",
+        "Call add(a, b) in main like any other function.",
+        "The definition after main must match the prototype exactly."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint add(int a, int b);\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    cout << \"Sum: \" << add(a, b) << endl;\n\n    return 0;\n}\n\nint add(int a, int b) {\n    return a + b;\n}\n",
+        "explanationEn": "Separating declaration and definition is common in multi-file C++ projects.",
+        "explanationHi": "declaration aur definition alag rakhna multi-file C++ projects me common hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "prototype"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-02-void-banner",
+      "title": "Void Banner",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Write a void function that prints.",
+      "concept": "A void function performs an action and returns no value.",
+      "statement": "Write a function banner(word) that prints:\n== word ==\n\nRead one word, call the function, and print nothing else.",
+      "inputFormat": "One word.",
+      "outputFormat": "One banner line.",
+      "constraints": "1-30 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define void banner(string word) here */\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: call banner */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "== hello ==",
+          "explanation": "The function surrounds the word with equals signs."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello",
+          "output": "== hello ==",
+          "hidden": false
+        },
+        {
+          "input": "C++",
+          "output": "== C++ ==",
+          "hidden": true
+        },
+        {
+          "input": "code",
+          "output": "== code ==",
+          "hidden": true
+        },
+        {
+          "input": "x",
+          "output": "== x ==",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The return type is void.",
+        "The function takes one string parameter.",
+        "Print the banners and the word in a single output statement."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nvoid banner(string word) {\n    cout << \"== \" << word << \" ==\" << endl;\n}\n\nint main() {\n    string word;\n    cin >> word;\n\n    banner(word);\n\n    return 0;\n}\n",
+        "explanationEn": "Void functions are useful when the side effect, not a value, is the point.",
+        "explanationHi": "void functions tab useful hain jab side effect hi point ho, value nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "void"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-03-swap-references",
+      "title": "Swap By Reference",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Swap two variables through reference parameters.",
+      "concept": "Reference parameters alias the caller variables, so changes are visible outside the function.",
+      "statement": "Write swapValues(x, y) using int reference parameters. Read two integers, swap them through the function, and print:\nA: <a> B: <b>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One A/B line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define swapValues with int& parameters */\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    /* TODO: call swapValues(a, b); print A: B: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 5",
+          "output": "A: 5 B: 3",
+          "explanation": "The function exchanges the caller values."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 5",
+          "output": "A: 5 B: 3",
+          "hidden": false
+        },
+        {
+          "input": "-1 7",
+          "output": "A: 7 B: -1",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "A: 0 B: 0",
+          "hidden": true
+        },
+        {
+          "input": "100 1",
+          "output": "A: 1 B: 100",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use int& for both parameters.",
+        "Store one value in a temporary before overwriting it.",
+        "Call swapValues(a, b), not swapValues(&a, &b)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid swapValues(int& x, int& y) {\n    int temp = x;\n    x = y;\n    y = temp;\n}\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    swapValues(a, b);\n\n    cout << \"A: \" << a << \" B: \" << b << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Without the ampersands the function would swap only its local copies.",
+        "explanationHi": "ampersand ke bina function sirf local copies swap karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "references"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-04-value-vs-reference",
+      "title": "Value Vs Reference",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Compare pass-by-value with pass-by-reference.",
+      "concept": "By-value parameters receive copies; reference parameters alias the original object.",
+      "statement": "Read n. Define:\nvoid bumpValue(int x)  // increments its local copy\nvoid bumpRef(int& x)   // increments the caller variable\n\nCall bumpValue(n), print After value: <n>, then call bumpRef(n), print After reference: <n>.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two After lines.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define bumpValue and bumpRef */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call each function and print the two lines */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "After value: 5\nAfter reference: 6",
+          "explanation": "The by-value call changes only a copy."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "After value: 5\nAfter reference: 6",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "After value: 0\nAfter reference: 1",
+          "hidden": true
+        },
+        {
+          "input": "-2",
+          "output": "After value: -2\nAfter reference: -1",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "After value: 10\nAfter reference: 11",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "bumpValue is declared with a plain int parameter.",
+        "bumpRef uses int&.",
+        "Print n after each call to see which one changed it."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid bumpValue(int x) {\n    x++;\n}\n\nvoid bumpRef(int& x) {\n    x++;\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    bumpValue(n);\n    cout << \"After value: \" << n << endl;\n\n    bumpRef(n);\n    cout << \"After reference: \" << n << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The contrast is the fastest way to internalise what a reference parameter means.",
+        "explanationHi": "yeh contrast reference parameter ka matlab sabse jaldi samjhata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "references"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-05-triangle-area",
+      "title": "Triangle Area",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Return a double from a function.",
+      "concept": "The area of a triangle is half the base times the height.",
+      "statement": "Write triangleArea(base, height) returning half the product. Read base and height and print:\nArea: <value>\n\nUse two decimals.",
+      "inputFormat": "Two doubles separated by a space.",
+      "outputFormat": "One Area: line.",
+      "constraints": "0 <= base, height <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define double triangleArea(double base, double height) */\n\nint main() {\n    double base, height;\n    cin >> base >> height;\n\n    /* TODO: call the function; fixed two decimals */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10 5",
+          "output": "Area: 25.00",
+          "explanation": "Half of ten times five is twenty-five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10 5",
+          "output": "Area: 25.00",
+          "hidden": false
+        },
+        {
+          "input": "3 4",
+          "output": "Area: 6.00",
+          "hidden": true
+        },
+        {
+          "input": "7.5 2",
+          "output": "Area: 7.50",
+          "hidden": true
+        },
+        {
+          "input": "1 1",
+          "output": "Area: 0.50",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Return 0.5 * base * height.",
+        "The return type must be double.",
+        "Use fixed and setprecision(2) when printing."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\ndouble triangleArea(double base, double height) {\n    return 0.5 * base * height;\n}\n\nint main() {\n    double base, height;\n    cin >> base >> height;\n\n    cout << fixed << setprecision(2);\n    cout << \"Area: \" << triangleArea(base, height) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Returning the value keeps the function usable in expressions and tests.",
+        "explanationHi": "value return karne se function expressions aur tests me usable rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-06-clamp-value",
+      "title": "Clamp Value",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Return one of three possible values.",
+      "concept": "Clamping replaces a value below the minimum or above the maximum.",
+      "statement": "Write clampValue(value, low, high) that returns:\n- low when value is below low\n- high when value is above high\n- value otherwise\n\nRead value, low and high, then print:\nClamped: <value>",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One Clamped: line.",
+      "constraints": "-1000 <= values <= 1000; low <= high",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int clampValue(int value, int low, int high) */\n\nint main() {\n    int value, low, high;\n    cin >> value >> low >> high;\n\n    /* TODO: call and print Clamped: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "15 1 10",
+          "output": "Clamped: 10",
+          "explanation": "Fifteen is above the maximum and becomes ten."
+        }
+      ],
+      "tests": [
+        {
+          "input": "15 1 10",
+          "output": "Clamped: 10",
+          "hidden": false
+        },
+        {
+          "input": "-5 0 100",
+          "output": "Clamped: 0",
+          "hidden": true
+        },
+        {
+          "input": "50 0 100",
+          "output": "Clamped: 50",
+          "hidden": true
+        },
+        {
+          "input": "10 10 10",
+          "output": "Clamped: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the low bound first.",
+        "Then check the high bound.",
+        "If neither applies, return the original value."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint clampValue(int value, int low, int high) {\n    if (value < low) {\n        return low;\n    }\n    if (value > high) {\n        return high;\n    }\n    return value;\n}\n\nint main() {\n    int value, low, high;\n    cin >> value >> low >> high;\n\n    cout << \"Clamped: \" << clampValue(value, low, high) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Multiple early returns keep the clamping rules easy to verify.",
+        "explanationHi": "multiple early returns clamping rules verify karna aasan rakhte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-07-smallest-of-three",
+      "title": "Smallest Of Three",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Return the minimum of three parameters.",
+      "concept": "Compare a running minimum against the remaining parameters.",
+      "statement": "Write smallest(a, b, c) returning the smallest of the three. Read three integers and print:\nSmallest: <value>",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One Smallest: line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int smallest(int a, int b, int c) */\n\nint main() {\n    int a, b, c;\n    cin >> a >> b >> c;\n\n    /* TODO: call and print Smallest: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 1 2",
+          "output": "Smallest: 1",
+          "explanation": "One is below both three and two."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 1 2",
+          "output": "Smallest: 1",
+          "hidden": false
+        },
+        {
+          "input": "5 5 5",
+          "output": "Smallest: 5",
+          "hidden": true
+        },
+        {
+          "input": "-1 -5 0",
+          "output": "Smallest: -5",
+          "hidden": true
+        },
+        {
+          "input": "10 20 15",
+          "output": "Smallest: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start with a as the current minimum.",
+        "Replace it with b when b is smaller.",
+        "Then compare c the same way."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint smallest(int a, int b, int c) {\n    int answer = a;\n    if (b < answer) {\n        answer = b;\n    }\n    if (c < answer) {\n        answer = c;\n    }\n    return answer;\n}\n\nint main() {\n    int a, b, c;\n    cin >> a >> b >> c;\n\n    cout << \"Smallest: \" << smallest(a, b, c) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A running minimum generalises to any number of parameters.",
+        "explanationHi": "running minimum kisi bhi number of parameters par chalta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-08-cone-volume",
+      "title": "Cone Volume",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Return a computed double using a named constant.",
+      "concept": "The cone volume is pi times radius squared times height divided by three.",
+      "statement": "Write coneVolume(radius, height) using pi = 3.14159. Read radius and height and print:\nVolume: <value>\n\nUse two decimals.",
+      "inputFormat": "Two doubles separated by a space.",
+      "outputFormat": "One Volume: line.",
+      "constraints": "0 <= radius, height <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define double coneVolume(double radius, double height) */\n\nint main() {\n    double radius, height;\n    cin >> radius >> height;\n\n    /* TODO: call and print Volume: with two decimals */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 5",
+          "output": "Volume: 47.12",
+          "explanation": "Pi times nine times five divided by three is about 47.12."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 5",
+          "output": "Volume: 47.12",
+          "hidden": false
+        },
+        {
+          "input": "1 3",
+          "output": "Volume: 3.14",
+          "hidden": true
+        },
+        {
+          "input": "2 6",
+          "output": "Volume: 25.13",
+          "hidden": true
+        },
+        {
+          "input": "0 10",
+          "output": "Volume: 0.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use 3.14159 as a local constant.",
+        "Multiply radius by itself, not by two.",
+        "Divide the whole product by three."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\ndouble coneVolume(double radius, double height) {\n    const double pi = 3.14159;\n    return pi * radius * radius * height / 3.0;\n}\n\nint main() {\n    double radius, height;\n    cin >> radius >> height;\n\n    cout << fixed << setprecision(2);\n    cout << \"Volume: \" << coneVolume(radius, height) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A named constant documents the approximation used by the formula.",
+        "explanationHi": "named constant formula me use hua approximation document karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-01-default-power",
+      "title": "Default Power",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Use a default argument when the exponent is omitted.",
+      "concept": "A default argument supplies a value only when the caller omits that parameter.",
+      "statement": "Write power(base, exponent = 2) returning base raised to exponent using a loop.\n\nRead base and exponent. If exponent is 0, call power(base) and use the default square. Otherwise call power(base, exponent).\n\nPrint Power: <value>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Power: line.",
+      "constraints": "1 <= base <= 10; 0 <= exponent <= 18",
+      "complexity": "O(exponent)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define long long power(int base, int exponent = 2) */\n\nint main() {\n    int base, exponent;\n    cin >> base >> exponent;\n\n    /* TODO: exponent 0 means call the default version */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 0",
+          "output": "Power: 25",
+          "explanation": "An exponent of zero selects the default square."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 0",
+          "output": "Power: 25",
+          "hidden": false
+        },
+        {
+          "input": "2 10",
+          "output": "Power: 1024",
+          "hidden": true
+        },
+        {
+          "input": "3 4",
+          "output": "Power: 81",
+          "hidden": true
+        },
+        {
+          "input": "7 1",
+          "output": "Power: 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Declare the default only in the function definition here.",
+        "Multiply result by base exponent times.",
+        "An explicit exponent of one returns the base."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nlong long power(int base, int exponent = 2) {\n    long long result = 1;\n    for (int i = 0; i < exponent; ++i) {\n        result *= base;\n    }\n    return result;\n}\n\nint main() {\n    int base, exponent;\n    cin >> base >> exponent;\n\n    long long answer;\n    if (exponent == 0) {\n        answer = power(base);\n    } else {\n        answer = power(base, exponent);\n    }\n\n    cout << \"Power: \" << answer << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Default arguments are resolved at the call site, not by the function body.",
+        "explanationHi": "default arguments call site par resolve hote, function body me nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "defaults"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-02-overloaded-describe",
+      "title": "Overloaded Describe",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Overload a function on parameter type.",
+      "concept": "The compiler chooses the overload from the argument type at the call site.",
+      "statement": "Write two overloads:\n- describe(int value) prints Integer: <value>\n- describe(double value) prints Decimal: <value with two decimals>\n\nRead a kind character i or d and a value, then call the matching overload.",
+      "inputFormat": "A character i or d and a number.",
+      "outputFormat": "One description line.",
+      "constraints": "-1000 <= value <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define void describe(int value) */\n\n/* TODO: define void describe(double value) */\n\nint main() {\n    char kind;\n    cin >> kind;\n\n    /* TODO: read the value in the matching type and call describe */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "i 7",
+          "output": "Integer: 7",
+          "explanation": "An int argument selects the integer overload."
+        }
+      ],
+      "tests": [
+        {
+          "input": "i 7",
+          "output": "Integer: 7",
+          "hidden": false
+        },
+        {
+          "input": "d 2.5",
+          "output": "Decimal: 2.50",
+          "hidden": true
+        },
+        {
+          "input": "i -4",
+          "output": "Integer: -4",
+          "hidden": true
+        },
+        {
+          "input": "d 7",
+          "output": "Decimal: 7.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Both functions share the name describe.",
+        "The parameter types must differ.",
+        "Read the value as int for i and as double for d."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nvoid describe(int value) {\n    cout << \"Integer: \" << value << endl;\n}\n\nvoid describe(double value) {\n    cout << fixed << setprecision(2);\n    cout << \"Decimal: \" << value << endl;\n}\n\nint main() {\n    char kind;\n    cin >> kind;\n\n    if (kind == 'i') {\n        int value;\n        cin >> value;\n        describe(value);\n    } else {\n        double value;\n        cin >> value;\n        describe(value);\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Overloading lets one conceptual action carry type-appropriate implementations.",
+        "explanationHi": "overloading ek conceptual action ke type-appropriate implementations deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "overloading"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-03-minmax-references",
+      "title": "MinMax By Reference",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Return two results through reference parameters.",
+      "concept": "A void function can write multiple outputs through reference parameters.",
+      "statement": "Write minMax(a, b, minOut, maxOut). It stores the smaller value in minOut and the larger in maxOut.\n\nRead two integers, call it, and print:\nMin: <min> Max: <max>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Min/Max line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define void minMax(int a, int b, int& minOut, int& maxOut) */\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    /* TODO: call minMax and print Min: Max: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 9",
+          "output": "Min: 3 Max: 9",
+          "explanation": "Both results are written through references."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 9",
+          "output": "Min: 3 Max: 9",
+          "hidden": false
+        },
+        {
+          "input": "9 3",
+          "output": "Min: 3 Max: 9",
+          "hidden": true
+        },
+        {
+          "input": "5 5",
+          "output": "Min: 5 Max: 5",
+          "hidden": true
+        },
+        {
+          "input": "-2 -7",
+          "output": "Min: -7 Max: -2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The last two parameters are int&.",
+        "Compare a and b once.",
+        "Assign both outputs in each branch."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid minMax(int a, int b, int& minOut, int& maxOut) {\n    if (a <= b) {\n        minOut = a;\n        maxOut = b;\n    } else {\n        minOut = b;\n        maxOut = a;\n    }\n}\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    int low, high;\n    minMax(a, b, low, high);\n\n    cout << \"Min: \" << low << \" Max: \" << high << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Output parameters are a standard C++ alternative to returning a small struct.",
+        "explanationHi": "output parameters chhota struct return karne ka standard C++ alternative hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "references"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-04-array-sum",
+      "title": "Array Sum Function",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Pass an array and its length to a function.",
+      "concept": "An array parameter decays to a pointer, so the length must be passed separately.",
+      "statement": "Write arraySum(const int values[], int n) returning the total. Read n and n values, call it, and print:\nSum: <value>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int arraySum(const int values[], int n) */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call arraySum and print Sum: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4 1 2 3 4",
+          "output": "Sum: 10",
+          "explanation": "The function adds all four values."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1 2 3 4 5",
+          "output": "Sum: 15",
+          "hidden": false
+        },
+        {
+          "input": "1 7",
+          "output": "Sum: 7",
+          "hidden": true
+        },
+        {
+          "input": "4 -1 2 -3 4",
+          "output": "Sum: 2",
+          "hidden": true
+        },
+        {
+          "input": "3 0 0 0",
+          "output": "Sum: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The parameter list needs both the array and its length.",
+        "const documents that the function does not modify the array.",
+        "Loop i from 0 to n - 1 inside the function."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint arraySum(const int values[], int n) {\n    int sum = 0;\n    for (int i = 0; i < n; ++i) {\n        sum += values[i];\n    }\n    return sum;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    cout << \"Sum: \" << arraySum(a, n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "C++ does not carry the array length inside the parameter, so n is explicit.",
+        "explanationHi": "C++ array parameter me length nahi rakhta; isliye n explicit hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-05-static-counter",
+      "title": "Static Call Counter",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Keep state between function calls with a static local.",
+      "concept": "A static local variable is initialised once and survives for the life of the program.",
+      "statement": "Write nextId() with a static local counter that starts at zero, increments, and returns the new value.\n\nRead n, call nextId() n times, and print the returned ids separated by spaces:\nIds: 1 2 3",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Ids: line.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int nextId() with a static local counter */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call nextId n times and print the ids */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Ids: 1 2 3",
+          "explanation": "The static counter remembers earlier calls."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Ids: 1 2 3",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Ids: 1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Ids: 1 2 3 4 5",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "Ids: 1 2 3 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write static int id = 0; inside the function.",
+        "Increment id before returning it.",
+        "The initialisation runs only once, not on every call."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint nextId() {\n    static int id = 0;\n    id++;\n    return id;\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Ids:\";\n    for (int i = 0; i < n; ++i) {\n        cout << \" \" << nextId();\n    }\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A static local is the simplest way to give a function private persistent state.",
+        "explanationHi": "static local function ko private persistent state dene ka simplest tarika."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "static"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-06-add-one-array",
+      "title": "Add One To Array",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Mutate the caller array through a function parameter.",
+      "concept": "Array parameters refer to the caller storage, so element writes are visible outside.",
+      "statement": "Write addOne(int values[], int n) that increments every element. Read n and n values, call it, and print:\nArray: <values separated by spaces>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Array: line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define void addOne(int values[], int n) */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call addOne; print Array: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 1 2 3",
+          "output": "Array: 2 3 4",
+          "explanation": "Each element increases by one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 1 2 3",
+          "output": "Array: 2 3 4",
+          "hidden": false
+        },
+        {
+          "input": "1 -1",
+          "output": "Array: 0",
+          "hidden": true
+        },
+        {
+          "input": "4 9 0 -2 5",
+          "output": "Array: 10 1 -1 6",
+          "hidden": true
+        },
+        {
+          "input": "2 99 100",
+          "output": "Array: 100 101",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "There is no const here because the function writes.",
+        "values[i]++ changes the caller element.",
+        "Print the array after the function returns."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid addOne(int values[], int n) {\n    for (int i = 0; i < n; ++i) {\n        values[i]++;\n    }\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    addOne(a, n);\n\n    cout << \"Array:\";\n    for (int i = 0; i < n; ++i) {\n        cout << \" \" << a[i];\n    }\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The missing const is the signal that the function is allowed to mutate the array.",
+        "explanationHi": "const ka na hona batata function array mutate kar sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-functions-l2-07-seconds-split",
+      "title": "Seconds Split",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Return three values through references.",
+      "concept": "Hours, minutes and seconds are computed with division and modulo from one total.",
+      "statement": "Write splitTime(total, hours, minutes, seconds) using reference outputs. Read total seconds and print:\nTime: HH:MM:SS\n\nPad every field to two digits.",
+      "inputFormat": "One integer number of seconds.",
+      "outputFormat": "One Time: line.",
+      "constraints": "0 <= total <= 86399",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define void splitTime(int total, int& hours, int& minutes, int& seconds) */\n\nint main() {\n    int total;\n    cin >> total;\n\n    /* TODO: call splitTime; print with setw(2) and setfill('0') */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3661",
+          "output": "Time: 01:01:01",
+          "explanation": "One hour, one minute and one second."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3661",
+          "output": "Time: 01:01:01",
+          "hidden": false
+        },
+        {
+          "input": "59",
+          "output": "Time: 00:00:59",
+          "hidden": true
+        },
+        {
+          "input": "3600",
+          "output": "Time: 01:00:00",
+          "hidden": true
+        },
+        {
+          "input": "86399",
+          "output": "Time: 23:59:59",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Hours are total / 3600.",
+        "Minutes are (total % 3600) / 60.",
+        "Seconds are total % 60."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nvoid splitTime(int total, int& hours, int& minutes, int& seconds) {\n    hours = total / 3600;\n    minutes = (total % 3600) / 60;\n    seconds = total % 60;\n}\n\nint main() {\n    int total;\n    cin >> total;\n\n    int h, m, s;\n    splitTime(total, h, m, s);\n\n    cout << \"Time: \";\n    cout << setfill('0') << setw(2) << h << \":\";\n    cout << setfill('0') << setw(2) << m << \":\";\n    cout << setfill('0') << setw(2) << s << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Three reference outputs avoid inventing a struct just for this conversion.",
+        "explanationHi": "teen reference outputs sirf is conversion ke liye struct banane se bachate."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "references"
+      ]
+    },
+    {
+      "id": "cpp-functions-l3-01-function-pointer-calculator",
+      "title": "Function Pointer Calculator",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Select a function through a pointer at runtime.",
+      "concept": "A function pointer stores the address of a function with a matching signature.",
+      "statement": "Read a, b and an operator character +, - or *. Use a function pointer to call the matching operation and print:\nResult: <value>",
+      "inputFormat": "Two integers and an operator character.",
+      "outputFormat": "One Result: line.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define add, subtract and multiply */\n\nint main() {\n    int a, b;\n    char op;\n    cin >> a >> b >> op;\n\n    /* TODO: choose a function pointer with switch and call it */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "7 3 +",
+          "output": "Result: 10",
+          "explanation": "The plus pointer selects addition."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 3 +",
+          "output": "Result: 10",
+          "hidden": false
+        },
+        {
+          "input": "7 3 -",
+          "output": "Result: 4",
+          "hidden": true
+        },
+        {
+          "input": "7 3 *",
+          "output": "Result: 21",
+          "hidden": true
+        },
+        {
+          "input": "-2 5 +",
+          "output": "Result: 3",
+          "hidden": true
+        },
+        {
+          "input": "0 9 *",
+          "output": "Result: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "All three functions share the signature int(int, int).",
+        "Declare int (*operation)(int, int) = nullptr;",
+        "Assign the address of the chosen function in each switch case."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint add(int a, int b) { return a + b; }\nint subtract(int a, int b) { return a - b; }\nint multiply(int a, int b) { return a * b; }\n\nint main() {\n    int a, b;\n    char op;\n    cin >> a >> b >> op;\n\n    int (*operation)(int, int) = nullptr;\n    switch (op) {\n        case '+': operation = add; break;\n        case '-': operation = subtract; break;\n        case '*': operation = multiply; break;\n    }\n\n    cout << \"Result: \" << operation(a, b) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The call syntax through a function pointer looks exactly like a normal call.",
+        "explanationHi": "function pointer se call syntax normal call jaisa hi lagta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "pointers"
+      ]
+    },
+    {
+      "id": "cpp-functions-l3-02-array-stats",
+      "title": "Array Stats By Reference",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Compute three statistics in one function call.",
+      "concept": "Pass the array by const reference-ish pointer and return min, max and average through references.",
+      "statement": "Write stats(const int values[], int n, int& smallest, int& largest, double& average).\n\nRead n and n values, call stats, and print:\nMin: <min> Max: <max> Avg: <average with two decimals>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Min/Max/Avg line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define void stats(const int values[], int n, int& smallest, int& largest, double& average) */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call stats and print the three results */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 1 2 3 4 5",
+          "output": "Min: 1 Max: 5 Avg: 3.00",
+          "explanation": "One pass computes all three outputs."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1 2 3 4 5",
+          "output": "Min: 1 Max: 5 Avg: 3.00",
+          "hidden": false
+        },
+        {
+          "input": "4 -5 0 5 10",
+          "output": "Min: -5 Max: 10 Avg: 2.50",
+          "hidden": true
+        },
+        {
+          "input": "1 7",
+          "output": "Min: 7 Max: 7 Avg: 7.00",
+          "hidden": true
+        },
+        {
+          "input": "3 2 2 2",
+          "output": "Min: 2 Max: 2 Avg: 2.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Initialise smallest and largest with values[0].",
+        "Accumulate the sum in the same loop.",
+        "Compute average after the loop as double(sum) / n."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nvoid stats(const int values[], int n, int& smallest, int& largest, double& average) {\n    smallest = values[0];\n    largest = values[0];\n    int sum = 0;\n    for (int i = 0; i < n; ++i) {\n        if (values[i] < smallest) smallest = values[i];\n        if (values[i] > largest) largest = values[i];\n        sum += values[i];\n    }\n    average = static_cast<double>(sum) / n;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    int smallest, largest;\n    double average;\n    stats(a, n, smallest, largest, average);\n\n    cout << fixed << setprecision(2);\n    cout << \"Min: \" << smallest << \" Max: \" << largest;\n    cout << \" Avg: \" << average << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "One traversal can fill all three outputs because the statistics are independent.",
+        "explanationHi": "ek traversal teeno outputs bhar sakta; statistics independent hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-functions-l3-03-count-primes",
+      "title": "Count Primes Up To N",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Compose a helper function with a counting loop.",
+      "concept": "isPrime judges one number; the main loop counts how many candidates pass.",
+      "statement": "Write bool isPrime(int n). Read an upper bound and count primes from 2 through that bound:\nPrimes: <count>",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Primes: line.",
+      "constraints": "1 <= n <= 10000",
+      "complexity": "O(n * sqrt(n))",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define bool isPrime(int n) */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: loop 2..n, count when isPrime is true */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Primes: 4",
+          "explanation": "Two, three, five and seven are prime."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "Primes: 4",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Primes: 1",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Primes: 0",
+          "hidden": true
+        },
+        {
+          "input": "50",
+          "output": "Primes: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Numbers below two are not prime.",
+        "Trial divide only up to d * d <= candidate.",
+        "Return false at the first divisor found."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nbool isPrime(int n) {\n    if (n < 2) {\n        return false;\n    }\n    for (int d = 2; d * d <= n; ++d) {\n        if (n % d == 0) {\n            return false;\n        }\n    }\n    return true;\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    int count = 0;\n    for (int value = 2; value <= n; ++value) {\n        if (isPrime(value)) {\n            count++;\n        }\n    }\n\n    cout << \"Primes: \" << count << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Separating the primality rule from the counting loop keeps both pieces testable.",
+        "explanationHi": "primality rule aur counting loop alag rakhne se dono testable rehte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "primes"
+      ]
+    },
+    {
+      "id": "cpp-functions-l3-04-lambda-transform",
+      "title": "Lambda Transform",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Define and call an inline lambda.",
+      "concept": "A C++ lambda is an anonymous function object; auto stores its closure value.",
+      "statement": "Read n. Define a lambda that returns x * x + 1, call it with n, and print:\nResult: <value>",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Result: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: auto transform = [](int x) { return x * x + 1; }; */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Result: 10",
+          "explanation": "Three squared plus one is ten."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Result: 10",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Result: 1",
+          "hidden": true
+        },
+        {
+          "input": "-2",
+          "output": "Result: 5",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Result: 101",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The lambda starts with empty square brackets.",
+        "Its parameter list and return are written like a normal function.",
+        "Call it as transform(n)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    auto transform = [](int x) {\n        return x * x + 1;\n    };\n\n    cout << \"Result: \" << transform(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Lambdas are convenient when a small function is needed only at one call site.",
+        "explanationHi": "lambdas tab convenient hain jab chhota function sirf ek call site par chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "lambda"
+      ]
+    },
+    {
+      "id": "cpp-functions-l3-05-fast-power",
+      "title": "Fast Power",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Implement binary exponentiation in a function.",
+      "concept": "Halving the exponent and squaring the base reduces the loop to one step per exponent bit.",
+      "statement": "Write fastPower(base, exponent) using binary exponentiation. Read base and exponent and print:\nPower: <value>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Power: line.",
+      "constraints": "1 <= base <= 10; 0 <= exponent <= 30",
+      "complexity": "O(log exponent)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define long long fastPower(int base, int exponent) */\n\nint main() {\n    int base, exponent;\n    cin >> base >> exponent;\n\n    /* TODO: call fastPower and print Power: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "2 10",
+          "output": "Power: 1024",
+          "explanation": "Ten doublings make 1024."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 10",
+          "output": "Power: 1024",
+          "hidden": false
+        },
+        {
+          "input": "3 5",
+          "output": "Power: 243",
+          "hidden": true
+        },
+        {
+          "input": "5 0",
+          "output": "Power: 1",
+          "hidden": true
+        },
+        {
+          "input": "2 30",
+          "output": "Power: 1073741824",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Keep result at one and the base in a long long.",
+        "When the exponent is odd, multiply result by the current base.",
+        "Square the base and halve the exponent every round."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nlong long fastPower(int base, int exponent) {\n    long long result = 1;\n    long long current = base;\n    int e = exponent;\n\n    while (e > 0) {\n        if (e % 2 == 1) {\n            result *= current;\n        }\n        current *= current;\n        e /= 2;\n    }\n\n    return result;\n}\n\nint main() {\n    int base, exponent;\n    cin >> base >> exponent;\n\n    cout << \"Power: \" << fastPower(base, exponent) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Binary exponentiation is the standard fast replacement for a linear multiply loop.",
+        "explanationHi": "binary exponentiation linear multiply loop ka standard fast replacement hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "functions",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-functions-l1-21-leap-year-function",
+      "title": "Leap Year Predicate",
+      "level": 1,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Put a multi-condition rule inside a reusable function.",
+      "concept": "A leap year is divisible by 4, except centuries, unless divisible by 400.",
+      "statement": "Read a year. Use a function to decide whether it is a leap year under the Gregorian rules. Print Leap year or Not a leap year.",
+      "inputFormat": "One integer year.",
+      "outputFormat": "One line: Leap year or Not a leap year",
+      "constraints": "1 <= year <= 9999.",
+      "complexity": "O(1) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define isLeapYear(year), then read the year and print the result\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "2024",
+          "output": "Leap year",
+          "explanation": "2024 is divisible by 4 and is not a century."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1900",
+          "output": "Not a leap year",
+          "hidden": false
+        },
+        {
+          "input": "2000",
+          "output": "Leap year",
+          "hidden": false
+        },
+        {
+          "input": "2023",
+          "output": "Not a leap year",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Test divisibility by 4 first, then handle the century exception.",
+        "A year divisible by 400 is a leap year even when it is a century."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nbool isLeapYear(int year) {\n    return (year % 4 == 0 && year % 100 != 0) || year % 400 == 0;\n}\n\nint main() {\n    int year;\n    cin >> year;\n    cout << (isLeapYear(year) ? \"Leap year\" : \"Not a leap year\") << endl;\n    return 0;\n}",
+        "explanationEn": "The function isolates the calendar rule from input and output. That makes the predicate easy to reuse and test independently.",
+        "explanationHi": "4 se divide ho aur 100 se nahi, ya 400 se divide ho to leap year."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "predicate",
+        "maths",
+        "calendar"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l1-22-count-vowels-function",
+      "title": "Vowel Counter Function",
+      "level": 1,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Pass a string into a function and return a count.",
+      "concept": "A function can scan a string without changing it.",
+      "statement": "Read one lowercase word. Use a function to count its vowels (a, e, i, o, u) and print the count.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Vowels: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countVowels(word), read the word and print its result\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "education",
+          "output": "Vowels: 5",
+          "explanation": "e, u, a, i and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Vowels: 5",
+          "hidden": false
+        },
+        {
+          "input": "banana",
+          "output": "Vowels: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check membership in the five-letter vowel set.",
+        "The function should return an integer, not print directly, so it stays reusable."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countVowels(const string &word) {\n    int count = 0;\n    for (char ch : word) {\n        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') count++;\n    }\n    return count;\n}\n\nint main() {\n    string word;\n    cin >> word;\n    cout << \"Vowels: \" << countVowels(word) << endl;\n    return 0;\n}",
+        "explanationEn": "The function owns the counting logic while main only handles I/O. Separating these concerns is the first step toward clean program design.",
+        "explanationHi": "Function string lo aur count return kare; main sirf input-output sambhale."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "strings",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l1-23-safe-division-function",
+      "title": "Safe Division Function",
+      "level": 1,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Guard a function against an invalid argument.",
+      "concept": "A function can define a sentinel result for an impossible operation.",
+      "statement": "Read two integers a and b. Use a function that returns a / b when b is not zero, and -1 when b is zero. Print the returned value.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One line: Result: <value>",
+      "constraints": "-1000 <= a, b <= 1000.",
+      "complexity": "O(1) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define safeDivide(a, b) with a zero guard, then print its result\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "10 2",
+          "output": "Result: 5",
+          "explanation": "The divisor is non-zero, so normal integer division applies."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 0",
+          "output": "Result: -1",
+          "hidden": false
+        },
+        {
+          "input": "-9 3",
+          "output": "Result: -3",
+          "hidden": false
+        },
+        {
+          "input": "0 5",
+          "output": "Result: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the divisor before dividing; never divide first and catch an exception as control flow.",
+        "Integer division truncates toward zero in Java, C and C++; keep the Python result consistent."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint safeDivide(int a, int b) {\n    if (b == 0) return -1;\n    return a / b;\n}\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n    cout << \"Result: \" << safeDivide(a, b) << endl;\n    return 0;\n}",
+        "explanationEn": "The guard belongs inside the function so every caller gets the same safe behaviour. Returning a sentinel keeps the function simple and testable.",
+        "explanationHi": "Divide karne se pehle b == 0 check karo; zero par -1 return karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "guards",
+        "division",
+        "edge-cases"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l2-24-count-char-function",
+      "title": "Character Frequency Function",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Return how many times a target character occurs.",
+      "concept": "A function can combine a string parameter with a scalar search key.",
+      "statement": "Read a lowercase word and a target character. Use a function to count how many times the target appears and print the count.",
+      "inputFormat": "Line 1: a lowercase word. Line 2: one lowercase character.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= word length <= 1000; both inputs are lowercase English letters.",
+      "complexity": "O(n) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countChar(word, target) and call it from main\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana\na",
+          "output": "Count: 3",
+          "explanation": "The letter a appears three times."
+        }
+      ],
+      "tests": [
+        {
+          "input": "mississippi\ns",
+          "output": "Count: 4",
+          "hidden": false
+        },
+        {
+          "input": "hello\nz",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "aaaa\na",
+          "output": "Count: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compare each character with the target using equality, not substring search.",
+        "A zero result is valid and must not be treated as an error."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countChar(const string &word, char target) {\n    int count = 0;\n    for (char ch : word) {\n        if (ch == target) count++;\n    }\n    return count;\n}\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n    cout << \"Count: \" << countChar(word, target) << endl;\n    return 0;\n}",
+        "explanationEn": "The function scans once and returns a count. The caller decides how to print it, which keeps the function reusable.",
+        "explanationHi": "Function word aur target char le; har match par count badhaye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "strings",
+        "frequency"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l2-25-sum-square-digits-function",
+      "title": "Sum of Squared Digits",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Extract digits inside a function and accumulate their squares.",
+      "concept": "Repeated modulo and division peel off digits from right to left.",
+      "statement": "Read a non-negative integer. Use a function to return the sum of the squares of its digits and print the result.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Sum: <value>",
+      "constraints": "0 <= n <= 999999.",
+      "complexity": "O(number of digits) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define sumSquareDigits(n), then print its returned value\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "123",
+          "output": "Sum: 14",
+          "explanation": "1*1 + 2*2 + 3*3 = 14."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "999",
+          "output": "Sum: 243",
+          "hidden": false
+        },
+        {
+          "input": "405",
+          "output": "Sum: 41",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The last digit is n % 10; remove it with n / 10.",
+        "Handle zero explicitly if your loop only runs while n > 0."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint sumSquareDigits(int n) {\n    int sum = 0;\n    while (n > 0) {\n        int digit = n % 10;\n        sum += digit * digit;\n        n /= 10;\n    }\n    return sum;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << \"Sum: \" << sumSquareDigits(n) << endl;\n    return 0;\n}",
+        "explanationEn": "Digit extraction is a standard loop pattern. The function returns the accumulator so the caller stays free of algorithm details.",
+        "explanationHi": "n % 10 se digit lo, square add karo, phir n / 10 karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "digits",
+        "maths",
+        "accumulator"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l2-26-armstrong-function",
+      "title": "Armstrong Number Check",
+      "level": 2,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Use digit count and integer powers inside a predicate.",
+      "concept": "An Armstrong number equals the sum of each digit raised to the number of digits.",
+      "statement": "Read a non-negative integer. Use a function to decide whether it is an Armstrong number and print Armstrong or Not Armstrong.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Armstrong or Not Armstrong",
+      "constraints": "0 <= n <= 99999.",
+      "complexity": "O(number of digits) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define isArmstrong(n) using digit count and integer powers\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "153",
+          "output": "Armstrong",
+          "explanation": "153 has 3 digits and 1^3 + 5^3 + 3^3 = 153."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9474",
+          "output": "Armstrong",
+          "hidden": false
+        },
+        {
+          "input": "123",
+          "output": "Not Armstrong",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Armstrong",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Count digits first; every digit is raised to that same exponent.",
+        "Zero has one digit, and 0^1 is 0, so zero is an Armstrong number."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint intPower(int base, int exponent) {\n    int result = 1;\n    for (int i = 0; i < exponent; ++i) result *= base;\n    return result;\n}\n\nbool isArmstrong(int n) {\n    int digits = to_string(n).size();\n    int sum = 0;\n    int remaining = n;\n    while (remaining > 0) {\n        int digit = remaining % 10;\n        sum += intPower(digit, digits);\n        remaining /= 10;\n    }\n    return sum == n;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << (isArmstrong(n) ? \"Armstrong\" : \"Not Armstrong\") << endl;\n    return 0;\n}",
+        "explanationEn": "The exponent depends on the whole number, so digit count must be known before the sum is evaluated. A small integer-power helper avoids floating-point rounding.",
+        "explanationHi": "Pehle digit count lo; har digit ko usi power par raise karke sum compare karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "digits",
+        "maths",
+        "predicate"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l2-27-decimal-to-binary-function",
+      "title": "Decimal to Binary Function",
+      "level": 2,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Build a binary representation with repeated division.",
+      "concept": "Repeated division by two produces bits from least significant to most significant.",
+      "statement": "Read a non-negative integer. Use a function to return its binary representation as a string and print it. The value 0 must print as 0.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Binary: <bits>",
+      "constraints": "0 <= n <= 1000000.",
+      "complexity": "O(log n) time, O(log n) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define toBinary(n), reverse the collected remainders and print the result\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "13",
+          "output": "Binary: 1101",
+          "explanation": "13 = 8 + 4 + 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Binary: 0",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Binary: 1",
+          "hidden": false
+        },
+        {
+          "input": "255",
+          "output": "Binary: 11111111",
+          "hidden": false
+        },
+        {
+          "input": "64",
+          "output": "Binary: 1000000",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The remainders arrive in reverse order; reverse them before printing.",
+        "Zero is a special case because a while loop would otherwise return an empty string."
+      ],
+      "solution": {
+        "code": "#include <algorithm>\n#include <iostream>\n#include <string>\nusing namespace std;\n\nstring toBinary(int n) {\n    if (n == 0) return \"0\";\n    string bits;\n    while (n > 0) {\n        bits += char('0' + (n % 2));\n        n /= 2;\n    }\n    reverse(bits.begin(), bits.end());\n    return bits;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << \"Binary: \" << toBinary(n) << endl;\n    return 0;\n}",
+        "explanationEn": "The function builds the representation from least significant bit to most significant bit, then reverses it. This avoids library-specific formatting and shows the algorithm directly.",
+        "explanationHi": "n % 2 se bit lo, n / 2 karo; remainders reverse karke print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "binary",
+        "division",
+        "strings"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l3-28-collatz-steps-function",
+      "title": "Collatz Step Counter",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Implement a state machine inside a function.",
+      "concept": "The Collatz process applies one of two rules until the value becomes one.",
+      "statement": "Read a positive integer n. Use a function to count how many steps are needed to reach 1 using these rules: if the value is even, halve it; if it is odd and greater than 1, replace it with 3n + 1. Print the step count.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Steps: <count>",
+      "constraints": "1 <= n <= 1000000.",
+      "complexity": "O(number of Collatz steps) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define collatzSteps(n) and loop until the value becomes 1\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6",
+          "output": "Steps: 8",
+          "explanation": "6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1 takes 8 steps."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Steps: 0",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Steps: 1",
+          "hidden": false
+        },
+        {
+          "input": "27",
+          "output": "Steps: 111",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a 64-bit integer for the intermediate value; 3n + 1 can grow beyond the starting range.",
+        "The loop condition is value != 1, so n = 1 correctly returns zero steps."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint collatzSteps(long long n) {\n    int steps = 0;\n    while (n != 1) {\n        if (n % 2 == 0) n /= 2;\n        else n = 3 * n + 1;\n        ++steps;\n    }\n    return steps;\n}\n\nint main() {\n    long long n;\n    cin >> n;\n    cout << \"Steps: \" << collatzSteps(n) << endl;\n    return 0;\n}",
+        "explanationEn": "The function keeps one piece of state and applies a deterministic rule each iteration. Counting iterations is the entire algorithm.",
+        "explanationHi": "Jab tak value 1 na ho, even par half aur odd par 3n+1 karo; har change par step++ karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "simulation",
+        "loops",
+        "maths"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l3-29-binary-search-function",
+      "title": "Binary Search Function",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Halve a sorted search space with two boundaries.",
+      "concept": "Binary search compares with the middle and discards the impossible half.",
+      "statement": "Read a sorted array of n integers and a target. Use a function to return the 0-based index of the target, or -1 if it is absent. Print the returned index.",
+      "inputFormat": "Line 1: n. Line 2: n sorted integers. Line 3: target.",
+      "outputFormat": "One line: Index: <index>",
+      "constraints": "1 <= n <= 1000; values are sorted in non-decreasing order.",
+      "complexity": "O(log n) time, O(1) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define binarySearch(a, target) with low and high boundaries\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6\n1 3 5 7 9 11\n7",
+          "output": "Index: 3",
+          "explanation": "7 is at zero-based index 3."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n1 2 3 4 5\n1",
+          "output": "Index: 0",
+          "hidden": false
+        },
+        {
+          "input": "5\n1 2 3 4 5\n6",
+          "output": "Index: -1",
+          "hidden": false
+        },
+        {
+          "input": "1\n42\n42",
+          "output": "Index: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use low <= high so the final candidate is checked.",
+        "Update mid + 1 or mid - 1; keeping mid in the new range can loop forever."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint binarySearch(const vector<int> &a, int target) {\n    int low = 0, high = (int)a.size() - 1;\n    while (low <= high) {\n        int mid = low + (high - low) / 2;\n        if (a[mid] == target) return mid;\n        if (a[mid] < target) low = mid + 1;\n        else high = mid - 1;\n    }\n    return -1;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) cin >> a[i];\n    int target;\n    cin >> target;\n    cout << \"Index: \" << binarySearch(a, target) << endl;\n    return 0;\n}",
+        "explanationEn": "Each comparison removes half of the remaining range. The function returns the first found index; this input has no duplicate ambiguity.",
+        "explanationHi": "Low, high aur mid use karo; target chhota ho to high = mid-1, bada ho to low = mid+1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "binary-search",
+        "arrays",
+        "searching"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-functions-l3-30-matrix-trace-function",
+      "title": "Matrix Trace Function",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Pass a two-dimensional structure into a function.",
+      "concept": "The trace of a square matrix is the sum of its main diagonal.",
+      "statement": "Read n and an n by n matrix. Use a function to compute the trace (the sum of elements where row equals column) and print it.",
+      "inputFormat": "Line 1: n. Next n lines: n integers each.",
+      "outputFormat": "One line: Trace: <sum>",
+      "constraints": "1 <= n <= 20; values between -1000 and 1000.",
+      "complexity": "O(n) time after reading the matrix, O(n^2) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define matrixTrace(matrix, n), then print its result\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3\n1 2 3\n4 5 6\n7 8 9",
+          "output": "Trace: 15",
+          "explanation": "1 + 5 + 9 = 15."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1\n7",
+          "output": "Trace: 7",
+          "hidden": false
+        },
+        {
+          "input": "2\n1 2\n3 4",
+          "output": "Trace: 5",
+          "hidden": false
+        },
+        {
+          "input": "3\n-1 0 0\n0 2 0\n0 0 -3",
+          "output": "Trace: -2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Only n entries contribute, so do not sum the whole matrix.",
+        "The diagonal positions are (0,0), (1,1), ..., (n-1,n-1)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint matrixTrace(const vector<vector<int>> &matrix) {\n    int sum = 0;\n    for (size_t i = 0; i < matrix.size(); ++i) sum += matrix[i][i];\n    return sum;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    vector<vector<int>> matrix(n, vector<int>(n));\n    for (int i = 0; i < n; ++i) {\n        for (int j = 0; j < n; ++j) cin >> matrix[i][j];\n    }\n    cout << \"Trace: \" << matrixTrace(matrix) << endl;\n    return 0;\n}",
+        "explanationEn": "The trace is a one-dimensional walk over the diagonal. Passing the matrix to a function keeps the calculation separate from parsing.",
+        "explanationHi": "Sirf i == j wale elements add karo; poore matrix ki zaroorat nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "matrix",
+        "diagonal",
+        "2d-arrays"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

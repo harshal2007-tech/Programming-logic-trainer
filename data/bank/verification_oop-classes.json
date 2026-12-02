@@ -1,0 +1,141 @@
+{
+ "startedAt": "2026-10-22T05:10:07.654Z",
+ "files": {
+  "cpp/oop-classes.json": {
+   "topic": "cpp-oop-classes",
+   "questions": 25,
+   "results": [
+    {
+     "id": "cpp-oop-classes-l1-01-thermostat",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-02-recipe-scale",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-03-scoreboard",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-04-coffee-order",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-05-odometer",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-06-gym-member",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-07-cash-register",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-08-die-face",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-09-playlist-duration",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l1-10-traffic-light",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-oop-classes-l2-01-drone-battery",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-02-elevator",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-03-sale-revenue",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-04-tallest-plant",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-05-computer-cpu",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-06-money-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-07-version-equality",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-08-cylinder-volume",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l2-09-locker-pointer",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-01-tally-increment",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-02-date-earliest",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-03-score-index",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-04-probe-lifetime",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-05-booking-delegation",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-classes-l3-06-matrix-sum",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 25,
+  "fail": 0,
+  "skipped": 0
+ }
+}

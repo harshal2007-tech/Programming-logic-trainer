@@ -1,0 +1,1201 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-operators",
+    "name": "Operators & Side Effects",
+    "description": "C operator behaviour you can see: pre/post increment side effects, compound assignments that keep the int type, chained assignment values, the difference between ! and ~, comparisons producing 0/1 ints, char arithmetic for case folding, modulo keeping the dividend sign, the 0<n<10 trap, & versus == precedence, shift-multiply tricks, unsigned wraparound and a loop-free 4-bit census.",
+    "sort_order": 3
+  },
+  "questions": [
+    {
+      "id": "c-operators-l1-01-post-pre-race",
+      "title": "Post And Pre Race",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "See a++ and ++a differ in WHEN they add.",
+      "concept": "a++ yields the OLD value then adds; ++a adds then yields the NEW value.",
+      "statement": "Read one integer k. Run exactly:\nint a = k;\nint b = a++;\nint c = ++a;\n\nPrint:\na=<a> b=<b> c=<c>\n\nExample: k=5 gives b=5 (old value), a becomes 7 after the prefix add, so c=7:\na=7 b=5 c=7",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line with a=, b=, c=.",
+      "constraints": "-1000 <= k <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n    int b = a++;\n    int c = ++a;\n\n    /* TODO: print a= b= c= */\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "a=7 b=5 c=7",
+          "explanation": "b captures 5 first; two increments land on a=7."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "a=7 b=5 c=7",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "a=3 b=1 c=3",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "a=12 b=10 c=12",
+          "hidden": true
+        },
+        {
+          "input": "-2",
+          "output": "a=0 b=-2 c=0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "b gets the value BEFORE any addition - that is the postfix promise.",
+        "c is read AFTER both increments: k plus two.",
+        "The print order is a, then b, then c - not the order of assignment."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n    int b = a++;\n    int c = ++a;\n\n    printf(\"a=%d b=%d c=%d\\n\", a, b, c);\n\n    return 0;\n}\n",
+        "explanationEn": "Postfix is read-then-add; prefix is add-then-read. Two sides of one counter.",
+        "explanationHi": "a++ pahle purana deta phir badhta; ++a pahle badhta phir deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "increment",
+        "side-effects"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n    int b = a++;\n    int c = ++a;\n\n    /* TODO: print a= b= c= */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-02-compound-chain",
+      "title": "Compound Chain",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Apply a fixed chain of compound assignments.",
+      "concept": "n += 5; n *= 2; n -= 3 runs in order, each step reading the previous result from the same variable.",
+      "statement": "Read one integer n. Apply these three steps IN ORDER:\nn += 5;\nn *= 2;\nn -= 3;\n\nPrint: N: <n>\n\nExample: n=4 goes 9, then 18, then 15 - N: 15",
+      "inputFormat": "One integer.",
+      "outputFormat": "One N: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the three compound steps in order */\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "N: 15",
+          "explanation": "Each operator folds its right side into the running value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "N: 15",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "N: 7",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "N: 27",
+          "hidden": true
+        },
+        {
+          "input": "-3",
+          "output": "N: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The order is fixed: add five, double, subtract three.",
+        "-3 becomes 2 after the add, 4 after the double, 1 at the end.",
+        "One printf with N: %d closes the question."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    n += 5;\n    n *= 2;\n    n -= 3;\n\n    printf(\"N: %d\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Compound assignments are state machines: every line rebuilds n from its own previous value.",
+        "explanationHi": "har line pichhle n se naya n banati; kram hi sab kuch."
+      },
+      "edgeCases": [],
+      "tags": [
+        "assignment"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the three compound steps in order */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-03-shift-double",
+      "title": "Shift Double And Half",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Use bit shifts as cheap *2 and /2.",
+      "concept": "n << 1 moves every bit left (doubles); n >> 1 drops the lowest bit (integer halving for non-negatives).",
+      "statement": "Read one non-negative integer n (0-1000). Print:\nx2: <n << 1>\nHalf: <n >> 1>\n\nExample: 13 prints x2: 26 and Half: 6 (the dropped bit is 1).",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two lines.",
+      "constraints": "0 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: shift left once, shift right once */\n",
+      "examples": [
+        {
+          "input": "13",
+          "output": "x2: 26\nHalf: 6",
+          "explanation": "Shifting is bit movement, which happens to be doubling here."
+        }
+      ],
+      "tests": [
+        {
+          "input": "13",
+          "output": "x2: 26\nHalf: 6",
+          "hidden": false
+        },
+        {
+          "input": "8",
+          "output": "x2: 16\nHalf: 4",
+          "hidden": true
+        },
+        {
+          "input": "31",
+          "output": "x2: 62\nHalf: 15",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "x2: 200\nHalf: 50",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The operators are << 1 and >> 1.",
+        "Right shift chops the last binary digit - that is the odd remainder.",
+        "Both lines print the result directly: no assignment needed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"x2: %d\\n\", n << 1);\n    printf(\"Half: %d\\n\", n >> 1);\n\n    return 0;\n}\n",
+        "explanationEn": "Shifts are the bit-level twins of multiplying and dividing by two, with truncation built in.",
+        "explanationHi": "baen khisakna guna do; daen khisakna aadha bina bhinn."
+      },
+      "edgeCases": [],
+      "tags": [
+        "bitshift"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: shift left once, shift right once */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-04-chained-assign",
+      "title": "Chained Assignment",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Assign one value through a chain.",
+      "concept": "Assignment itself is an expression; a = b = c = k stores k into c, then that value into b, then a.",
+      "statement": "Read one integer k. Run exactly:\nint a, b, c;\na = b = c = k;\n\nThen print:\na=<a> b=<b> c=<c>\n\nExample: k=3 prints a=3 b=3 c=3 - one value landed in three boxes.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line.",
+      "constraints": "-100 <= k <= 100",
+      "complexity": "O(1)",
+      "starterBody": "    int k;\n    scanf(\"%d\", &k);\n    int a, b, c;\n    a = b = c = k;\n\n    /* TODO: print the three values */\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "a=3 b=3 c=3",
+          "explanation": "Right-associative assignment chains on one value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "a=3 b=3 c=3",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "a=0 b=0 c=0",
+          "hidden": true
+        },
+        {
+          "input": "-2",
+          "output": "a=-2 b=-2 c=-2",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "a=9 b=9 c=9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The chain is already written in the starter - just print.",
+        "Assignment expressions evaluate right to left.",
+        "All three outputs must be the same number."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a, b, c;\n    a = b = c = k;\n\n    printf(\"a=%d b=%d c=%d\\n\", a, b, c);\n\n    return 0;\n}\n",
+        "explanationEn": "Chaining works because the assignment expression itself yields the stored value.",
+        "explanationHi": "assignment bhi value lautata; isi se chain chaphi jaati."
+      },
+      "edgeCases": [],
+      "tags": [
+        "assignment"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a, b, c;\n    a = b = c = k;\n\n    /* TODO: print the three values */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-05-not-tilde",
+      "title": "Not Versus Tilde",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Separate logical NOT from bitwise complement.",
+      "concept": "!x is 1 only when x is 0; ~x flips every bit, so ~0 is -1 and ~5 is -6.",
+      "statement": "Read one small integer n (0-9). Print both unary results:\nNot: <!n>\nTilde: <~n>\n\nExample: n=0 prints Not: 1 and Tilde: -1\n(n=5 prints Not: 0 and Tilde: -6)",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two lines.",
+      "constraints": "0 <= n <= 9",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: logical not, then bitwise tilde */\n",
+      "examples": [
+        {
+          "input": "0",
+          "output": "Not: 1\nTilde: -1",
+          "explanation": "Zero is falsy; its bitwise complement is all ones = -1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Not: 1\nTilde: -1",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Not: 0\nTilde: -6",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Not: 0\nTilde: -2",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Not: 0\nTilde: -10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "! is the exclamation operator: truth becomes 0/1.",
+        "~ flips bits - on two’s complement that means -(n+1).",
+        "For any positive n, !n is 0 but ~n is negative."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Not: %d\\n\", !n);\n    printf(\"Tilde: %d\\n\", ~n);\n\n    return 0;\n}\n",
+        "explanationEn": "Logical NOT speaks truth values; bitwise NOT speaks bits. Same-looking symbol, different world.",
+        "explanationHi": "! sirf sach/jhoot; ~ har bit ulta. do alag duniya."
+      },
+      "edgeCases": [],
+      "tags": [
+        "unary",
+        "bits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: logical not, then bitwise tilde */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-06-flags-from-comparisons",
+      "title": "Flags From Comparisons",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Treat comparison results as plain ints.",
+      "concept": "Each comparison yields 1 or 0 in C - exactly one of >, ==, < can be true.",
+      "statement": "Read two integers a and b. Print the three comparison results in this order:\nFlags: <a > b> <a == b> <a < b>\n\nExample: 7 3 prints Flags: 1 0 0\n(equal values print 0 1 0)",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "One Flags: line.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: three comparison expressions as %d args */\n",
+      "examples": [
+        {
+          "input": "7 3",
+          "output": "Flags: 1 0 0",
+          "explanation": "Only the greater-than flag lit up."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 3",
+          "output": "Flags: 1 0 0",
+          "hidden": false
+        },
+        {
+          "input": "3 7",
+          "output": "Flags: 0 0 1",
+          "hidden": true
+        },
+        {
+          "input": "4 4",
+          "output": "Flags: 0 1 0",
+          "hidden": true
+        },
+        {
+          "input": "-1 0",
+          "output": "Flags: 0 0 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "You can pass comparisons straight to printf as %d arguments.",
+        "Equality uses == (two signs), never a single =.",
+        "Exactly one of the three numbers is 1 in every test."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Flags: %d %d %d\\n\", a > b, a == b, a < b);\n\n    return 0;\n}\n",
+        "explanationEn": "C has no separate boolean type at this level: comparisons ARE integers 1 and 0.",
+        "explanationHi": "comparison ka fal 1/0 hi hota; wahi seedha chhapta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "comparison"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: three comparison expressions as %d args */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-07-char-uppercase",
+      "title": "Char To Uppercase",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Do arithmetic on a char.",
+      "concept": "Letters are small integers: the code for a is 97, and subtracting 32 lands on A.",
+      "statement": "Read ONE lowercase letter. Print its uppercase form via char arithmetic:\nUpper: <letter>\n\nUse the fact that lowercase and uppercase letters sit 32 codes apart.\n\nExample: input a prints Upper: A",
+      "inputFormat": "One lowercase letter.",
+      "outputFormat": "One Upper: line.",
+      "constraints": "a-z only",
+      "complexity": "O(1)",
+      "starterBody": "    char c;\n    scanf(\" %c\", &c);\n\n    /* TODO: subtract 32, print as a char */\n",
+      "examples": [
+        {
+          "input": "a",
+          "output": "Upper: A",
+          "explanation": "97 minus 32 is 65, the code for A."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a",
+          "output": "Upper: A",
+          "hidden": false
+        },
+        {
+          "input": "b",
+          "output": "Upper: B",
+          "hidden": true
+        },
+        {
+          "input": "z",
+          "output": "Upper: Z",
+          "hidden": true
+        },
+        {
+          "input": "m",
+          "output": "Upper: M",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "char values participate in integer math; the result can be printed with %c.",
+        "The gap between cases is 32 codes.",
+        "No library call needed: printf(\"%c\", c - 32)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    scanf(\" %c\", &c);\n\n    printf(\"Upper: %c\\n\", c - 32);\n\n    return 0;\n}\n",
+        "explanationEn": "Characters are numbers wearing letters: case conversion is ordinary subtraction.",
+        "explanationHi": "akshar bhi ank hain; 32 ghatao, bada akshar."
+      },
+      "edgeCases": [],
+      "tags": [
+        "char",
+        "arithmetic"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    scanf(\" %c\", &c);\n\n    /* TODO: subtract 32, print as a char */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l1-08-int-halve-trap",
+      "title": "Int Halving Trap",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "See compound assignment keep the int type.",
+      "concept": "n /= 2 on an int is INTEGER division: the fraction is discarded before you ever see it.",
+      "statement": "Read one integer n. Apply:\nn /= 2;\n\nPrint: Halved: <n>\n\nExample: n=7 prints Halved: 3 - not 3.5, because n is an int.\n(n=9 prints 4; n=1 prints 0)",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Halved: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: n /= 2; then print */\n",
+      "examples": [
+        {
+          "input": "7",
+          "output": "Halved: 3",
+          "explanation": "Int division cuts toward zero."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7",
+          "output": "Halved: 3",
+          "hidden": false
+        },
+        {
+          "input": "16",
+          "output": "Halved: 8",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Halved: 4",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Halved: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "n /= 2 is shorthand for n = n / 2 - and int/int is integer division.",
+        "To keep the .5 you would need a double variable, which this question deliberately avoids.",
+        "Nine becomes four, not five: the fraction is chopped, never rounded."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    n /= 2;\n\n    printf(\"Halved: %d\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Compound assignment keeps the left operand’s type: no promotion, no fraction.",
+        "explanationHi": "n int raha, isliye aadha bhi int; bhinn bahar hi nahi aaya."
+      },
+      "edgeCases": [],
+      "tags": [
+        "integer-division"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: n /= 2; then print */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-01-mod-keeps-sign",
+      "title": "Mod Keeps The Sign",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Learn C’s modulo sign rule.",
+      "concept": "In C, a % b takes the sign of a (the dividend): -7 % 3 is -1, while -8 % 5 is -3.",
+      "statement": "Read two integers a and b (b > 0) and print their remainder:\nR: <a % b>\n\nWhen a is negative, C keeps the minus sign on the remainder (unlike Python, which wraps to positive).\n\nExample: input -7 3 prints R: -1",
+      "inputFormat": "One line: a and b, b >= 1.",
+      "outputFormat": "One R: line.",
+      "constraints": "-1000 <= a <= 1000; 1 <= b <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: print a % b */\n",
+      "examples": [
+        {
+          "input": "-7 3",
+          "output": "R: -1",
+          "explanation": "-7 = 3*(-3) + 2? C truncates the quotient toward zero: -7 = 3*(-2) - 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "-7 3",
+          "output": "R: -1",
+          "hidden": false
+        },
+        {
+          "input": "7 3",
+          "output": "R: 1",
+          "hidden": true
+        },
+        {
+          "input": "-8 5",
+          "output": "R: -3",
+          "hidden": true
+        },
+        {
+          "input": "9 4",
+          "output": "R: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Just print a % b - the compiler follows the dividend sign.",
+        "Positive a always gives a non-negative remainder.",
+        "Do not “fix” the negative result: the question asks for C behaviour."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"R: %d\\n\", a % b);\n\n    return 0;\n}\n",
+        "explanationEn": "C binds the remainder to the dividend’s sign; other languages bind it to the divisor. That is a real portability trap.",
+        "explanationHi": "C me shesh ka nishaan dividend se aata; lang badalne par jawab badal sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "modulo"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: print a % b */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-02-chain-compare-trap",
+      "title": "Chain Compare Trap",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Unlearn the math habit of chained comparisons.",
+      "concept": "0 < n < 10 groups as (0 < n) < 10: the first part is 0 or 1, both of which are less than 10, so the whole thing is always 1.",
+      "statement": "Read one integer n. Print BOTH checks:\nTrap: <0 < n < 10 in C>\nValid: <yes|no for the correct 0 < n AND n < 10 check>\n\nThe first line is the trap: C compares left to right, so it is always 1.\n\nExample: n=5 prints Trap: 1 and Valid: yes; n=-5 still prints Trap: 1 but Valid: no.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two lines.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the trap expression, then the correct AND check */\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Trap: 1\nValid: yes",
+          "explanation": "Inside the range, both checks agree by luck."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Trap: 1\nValid: yes",
+          "hidden": false
+        },
+        {
+          "input": "-5",
+          "output": "Trap: 1\nValid: no",
+          "hidden": true
+        },
+        {
+          "input": "42",
+          "output": "Trap: 1\nValid: no",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Trap: 1\nValid: no",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Print 0 < n < 10 exactly as written to observe the trap.",
+        "The correct check needs TWO comparisons joined by &&.",
+        "0 counts as invalid: the strict lower bound excludes it."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Trap: %d\\n\", 0 < n < 10);\n    if (n > 0 && n < 10) {\n        printf(\"Valid: yes\\n\");\n    } else {\n        printf(\"Valid: no\\n\");\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Comparison chaining is not a C feature: each < yields 0/1, and 0/1 is always below 10.",
+        "explanationHi": "C me 0 &lt; n &lt; 10 ek trap hai; do alag comparison && se jodo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "comparison",
+        "trap"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the trap expression, then the correct AND check */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-03-nested-ternary-sign",
+      "title": "Nested Ternary Sign",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Nest ternaries for a three-way verdict.",
+      "concept": "(n > 0) ? \"pos\" : ((n < 0) ? \"neg\" : \"zero\") - two ?: questions cover three worlds.",
+      "statement": "Read one integer n. WITHOUT if statements, print:\nSign: <pos|zero|neg>\n\nExample: 5 -> Sign: pos; 0 -> Sign: zero; -3 -> Sign: neg",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Sign: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: nested ternary, one printf */\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Sign: pos",
+          "explanation": "The first test catches positives."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Sign: pos",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Sign: zero",
+          "hidden": true
+        },
+        {
+          "input": "-3",
+          "output": "Sign: neg",
+          "hidden": true
+        },
+        {
+          "input": "-1000",
+          "output": "Sign: neg",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The inner ternary lives in the ELSE branch of the outer one.",
+        "Zero is neither positive nor negative - it is the final fallback.",
+        "All three outputs are string literals you can put directly in printf."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Sign: %s\\n\", (n > 0) ? \"pos\" : ((n < 0) ? \"neg\" : \"zero\"));\n\n    return 0;\n}\n",
+        "explanationEn": "Ternaries compose: the else-slot of one can be a whole second decision.",
+        "explanationHi": "ternary ke andar ternary; teen haal, ek line."
+      },
+      "edgeCases": [],
+      "tags": [
+        "ternary"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: nested ternary, one printf */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-04-times-nine-shift",
+      "title": "Times Nine By Shift",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Express multiplication with shifts and addition.",
+      "concept": "n * 9 = n * 8 + n = (n << 3) + n - a classic bit trick.",
+      "statement": "Read one non-negative integer n (0-1000). Compute n times 9 using ONLY a shift and an addition (no * operator):\nTimes9: <(n << 3) + n>\n\nExample: n=3 prints Times9: 27",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Times9: line.",
+      "constraints": "0 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: (n << 3) + n without any multiply */\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Times9: 27",
+          "explanation": "3*8 is a three-bit shift; adding n makes it 27."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Times9: 27",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Times9: 63",
+          "hidden": true
+        },
+        {
+          "input": "12",
+          "output": "Times9: 108",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Times9: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A left shift by 3 multiplies by 8.",
+        "Add the original n back for the ninth copy.",
+        "Zero stays zero through both steps."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Times9: %d\\n\", (n << 3) + n);\n\n    return 0;\n}\n",
+        "explanationEn": "Multiplication is repeated shifting and adding at the bit level - this is why compilers love powers of two.",
+        "explanationHi": "8 guna shift se, naya n jod do; guna ka kaam bit se."
+      },
+      "edgeCases": [],
+      "tags": [
+        "bitshift"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: (n << 3) + n without any multiply */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-05-max-of-expressions",
+      "title": "Max Of Expressions",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Compare two computed expressions with ?:.",
+      "concept": "Ternaries can pick between whole expressions, not just variables.",
+      "statement": "Read three integers a, b, c (one line). Print the LARGER of these two computed values:\n- a + b\n- b * c\n\nOutput: Max: <winner>\n\nExample: 4 5 2 gives a+b=9 and b*c=10 - Max: 10",
+      "inputFormat": "One line: a, b, c.",
+      "outputFormat": "One Max: line.",
+      "constraints": "-100 <= values <= 100",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b, c;\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: ternary between the two expressions */\n",
+      "examples": [
+        {
+          "input": "4 5 2",
+          "output": "Max: 10",
+          "explanation": "The product wins the comparison."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4 5 2",
+          "output": "Max: 10",
+          "hidden": false
+        },
+        {
+          "input": "10 2 3",
+          "output": "Max: 12",
+          "hidden": true
+        },
+        {
+          "input": "2 3 1",
+          "output": "Max: 5",
+          "hidden": true
+        },
+        {
+          "input": "6 6 6",
+          "output": "Max: 36",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write both expressions into the ternary directly: (a + b > b * c) ? a + b : b * c.",
+        "Ties go to the else branch, and either pick is the same number.",
+        "No variables are required beyond the three inputs."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    printf(\"Max: %d\\n\", (a + b > b * c) ? a + b : b * c);\n\n    return 0;\n}\n",
+        "explanationEn": "Expression-level comparison keeps the code compact without losing meaning.",
+        "explanationHi": "dono jod ka faisla ek ?: se; jahan bada wahi chhape."
+      },
+      "edgeCases": [],
+      "tags": [
+        "ternary",
+        "expression"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: ternary between the two expressions */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-06-print-side-effects",
+      "title": "Print Side Effects",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Predict values printed by increment operators.",
+      "concept": "Each printf argument evaluates its increments in sequence: k, then k+2, then k+2 again.",
+      "statement": "Read one integer k. Run exactly:\nint a = k;\nprintf(\"%d \", a++);\nprintf(\"%d \", ++a);\nprintf(\"%d\", a--);\n\nPrint the three numbers on one line (the starter already has the printf calls - do not change their order).\n\nExample: k=1 prints 1 3 3",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line: three numbers separated by single spaces.",
+      "constraints": "-100 <= k <= 100",
+      "complexity": "O(1)",
+      "starterBody": "    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n\n    printf(\"%d \", a++);\n    printf(\"%d \", ++a);\n    printf(\"%d\\n\", a--);\n\n    /* The three prints above already do the work - nothing else needed. */\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "1 3 3",
+          "explanation": "Post prints 1; prefix bumps to 3 and prints 3; postfix prints 3 again."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1 3 3",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "5 7 7",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "0 2 2",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "10 12 12",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Read the three printf lines top to bottom and track a after each one.",
+        "After the first line a is k+1; after the second k+2.",
+        "The third print shows k+2, and a-- only changes a afterwards."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n\n    printf(\"%d \", a++);\n    printf(\"%d \", ++a);\n    printf(\"%d\\n\", a--);\n\n    return 0;\n}\n",
+        "explanationEn": "Sequence matters: the same variable passes through three different states, and each print sees one of them.",
+        "explanationHi": "teen print, teen haal; kram badla to jawab badla."
+      },
+      "edgeCases": [],
+      "tags": [
+        "increment",
+        "side-effects"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int k;\n    scanf(\"%d\", &k);\n    int a = k;\n\n    printf(\"%d \", a++);\n    printf(\"%d \", ++a);\n    printf(\"%d\\n\", a--);\n\n    /* The three prints above already do the work - nothing else needed. */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l2-07-and-vs-equals",
+      "title": "And Versus Equals",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "See why & needs parentheses next to ==.",
+      "concept": "== binds tighter than &: n & 1 == 0 computes n & (1 == 0) = n & 0 = 0 - always false-looking.",
+      "statement": "Read one integer n. Print BOTH expressions exactly as written:\nTrap: <n & 1 == 0>\nBit: <n & 1>\n\nThe first is the trap: it is always 0. The second is the honest low bit.\n\nExample: n=3 prints Trap: 0 and Bit: 1\n(n=4 prints Trap: 0 and Bit: 0)",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two lines.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the trap expression then the low bit */\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Trap: 0\nBit: 1",
+          "explanation": "The trap collapses to zero; the low bit tells the truth."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Trap: 0\nBit: 1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "Trap: 0\nBit: 0",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Trap: 0\nBit: 1",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Trap: 0\nBit: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Print exactly n & 1 == 0 - do not add brackets to the trap line.",
+        "== wins precedence, so 1 == 0 becomes 0 first.",
+        "The second line reads the low bit: 1 for odd, 0 for even."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Trap: %d\\n\", n & 1 == 0);\n    printf(\"Bit: %d\\n\", n & 1);\n\n    return 0;\n}\n",
+        "explanationEn": "Precedence is not style: & is weaker than ==, so the bitwise AND sees a 0/1 boolean, not your number.",
+        "explanationHi": "& se pehle == chalta; isliye bracket ke bina trap pakka."
+      },
+      "edgeCases": [],
+      "tags": [
+        "precedence",
+        "bits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: the trap expression then the low bit */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l3-01-four-bit-census",
+      "title": "Four-Bit Census",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Count set bits without any loop.",
+      "concept": "Each bit is reachable by shifting then masking with 1: n & 1, (n >> 1) & 1, and so on.",
+      "statement": "Read one integer n (0-15). Count how many of its FOUR lowest bits are 1 - without any loop:\nBits: <count>\n\nExample: n=13 is 1101, so three bits are set - Bits: 3",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Bits: line.",
+      "constraints": "0 <= n <= 15",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: add four masked shift expressions */\n",
+      "examples": [
+        {
+          "input": "13",
+          "output": "Bits: 3",
+          "explanation": "1101 has ones in three positions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "13",
+          "output": "Bits: 3",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Bits: 3",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Bits: 0",
+          "hidden": true
+        },
+        {
+          "input": "15",
+          "output": "Bits: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Four terms: n & 1, (n >> 1) & 1, (n >> 2) & 1, (n >> 3) & 1.",
+        "Each term is already 0 or 1 - adding them IS the count.",
+        "No loop is allowed; the shift amount is a literal."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int count = (n & 1) + ((n >> 1) & 1) + ((n >> 2) & 1) + ((n >> 3) & 1);\n\n    printf(\"Bits: %d\\n\", count);\n\n    return 0;\n}\n",
+        "explanationEn": "Masking after shifting isolates one bit at a time; summing the masks counts the ones.",
+        "explanationHi": "shift karke mask lagao; chaar term ka jod hi gintee hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "bits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: add four masked shift expressions */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l3-02-unsigned-wrap",
+      "title": "Unsigned Wrap",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Observe defined wraparound on unsigned int.",
+      "concept": "Unsigned arithmetic is defined modulo 2^32: adding 1 to the maximum wraps to 0.",
+      "statement": "Read one integer n and store it in an unsigned int, then add 1:\nunsigned int u = (unsigned int)n;\nu = u + 1;\n\nPrint: After: <u> using %u\n\nExample: n=10 prints After: 11; n=4294967295 prints After: 0 (the wrap is DEFINED for unsigned, unlike signed overflow).",
+      "inputFormat": "One integer (may be a large unsigned value like 4294967295).",
+      "outputFormat": "One After: line.",
+      "constraints": "0 <= n <= 4294967295 when read as unsigned",
+      "complexity": "O(1)",
+      "starterBody": "    unsigned int u;\n    scanf(\"%u\", &u);\n\n    /* TODO: u = u + 1; then print %u */\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "After: 11",
+          "explanation": "Ordinary addition far from the boundary."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "After: 11",
+          "hidden": false
+        },
+        {
+          "input": "4294967295",
+          "output": "After: 0",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "After: 1",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "After: 101",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "unsigned int is 32-bit here: its max is 4294967295.",
+        "One past the max wraps to zero - that is defined behaviour.",
+        "Print with %u, not %d."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    unsigned int u;\n    scanf(\"%u\", &u);\n\n    u = u + 1;\n\n    printf(\"After: %u\\n\", u);\n\n    return 0;\n}\n",
+        "explanationEn": "Unsigned overflow is modulo arithmetic, fully defined; signed overflow is undefined, which is why this question uses unsigned.",
+        "explanationHi": "unsigned ka wrap tay hai: max+1 = 0; signed me yeh undefined hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "unsigned",
+        "wrap"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    unsigned int u;\n    scanf(\"%u\", &u);\n\n    /* TODO: u = u + 1; then print %u */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l3-03-mod-ladder",
+      "title": "Mod Ladder",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Evaluate a dense precedence expression.",
+      "concept": "Multiplication, modulo and division bind before addition: a + b % 6 * 3 - 4 / 2 groups as a + ((b%6)*3) - (4/2).",
+      "statement": "Read two integers a and b. Evaluate EXACTLY:\na + b % 6 * 3 - 4 / 2\n\nPrint: Val: <result>\n\nExample: a=10, b=20 gives 10 + (2*3) - 2 = 14.",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "One Val: line.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: the exact expression, one printf */\n",
+      "examples": [
+        {
+          "input": "10 20",
+          "output": "Val: 14",
+          "explanation": "20 % 6 is 2; 2*3 is 6; 4/2 is 2; 10+6-2 = 14."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10 20",
+          "output": "Val: 14",
+          "hidden": false
+        },
+        {
+          "input": "0 7",
+          "output": "Val: 1",
+          "hidden": true
+        },
+        {
+          "input": "5 12",
+          "output": "Val: 3",
+          "hidden": true
+        },
+        {
+          "input": "2 5",
+          "output": "Val: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "No brackets needed: write the expression exactly as the statement shows.",
+        "% and * are the same precedence level and run left to right: b % 6 first, then *3.",
+        "The trailing - 4 / 2 is a subtraction of an integer division."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Val: %d\\n\", a + b % 6 * 3 - 4 / 2);\n\n    return 0;\n}\n",
+        "explanationEn": "Same-precedence operators evaluate left to right; the modulo feeds the multiply before the addition ever runs.",
+        "explanationHi": "mod aur guna ek hi darje; baen se daen; phir jod."
+      },
+      "edgeCases": [],
+      "tags": [
+        "precedence"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: the exact expression, one printf */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l3-04-smart-upper",
+      "title": "Smart Upper",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Guard a char transformation with a range test.",
+      "concept": "Only lowercase letters should shift by 32; everything else (upper letters, digits) must pass through unchanged.",
+      "statement": "Read ONE character. If it is a lowercase letter (a-z), convert it to uppercase; otherwise leave it exactly as is. Print:\nRes: <char>\n\nExample: a -> Res: A; Z stays Res: Z; 7 stays Res: 7",
+      "inputFormat": "One character (letter or digit).",
+      "outputFormat": "One Res: line.",
+      "constraints": "single printable char",
+      "complexity": "O(1)",
+      "starterBody": "    char c;\n    scanf(\" %c\", &c);\n\n    /* TODO: only shift when c is between a and z */\n",
+      "examples": [
+        {
+          "input": "a",
+          "output": "Res: A",
+          "explanation": "A lowercase letter in range gets the -32 shift."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a",
+          "output": "Res: A",
+          "hidden": false
+        },
+        {
+          "input": "Z",
+          "output": "Res: Z",
+          "hidden": true
+        },
+        {
+          "input": "m",
+          "output": "Res: M",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Res: 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Two comparisons: c >= 'a' and c <= 'z' joined with &&.",
+        "Digits sit OUTSIDE the letter range and must not change.",
+        "Uppercase input must not be shifted again (that would leave the alphabet)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    scanf(\" %c\", &c);\n\n    if (c >= 'a' && c <= 'z') {\n        c = c - 32;\n    }\n\n    printf(\"Res: %c\\n\", c);\n\n    return 0;\n}\n",
+        "explanationEn": "Range checks make character arithmetic safe: the shift only fires where the alphabet promise holds.",
+        "explanationHi": "pehle seema jaancho, phir -32; warna doosri cheezein bigad jaati."
+      },
+      "edgeCases": [],
+      "tags": [
+        "char",
+        "condition"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    scanf(\" %c\", &c);\n\n    /* TODO: only shift when c is between a and z */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-operators-l3-05-sign-bit-peek",
+      "title": "Sign Bit Peek",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Read the top bit through unsigned shifting.",
+      "concept": "Cast to unsigned, shift right 31, and the result is the sign bit as 0 or 1.",
+      "statement": "Read one signed integer n. Print its TOP bit as seen through an unsigned view:\nunsigned int u = (unsigned int)n;\nTop: <u >> 31>\n\nExample: n=-1 prints Top: 1 (all bits set); n=1 prints Top: 0.",
+      "inputFormat": "One integer (may be negative).",
+      "outputFormat": "One Top: line.",
+      "constraints": "int range",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: unsigned view, shift 31, print %u */\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Top: 0",
+          "explanation": "Positive numbers have a clear top bit."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Top: 0",
+          "hidden": false
+        },
+        {
+          "input": "-1",
+          "output": "Top: 1",
+          "hidden": true
+        },
+        {
+          "input": "2147483647",
+          "output": "Top: 0",
+          "hidden": true
+        },
+        {
+          "input": "-2147483648",
+          "output": "Top: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The cast happens BEFORE the shift - order matters.",
+        "Shifting an unsigned value by 31 keeps the top bit in position 0.",
+        "Print with %u so the result shows as 0 or 1."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    unsigned int u = (unsigned int)n;\n\n    printf(\"Top: %u\\n\", u >> 31);\n\n    return 0;\n}\n",
+        "explanationEn": "The cast reinterprets the bits; the shift then hands you the top one without touching sign rules.",
+        "explanationHi": "pehle unsigned banao, phir 31 shift; upar wala bit neeche aa jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "bits",
+        "unsigned"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: unsigned view, shift 31, print %u */\n    return 0;\n}\n"
+    }
+  ]
+}

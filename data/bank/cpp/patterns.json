@@ -1,0 +1,1845 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-patterns",
+    "name": "Patterns",
+    "description": "C++ nested-loop patterns: rows and columns, leading spaces, triangles, pyramids, rhombuses, hollow outlines, checkerboards, concentric rings, bowties and butterflies.",
+    "sort_order": 7
+  },
+  "questions": [
+    {
+      "id": "cpp-patterns-l1-01-chessboard",
+      "title": "Chessboard",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Alternate two characters across rows and columns.",
+      "concept": "The parity of row + column decides the colour of a square.",
+      "statement": "Read n. Print an n by n chessboard using # and ., with no spaces between characters.\n\nThe top-left square is #.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of n characters.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: for each row, choose # when (row + col) is even */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "#.#\n.#.\n#.#",
+          "explanation": "Every neighbouring square alternates."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "#.#\n.#.\n#.#",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "#",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "#.\n.#",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "#.#.\n.#.#\n#.#.\n.#.#",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use nested loops: one for rows and one for columns.",
+        "When (row + col) is even print #, otherwise print a dot.",
+        "Print a newline after each row, not after every character."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            if ((row + col) % 2 == 0) {\n                cout << '#';\n            } else {\n                cout << '.';\n            }\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Parity of the coordinate sum is the whole rule behind a chessboard.",
+        "explanationHi": "coordinate sum ki parity hi chessboard ka pura rule hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "nested-loops"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: for each row, choose # when (row + col) is even */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-02-alphabet-square",
+      "title": "Alphabet Square",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Walk the alphabet row-major through a square.",
+      "concept": "A running counter modulo 26 converts to A-Z with the character code.",
+      "statement": "Read n. Print an n by n square of consecutive letters in row-major order, starting at A and wrapping after Z.\n\nLetters are written without spaces.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of n letters.",
+      "constraints": "1 <= n <= 10",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: keep a running index k; print 'A' + k % 26 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "ABC\nDEF\nGHI",
+          "explanation": "The alphabet continues across each row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "ABC\nDEF\nGHI",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "ABCD\nEFGH\nIJKL\nMNOP",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "ABCDEF\nGHIJKL\nMNOPQR\nSTUVWX\nYZABCD\nEFGHIJ",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Keep one counter outside both loops.",
+        "The character is char('A' + counter % 26).",
+        "Increment the counter after printing each letter."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    int k = 0;\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            cout << char('A' + k % 26);\n            k++;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The modulo wraps the running index after Z without any special case.",
+        "explanationHi": "modulo Z ke baad running index ko bina special case wrap karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: keep a running index k; print 'A' + k % 26 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-03-repeated-letters",
+      "title": "Repeated Letters",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Make the row number control both letter and length.",
+      "concept": "Row i uses letter A + i - 1 and prints it i times.",
+      "statement": "Read n. Row i prints the i-th uppercase letter i times, forming:\nA\nBB\nCCC\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of repeated letters.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: outer row loop; inner loop prints the row letter */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nBB\nCCC",
+          "explanation": "Each row repeats its own letter."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "A\nBB",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "A\nBB\nCCC",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "A\nBB\nCCC\nDDDD\nEEEEE",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The row letter is char('A' + row - 1) for a one-based row.",
+        "The inner loop runs exactly row times.",
+        "Do not print a space between repeated letters."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        char letter = char('A' + row - 1);\n        for (int col = 0; col < row; ++col) {\n            cout << letter;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Both the symbol and the repetition count come from the row number.",
+        "explanationHi": "symbol aur repetition count dono row number se aate hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: outer row loop; inner loop prints the row letter */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-04-odd-number-triangle",
+      "title": "Odd Number Triangle",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Generate odd numbers from a loop index.",
+      "concept": "The j-th odd number is 2 * j - 1, so each row restarts from one.",
+      "statement": "Read n. Row i prints the first i odd numbers separated by single spaces:\n1\n1 3\n1 3 5\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of odd numbers.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 2*j - 1 for j = 1..row */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n1 3\n1 3 5",
+          "explanation": "Every row starts again at one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n1 3",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1\n1 3\n1 3 5",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "1\n1 3\n1 3 5\n1 3 5 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Inner loop j goes from 1 to row.",
+        "The value is 2 * j - 1.",
+        "Print a space before every value except the first in the row."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int j = 1; j <= row; ++j) {\n            if (j > 1) {\n                cout << ' ';\n            }\n            cout << 2 * j - 1;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Restarting the inner index is what makes each row begin at one.",
+        "explanationHi": "inner index restart karne se har row ek se shuru hoti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "nested-loops"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 2*j - 1 for j = 1..row */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-05-alphabet-triangle",
+      "title": "Alphabet Triangle",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Grow the number of letters with the row.",
+      "concept": "Row i prints the first i letters of the alphabet.",
+      "statement": "Read n. Row i prints A through the i-th letter, without spaces:\nA\nAB\nABC\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of letters.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 'A' + col for col = 0..row-1 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nAB\nABC",
+          "explanation": "Each row adds the next letter."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "A\nAB",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "A\nAB\nABC",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "A\nAB\nABC\nABCD\nABCDE",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "For row i, the inner loop runs i times.",
+        "Column zero is A, column one is B.",
+        "The letter is char('A' + col)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 0; col < row; ++col) {\n            cout << char('A' + col);\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "This is the letter counterpart of the counting triangle.",
+        "explanationHi": "yeh counting triangle ka letter version hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 'A' + col for col = 0..row-1 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-06-alternating-letter-rows",
+      "title": "Alternating Letter Rows",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Keep the letter constant across a row.",
+      "concept": "The row index selects the letter; the column loop only controls repetition.",
+      "statement": "Read n. Row i prints its letter n times:\nAAA\nBBB\nCCC\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of repeated letters.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: pick one letter per row; print it n times */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "AAA\nBBB\nCCC",
+          "explanation": "Each row changes the letter but keeps the width."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "AA\nBB",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "AAA\nBBB\nCCC",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "AAAA\nBBBB\nCCCC\nDDDD",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compute the row letter once before the inner loop.",
+        "The inner loop should not depend on the letter.",
+        "Print exactly n copies per row."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 0; row < n; ++row) {\n        char letter = char('A' + row);\n        for (int col = 0; col < n; ++col) {\n            cout << letter;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Separating the row choice from the repetition keeps the pattern rule simple.",
+        "explanationHi": "row choice aur repetition alag rakhne se pattern rule simple rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: pick one letter per row; print it n times */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-07-even-number-triangle",
+      "title": "Even Number Triangle",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Generate even numbers from a loop index.",
+      "concept": "The j-th even number is 2 * j, and every row restarts at two.",
+      "statement": "Read n. Row i prints the first i even numbers separated by single spaces:\n2\n2 4\n2 4 6\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of even numbers.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 2*j for j = 1..row */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "2\n2 4\n2 4 6",
+          "explanation": "The evens restart at two on each row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "2",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "2\n2 4",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "2\n2 4\n2 4 6",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "2\n2 4\n2 4 6\n2 4 6 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Inner loop j goes from 1 to row.",
+        "The value is 2 * j.",
+        "Separate values with one space, not a trailing space."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int j = 1; j <= row; ++j) {\n            if (j > 1) {\n                cout << ' ';\n            }\n            cout << 2 * j;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The same nested-loop skeleton can produce odds, evens or any arithmetic sequence.",
+        "explanationHi": "wahi nested-loop skeleton odds, evens ya koi arithmetic sequence bana sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "nested-loops"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: inner loop prints 2*j for j = 1..row */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-08-reverse-letter-triangle",
+      "title": "Reverse Letter Triangle",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Run an inner loop backwards.",
+      "concept": "Row i prints letters from A + i - 1 down to A.",
+      "statement": "Read n. Row i prints its letter down to A, without spaces:\nA\nBA\nCBA\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of descending letters.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: inner loop runs j = row-1 down to 0 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nBA\nCBA",
+          "explanation": "The rows run backwards to A."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "A\nBA",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "A\nBA\nCBA",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "A\nBA\nCBA\nDCBA\nEDCBA",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "For row i, start the inner index at i - 1.",
+        "Decrement the inner index each iteration.",
+        "Stop after printing A at index zero."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int j = row - 1; j >= 0; --j) {\n            cout << char('A' + j);\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "A descending inner loop is all that separates this from the forward triangle.",
+        "explanationHi": "descending inner loop hi isko forward triangle se alag karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: inner loop runs j = row-1 down to 0 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-01-hollow-right-triangle",
+      "title": "Hollow Right Triangle",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Draw only the border of a right triangle.",
+      "concept": "Interior rows print two stars with spaces between; the first and last rows are solid.",
+      "statement": "Read n (2 or more). Print a hollow right triangle of n rows:\n*\n**\n* *\n****\n\nThe first and last rows are solid; middle rows have stars only at the edges.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of the hollow triangle.",
+      "constraints": "2 <= n <= 30",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: solid rows at 1 and n; otherwise edge stars with inner spaces */",
+      "examples": [
+        {
+          "input": "4",
+          "output": "*\n**\n* *\n****",
+          "explanation": "The third row is hollow; the last row closes the triangle."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "*\n**",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "*\n**\n***",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*\n**\n* *\n****",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*\n**\n* *\n*  *\n*****",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check row == 1 and row == n first.",
+        "A middle row prints a star, then row - 2 spaces, then a star.",
+        "Do not print an extra space after the closing star."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        if (row == 1 || row == n) {\n            for (int col = 0; col < row; ++col) {\n                cout << '*';\n            }\n        } else {\n            cout << '*';\n            for (int col = 0; col < row - 2; ++col) {\n                cout << ' ';\n            }\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Only the two edge columns are filled on interior rows.",
+        "explanationHi": "interior rows me sirf do edge columns bharte hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "hollow"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: solid rows at 1 and n; otherwise edge stars with inner spaces */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-02-solid-rhombus",
+      "title": "Solid Rhombus",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Shift identical rows to make a parallelogram.",
+      "concept": "Each row prints one fewer leading space than the previous row and the same n stars.",
+      "statement": "Read n. Print a solid rhombus of n rows and n stars per row, with the top row indented n - 1 spaces:\n  ***\n ***\n***",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of shifted stars.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: leading spaces = n - row; then n stars */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "  ***\n ***\n***",
+          "explanation": "Every row has three stars but shifts left."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": " **\n**",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "  ***\n ***\n***",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "   ****\n  ****\n ****\n****",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The number of stars never changes.",
+        "Leading spaces decrease as the row grows.",
+        "Spaces come before the stars, never between them."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int s = 0; s < n - row; ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < n; ++col) {\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "A rhombus is just a rectangle whose rows start at different columns.",
+        "explanationHi": "rhombus bas woh rectangle hai jiski rows alag columns se shuru hoti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "spaces"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: leading spaces = n - row; then n stars */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-03-hollow-pyramid",
+      "title": "Hollow Pyramid",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Build a pyramid outline with spaces.",
+      "concept": "Interior pyramid rows have two stars separated by an odd number of spaces.",
+      "statement": "Read n (2 or more). Print a hollow pyramid of n rows. The top row has one star, the bottom row has 2n - 1 stars, and middle rows show only their two edges.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of the hollow pyramid.",
+      "constraints": "2 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: n - row leading spaces; solid top and bottom */",
+      "examples": [
+        {
+          "input": "4",
+          "output": "   *\n  * *\n *   *\n*******",
+          "explanation": "The last row closes the pyramid base."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": " *\n***",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "  *\n * *\n*****",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "   *\n  * *\n *   *\n*******",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "    *\n   * *\n  *   *\n *     *\n*********",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Leading spaces are n - row.",
+        "The top row prints one star; the bottom prints 2n - 1.",
+        "A middle row prints star, 2*row - 3 spaces, star."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int s = 0; s < n - row; ++s) {\n            cout << ' ';\n        }\n\n        if (row == 1) {\n            cout << '*';\n        } else if (row == n) {\n            for (int col = 0; col < 2 * n - 1; ++col) {\n                cout << '*';\n            }\n        } else {\n            cout << '*';\n            for (int col = 0; col < 2 * row - 3; ++col) {\n                cout << ' ';\n            }\n            cout << '*';\n        }\n\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Pyramid width grows by two each row, so the inner gap grows by two as well.",
+        "explanationHi": "pyramid width har row do badhti; andar ka gap bhi do badhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "hollow"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: n - row leading spaces; solid top and bottom */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-04-powers-of-two-triangle",
+      "title": "Powers Of Two Triangle",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Generate a geometric sequence per row.",
+      "concept": "Each row starts at one and doubles the value for every additional column.",
+      "statement": "Read n. Row i prints the first i powers of two separated by spaces:\n1\n1 2\n1 2 4\n...",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of powers of two.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: value starts at 1; double it after each print */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n1 2\n1 2 4",
+          "explanation": "Every row starts from one and doubles."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n1 2",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1\n1 2\n1 2 4",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1\n1 2\n1 2 4\n1 2 4 8\n1 2 4 8 16",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Reset value to one at the start of every row.",
+        "Multiply value by two after printing it.",
+        "A space goes before every term except the first."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        int value = 1;\n        for (int col = 0; col < row; ++col) {\n            if (col > 0) {\n                cout << ' ';\n            }\n            cout << value;\n            value *= 2;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The inner value resets because each row restarts the geometric sequence.",
+        "explanationHi": "inner value reset hoti kyunki har row sequence phir se shuru karti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "math"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: value starts at 1; double it after each print */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-05-floyd-letters",
+      "title": "Floyd Letters",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Keep a running letter across a triangle.",
+      "concept": "Floyd-style filling uses one counter that never resets between rows.",
+      "statement": "Read n. Fill a triangle with consecutive letters in row-major order, without spaces:\nA\nBC\nDEF\n...\n\nUse at most six rows so the alphabet is not exhausted.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of consecutive letters.",
+      "constraints": "1 <= n <= 6",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: one letter counter outside both loops; increment after each print */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nBC\nDEF",
+          "explanation": "The alphabet continues across row boundaries."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "A\nBC\nDEF",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "A\nBC\nDEF\nGHIJ\nKLMNO",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "A\nBC\nDEF\nGHIJ\nKLMNO\nPQRSTU",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Unlike the repeated-letter triangle, the counter does not reset.",
+        "Row i has i letters.",
+        "Increment the letter immediately after printing it."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    char letter = 'A';\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 0; col < row; ++col) {\n            cout << letter;\n            letter++;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "This is Floyd-style filling applied to letters instead of numbers.",
+        "explanationHi": "yeh Floyd-style filling hai; numbers ki jagah letters."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: one letter counter outside both loops; increment after each print */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-06-border-ones-grid",
+      "title": "Border Ones Grid",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Test border membership for every cell.",
+      "concept": "A cell is on the border when its row or column is at either edge.",
+      "statement": "Read n. Print an n by n grid where border cells are 1 and interior cells are 0, separated by single spaces:\n1 1 1\n1 0 1\n1 1 1",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of 0 and 1.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: border when row is 0/n-1 or col is 0/n-1 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 1 1\n1 0 1\n1 1 1",
+          "explanation": "Only the centre is interior."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1 1\n1 1",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1 1 1\n1 0 1\n1 1 1",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "1 1 1 1\n1 0 0 1\n1 0 0 1\n1 1 1 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check row == 0, row == n - 1, col == 0 or col == n - 1.",
+        "Every cell needs its own value.",
+        "Separate columns with one space."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            if (col > 0) {\n                cout << ' ';\n            }\n            bool border = (row == 0 || row == n - 1 || col == 0 || col == n - 1);\n            cout << (border ? 1 : 0);\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Border membership is a pure coordinate test, so no special row cases are needed.",
+        "explanationHi": "border membership pure coordinate test hai; special row cases nahi chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "grid"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: border when row is 0/n-1 or col is 0/n-1 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l2-07-letter-pyramid",
+      "title": "Letter Pyramid",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Mirror a letter sequence around its peak.",
+      "concept": "Row i climbs from A to its peak letter and then descends back to A.",
+      "statement": "Read n. Print a centred letter pyramid:\n  A\n ABA\nABCBA\n\nRow i has n - i leading spaces and climbs A to the i-th letter, then back down to A.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of the letter pyramid.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: leading spaces, ascending letters, descending letters */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "  A\n ABA\nABCBA",
+          "explanation": "The peak grows by one letter per row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": " A\nABA",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "  A\n ABA\nABCBA",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "   A\n  ABA\n ABCBA\nABCDCBA",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Leading spaces are n - row.",
+        "The ascent prints columns 0 through row - 1.",
+        "The descent starts at row - 2 and goes down to zero."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int s = 0; s < n - row; ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << char('A' + col);\n        }\n        for (int col = row - 2; col >= 0; --col) {\n            cout << char('A' + col);\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The peak letter is printed once by the ascent; the descent starts one letter earlier.",
+        "explanationHi": "peak letter ascent ek baar print karta; descent ek letter pehle se shuru."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: leading spaces, ascending letters, descending letters */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l3-01-bowtie",
+      "title": "Bowtie",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Combine a shrinking gap with growing edge blocks.",
+      "concept": "Both halves use the same row formula; the lower half mirrors the upper without repeating the middle.",
+      "statement": "Read n (2 or more). Print a bowtie with 2n - 1 rows:\n*    *\n**  **\n******\n**  **\n*    *\n\nRow i of the top half has i stars, 2(n - i) spaces, then i stars. The middle row is solid.",
+      "inputFormat": "One integer.",
+      "outputFormat": "2n - 1 lines of the bowtie.",
+      "constraints": "2 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: top half rows 1..n, then mirrored rows n-1..1 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*    *\n**  **\n******\n**  **\n*    *",
+          "explanation": "The middle row joins the two triangles."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "*  *\n****\n*  *",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "*    *\n**  **\n******\n**  **\n*    *",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*      *\n**    **\n***  ***\n********\n***  ***\n**    **\n*      *",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*        *\n**      **\n***    ***\n****  ****\n**********\n****  ****\n***    ***\n**      **\n*        *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write a helper loop body for one half and reuse the idea for the other.",
+        "The gap is 2 * (n - i) spaces.",
+        "The lower half runs from n - 1 down to 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        for (int s = 0; s < 2 * (n - row); ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    for (int row = n - 1; row >= 1; --row) {\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        for (int s = 0; s < 2 * (n - row); ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The lower half is the upper half traversed in reverse, skipping the shared middle.",
+        "explanationHi": "lower half upper half ka reverse hai; shared middle skip hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "mirror"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: top half rows 1..n, then mirrored rows n-1..1 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l3-02-hollow-rhombus",
+      "title": "Hollow Rhombus",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Outline a slanted parallelogram.",
+      "concept": "The top and bottom rows are solid; middle rows shift right and keep only their two edge stars.",
+      "statement": "Read n (2 or more). Print a hollow rhombus:\n****\n *  *\n  *  *\n   ****\n\nThe first row is solid. Each later row shifts right by one space; the last row is solid and shifted.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of the hollow rhombus.",
+      "constraints": "2 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: first row solid, middle rows edges only, last row shifted solid */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "***\n * *\n  ***",
+          "explanation": "The outline slants right as it descends."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "**\n **",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "***\n * *\n  ***",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "****\n *  *\n  *  *\n   ****",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*****\n *   *\n  *   *\n   *   *\n    *****",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Every row after the first starts with row - 1 spaces.",
+        "Middle rows print a star, n - 2 spaces, then a star.",
+        "The final row prints n stars after the shift."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        if (row > 1) {\n            for (int s = 0; s < row - 1; ++s) {\n                cout << ' ';\n            }\n        }\n\n        if (row == 1 || row == n) {\n            for (int col = 0; col < n; ++col) {\n                cout << '*';\n            }\n        } else {\n            cout << '*';\n            for (int col = 0; col < n - 2; ++col) {\n                cout << ' ';\n            }\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The slant comes from the increasing left padding; the outline comes from the hollow middle.",
+        "explanationHi": "slant badhti left padding se; outline hollow middle se."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "hollow"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: first row solid, middle rows edges only, last row shifted solid */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l3-03-concentric-number-square",
+      "title": "Concentric Number Square",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Compute ring depth from four distances.",
+      "concept": "A cell value is one plus the smallest distance to any edge.",
+      "statement": "Read n. Print an n by n grid of concentric rings, with ring 1 on the border, ring 2 inside it, and so on. Separate values with single spaces:\n1 1 1 1 1\n1 2 2 2 1\n1 2 3 2 1\n1 2 2 2 1\n1 1 1 1 1",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines of ring numbers.",
+      "constraints": "1 <= n <= 9",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: value = 1 + min(row, col, n-1-row, n-1-col) */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 1 1\n1 2 1\n1 1 1",
+          "explanation": "The single centre cell is ring two."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "1 1 1\n1 2 1\n1 1 1",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "1 1 1 1\n1 2 2 1\n1 2 2 1\n1 1 1 1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1 1 1 1 1\n1 2 2 2 1\n1 2 3 2 1\n1 2 2 2 1\n1 1 1 1 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The distance to the top or bottom is row or n - 1 - row.",
+        "Take the minimum of the four edge distances.",
+        "Add one because the outer ring is numbered one."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            if (col > 0) {\n                cout << ' ';\n            }\n            int top = row;\n            int bottom = n - 1 - row;\n            int left = col;\n            int right = n - 1 - col;\n            int ring = 1 + min(min(top, bottom), min(left, right));\n            cout << ring;\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Concentric rings are level sets of the distance-to-edge function.",
+        "explanationHi": "concentric rings distance-to-edge function ke level sets hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "grid"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: value = 1 + min(row, col, n-1-row, n-1-col) */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l3-04-alphabet-diamond",
+      "title": "Alphabet Diamond",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Mirror a letter pyramid into a diamond.",
+      "concept": "The lower half repeats the upper pyramid rows in reverse order.",
+      "statement": "Read n. Print an alphabet diamond with 2n - 1 rows:\n  A\n ABA\nABCBA\n ABA\n  A",
+      "inputFormat": "One integer.",
+      "outputFormat": "2n - 1 lines of the diamond.",
+      "constraints": "1 <= n <= 26",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: top pyramid rows 1..n, then bottom rows n-1..1 */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "  A\n ABA\nABCBA\n ABA\n  A",
+          "explanation": "The widest row is printed once, in the middle."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": " A\nABA\n A",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "  A\n ABA\nABCBA\n ABA\n  A",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "   A\n  ABA\n ABCBA\nABCDCBA\n ABCBA\n  ABA\n   A",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The top half is the letter pyramid.",
+        "The bottom half starts at n - 1 and goes down to one.",
+        "Only the widest row is not repeated."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int s = 0; s < n - row; ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << char('A' + col);\n        }\n        for (int col = row - 2; col >= 0; --col) {\n            cout << char('A' + col);\n        }\n        cout << endl;\n    }\n\n    for (int row = n - 1; row >= 1; --row) {\n        for (int s = 0; s < n - row; ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << char('A' + col);\n        }\n        for (int col = row - 2; col >= 0; --col) {\n            cout << char('A' + col);\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Reusing the pyramid body for both halves keeps the diamond symmetrical.",
+        "explanationHi": "dono halves ke liye pyramid body reuse karne se diamond symmetrical rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "char"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: top pyramid rows 1..n, then bottom rows n-1..1 */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l3-05-butterfly",
+      "title": "Butterfly",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Print a four-quadrant mirror pattern.",
+      "concept": "Each of the first n rows has i stars, a gap of 2(n-i) spaces, and i stars; the last n rows mirror that.",
+      "statement": "Read n. Print a butterfly with 2n rows:\n*    *\n**  **\n******\n******\n**  **\n*    *\n\nThe top half grows, the bottom half shrinks, and the two widest rows meet in the middle.",
+      "inputFormat": "One integer.",
+      "outputFormat": "2n lines of the butterfly.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n^2)",
+      "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: rows 1..n, then rows n..1 again */",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*    *\n**  **\n******\n******\n**  **\n*    *",
+          "explanation": "The two halves meet at two full rows."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "**\n**",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "*  *\n****\n****\n*  *",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "*    *\n**  **\n******\n******\n**  **\n*    *",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*      *\n**    **\n***  ***\n********\n********\n***  ***\n**    **\n*      *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The gap is 2 * (n - i) spaces.",
+        "The middle two rows have no gap.",
+        "The bottom half is the top half in reverse order."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        for (int s = 0; s < 2 * (n - row); ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    for (int row = n; row >= 1; --row) {\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        for (int s = 0; s < 2 * (n - row); ++s) {\n            cout << ' ';\n        }\n        for (int col = 0; col < row; ++col) {\n            cout << '*';\n        }\n        cout << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The butterfly is a bowtie whose middle row is printed twice.",
+        "explanationHi": "butterfly bowtie hai jiska middle row do baar print hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "patterns",
+        "mirror"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: rows 1..n, then rows n..1 again */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-patterns-l1-21-alternating-star-dash",
+      "title": "Alternating Star-Dash Grid",
+      "level": 1,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Use row and column parity inside a nested loop.",
+      "concept": "The character at (row, column) depends on (row + column) parity.",
+      "statement": "Read n. Print an n by n grid. A cell is * when row + column is even and - otherwise. Rows and columns are 0-based.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines, each with n characters and no spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: loop over rows and columns; choose * or - from (row + column) % 2\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*-*\n-*-\n*-*",
+          "explanation": "The pattern alternates in both directions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "*-*-\n-*-*\n*-*-\n-*-*",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "*-\n-*",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The top-left cell is (0, 0), so it must be a star.",
+        "No spaces are printed between cells."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            cout << ((row + col) % 2 == 0 ? '*' : '-');\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "A nested loop visits every cell once. The parity test makes the diagonal bands alternate without storing a grid.",
+        "explanationHi": "Har cell par (row + column) % 2 check karo; even par star, odd par dash."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "parity"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l2-22-consecutive-integer-pyramid",
+      "title": "Consecutive Integer Pyramid",
+      "level": 2,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Carry a counter across rows of a growing triangle.",
+      "concept": "A single counter outside both loops continues across row boundaries.",
+      "statement": "Read n. Print n rows. Row i contains i integers separated by single spaces, using the consecutive values 1, 2, 3, ... across the whole triangle.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines with space-separated integers and no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: keep one counter, print i values on row i and increment across rows\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n2 3\n4 5 6",
+          "explanation": "The counter continues from row to row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n2 3\n4 5 6\n7 8 9 10",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n2 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Do not reset the counter at the start of each row.",
+        "Print a space before every value except the first in its row."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    int value = 1;\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 1; col <= row; ++col) {\n            if (col > 1) cout << \" \";\n            cout << value++;\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The outer loop controls rows and the inner loop controls how many values the row receives. The counter is shared state between them.",
+        "explanationHi": "Counter ko row ke bahar rakho; har value print karke increment karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "counter"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l2-23-multiplication-triangle",
+      "title": "Multiplication Table Triangle",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Use the row number as a multiplier inside a nested loop.",
+      "concept": "A lower-triangular table prints i products on row i.",
+      "statement": "Read n. Row i must print the products i*1, i*2, ..., i*i separated by single spaces. Print n rows in total.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated integers, no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: for row i, print i products from i*1 through i*i\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n2 4\n3 6 9",
+          "explanation": "Row 3 stops at 3*3 = 9."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n2 4\n3 6 9\n4 8 12 16",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n2 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The inner loop runs from 1 to row, not from 1 to n.",
+        "The product is row * col."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 1; col <= row; ++col) {\n            if (col > 1) cout << \" \";\n            cout << row * col;\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "This is a direct nested-loop translation of a multiplication table restricted to its lower triangle.",
+        "explanationHi": "Row i par i values print karo: i*1 se i*i tak."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "multiplication"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l2-24-odd-number-triangle",
+      "title": "Odd Sequence Triangle",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Generate a continuous odd-number sequence across rows.",
+      "concept": "Odd numbers advance by two, so the next value is current + 2.",
+      "statement": "Read n. Row i contains i odd numbers separated by single spaces. Start at 1 and continue the odd sequence across the whole triangle.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated odd integers, no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: keep one odd counter, print i values on row i and add 2 after each value\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n3 5\n7 9 11",
+          "explanation": "The odd sequence continues across rows."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n3 5\n7 9 11\n13 15 17 19",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n3 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The counter starts at 1 and increases by 2, not by 1.",
+        "Do not reset the counter when a new row begins."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    int odd = 1;\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 1; col <= row; ++col) {\n            if (col > 1) cout << \" \";\n            cout << odd;\n            odd += 2;\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The same shared-counter pattern as the consecutive pyramid works here, with a step of two instead of one.",
+        "explanationHi": "Odd counter 1 se shuru karo; har print ke baad 2 add karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "odd-numbers"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l2-25-right-aligned-inverted-triangle",
+      "title": "Right-Aligned Inverted Triangle",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Combine leading spaces with a shrinking star row.",
+      "concept": "Row i needs i leading spaces and n - i stars.",
+      "statement": "Read n. Print an inverted right triangle of stars, aligned to the right. Row i (0-based) has i leading spaces followed by n - i stars.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of spaces and stars, with no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: for each row print the required spaces, then the remaining stars\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "***\n **\n  *",
+          "explanation": "The stars shrink while the leading gap grows."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "****\n ***\n  **\n   *",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "**\n *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Row 0 has no leading spaces and n stars.",
+        "The last row has n-1 spaces and one star."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int row = 0; row < n; ++row) {\n        for (int space = 0; space < row; ++space) cout << \" \";\n        for (int star = 0; star < n - row; ++star) cout << \"*\";\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "Two inner loops per row handle the gap and the stars. Their lengths always add up to n.",
+        "explanationHi": "Row i par i spaces aur n-i stars print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "spaces",
+        "stars"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l3-26-hollow-square-diagonals",
+      "title": "Hollow Square With Diagonals",
+      "level": 3,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Combine border and diagonal conditions in one grid.",
+      "concept": "A cell is filled when it lies on the border, the main diagonal or the anti-diagonal.",
+      "statement": "Read n. Print an n by n grid. Print * when a cell is on the border, on the main diagonal (row == column), or on the anti-diagonal (row + column == n - 1). Print a space otherwise.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines, each with n characters and no trailing spaces.",
+      "constraints": "3 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: for every cell, test border OR main diagonal OR anti-diagonal\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "5",
+          "output": "*****\n** **\n* * *\n** **\n*****",
+          "explanation": "The border and both diagonals are filled."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "***\n***\n***",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "****\n****\n****\n****",
+          "hidden": false
+        },
+        {
+          "input": "6",
+          "output": "******\n**  **\n* ** *\n* ** *\n**  **\n******",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write one boolean expression for the three conditions.",
+        "The anti-diagonal condition is row + column == n - 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            bool border = row == 0 || row == n - 1 || col == 0 || col == n - 1;\n            bool diagonal = row == col || row + col == n - 1;\n            cout << (border || diagonal ? '*' : ' ');\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The grid is generated directly from its geometry. No arrays are needed because each cell is decided independently.",
+        "explanationHi": "Border ya i == j ya i + j == n - 1 par star; warna space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "matrix",
+        "diagonals",
+        "conditions"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l3-27-spiral-number-square",
+      "title": "Spiral Number Square",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Fill a matrix while shrinking four boundaries.",
+      "concept": "A clockwise spiral is four directional passes followed by boundary shrinkage.",
+      "statement": "Read n. Fill an n by n matrix with 1, 2, 3, ... in clockwise spiral order starting at the top-left cell and moving right. Print the matrix with single spaces between values.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of n space-separated integers, no trailing spaces.",
+      "constraints": "1 <= n <= 6.",
+      "complexity": "O(n^2) time, O(n^2) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: keep top, bottom, left and right boundaries; fill right, down, left, up and shrink\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 2 3\n8 9 4\n7 6 5",
+          "explanation": "The numbers travel around the outer ring and finish in the centre."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "1 2\n4 3",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1 2 3 4\n12 13 14 5\n11 16 15 6\n10 9 8 7",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "After filling the top row, move the top boundary down.",
+        "Guard the bottom row and left column passes so a single remaining row or column is not filled twice."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    vector<vector<int>> matrix(n, vector<int>(n, 0));\n    int top = 0, bottom = n - 1, left = 0, right = n - 1;\n    int value = 1;\n    while (top <= bottom && left <= right) {\n        for (int col = left; col <= right; ++col) matrix[top][col] = value++;\n        ++top;\n        for (int row = top; row <= bottom; ++row) matrix[row][right] = value++;\n        --right;\n        if (top <= bottom) {\n            for (int col = right; col >= left; --col) matrix[bottom][col] = value++;\n            --bottom;\n        }\n        if (left <= right) {\n            for (int row = bottom; row >= top; --row) matrix[row][left] = value++;\n            ++left;\n        }\n    }\n    for (int row = 0; row < n; ++row) {\n        for (int col = 0; col < n; ++col) {\n            if (col > 0) cout << \" \";\n            cout << matrix[row][col];\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The four boundaries describe the unfilled rectangle. Each pass fills one side and shrinks that side, so every cell is written exactly once.",
+        "explanationHi": "Top, bottom, left, right boundaries rakho; right, down, left, up fill karke boundaries shrink karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "matrix",
+        "spiral",
+        "boundaries"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l3-28-number-hourglass",
+      "title": "Number Hourglass",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Build a symmetric pattern with two mirrored halves.",
+      "concept": "The top half shrinks its width while increasing indentation; the bottom half mirrors it.",
+      "statement": "Read n. Print a number hourglass. For i from 1 to n, print i-1 spaces followed by the numbers 1 through n-i+1 separated by spaces. Then mirror the rows for i from n-1 down to 1.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "2n-1 lines of numbers with leading spaces and no trailing spaces.",
+      "constraints": "1 <= n <= 9.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: write a helper for one row, then run the top and bottom halves\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 2 3\n 1 2\n  1\n 1 2\n1 2 3",
+          "explanation": "The middle row is the single 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1 2\n 1\n1 2",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1 2 3 4\n 1 2 3\n  1 2\n   1\n  1 2\n 1 2 3\n1 2 3 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A row for width w has n-w leading spaces and numbers 1..w.",
+        "The bottom half repeats the top widths in reverse, excluding the width-1 middle row."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid printRow(int n, int width) {\n    for (int space = 0; space < n - width; ++space) cout << \" \";\n    for (int value = 1; value <= width; ++value) {\n        if (value > 1) cout << \" \";\n        cout << value;\n    }\n    cout << endl;\n}\n\nint main() {\n    int n;\n    cin >> n;\n    for (int width = n; width >= 1; --width) printRow(n, width);\n    for (int width = 2; width <= n; ++width) printRow(n, width);\n    return 0;\n}",
+        "explanationEn": "The pattern is two triangles sharing a tip. Factoring row printing into a helper keeps the two halves symmetrical.",
+        "explanationHi": "Top half me width n se 1 tak, bottom half me 1 se n tak; har row me n-width spaces."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "symmetry",
+        "nested-loops"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l2-29-alternating-alphabet-triangle",
+      "title": "Alternating Case Alphabet Triangle",
+      "level": 2,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Carry a letter counter across rows and alternate its case.",
+      "concept": "The alphabet sequence advances continuously; only the displayed case changes per row.",
+      "statement": "Read n. Row i contains i letters separated by single spaces. Letters advance alphabetically across the whole triangle, starting at A. Odd-numbered rows print uppercase letters; even-numbered rows print lowercase letters.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated letters, no trailing spaces.",
+      "constraints": "1 <= n <= 26 and the total number of letters does not exceed 26.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: keep a letter counter; on odd rows print uppercase, on even rows lowercase\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nb c\nD E F",
+          "explanation": "The sequence advances while the case follows the row number."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "A\nb c",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "A\nb c\nD E F\ng h i j\nK L M N O",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Advance the alphabet counter even when the displayed case changes.",
+        "In C, uppercase letters start at A and lowercase letters start at a."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    char letter = 'A';\n    for (int row = 1; row <= n; ++row) {\n        for (int col = 1; col <= row; ++col) {\n            if (col > 1) cout << \" \";\n            char shown = row % 2 == 1 ? letter : (char)(letter - 'A' + 'a');\n            cout << shown;\n            ++letter;\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The row parity controls case, while a separate counter controls which letter is next. Keeping those concerns separate avoids mistakes.",
+        "explanationHi": "Letter counter continuous rakho; odd row uppercase, even row lowercase print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "alphabet",
+        "case",
+        "counter"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-patterns-l3-30-hollow-number-pyramid",
+      "title": "Hollow Number Pyramid",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Combine centring, hollow interior rows and a solid base.",
+      "concept": "Hollow rows print only their edge values; the base closes the shape.",
+      "statement": "Read n. Print a hollow number pyramid. Row 1 prints a centred 1. Each middle row i prints a centred i, then spaces, then i again. The final row prints 1 2 ... n ... 2 1 as a solid base.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines with leading spaces and numbers, no trailing spaces.",
+      "constraints": "1 <= n <= 9.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: centre each row with n-i spaces; special-case the first and last rows\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "4",
+          "output": "   1\n  2 2\n 3   3\n1 2 3 4 3 2 1",
+          "explanation": "The middle rows are hollow and the base is solid."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": " 1\n1 2 1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "  1\n 2 2\n1 2 3 2 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first row has no inner gap; the last row has no leading spaces.",
+        "Middle row i has 2*i - 3 spaces between its two copies of i."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    for (int row = 1; row <= n; ++row) {\n        for (int space = 0; space < n - row; ++space) cout << \" \";\n        if (row == 1) {\n            cout << \"1\";\n        } else if (row == n) {\n            for (int value = 1; value <= n; ++value) {\n                if (value > 1) cout << \" \";\n                cout << value;\n            }\n            for (int value = n - 1; value >= 1; --value) cout << \" \" << value;\n        } else {\n            cout << row;\n            for (int space = 0; space < 2 * row - 3; ++space) cout << \" \";\n            cout << row;\n        }\n        cout << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "Three row shapes are needed: the apex, the hollow middle and the solid base. Handling them separately keeps each condition clear.",
+        "explanationHi": "Pehli row centred 1; beech ki rows me i + gap + i; aakhri row solid base."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "pyramid",
+        "hollow",
+        "conditions"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

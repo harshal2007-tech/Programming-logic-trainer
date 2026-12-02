@@ -1,0 +1,1816 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-functions",
+    "name": "Functions",
+    "description": "Functions in C: defining helpers above main, prototypes, void vs value-returning functions, composing helpers, predicates, double-returning calculations, array parameters with their size, pass-by-value semantics, the absence of function overloading, gcd helper reuse, pointer out-parameters for swapping and min/max, static locals that persist between calls, and in-place array transforms.",
+    "sort_order": 11
+  },
+  "questions": [
+    {
+      "id": "c-functions-l1-01-even-or-odd",
+      "title": "Even Or Odd",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Write a boolean-style predicate function.",
+      "concept": "A function returns 1 or 0 for a yes/no question; the caller uses it directly in an if.",
+      "statement": "Read n. Print Even when it is divisible by 2, otherwise Odd.\n\nPut the test in a function int is_even(int n) that returns 1 or 0, defined above main.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One word: Even or Odd.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int is_even(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call is_even and print Even or Odd */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "Even",
+          "explanation": "Four divided by two leaves no remainder."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "Even",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Odd",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Even",
+          "hidden": true
+        },
+        {
+          "input": "-3",
+          "output": "Odd",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Define the function BEFORE main so it is declared when main uses it.",
+        "n % 2 == 0 is already a 0/1 expression; return it.",
+        "Negative odd numbers such as -3 still leave a nonzero remainder."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint is_even(int n) {\n    return n % 2 == 0;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    if (is_even(n)) {\n        printf(\"Even\\n\");\n    } else {\n        printf(\"Odd\\n\");\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "A predicate function keeps the test in one place and gives it a name.",
+        "explanationHi": "predicate function test ko ek jagah rakhta; naam se matlab saaf."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "predicate"
+      ]
+    },
+    {
+      "id": "c-functions-l1-02-max3-compose",
+      "title": "Max Of Three",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Compose a helper from a smaller helper.",
+      "concept": "max3 needs only two calls to max2: first compare a and b, then compare that winner with c.",
+      "statement": "Read three integers a, b, c. Print the largest as:\nMax: <value>\n\nDefine int max2(int a, int b) and build int max3(int a, int b, int c) on top of it.",
+      "inputFormat": "Three integers on one line.",
+      "outputFormat": "One Max: line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define max2 and max3 here */\n\nint main(void) {\n    int a, b, c;\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: print Max: max3(a, b, c) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 9 5",
+          "output": "Max: 9",
+          "explanation": "Nine beats both neighbours."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 9 5",
+          "output": "Max: 9",
+          "hidden": false
+        },
+        {
+          "input": "-1 -5 -3",
+          "output": "Max: -1",
+          "hidden": true
+        },
+        {
+          "input": "7 7 2",
+          "output": "Max: 7",
+          "hidden": true
+        },
+        {
+          "input": "0 0 0",
+          "output": "Max: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "max2 can be a single return statement with the ternary operator.",
+        "max3 = max2(max2(a, b), c).",
+        "Ties are fine: either equal value can be returned."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint max2(int a, int b) {\n    return a > b ? a : b;\n}\n\nint max3(int a, int b, int c) {\n    return max2(max2(a, b), c);\n}\n\nint main(void) {\n    int a, b, c;\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    printf(\"Max: %d\\n\", max3(a, b, c));\n\n    return 0;\n}\n",
+        "explanationEn": "Small single-purpose helpers compose into bigger behaviour without repetition.",
+        "explanationHi": "chhote helpers jodkar bada kaam; repetition nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "composition"
+      ]
+    },
+    {
+      "id": "c-functions-l1-03-clamp",
+      "title": "Clamp A Value",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Return a bounded value from a helper.",
+      "concept": "Clamping checks the low bound first, then the high bound, and otherwise returns the value unchanged.",
+      "statement": "Read x, lo and hi (lo <= hi). Print x clamped into the range [lo, hi]:\nClamped: <value>\n\nDefine int clamp(int x, int lo, int hi) and call it from main.",
+      "inputFormat": "Three integers: x lo hi.",
+      "outputFormat": "One Clamped: line.",
+      "constraints": "-1000 <= values <= 1000; lo <= hi",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int clamp(int x, int lo, int hi) here */\n\nint main(void) {\n    int x, lo, hi;\n    scanf(\"%d %d %d\", &x, &lo, &hi);\n\n    /* TODO: print Clamped: clamp(x, lo, hi) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "15 1 10",
+          "output": "Clamped: 10",
+          "explanation": "Fifteen is above the ceiling."
+        }
+      ],
+      "tests": [
+        {
+          "input": "15 1 10",
+          "output": "Clamped: 10",
+          "hidden": false
+        },
+        {
+          "input": "-4 0 100",
+          "output": "Clamped: 0",
+          "hidden": true
+        },
+        {
+          "input": "7 1 10",
+          "output": "Clamped: 7",
+          "hidden": true
+        },
+        {
+          "input": "3 3 3",
+          "output": "Clamped: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "if (x < lo) return lo;",
+        "if (x > hi) return hi;",
+        "Otherwise the value is already inside: return x."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint clamp(int x, int lo, int hi) {\n    if (x < lo) return lo;\n    if (x > hi) return hi;\n    return x;\n}\n\nint main(void) {\n    int x, lo, hi;\n    scanf(\"%d %d %d\", &x, &lo, &hi);\n\n    printf(\"Clamped: %d\\n\", clamp(x, lo, hi));\n\n    return 0;\n}\n",
+        "explanationEn": "Early returns make range checks read like the definition.",
+        "explanationHi": "early return se range check seedha padhne me aasan."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "range"
+      ]
+    },
+    {
+      "id": "c-functions-l1-04-sign",
+      "title": "Sign Function",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Return one of three states.",
+      "concept": "A sign function returns -1, 0 or 1 depending on comparisons with zero.",
+      "statement": "Read n. Print its sign:\nSign: -1   for negative\nSign: 0    for zero\nSign: 1    for positive\n\nDefine int sign(int x) and call it from main.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Sign: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int sign(int x) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print Sign: sign(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "-9",
+          "output": "Sign: -1",
+          "explanation": "Negative values return minus one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "-9",
+          "output": "Sign: -1",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Sign: 0",
+          "hidden": true
+        },
+        {
+          "input": "42",
+          "output": "Sign: 1",
+          "hidden": true
+        },
+        {
+          "input": "-1",
+          "output": "Sign: -1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use if / else if / else with the three cases.",
+        "Test x > 0 and x < 0; zero is the remaining case.",
+        "Return values directly instead of printing inside the function."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint sign(int x) {\n    if (x > 0) return 1;\n    if (x < 0) return -1;\n    return 0;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Sign: %d\\n\", sign(n));\n\n    return 0;\n}\n",
+        "explanationEn": "Separating computation from printing makes the helper reusable.",
+        "explanationHi": "calculate alag, print alag; helper reuse ho sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "branching"
+      ]
+    },
+    {
+      "id": "c-functions-l1-05-multiple-check",
+      "title": "Is It A Multiple?",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Write a two-argument predicate.",
+      "concept": "a is a multiple of b when a % b is zero; b is guaranteed nonzero.",
+      "statement": "Read a and b (b is not zero). Print Multiple when a is divisible by b, otherwise Not.\n\nDefine int is_multiple(int a, int b) and call it from main.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One word: Multiple or Not.",
+      "constraints": "-1000 <= a <= 1000; -100 <= b <= 100; b != 0",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int is_multiple(int a, int b) here */\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: print Multiple or Not */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "12 3",
+          "output": "Multiple",
+          "explanation": "Twelve divides evenly by three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12 3",
+          "output": "Multiple",
+          "hidden": false
+        },
+        {
+          "input": "10 4",
+          "output": "Not",
+          "hidden": true
+        },
+        {
+          "input": "9 9",
+          "output": "Multiple",
+          "hidden": true
+        },
+        {
+          "input": "7 2",
+          "output": "Not",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Return a % b == 0 from the helper.",
+        "A value is always a multiple of itself.",
+        "Use the return value directly in an if."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint is_multiple(int a, int b) {\n    return a % b == 0;\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    if (is_multiple(a, b)) {\n        printf(\"Multiple\\n\");\n    } else {\n        printf(\"Not\\n\");\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The helper name carries the intent; main only decides what to print.",
+        "explanationHi": "naam se hi matlab; main sirf output chunta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "predicate"
+      ]
+    },
+    {
+      "id": "c-functions-l1-06-simple-interest",
+      "title": "Simple Interest",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Return a double from a helper.",
+      "concept": "Simple interest is principal * rate * time / 100; double parameters keep the fraction.",
+      "statement": "Read principal p, annual rate r (percent) and time t in years. Print:\nInterest: <amount with 2 decimals>\n\nDefine double interest(double p, double r, double t) and call it from main.",
+      "inputFormat": "Three numbers separated by spaces.",
+      "outputFormat": "One Interest: line with two decimals.",
+      "constraints": "0 < p <= 100000; 0 < r <= 100; 0 < t <= 50",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define double interest(double p, double r, double t) here */\n\nint main(void) {\n    double p, r, t;\n    scanf(\"%lf %lf %lf\", &p, &r, &t);\n\n    /* TODO: print Interest: %.2f */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1000 5 2",
+          "output": "Interest: 100.00",
+          "explanation": "1000 times 5 percent times 2 years."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1000 5 2",
+          "output": "Interest: 100.00",
+          "hidden": false
+        },
+        {
+          "input": "500 10 1",
+          "output": "Interest: 50.00",
+          "hidden": true
+        },
+        {
+          "input": "2000 7.5 3",
+          "output": "Interest: 450.00",
+          "hidden": true
+        },
+        {
+          "input": "100 1 1",
+          "output": "Interest: 1.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Divide by 100.0, not 100, to stay in floating point.",
+        "The function returns the amount; main only formats it.",
+        "%.2f prints exactly two decimal places."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\ndouble interest(double p, double r, double t) {\n    return p * r * t / 100.0;\n}\n\nint main(void) {\n    double p, r, t;\n    scanf(\"%lf %lf %lf\", &p, &r, &t);\n\n    printf(\"Interest: %.2f\\n\", interest(p, r, t));\n\n    return 0;\n}\n",
+        "explanationEn": "Returning a double lets the caller choose precision instead of baking it into the helper.",
+        "explanationHi": "double return se precision caller chunta; helper me fix nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "double"
+      ]
+    },
+    {
+      "id": "c-functions-l1-07-circle-area",
+      "title": "Circle Area Function",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Use a constant inside a function.",
+      "concept": "Area is pi * r * r with pi approximated as 3.14159.",
+      "statement": "Read a radius r. Print the circle area with two decimals using pi = 3.14159:\nArea: <value>\n\nDefine double area(double r) and call it from main.",
+      "inputFormat": "One number.",
+      "outputFormat": "One Area: line with two decimals.",
+      "constraints": "0 <= r <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define double area(double r) here */\n\nint main(void) {\n    double r;\n    scanf(\"%lf\", &r);\n\n    /* TODO: print Area: %.2f */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Area: 3.14",
+          "explanation": "Pi rounded to two decimals."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Area: 3.14",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Area: 12.57",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Area: 314.16",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Area: 0.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "r * r is the square of the radius.",
+        "Use the literal 3.14159 exactly as stated.",
+        "A zero radius has zero area."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\ndouble area(double r) {\n    return 3.14159 * r * r;\n}\n\nint main(void) {\n    double r;\n    scanf(\"%lf\", &r);\n\n    printf(\"Area: %.2f\\n\", area(r));\n\n    return 0;\n}\n",
+        "explanationEn": "Keeping pi inside the helper means callers cannot accidentally use a different value.",
+        "explanationHi": "pi helper ke andar; caller galti se doosra value nahi daalega."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "double"
+      ]
+    },
+    {
+      "id": "c-functions-l1-08-void-countdown",
+      "title": "Void Countdown",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Write a void function that produces output.",
+      "concept": "A void function returns nothing; its effect is the printing it performs.",
+      "statement": "Read n (1-20). Call a function void countdown(int n) that prints n, n-1, ..., 1 each on its own line.\n\nExample: n = 3 prints:\n3\n2\n1",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines counting down.",
+      "constraints": "1 <= n <= 20",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void countdown(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call countdown(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "3\n2\n1",
+          "explanation": "Three lines, decreasing by one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "3\n2\n1",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "5\n4\n3\n2\n1",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "2\n1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a for loop from n down to 1.",
+        "Print a newline after each number.",
+        "The function needs no return statement because its type is void."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid countdown(int n) {\n    for (int i = n; i >= 1; i--) {\n        printf(\"%d\\n\", i);\n    }\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    countdown(n);\n\n    return 0;\n}\n",
+        "explanationEn": "Void functions are useful when the result IS the side effect, such as output.",
+        "explanationHi": "jab kaam hi output ho, void function sahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "void"
+      ]
+    },
+    {
+      "id": "c-functions-l2-01-array-min",
+      "title": "Array Min Function",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Pass an array and its length to a function.",
+      "concept": "Arrays decay to a pointer, so the function needs n to know how many elements to scan.",
+      "statement": "Read n (1-100) and n integers. Print the smallest value:\nMin: <value>\n\nDefine int array_min(int a[], int n) and call it from main.",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One Min: line.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int array_min(int a[], int n) here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: print Min: array_min(a, n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4 4 9 1 7",
+          "output": "Min: 1",
+          "explanation": "One is the smallest value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4 4 9 1 7",
+          "output": "Min: 1",
+          "hidden": false
+        },
+        {
+          "input": "1 5",
+          "output": "Min: 5",
+          "hidden": true
+        },
+        {
+          "input": "4 -3 -9 2",
+          "output": "Min: -9",
+          "hidden": true
+        },
+        {
+          "input": "3 10 10 10",
+          "output": "Min: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start the minimum at a[0].",
+        "Loop from index 1 to n-1.",
+        "An array parameter cannot discover n on its own; that is why n is passed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint array_min(int a[], int n) {\n    int min = a[0];\n    for (int i = 1; i < n; i++) {\n        if (a[i] < min) min = a[i];\n    }\n    return min;\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    printf(\"Min: %d\\n\", array_min(a, n));\n\n    return 0;\n}\n",
+        "explanationEn": "Passing the length explicitly is the C idiom for array parameters.",
+        "explanationHi": "C me array ke saath length pass karna hi convention."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "c-functions-l2-02-array-average",
+      "title": "Array Average Function",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Return a double from an array scan.",
+      "concept": "Sum the ints as a double (or cast at division) and divide by n.",
+      "statement": "Read n (1-100) and n integers. Print their average with two decimals:\nAvg: <value>\n\nDefine double average(int a[], int n) and call it from main.",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One Avg: line with two decimals.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define double average(int a[], int n) here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: print Avg: %.2f */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4 2 4 6 8",
+          "output": "Avg: 5.00",
+          "explanation": "The total is twenty and n is four."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4 2 4 6 8",
+          "output": "Avg: 5.00",
+          "hidden": false
+        },
+        {
+          "input": "3 1 2 3",
+          "output": "Avg: 2.00",
+          "hidden": true
+        },
+        {
+          "input": "1 7",
+          "output": "Avg: 7.00",
+          "hidden": true
+        },
+        {
+          "input": "5 1 1 1 1 5",
+          "output": "Avg: 1.80",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Accumulate the sum as a double, or cast the final division.",
+        "Divide by (double)n.",
+        "A one-element average equals that element."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\ndouble average(int a[], int n) {\n    double sum = 0;\n    for (int i = 0; i < n; i++) {\n        sum += a[i];\n    }\n    return sum / n;\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    printf(\"Avg: %.2f\\n\", average(a, n));\n\n    return 0;\n}\n",
+        "explanationEn": "An integer sum divided by an integer n would truncate, so the accumulator is double.",
+        "explanationHi": "int sum / int n truncate karega; isliye sum double."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "c-functions-l2-03-value-copy",
+      "title": "Value Copy",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Observe pass-by-value semantics.",
+      "concept": "C passes arguments by value: the parameter is a copy, so changing it cannot change the caller variable.",
+      "statement": "Read n. Call a function void try_change(int x) that sets its own parameter to 99 and prints:\nInside: <value>\nThen main prints:\nOutside: <value>\n\nUse it to show that the caller's variable is unchanged.",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two lines: Inside and Outside.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void try_change(int x) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call try_change(n), then print Outside: n */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Inside: 99\nOutside: 5",
+          "explanation": "Only the local copy becomes 99."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Inside: 99\nOutside: 5",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Inside: 99\nOutside: 0",
+          "hidden": true
+        },
+        {
+          "input": "-7",
+          "output": "Inside: 99\nOutside: -7",
+          "hidden": true
+        },
+        {
+          "input": "42",
+          "output": "Inside: 99\nOutside: 42",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Assign x = 99 inside the function and print it there.",
+        "main must print its own n AFTER the call returns.",
+        "If Outside still shows the input, the function worked as designed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid try_change(int x) {\n    x = 99;\n    printf(\"Inside: %d\\n\", x);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    try_change(n);\n    printf(\"Outside: %d\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Pass-by-value is why C functions need pointers to modify caller variables.",
+        "explanationHi": "value copy ki wajah se caller badalne ke liye pointer chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "pass-by-value"
+      ]
+    },
+    {
+      "id": "c-functions-l2-04-no-overloading",
+      "title": "No Overloading",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "See that C functions cannot share a name.",
+      "concept": "C has no function overloading, so integer and double maxima need different function names.",
+      "statement": "Read two integers a, b and two doubles x, y. Print both maxima:\nIntMax: <value>\nDoubleMax: <value with 2 decimals>\n\nBecause C has no overloading, define int max_int(int a, int b) and double max_double(double a, double b).",
+      "inputFormat": "Two integers then two doubles on one line.",
+      "outputFormat": "Two lines: IntMax and DoubleMax.",
+      "constraints": "|ints| <= 1000; |doubles| <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define max_int and max_double here */\n\nint main(void) {\n    int a, b;\n    double x, y;\n    scanf(\"%d %d %lf %lf\", &a, &b, &x, &y);\n\n    /* TODO: print IntMax and DoubleMax */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 8 2.5 7.5",
+          "output": "IntMax: 8\nDoubleMax: 7.50",
+          "explanation": "The larger value of each pair."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 8 2.5 7.5",
+          "output": "IntMax: 8\nDoubleMax: 7.50",
+          "hidden": false
+        },
+        {
+          "input": "9 2 1.0 4.0",
+          "output": "IntMax: 9\nDoubleMax: 4.00",
+          "hidden": true
+        },
+        {
+          "input": "-5 -9 -2.5 -1.5",
+          "output": "IntMax: -5\nDoubleMax: -1.50",
+          "hidden": true
+        },
+        {
+          "input": "0 0 3.3 3.3",
+          "output": "IntMax: 0\nDoubleMax: 3.30",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The two helpers differ only in their parameter and return types.",
+        "C requires separate names: max_int and max_double.",
+        "Read doubles with %lf; print them with %.2f."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint max_int(int a, int b) {\n    return a > b ? a : b;\n}\n\ndouble max_double(double a, double b) {\n    return a > b ? a : b;\n}\n\nint main(void) {\n    int a, b;\n    double x, y;\n    scanf(\"%d %d %lf %lf\", &a, &b, &x, &y);\n\n    printf(\"IntMax: %d\\n\", max_int(a, b));\n    printf(\"DoubleMax: %.2f\\n\", max_double(x, y));\n\n    return 0;\n}\n",
+        "explanationEn": "Separate names are the C workaround for the missing overloading feature.",
+        "explanationHi": "overloading nahi hai, isliye alag naam."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "types"
+      ]
+    },
+    {
+      "id": "c-functions-l2-05-reduce-fraction",
+      "title": "Reduce Fraction",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Reuse a gcd helper for a bigger task.",
+      "concept": "Divide numerator and denominator by their greatest common divisor to reduce a fraction.",
+      "statement": "Read a positive numerator and denominator. Print the fraction reduced to lowest terms:\nReduced: <num>/<den>\n\nDefine int gcd(int a, int b) and use it from main.",
+      "inputFormat": "Two positive integers separated by a space.",
+      "outputFormat": "One Reduced: line.",
+      "constraints": "1 <= numerator, denominator <= 10000",
+      "complexity": "O(log min(a,b))",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int gcd(int a, int b) here */\n\nint main(void) {\n    int num, den;\n    scanf(\"%d %d\", &num, &den);\n\n    /* TODO: divide both by gcd and print Reduced: num/den */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "6 8",
+          "output": "Reduced: 3/4",
+          "explanation": "The gcd is two."
+        }
+      ],
+      "tests": [
+        {
+          "input": "6 8",
+          "output": "Reduced: 3/4",
+          "hidden": false
+        },
+        {
+          "input": "5 7",
+          "output": "Reduced: 5/7",
+          "hidden": true
+        },
+        {
+          "input": "12 4",
+          "output": "Reduced: 3/1",
+          "hidden": true
+        },
+        {
+          "input": "100 25",
+          "output": "Reduced: 4/1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Euclid: while b != 0, replace (a, b) with (b, a % b).",
+        "The gcd of coprime numbers is 1, leaving the fraction unchanged.",
+        "Print both quotients, even when the denominator becomes 1."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint gcd(int a, int b) {\n    while (b != 0) {\n        int t = a % b;\n        a = b;\n        b = t;\n    }\n    return a;\n}\n\nint main(void) {\n    int num, den;\n    scanf(\"%d %d\", &num, &den);\n\n    int g = gcd(num, den);\n    printf(\"Reduced: %d/%d\\n\", num / g, den / g);\n\n    return 0;\n}\n",
+        "explanationEn": "One tested helper can power many tasks without duplicating the Euclid loop.",
+        "explanationHi": "ek gcd helper kai kaam; loop dobara nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "gcd"
+      ]
+    },
+    {
+      "id": "c-functions-l2-06-print-factors",
+      "title": "Print Factors",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Make a void function print a formatted list.",
+      "concept": "A divisor loop checks n % d == 0; a first-output flag controls the separating spaces.",
+      "statement": "Read n (1-1000). Call a function void print_factors(int n) that prints all positive divisors of n in ascending order, separated by single spaces on one line.\n\nExample: 12 prints 1 2 3 4 6 12.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line of divisors.",
+      "constraints": "1 <= n <= 1000",
+      "complexity": "O(n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: define print_factors above main, then call it here */\n",
+      "examples": [
+        {
+          "input": "12",
+          "output": "1 2 3 4 6 12",
+          "explanation": "All divisors in increasing order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12",
+          "output": "1 2 3 4 6 12",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "1 7",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "30",
+          "output": "1 2 3 5 6 10 15 30",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Loop d from 1 to n, testing n % d == 0.",
+        "Print a space before every divisor except the first.",
+        "You can print the newline inside the function after the loop."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid print_factors(int n) {\n    int first = 1;\n    for (int d = 1; d <= n; d++) {\n        if (n % d == 0) {\n            if (!first) printf(\" \");\n            printf(\"%d\", d);\n            first = 0;\n        }\n    }\n    printf(\"\\n\");\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    print_factors(n);\n\n    return 0;\n}\n",
+        "explanationEn": "Void functions can own their formatting, which keeps main short.",
+        "explanationHi": "formatting function ke andar; main chhota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "void"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: define print_factors above main, then call it here */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-functions-l2-07-count-above",
+      "title": "Count Above",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Pass an array, its length and a threshold.",
+      "concept": "A three-parameter helper combines the array scan with a strict comparison.",
+      "statement": "Read n (1-100), n integers, then one limit. Count how many array values are STRICTLY greater than the limit:\nAbove: <count>\n\nDefine int count_above(int a[], int n, int limit) and call it from main.",
+      "inputFormat": "One line: n, then n integers, then the limit.",
+      "outputFormat": "One Above: line.",
+      "constraints": "1 <= n <= 100; -1000 <= values, limit <= 1000",
+      "complexity": "O(n)",
+      "starterBody": "    int n, a[100], limit;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n    scanf(\"%d\", &limit);\n\n    /* TODO: define count_above above main, then print Above: count */\n",
+      "examples": [
+        {
+          "input": "5 3 8 1 9 4 5",
+          "output": "Above: 2",
+          "explanation": "Eight and nine beat five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 3 8 1 9 4 5",
+          "output": "Above: 2",
+          "hidden": false
+        },
+        {
+          "input": "1 5 5",
+          "output": "Above: 0",
+          "hidden": true
+        },
+        {
+          "input": "4 10 20 30 40 25",
+          "output": "Above: 2",
+          "hidden": true
+        },
+        {
+          "input": "3 -1 -2 -3 0",
+          "output": "Above: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The limit is read after all n values, so parse it separately.",
+        "The comparison must be >, not >=.",
+        "Return the count and let main format the label."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_above(int a[], int n, int limit) {\n    int count = 0;\n    for (int i = 0; i < n; i++) {\n        if (a[i] > limit) count++;\n    }\n    return count;\n}\n\nint main(void) {\n    int n, a[100], limit;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n    scanf(\"%d\", &limit);\n\n    printf(\"Above: %d\\n\", count_above(a, n, limit));\n\n    return 0;\n}\n",
+        "explanationEn": "Extra parameters generalize a helper: the same function handles any threshold.",
+        "explanationHi": "limit parameter se helper har threshold par kaam karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "arrays"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n, a[100], limit;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n    scanf(\"%d\", &limit);\n\n    /* TODO: define count_above above main, then print Above: count */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-functions-l3-01-pointer-bump",
+      "title": "Pointer Bump",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Modify the caller through a pointer.",
+      "concept": "A pointer parameter holds the address of the caller variable; *p writes through that address.",
+      "statement": "Read n. Call void bump(int *p), which adds one to the value at p, TWICE.\n\nPrint: Bumped: <n + 2>",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Bumped: line.",
+      "constraints": "-1000 <= n <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void bump(int *p) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call bump(&n) twice, then print Bumped: n */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Bumped: 7",
+          "explanation": "Two increments on the same variable."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Bumped: 7",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Bumped: 2",
+          "hidden": true
+        },
+        {
+          "input": "-2",
+          "output": "Bumped: 0",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Bumped: 12",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Inside the function, (*p)++ adds one to the pointed-to value.",
+        "Pass the address with &n, not n.",
+        "Call the function twice; each call operates on the same variable."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid bump(int *p) {\n    (*p)++;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    bump(&n);\n    bump(&n);\n\n    printf(\"Bumped: %d\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Pointers are C's way to let a function modify a caller argument.",
+        "explanationHi": "pointer se function caller ka variable badal sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "pointers"
+      ]
+    },
+    {
+      "id": "c-functions-l3-02-pointer-swap",
+      "title": "Pointer Swap",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Swap two caller variables.",
+      "concept": "Swap needs both addresses; one temporary int holds the first value during the exchange.",
+      "statement": "Read a and b. Call void swap(int *a, int *b) to exchange them, then print:\nSwapped: <b> <a>\n\n(In other words, print them after the swap in their original variable order.)",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Swapped: line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void swap(int *a, int *b) here */\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: call swap(&a, &b), then print Swapped: a b */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 7",
+          "output": "Swapped: 7 3",
+          "explanation": "The values trade places."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 7",
+          "output": "Swapped: 7 3",
+          "hidden": false
+        },
+        {
+          "input": "0 0",
+          "output": "Swapped: 0 0",
+          "hidden": true
+        },
+        {
+          "input": "-1 5",
+          "output": "Swapped: 5 -1",
+          "hidden": true
+        },
+        {
+          "input": "10 20",
+          "output": "Swapped: 20 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Save *a in a temporary before overwriting it.",
+        "Then *a = *b; and finally *b = temp;",
+        "Call swap(&a, &b) so the function can reach both variables."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid swap(int *a, int *b) {\n    int t = *a;\n    *a = *b;\n    *b = t;\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    swap(&a, &b);\n\n    printf(\"Swapped: %d %d\\n\", a, b);\n\n    return 0;\n}\n",
+        "explanationEn": "Without pointers a swap function could only exchange its private copies.",
+        "explanationHi": "pointer ke bina swap sirf local copies badlega."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "pointers"
+      ]
+    },
+    {
+      "id": "c-functions-l3-03-minmax-pointers",
+      "title": "Min And Max Together",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Return two results through pointer out-parameters.",
+      "concept": "A void function can report several results by writing through pointers supplied by the caller.",
+      "statement": "Read n (1-100) and n integers. Compute the minimum and maximum with a single function:\nvoid minmax(int a[], int n, int *mn, int *mx)\n\nPrint: Min: <min> Max: <max>",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One Min/Max line.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void minmax(int a[], int n, int *mn, int *mx) here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    int mn, mx;\n    /* TODO: call minmax(a, n, &mn, &mx), then print Min and Max */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4 4 9 1 7",
+          "output": "Min: 1 Max: 9",
+          "explanation": "Both extremes from one scan."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4 4 9 1 7",
+          "output": "Min: 1 Max: 9",
+          "hidden": false
+        },
+        {
+          "input": "1 5",
+          "output": "Min: 5 Max: 5",
+          "hidden": true
+        },
+        {
+          "input": "4 -3 -9 2",
+          "output": "Min: -9 Max: 2",
+          "hidden": true
+        },
+        {
+          "input": "3 10 10 10",
+          "output": "Min: 10 Max: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Initialize both outputs from a[0] before the loop.",
+        "Write results with *mn = ... and *mx = ...",
+        "Pass addresses &mn and &mx from main."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid minmax(int a[], int n, int *mn, int *mx) {\n    int min = a[0], max = a[0];\n    for (int i = 1; i < n; i++) {\n        if (a[i] < min) min = a[i];\n        if (a[i] > max) max = a[i];\n    }\n    *mn = min;\n    *mx = max;\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    int mn, mx;\n    minmax(a, n, &mn, &mx);\n\n    printf(\"Min: %d Max: %d\\n\", mn, mx);\n\n    return 0;\n}\n",
+        "explanationEn": "Out-parameters simulate multiple return values in C.",
+        "explanationHi": "C me ek se zyada result ke liye out-parameters."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "pointers"
+      ]
+    },
+    {
+      "id": "c-functions-l3-04-static-counter",
+      "title": "Static Counter",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Use a static local that persists across calls.",
+      "concept": "A static local is initialized once and keeps its value between function calls.",
+      "statement": "Read n (1-10). Call int next_id(void) n times; each call must return the next number starting at 1.\n\nPrint the returned numbers separated by single spaces.\n\nDefine the function using a static local counter.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line of ids.",
+      "constraints": "1 <= n <= 10",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int next_id(void) with a static counter here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call next_id n times and print with spaces */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 2 3",
+          "explanation": "The counter remembers its previous value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "1 2 3",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1 2 3 4 5",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "1 2 3 4 5 6 7 8 9 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "static int id = 0; inside the function is initialized only once.",
+        "Increment then return, so the first result is 1.",
+        "The caller cannot see the counter; only the return values show its state."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint next_id(void) {\n    static int id = 0;\n    id++;\n    return id;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    for (int i = 0; i < n; i++) {\n        if (i > 0) printf(\" \");\n        printf(\"%d\", next_id());\n    }\n    printf(\"\\n\");\n\n    return 0;\n}\n",
+        "explanationEn": "Static locals give a function private persistent state without a global variable.",
+        "explanationHi": "static local se function ki apni yaad rehti; global ki zaroorat nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "static"
+      ]
+    },
+    {
+      "id": "c-functions-l3-05-abs-all",
+      "title": "Absolute In Place",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Mutate an array through a function parameter.",
+      "concept": "Array parameters refer to the original storage, so writes inside the function are visible to the caller.",
+      "statement": "Read n (1-100) and n integers. Call void abs_all(int a[], int n) to replace every value with its absolute value, then print the array space-separated.\n\nExample: 3 1 -2 3 -> 1 2 3.",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One line of space-separated values.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void abs_all(int a[], int n) here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: call abs_all(a, n), then print the values */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 1 -2 3",
+          "output": "1 2 3",
+          "explanation": "The negative value loses its sign."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 1 -2 3",
+          "output": "1 2 3",
+          "hidden": false
+        },
+        {
+          "input": "1 0",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "4 5 -5 10 -10",
+          "output": "5 5 10 10",
+          "hidden": true
+        },
+        {
+          "input": "2 -7 7",
+          "output": "7 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Inside the function, if a[i] < 0, set a[i] = -a[i].",
+        "The change is visible in main because arrays are passed by reference-like pointer.",
+        "Print the modified array back in main."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid abs_all(int a[], int n) {\n    for (int i = 0; i < n; i++) {\n        if (a[i] < 0) a[i] = -a[i];\n    }\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    abs_all(a, n);\n\n    for (int i = 0; i < n; i++) {\n        if (i > 0) printf(\" \");\n        printf(\"%d\", a[i]);\n    }\n    printf(\"\\n\");\n\n    return 0;\n}\n",
+        "explanationEn": "Array parameters are pointers, so in-place changes are shared with the caller.",
+        "explanationHi": "array parameter pointer hai; badlav caller ko dikhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "arrays"
+      ]
+    },
+    {
+      "id": "c-functions-l1-21-leap-year-function",
+      "title": "Leap Year Predicate",
+      "level": 1,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Put a multi-condition rule inside a reusable function.",
+      "concept": "A leap year is divisible by 4, except centuries, unless divisible by 400.",
+      "statement": "Read a year. Use a function to decide whether it is a leap year under the Gregorian rules. Print Leap year or Not a leap year.",
+      "inputFormat": "One integer year.",
+      "outputFormat": "One line: Leap year or Not a leap year",
+      "constraints": "1 <= year <= 9999.",
+      "complexity": "O(1) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define isLeapYear(year), then read the year and print the result */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "2024",
+          "output": "Leap year",
+          "explanation": "2024 is divisible by 4 and is not a century."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1900",
+          "output": "Not a leap year",
+          "hidden": false
+        },
+        {
+          "input": "2000",
+          "output": "Leap year",
+          "hidden": false
+        },
+        {
+          "input": "2023",
+          "output": "Not a leap year",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Test divisibility by 4 first, then handle the century exception.",
+        "A year divisible by 400 is a leap year even when it is a century."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint is_leap_year(int year) {\n    return (year % 4 == 0 && year % 100 != 0) || year % 400 == 0;\n}\n\nint main(void) {\n    int year;\n    scanf(\"%d\", &year);\n    printf(\"%s\\n\", is_leap_year(year) ? \"Leap year\" : \"Not a leap year\");\n    return 0;\n}",
+        "explanationEn": "The function isolates the calendar rule from input and output. That makes the predicate easy to reuse and test independently.",
+        "explanationHi": "4 se divide ho aur 100 se nahi, ya 400 se divide ho to leap year."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "predicate",
+        "maths",
+        "calendar"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l1-22-count-vowels-function",
+      "title": "Vowel Counter Function",
+      "level": 1,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Pass a string into a function and return a count.",
+      "concept": "A function can scan a string without changing it.",
+      "statement": "Read one lowercase word. Use a function to count its vowels (a, e, i, o, u) and print the count.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Vowels: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countVowels(word), read the word and print its result */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "education",
+          "output": "Vowels: 5",
+          "explanation": "e, u, a, i and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Vowels: 5",
+          "hidden": false
+        },
+        {
+          "input": "banana",
+          "output": "Vowels: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check membership in the five-letter vowel set.",
+        "The function should return an integer, not print directly, so it stays reusable."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n#include <string.h>\n\nint count_vowels(const char *word) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        char ch = word[i];\n        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') count++;\n    }\n    return count;\n}\n\nint main(void) {\n    char word[1001];\n    scanf(\"%1000s\", word);\n    printf(\"Vowels: %d\\n\", count_vowels(word));\n    return 0;\n}",
+        "explanationEn": "The function owns the counting logic while main only handles I/O. Separating these concerns is the first step toward clean program design.",
+        "explanationHi": "Function string lo aur count return kare; main sirf input-output sambhale."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "strings",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l1-23-safe-division-function",
+      "title": "Safe Division Function",
+      "level": 1,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Guard a function against an invalid argument.",
+      "concept": "A function can define a sentinel result for an impossible operation.",
+      "statement": "Read two integers a and b. Use a function that returns a / b when b is not zero, and -1 when b is zero. Print the returned value.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One line: Result: <value>",
+      "constraints": "-1000 <= a, b <= 1000.",
+      "complexity": "O(1) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define safeDivide(a, b) with a zero guard, then print its result */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "10 2",
+          "output": "Result: 5",
+          "explanation": "The divisor is non-zero, so normal integer division applies."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 0",
+          "output": "Result: -1",
+          "hidden": false
+        },
+        {
+          "input": "-9 3",
+          "output": "Result: -3",
+          "hidden": false
+        },
+        {
+          "input": "0 5",
+          "output": "Result: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the divisor before dividing; never divide first and catch an exception as control flow.",
+        "Integer division truncates toward zero in Java, C and C++; keep the Python result consistent."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint safe_divide(int a, int b) {\n    if (b == 0) return -1;\n    return a / b;\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n    printf(\"Result: %d\\n\", safe_divide(a, b));\n    return 0;\n}",
+        "explanationEn": "The guard belongs inside the function so every caller gets the same safe behaviour. Returning a sentinel keeps the function simple and testable.",
+        "explanationHi": "Divide karne se pehle b == 0 check karo; zero par -1 return karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "guards",
+        "division",
+        "edge-cases"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l2-24-count-char-function",
+      "title": "Character Frequency Function",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Return how many times a target character occurs.",
+      "concept": "A function can combine a string parameter with a scalar search key.",
+      "statement": "Read a lowercase word and a target character. Use a function to count how many times the target appears and print the count.",
+      "inputFormat": "Line 1: a lowercase word. Line 2: one lowercase character.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= word length <= 1000; both inputs are lowercase English letters.",
+      "complexity": "O(n) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countChar(word, target) and call it from main */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana\na",
+          "output": "Count: 3",
+          "explanation": "The letter a appears three times."
+        }
+      ],
+      "tests": [
+        {
+          "input": "mississippi\ns",
+          "output": "Count: 4",
+          "hidden": false
+        },
+        {
+          "input": "hello\nz",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "aaaa\na",
+          "output": "Count: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compare each character with the target using equality, not substring search.",
+        "A zero result is valid and must not be treated as an error."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n#include <string.h>\n\nint count_char(const char *word, char target) {\n    int count = 0;\n    for (int i = 0; word[i] != '\\0'; i++) {\n        if (word[i] == target) count++;\n    }\n    return count;\n}\n\nint main(void) {\n    char word[1001], target;\n    scanf(\"%1000s\", word);\n    scanf(\" %c\", &target);\n    printf(\"Count: %d\\n\", count_char(word, target));\n    return 0;\n}",
+        "explanationEn": "The function scans once and returns a count. The caller decides how to print it, which keeps the function reusable.",
+        "explanationHi": "Function word aur target char le; har match par count badhaye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "strings",
+        "frequency"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l2-25-sum-square-digits-function",
+      "title": "Sum of Squared Digits",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Extract digits inside a function and accumulate their squares.",
+      "concept": "Repeated modulo and division peel off digits from right to left.",
+      "statement": "Read a non-negative integer. Use a function to return the sum of the squares of its digits and print the result.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Sum: <value>",
+      "constraints": "0 <= n <= 999999.",
+      "complexity": "O(number of digits) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define sumSquareDigits(n), then print its returned value */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "123",
+          "output": "Sum: 14",
+          "explanation": "1*1 + 2*2 + 3*3 = 14."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "999",
+          "output": "Sum: 243",
+          "hidden": false
+        },
+        {
+          "input": "405",
+          "output": "Sum: 41",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The last digit is n % 10; remove it with n / 10.",
+        "Handle zero explicitly if your loop only runs while n > 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint sum_square_digits(int n) {\n    int sum = 0;\n    while (n > 0) {\n        int digit = n % 10;\n        sum += digit * digit;\n        n /= 10;\n    }\n    return sum;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"Sum: %d\\n\", sum_square_digits(n));\n    return 0;\n}",
+        "explanationEn": "Digit extraction is a standard loop pattern. The function returns the accumulator so the caller stays free of algorithm details.",
+        "explanationHi": "n % 10 se digit lo, square add karo, phir n / 10 karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "digits",
+        "maths",
+        "accumulator"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l2-26-armstrong-function",
+      "title": "Armstrong Number Check",
+      "level": 2,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Use digit count and integer powers inside a predicate.",
+      "concept": "An Armstrong number equals the sum of each digit raised to the number of digits.",
+      "statement": "Read a non-negative integer. Use a function to decide whether it is an Armstrong number and print Armstrong or Not Armstrong.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Armstrong or Not Armstrong",
+      "constraints": "0 <= n <= 99999.",
+      "complexity": "O(number of digits) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define isArmstrong(n) using digit count and integer powers */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "153",
+          "output": "Armstrong",
+          "explanation": "153 has 3 digits and 1^3 + 5^3 + 3^3 = 153."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9474",
+          "output": "Armstrong",
+          "hidden": false
+        },
+        {
+          "input": "123",
+          "output": "Not Armstrong",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Armstrong",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Count digits first; every digit is raised to that same exponent.",
+        "Zero has one digit, and 0^1 is 0, so zero is an Armstrong number."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint int_power(int base, int exponent) {\n    int result = 1;\n    for (int i = 0; i < exponent; i++) result *= base;\n    return result;\n}\n\nint is_armstrong(int n) {\n    int digits = 0;\n    int temp = n;\n    do {\n        digits++;\n        temp /= 10;\n    } while (temp > 0);\n\n    int sum = 0;\n    temp = n;\n    while (temp > 0) {\n        int digit = temp % 10;\n        sum += int_power(digit, digits);\n        temp /= 10;\n    }\n    return sum == n;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"%s\\n\", is_armstrong(n) ? \"Armstrong\" : \"Not Armstrong\");\n    return 0;\n}",
+        "explanationEn": "The exponent depends on the whole number, so digit count must be known before the sum is evaluated. A small integer-power helper avoids floating-point rounding.",
+        "explanationHi": "Pehle digit count lo; har digit ko usi power par raise karke sum compare karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "digits",
+        "maths",
+        "predicate"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l2-27-decimal-to-binary-function",
+      "title": "Decimal to Binary Function",
+      "level": 2,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Build a binary representation with repeated division.",
+      "concept": "Repeated division by two produces bits from least significant to most significant.",
+      "statement": "Read a non-negative integer. Use a function to return its binary representation as a string and print it. The value 0 must print as 0.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Binary: <bits>",
+      "constraints": "0 <= n <= 1000000.",
+      "complexity": "O(log n) time, O(log n) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define toBinary(n), reverse the collected remainders and print the result */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "13",
+          "output": "Binary: 1101",
+          "explanation": "13 = 8 + 4 + 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Binary: 0",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Binary: 1",
+          "hidden": false
+        },
+        {
+          "input": "255",
+          "output": "Binary: 11111111",
+          "hidden": false
+        },
+        {
+          "input": "64",
+          "output": "Binary: 1000000",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The remainders arrive in reverse order; reverse them before printing.",
+        "Zero is a special case because a while loop would otherwise return an empty string."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid to_binary(int n, char *out) {\n    if (n == 0) {\n        out[0] = '0';\n        out[1] = '\\0';\n        return;\n    }\n    char reversed[64];\n    int length = 0;\n    while (n > 0) {\n        reversed[length++] = (char)('0' + (n % 2));\n        n /= 2;\n    }\n    for (int i = 0; i < length; i++) out[i] = reversed[length - 1 - i];\n    out[length] = '\\0';\n}\n\nint main(void) {\n    int n;\n    char bits[64];\n    scanf(\"%d\", &n);\n    to_binary(n, bits);\n    printf(\"Binary: %s\\n\", bits);\n    return 0;\n}",
+        "explanationEn": "The function builds the representation from least significant bit to most significant bit, then reverses it. This avoids library-specific formatting and shows the algorithm directly.",
+        "explanationHi": "n % 2 se bit lo, n / 2 karo; remainders reverse karke print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "binary",
+        "division",
+        "strings"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l3-28-collatz-steps-function",
+      "title": "Collatz Step Counter",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Implement a state machine inside a function.",
+      "concept": "The Collatz process applies one of two rules until the value becomes one.",
+      "statement": "Read a positive integer n. Use a function to count how many steps are needed to reach 1 using these rules: if the value is even, halve it; if it is odd and greater than 1, replace it with 3n + 1. Print the step count.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Steps: <count>",
+      "constraints": "1 <= n <= 1000000.",
+      "complexity": "O(number of Collatz steps) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define collatzSteps(n) and loop until the value becomes 1 */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6",
+          "output": "Steps: 8",
+          "explanation": "6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1 takes 8 steps."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Steps: 0",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Steps: 1",
+          "hidden": false
+        },
+        {
+          "input": "27",
+          "output": "Steps: 111",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a 64-bit integer for the intermediate value; 3n + 1 can grow beyond the starting range.",
+        "The loop condition is value != 1, so n = 1 correctly returns zero steps."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint collatz_steps(long long n) {\n    int steps = 0;\n    while (n != 1) {\n        if (n % 2 == 0) n /= 2;\n        else n = 3 * n + 1;\n        steps++;\n    }\n    return steps;\n}\n\nint main(void) {\n    long long n;\n    scanf(\"%lld\", &n);\n    printf(\"Steps: %d\\n\", collatz_steps(n));\n    return 0;\n}",
+        "explanationEn": "The function keeps one piece of state and applies a deterministic rule each iteration. Counting iterations is the entire algorithm.",
+        "explanationHi": "Jab tak value 1 na ho, even par half aur odd par 3n+1 karo; har change par step++ karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "simulation",
+        "loops",
+        "maths"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l3-29-binary-search-function",
+      "title": "Binary Search Function",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Halve a sorted search space with two boundaries.",
+      "concept": "Binary search compares with the middle and discards the impossible half.",
+      "statement": "Read a sorted array of n integers and a target. Use a function to return the 0-based index of the target, or -1 if it is absent. Print the returned index.",
+      "inputFormat": "Line 1: n. Line 2: n sorted integers. Line 3: target.",
+      "outputFormat": "One line: Index: <index>",
+      "constraints": "1 <= n <= 1000; values are sorted in non-decreasing order.",
+      "complexity": "O(log n) time, O(1) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define binarySearch(a, target) with low and high boundaries */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6\n1 3 5 7 9 11\n7",
+          "output": "Index: 3",
+          "explanation": "7 is at zero-based index 3."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n1 2 3 4 5\n1",
+          "output": "Index: 0",
+          "hidden": false
+        },
+        {
+          "input": "5\n1 2 3 4 5\n6",
+          "output": "Index: -1",
+          "hidden": false
+        },
+        {
+          "input": "1\n42\n42",
+          "output": "Index: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use low <= high so the final candidate is checked.",
+        "Update mid + 1 or mid - 1; keeping mid in the new range can loop forever."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint binary_search(const int *a, int n, int target) {\n    int low = 0, high = n - 1;\n    while (low <= high) {\n        int mid = low + (high - low) / 2;\n        if (a[mid] == target) return mid;\n        if (a[mid] < target) low = mid + 1;\n        else high = mid - 1;\n    }\n    return -1;\n}\n\nint main(void) {\n    int n, a[1000], target;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) scanf(\"%d\", &a[i]);\n    scanf(\"%d\", &target);\n    printf(\"Index: %d\\n\", binary_search(a, n, target));\n    return 0;\n}",
+        "explanationEn": "Each comparison removes half of the remaining range. The function returns the first found index; this input has no duplicate ambiguity.",
+        "explanationHi": "Low, high aur mid use karo; target chhota ho to high = mid-1, bada ho to low = mid+1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "binary-search",
+        "arrays",
+        "searching"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-functions-l3-30-matrix-trace-function",
+      "title": "Matrix Trace Function",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Pass a two-dimensional structure into a function.",
+      "concept": "The trace of a square matrix is the sum of its main diagonal.",
+      "statement": "Read n and an n by n matrix. Use a function to compute the trace (the sum of elements where row equals column) and print it.",
+      "inputFormat": "Line 1: n. Next n lines: n integers each.",
+      "outputFormat": "One line: Trace: <sum>",
+      "constraints": "1 <= n <= 20; values between -1000 and 1000.",
+      "complexity": "O(n) time after reading the matrix, O(n^2) space.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define matrixTrace(matrix, n), then print its result */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "3\n1 2 3\n4 5 6\n7 8 9",
+          "output": "Trace: 15",
+          "explanation": "1 + 5 + 9 = 15."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1\n7",
+          "output": "Trace: 7",
+          "hidden": false
+        },
+        {
+          "input": "2\n1 2\n3 4",
+          "output": "Trace: 5",
+          "hidden": false
+        },
+        {
+          "input": "3\n-1 0 0\n0 2 0\n0 0 -3",
+          "output": "Trace: -2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Only n entries contribute, so do not sum the whole matrix.",
+        "The diagonal positions are (0,0), (1,1), ..., (n-1,n-1)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint matrix_trace(int matrix[20][20], int n) {\n    int sum = 0;\n    for (int i = 0; i < n; i++) sum += matrix[i][i];\n    return sum;\n}\n\nint main(void) {\n    int n, matrix[20][20];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++) scanf(\"%d\", &matrix[i][j]);\n    }\n    printf(\"Trace: %d\\n\", matrix_trace(matrix, n));\n    return 0;\n}",
+        "explanationEn": "The trace is a one-dimensional walk over the diagonal. Passing the matrix to a function keeps the calculation separate from parsing.",
+        "explanationHi": "Sirf i == j wale elements add karo; poore matrix ki zaroorat nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "functions",
+        "matrix",
+        "diagonal",
+        "2d-arrays"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Maths and Functions",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

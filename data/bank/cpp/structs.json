@@ -1,0 +1,1217 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-structs",
+    "name": "Structs",
+    "description": "C++ structs: declarations, aggregate initialization, member access, returning structs, arrays of structs, pointers and arrow access, nested structs, stable sorting and structs that own arrays.",
+    "sort_order": 12
+  },
+  "questions": [
+    {
+      "id": "cpp-structs-l1-01-time-printer",
+      "title": "Time Printer",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Define a simple struct and print its members.",
+      "concept": "A struct groups related fields; dot access reads each member.",
+      "statement": "Define struct Time with hour and minute fields. Read both and print:\nTime: HH:MM\n\nPad each field to two digits.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Time: line.",
+      "constraints": "0 <= hour <= 23; 0 <= minute <= 59",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define struct Time here */\n\nint main() {\n    int h, m;\n    cin >> h >> m;\n\n    /* TODO: build a Time and print it as HH:MM */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "9 5",
+          "output": "Time: 09:05",
+          "explanation": "Both fields are padded to two digits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9 5",
+          "output": "Time: 09:05",
+          "hidden": false
+        },
+        {
+          "input": "23 59",
+          "output": "Time: 23:59",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "Time: 00:00",
+          "hidden": true
+        },
+        {
+          "input": "12 30",
+          "output": "Time: 12:30",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Declare struct Time { int hour; int minute; };",
+        "Construct it with Time t = {h, m};",
+        "Use setw(2) and setfill('0') for both fields."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nstruct Time {\n    int hour;\n    int minute;\n};\n\nint main() {\n    int h, m;\n    cin >> h >> m;\n\n    Time t = {h, m};\n\n    cout << \"Time: \";\n    cout << setfill('0') << setw(2) << t.hour << \":\";\n    cout << setfill('0') << setw(2) << t.minute << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The struct keeps the two related values together even before any methods exist.",
+        "explanationHi": "struct do related values ko saath rakhta hai, methods ke bina bhi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-02-date-printer",
+      "title": "Date Printer",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Group three fields in a struct.",
+      "concept": "Aggregate initialization fills struct members in declaration order.",
+      "statement": "Define struct Date with day, month and year. Read them and print:\nDate: DD/MM/YYYY\n\nPad day and month to two digits.",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One Date: line.",
+      "constraints": "1 <= day <= 31; 1 <= month <= 12; 1 <= year <= 9999",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define struct Date here */\n\nint main() {\n    int d, m, y;\n    cin >> d >> m >> y;\n\n    /* TODO: build and print the date */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 8 2026",
+          "output": "Date: 05/08/2026",
+          "explanation": "Day and month are padded."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 8 2026",
+          "output": "Date: 05/08/2026",
+          "hidden": false
+        },
+        {
+          "input": "31 12 1999",
+          "output": "Date: 31/12/1999",
+          "hidden": true
+        },
+        {
+          "input": "1 1 2000",
+          "output": "Date: 01/01/2000",
+          "hidden": true
+        },
+        {
+          "input": "29 2 2024",
+          "output": "Date: 29/02/2024",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The declaration order is day, month, year.",
+        "Aggregate initialization follows that order.",
+        "Pad only day and month."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nstruct Date {\n    int day;\n    int month;\n    int year;\n};\n\nint main() {\n    int d, m, y;\n    cin >> d >> m >> y;\n\n    Date date = {d, m, y};\n\n    cout << \"Date: \";\n    cout << setfill('0') << setw(2) << date.day << \"/\";\n    cout << setfill('0') << setw(2) << date.month << \"/\";\n    cout << date.year << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Aggregate initialization is a compact way to fill plain data structs.",
+        "explanationHi": "aggregate initialization plain data structs bharne ka compact tarika hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-03-vector-dot",
+      "title": "Vector Dot Product",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Read two structs and combine their members.",
+      "concept": "The dot product of two 2D vectors is x1*x2 + y1*y2.",
+      "statement": "Define struct Vec2 with x and y. Read two vectors and print their dot product:\nDot: <value>",
+      "inputFormat": "Four integers: x1 y1 x2 y2.",
+      "outputFormat": "One Dot: line.",
+      "constraints": "-100 <= values <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Vec2 here */\n\nint main() {\n    int x1, y1, x2, y2;\n    cin >> x1 >> y1 >> x2 >> y2;\n\n    /* TODO: build both vectors and print the dot product */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 2 3 4",
+          "output": "Dot: 11",
+          "explanation": "One times three plus two times four is eleven."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2 3 4",
+          "output": "Dot: 11",
+          "hidden": false
+        },
+        {
+          "input": "-1 2 3 -4",
+          "output": "Dot: -11",
+          "hidden": true
+        },
+        {
+          "input": "0 0 5 6",
+          "output": "Dot: 0",
+          "hidden": true
+        },
+        {
+          "input": "2 2 2 2",
+          "output": "Dot: 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Access components with a.x and a.y.",
+        "Multiply matching components.",
+        "Add the two products."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Vec2 {\n    int x;\n    int y;\n};\n\nint main() {\n    int x1, y1, x2, y2;\n    cin >> x1 >> y1 >> x2 >> y2;\n\n    Vec2 a = {x1, y1};\n    Vec2 b = {x2, y2};\n\n    int dot = a.x * b.x + a.y * b.y;\n\n    cout << \"Dot: \" << dot << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Struct fields behave like ordinary variables once constructed.",
+        "explanationHi": "construct hone ke baad struct fields ordinary variables jaise behave karte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-04-return-vector",
+      "title": "Return A Vector",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Return a struct from a function.",
+      "concept": "A struct is a value type, so a function can return one by value.",
+      "statement": "Define struct Vec2 with x and y. Write makeVec(x, y) that returns a Vec2.\n\nRead two integers and print:\nVector: <x> <y>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Vector: line.",
+      "constraints": "-1000 <= values <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Vec2 and makeVec */\n\nint main() {\n    int x, y;\n    cin >> x >> y;\n\n    /* TODO: call makeVec and print Vector: x y */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 4",
+          "output": "Vector: 3 4",
+          "explanation": "The function returns both components together."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 4",
+          "output": "Vector: 3 4",
+          "hidden": false
+        },
+        {
+          "input": "-1 0",
+          "output": "Vector: -1 0",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "Vector: 0 0",
+          "hidden": true
+        },
+        {
+          "input": "10 -2",
+          "output": "Vector: 10 -2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The return type is Vec2.",
+        "Return Vec2{x, y};",
+        "Print the returned struct's fields in main."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Vec2 {\n    int x;\n    int y;\n};\n\nVec2 makeVec(int x, int y) {\n    return Vec2{x, y};\n}\n\nint main() {\n    int x, y;\n    cin >> x >> y;\n\n    Vec2 v = makeVec(x, y);\n\n    cout << \"Vector: \" << v.x << \" \" << v.y << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Returning structs avoids separate out-parameters for related values.",
+        "explanationHi": "struct return karna related values ke liye separate out-parameters bachata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "functions"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-05-contact-card",
+      "title": "Contact Card",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Store strings inside a struct.",
+      "concept": "Struct members can be std::string as well as numbers.",
+      "statement": "Define struct Contact with name and phone. Read both and print:\nName: <name> Phone: <phone>\n\nTreat the phone as text so leading zeros survive.",
+      "inputFormat": "A name and a phone number separated by a space.",
+      "outputFormat": "One Name/Phone line.",
+      "constraints": "1-20 characters each",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define struct Contact here */\n\nint main() {\n    string name, phone;\n    cin >> name >> phone;\n\n    /* TODO: build the contact and print both fields */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Ada 012345",
+          "output": "Name: Ada Phone: 012345",
+          "explanation": "The leading zero is preserved because the phone is a string."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Ada 012345",
+          "output": "Name: Ada Phone: 012345",
+          "hidden": false
+        },
+        {
+          "input": "Bob 9876543210",
+          "output": "Name: Bob Phone: 9876543210",
+          "hidden": true
+        },
+        {
+          "input": "C 0",
+          "output": "Name: C Phone: 0",
+          "hidden": true
+        },
+        {
+          "input": "Linus 555",
+          "output": "Name: Linus Phone: 555",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Declare both members as string.",
+        "Aggregate initialization works with strings too.",
+        "Print the members with the labels."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstruct Contact {\n    string name;\n    string phone;\n};\n\nint main() {\n    string name, phone;\n    cin >> name >> phone;\n\n    Contact contact = {name, phone};\n\n    cout << \"Name: \" << contact.name << \" Phone: \" << contact.phone << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A phone number is an identifier, not a quantity, so text is the safer type.",
+        "explanationHi": "phone number identifier hai, quantity nahi; isliye text safer type hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-06-color-invert",
+      "title": "Color Invert",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Transform every field of a struct.",
+      "concept": "An 8-bit colour channel is inverted by subtracting it from 255.",
+      "statement": "Define struct Color with r, g and b. Read the three channels and print the inverted colour:\nInverted: <r> <g> <b>",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One Inverted: line.",
+      "constraints": "0 <= channel <= 255",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Color here */\n\nint main() {\n    int r, g, b;\n    cin >> r >> g >> b;\n\n    /* TODO: build the colour, invert each channel, print */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10 20 30",
+          "output": "Inverted: 245 235 225",
+          "explanation": "Each channel is subtracted from 255."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0 0 0",
+          "output": "Inverted: 255 255 255",
+          "hidden": false
+        },
+        {
+          "input": "255 255 255",
+          "output": "Inverted: 0 0 0",
+          "hidden": true
+        },
+        {
+          "input": "10 20 30",
+          "output": "Inverted: 245 235 225",
+          "hidden": true
+        },
+        {
+          "input": "128 64 32",
+          "output": "Inverted: 127 191 223",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Each channel is independent.",
+        "The inverted value is 255 - channel.",
+        "Print the three results in r g b order."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Color {\n    int r;\n    int g;\n    int b;\n};\n\nint main() {\n    int r, g, b;\n    cin >> r >> g >> b;\n\n    Color color = {r, g, b};\n    color.r = 255 - color.r;\n    color.g = 255 - color.g;\n    color.b = 255 - color.b;\n\n    cout << \"Inverted: \" << color.r << \" \" << color.g << \" \" << color.b << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Mutating struct fields is the same as mutating ordinary variables.",
+        "explanationHi": "struct fields mutate karna ordinary variables mutate karne jaisa hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-07-fraction-value",
+      "title": "Fraction Value",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Compute with struct members.",
+      "concept": "A fraction struct holds a numerator and denominator; its value is their quotient.",
+      "statement": "Define struct Fraction with num and den. Read both and print the decimal value:\nValue: <value>\n\nUse two decimals. The denominator is positive.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Value: line.",
+      "constraints": "-1000 <= num <= 1000; 1 <= den <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define struct Fraction here */\n\nint main() {\n    int num, den;\n    cin >> num >> den;\n\n    /* TODO: build the fraction and print its decimal value */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 2",
+          "output": "Value: 0.50",
+          "explanation": "One half is 0.50."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2",
+          "output": "Value: 0.50",
+          "hidden": false
+        },
+        {
+          "input": "3 4",
+          "output": "Value: 0.75",
+          "hidden": true
+        },
+        {
+          "input": "5 2",
+          "output": "Value: 2.50",
+          "hidden": true
+        },
+        {
+          "input": "0 7",
+          "output": "Value: 0.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Cast num to double before dividing.",
+        "Use fixed and setprecision(2).",
+        "The struct itself only stores the two integers."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nstruct Fraction {\n    int num;\n    int den;\n};\n\nint main() {\n    int num, den;\n    cin >> num >> den;\n\n    Fraction f = {num, den};\n    double value = static_cast<double>(f.num) / f.den;\n\n    cout << fixed << setprecision(2);\n    cout << \"Value: \" << value << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Integer division would truncate the fraction, so the cast is essential.",
+        "explanationHi": "integer division fraction truncate karega; isliye cast zaroori hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-structs-l1-08-track-duration",
+      "title": "Track Duration",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Format a struct field as minutes and seconds.",
+      "concept": "Total seconds split into minutes with division and seconds with modulo.",
+      "statement": "Define struct Track with title and seconds. Read both and print:\nTitle: <title> Duration: MM:SS\n\nPad both duration fields to two digits.",
+      "inputFormat": "A title and a number of seconds.",
+      "outputFormat": "One Title/Duration line.",
+      "constraints": "1-20 characters; 0 <= seconds <= 3599",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define struct Track here */\n\nint main() {\n    string title;\n    int seconds;\n    cin >> title >> seconds;\n\n    /* TODO: print title and MM:SS */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Song 125",
+          "output": "Title: Song Duration: 02:05",
+          "explanation": "125 seconds is two minutes and five seconds."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Song 125",
+          "output": "Title: Song Duration: 02:05",
+          "hidden": false
+        },
+        {
+          "input": "Intro 0",
+          "output": "Title: Intro Duration: 00:00",
+          "hidden": true
+        },
+        {
+          "input": "Epic 3599",
+          "output": "Title: Epic Duration: 59:59",
+          "hidden": true
+        },
+        {
+          "input": "Loop 61",
+          "output": "Title: Loop Duration: 01:01",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Minutes are seconds / 60.",
+        "Seconds are seconds % 60.",
+        "Pad with setw(2) and setfill('0')."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <iomanip>\nusing namespace std;\n\nstruct Track {\n    string title;\n    int seconds;\n};\n\nint main() {\n    string title;\n    int seconds;\n    cin >> title >> seconds;\n\n    Track track = {title, seconds};\n    int minutes = track.seconds / 60;\n    int rest = track.seconds % 60;\n\n    cout << \"Title: \" << track.title << \" Duration: \";\n    cout << setfill('0') << setw(2) << minutes << \":\";\n    cout << setfill('0') << setw(2) << rest << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Division and modulo split one total into the two display fields.",
+        "explanationHi": "division aur modulo ek total ko do display fields me split karte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-01-complex-add",
+      "title": "Complex Addition",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Add matching struct fields.",
+      "concept": "Complex addition adds real parts and imaginary parts independently.",
+      "statement": "Define struct Complex with real and imag. Read two complex numbers and print:\nSum: <a>+<b>i\n\nIf the imaginary part is negative, print a minus sign instead, for example Sum: 6-8i.",
+      "inputFormat": "Four integers: real1 imag1 real2 imag2.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "-100 <= values <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\n/* TODO: define struct Complex here */\n\nint main() {\n    int r1, i1, r2, i2;\n    cin >> r1 >> i1 >> r2 >> i2;\n\n    /* TODO: add and print with the correct sign */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "2 3 4 5",
+          "output": "Sum: 6+8i",
+          "explanation": "Real parts add to six and imaginary parts to eight."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 3 4 5",
+          "output": "Sum: 6+8i",
+          "hidden": false
+        },
+        {
+          "input": "2 -3 4 -5",
+          "output": "Sum: 6-8i",
+          "hidden": true
+        },
+        {
+          "input": "1 2 -1 -2",
+          "output": "Sum: 0+0i",
+          "hidden": true
+        },
+        {
+          "input": "0 5 0 -2",
+          "output": "Sum: 0+3i",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Add real to real and imag to imag.",
+        "The sign is printed separately from the magnitude.",
+        "Use abs(imag) for the printed magnitude."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\nstruct Complex {\n    int real;\n    int imag;\n};\n\nint main() {\n    int r1, i1, r2, i2;\n    cin >> r1 >> i1 >> r2 >> i2;\n\n    Complex a = {r1, i1};\n    Complex b = {r2, i2};\n    Complex sum = {a.real + b.real, a.imag + b.imag};\n\n    cout << \"Sum: \" << sum.real;\n    if (sum.imag < 0) {\n        cout << \"-\" << abs(sum.imag);\n    } else {\n        cout << \"+\" << sum.imag;\n    }\n    cout << \"i\" << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Splitting sign from magnitude avoids printing a double minus like +-8i.",
+        "explanationHi": "sign aur magnitude alag rakhne se +-8i jaisa double minus nahi aata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-02-nested-address",
+      "title": "Nested Address",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Access a struct nested inside another struct.",
+      "concept": "A member can itself be a struct, producing a chain of dot accesses.",
+      "statement": "Define struct Address with city and pin, and struct Person with name and address. Read a name, city and PIN, then print:\nName: <name> City: <city> PIN: <pin>",
+      "inputFormat": "A name, city and integer PIN separated by spaces.",
+      "outputFormat": "One Name/City/PIN line.",
+      "constraints": "1-20 characters per word; 100000 <= pin <= 999999",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define struct Address and struct Person */\n\nint main() {\n    string name, city;\n    int pin;\n    cin >> name >> city >> pin;\n\n    /* TODO: build the nested person and print the fields */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Ada London 12345",
+          "output": "Name: Ada City: London PIN: 12345",
+          "explanation": "The address is reached through the person."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Ada London 12345",
+          "output": "Name: Ada City: London PIN: 12345",
+          "hidden": false
+        },
+        {
+          "input": "Ravi Pune 411001",
+          "output": "Name: Ravi City: Pune PIN: 411001",
+          "hidden": true
+        },
+        {
+          "input": "Lin Tokyo 100000",
+          "output": "Name: Lin City: Tokyo PIN: 100000",
+          "hidden": true
+        },
+        {
+          "input": "Sam Delhi 110001",
+          "output": "Name: Sam City: Delhi PIN: 110001",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Person has a member of type Address.",
+        "Access the city with person.address.city.",
+        "The nested struct can be filled field by field."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstruct Address {\n    string city;\n    int pin;\n};\n\nstruct Person {\n    string name;\n    Address address;\n};\n\nint main() {\n    string name, city;\n    int pin;\n    cin >> name >> city >> pin;\n\n    Person person;\n    person.name = name;\n    person.address.city = city;\n    person.address.pin = pin;\n\n    cout << \"Name: \" << person.name;\n    cout << \" City: \" << person.address.city;\n    cout << \" PIN: \" << person.address.pin << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Nesting groups fields by meaning while keeping every access explicit.",
+        "explanationHi": "nesting fields ko meaning ke hisaab se group karta; har access explicit rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "nested"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-03-point-in-rectangle",
+      "title": "Point In Rectangle",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Compare two structs geometrically.",
+      "concept": "A point is inside an axis-aligned rectangle when both coordinates lie between the rectangle edges.",
+      "statement": "Define struct Rect with x1, y1, x2 and y2, and struct Point with x and y. Read a rectangle and a point, then print:\nInside\nor\nOutside\n\nEdges count as inside. Assume x1 < x2 and y1 < y2.",
+      "inputFormat": "Six integers: x1 y1 x2 y2 px py.",
+      "outputFormat": "One Inside/Outside line.",
+      "constraints": "-1000 <= coordinates <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Rect and struct Point */\n\nint main() {\n    int x1, y1, x2, y2, px, py;\n    cin >> x1 >> y1 >> x2 >> y2 >> px >> py;\n\n    /* TODO: test the point against the rectangle */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "0 0 10 10 5 5",
+          "output": "Inside",
+          "explanation": "The point is in the middle of the rectangle."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0 0 10 10 5 5",
+          "output": "Inside",
+          "hidden": false
+        },
+        {
+          "input": "0 0 10 10 0 0",
+          "output": "Inside",
+          "hidden": true
+        },
+        {
+          "input": "0 0 10 10 11 5",
+          "output": "Outside",
+          "hidden": true
+        },
+        {
+          "input": "0 0 10 10 10 10",
+          "output": "Inside",
+          "hidden": true
+        },
+        {
+          "input": "-5 -5 5 5 -5 0",
+          "output": "Inside",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the x range first.",
+        "Then check the y range.",
+        "Use inclusive comparisons so the edges count."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Rect {\n    int x1, y1;\n    int x2, y2;\n};\n\nstruct Point {\n    int x, y;\n};\n\nint main() {\n    int x1, y1, x2, y2, px, py;\n    cin >> x1 >> y1 >> x2 >> y2 >> px >> py;\n\n    Rect rect = {x1, y1, x2, y2};\n    Point point = {px, py};\n\n    bool inside = point.x >= rect.x1 && point.x <= rect.x2 &&\n                  point.y >= rect.y1 && point.y <= rect.y2;\n\n    cout << (inside ? \"Inside\" : \"Outside\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Both coordinate intervals must contain the point for it to be inside.",
+        "explanationHi": "point inside hone ke liye dono coordinate intervals me hona chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "geometry"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-04-inventory-total",
+      "title": "Inventory Total",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Iterate an array of structs.",
+      "concept": "Each item contributes price * quantity to the inventory value.",
+      "statement": "Define struct Item with name, price and qty. Read n, then n items, and print the total value:\nTotal: <value>",
+      "inputFormat": "n followed by n triples: name price qty.",
+      "outputFormat": "One Total: line.",
+      "constraints": "1 <= n <= 100; 0 <= price, qty <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define struct Item here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read n items into an array, accumulate price * qty */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "2 pen 10 3 book 50 2",
+          "output": "Total: 130",
+          "explanation": "Thirty plus one hundred is one hundred thirty."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 pen 10 3 book 50 2",
+          "output": "Total: 130",
+          "hidden": false
+        },
+        {
+          "input": "1 x 100 0",
+          "output": "Total: 0",
+          "hidden": true
+        },
+        {
+          "input": "3 a 5 2 b 6 3 c 7 4",
+          "output": "Total: 56",
+          "hidden": true
+        },
+        {
+          "input": "2 tea 20 1 tea 20 2",
+          "output": "Total: 60",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use Item items[105];",
+        "Read all three fields for every item.",
+        "Add items[i].price * items[i].qty to the total."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstruct Item {\n    string name;\n    int price;\n    int qty;\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Item items[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> items[i].name >> items[i].price >> items[i].qty;\n    }\n\n    int total = 0;\n    for (int i = 0; i < n; ++i) {\n        total += items[i].price * items[i].qty;\n    }\n\n    cout << \"Total: \" << total << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Arrays of structs let one loop handle a whole table of records.",
+        "explanationHi": "structs ke arrays ek loop me poori records table handle karne dete."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-05-pointer-raise",
+      "title": "Pointer Price Raise",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Mutate a struct through a pointer.",
+      "concept": "A pointer to a struct uses -> to access members and can modify the original.",
+      "statement": "Define struct Item with name and price. Write raisePrice(Item* item, int amount) that adds amount to the price.\n\nRead name, price and amount, call the function with the item address, then print:\nUpdated: <name> <price>",
+      "inputFormat": "A name, price and amount separated by spaces.",
+      "outputFormat": "One Updated: line.",
+      "constraints": "1-20 characters; 0 <= price, amount <= 10000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define struct Item and raisePrice(Item*, int) */\n\nint main() {\n    string name;\n    int price, amount;\n    cin >> name >> price >> amount;\n\n    /* TODO: build the item, call raisePrice(&item, amount), print */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "pen 10 5",
+          "output": "Updated: pen 15",
+          "explanation": "The pointer lets the function change the caller item."
+        }
+      ],
+      "tests": [
+        {
+          "input": "pen 10 5",
+          "output": "Updated: pen 15",
+          "hidden": false
+        },
+        {
+          "input": "book 100 0",
+          "output": "Updated: book 100",
+          "hidden": true
+        },
+        {
+          "input": "tea 20 30",
+          "output": "Updated: tea 50",
+          "hidden": true
+        },
+        {
+          "input": "x 7 3",
+          "output": "Updated: x 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The function parameter is Item* item.",
+        "Access members with item->price.",
+        "Pass &item from main."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstruct Item {\n    string name;\n    int price;\n};\n\nvoid raisePrice(Item* item, int amount) {\n    item->price += amount;\n}\n\nint main() {\n    string name;\n    int price, amount;\n    cin >> name >> price >> amount;\n\n    Item item = {name, price};\n    raisePrice(&item, amount);\n\n    cout << \"Updated: \" << item.name << \" \" << item.price << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Arrow access is shorthand for dereferencing the pointer and then selecting a member.",
+        "explanationHi": "arrow access pointer dereference karke member select karne ka shorthand hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "pointers"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-06-student-topper",
+      "title": "Student Topper",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Find the best record in an array of structs.",
+      "concept": "Track the index of the best record while scanning once.",
+      "statement": "Define struct Student with name and score. Read n students and print the name of the highest scorer:\nTopper: <name>\n\nIf several students tie, choose the one that appears first.",
+      "inputFormat": "n followed by n name/score pairs.",
+      "outputFormat": "One Topper: line.",
+      "constraints": "1 <= n <= 100; 0 <= score <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define struct Student here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read students; track the first best score */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 Ada 90 Bob 95 Cy 88",
+          "output": "Topper: Bob",
+          "explanation": "Bob has the highest score."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 Ada 90 Bob 95 Cy 88",
+          "output": "Topper: Bob",
+          "hidden": false
+        },
+        {
+          "input": "2 A 80 B 80",
+          "output": "Topper: A",
+          "hidden": true
+        },
+        {
+          "input": "1 Solo 42",
+          "output": "Topper: Solo",
+          "hidden": true
+        },
+        {
+          "input": "4 A 10 B 99 C 99 D 5",
+          "output": "Topper: B",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start with the first student as the best.",
+        "Replace the best only when a score is strictly higher.",
+        "That strict comparison preserves the first tie."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstruct Student {\n    string name;\n    int score;\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Student students[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> students[i].name >> students[i].score;\n    }\n\n    int best = 0;\n    for (int i = 1; i < n; ++i) {\n        if (students[i].score > students[best].score) {\n            best = i;\n        }\n    }\n\n    cout << \"Topper: \" << students[best].name << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Strictly greater keeps the earliest record when scores are equal.",
+        "explanationHi": "strictly greater equal scores par earliest record rakhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-structs-l2-07-time-difference",
+      "title": "Time Difference",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Convert struct fields to a common unit.",
+      "concept": "Converting both times to minutes from midnight makes subtraction simple.",
+      "statement": "Define struct Time with hour and minute. Read two times on the same day and print how many minutes lie between them:\nMinutes: <value>\n\nThe second time is not earlier than the first.",
+      "inputFormat": "Four integers: hour1 minute1 hour2 minute2.",
+      "outputFormat": "One Minutes: line.",
+      "constraints": "0 <= hour <= 23; 0 <= minute <= 59",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Time here */\n\nint main() {\n    int h1, m1, h2, m2;\n    cin >> h1 >> m1 >> h2 >> m2;\n\n    /* TODO: convert both to minutes from midnight and subtract */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "9 0 10 30",
+          "output": "Minutes: 90",
+          "explanation": "Ninety minutes pass between 09:00 and 10:30."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9 0 10 30",
+          "output": "Minutes: 90",
+          "hidden": false
+        },
+        {
+          "input": "23 0 23 59",
+          "output": "Minutes: 59",
+          "hidden": true
+        },
+        {
+          "input": "0 0 0 0",
+          "output": "Minutes: 0",
+          "hidden": true
+        },
+        {
+          "input": "8 15 8 45",
+          "output": "Minutes: 30",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Convert each time to hour * 60 + minute.",
+        "Subtract the earlier total from the later total.",
+        "No borrowing is needed once both are in minutes."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Time {\n    int hour;\n    int minute;\n};\n\nint main() {\n    int h1, m1, h2, m2;\n    cin >> h1 >> m1 >> h2 >> m2;\n\n    Time start = {h1, m1};\n    Time finish = {h2, m2};\n\n    int startMinutes = start.hour * 60 + start.minute;\n    int finishMinutes = finish.hour * 60 + finish.minute;\n\n    cout << \"Minutes: \" << finishMinutes - startMinutes << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A common unit turns a field-by-field subtraction into one integer subtraction.",
+        "explanationHi": "common unit field-by-field subtraction ko ek integer subtraction bana deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "time"
+      ]
+    },
+    {
+      "id": "cpp-structs-l3-01-sort-products",
+      "title": "Sort Products By Price",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Stably sort an array of structs.",
+      "concept": "Compare the price field and swap whole records when out of order.",
+      "statement": "Define struct Product with name and price. Read n products and sort them by price ascending using a stable sort. Print one product per line:\n<name> <price>\n\nEqual prices keep their input order.",
+      "inputFormat": "n followed by n name/price pairs.",
+      "outputFormat": "n lines of name and price.",
+      "constraints": "1 <= n <= 100; 0 <= price <= 10000",
+      "complexity": "O(n^2) with bubble sort",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\n/* TODO: define struct Product here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read products; stable bubble sort by price; print */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 pen 20 book 10 bag 15",
+          "output": "book 10\nbag 15\npen 20",
+          "explanation": "The products are ordered from cheapest to most expensive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 pen 20 book 10 bag 15",
+          "output": "book 10\nbag 15\npen 20",
+          "hidden": false
+        },
+        {
+          "input": "2 b 5 a 5",
+          "output": "b 5\na 5",
+          "hidden": true
+        },
+        {
+          "input": "1 x 7",
+          "output": "x 7",
+          "hidden": true
+        },
+        {
+          "input": "4 a 9 b 1 c 5 d 1",
+          "output": "b 1\nd 1\nc 5\na 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compare products[j].price > products[j + 1].price.",
+        "Swapping structs swaps all fields together.",
+        "Use strict greater so equal prices never swap."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nstruct Product {\n    string name;\n    int price;\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Product items[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> items[i].name >> items[i].price;\n    }\n\n    for (int i = 0; i < n - 1; ++i) {\n        for (int j = 0; j < n - 1 - i; ++j) {\n            if (items[j].price > items[j + 1].price) {\n                swap(items[j], items[j + 1]);\n            }\n        }\n    }\n\n    for (int i = 0; i < n; ++i) {\n        cout << items[i].name << \" \" << items[i].price << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "A strict comparison in bubble sort makes the sort stable for equal keys.",
+        "explanationHi": "bubble sort me strict comparison equal keys ke liye sort stable banata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "sorting"
+      ]
+    },
+    {
+      "id": "cpp-structs-l3-02-rectangle-overlap",
+      "title": "Rectangle Overlap",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Test overlap between two struct records.",
+      "concept": "Two axis-aligned rectangles overlap only when their x intervals and y intervals overlap.",
+      "statement": "Define struct Rect with x1, y1, x2 and y2. Read two rectangles and print:\nOverlap\nor\nNo overlap\n\nTouching edges do not count as overlap. Assume x1 < x2 and y1 < y2 for both.",
+      "inputFormat": "Eight integers: the two rectangles.",
+      "outputFormat": "One Overlap/No overlap line.",
+      "constraints": "-1000 <= coordinates <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Rect here */\n\nint main() {\n    int x1, y1, x2, y2, x3, y3, x4, y4;\n    cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3 >> x4 >> y4;\n\n    /* TODO: build both rectangles and test interval overlap */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "0 0 10 10 5 5 15 15",
+          "output": "Overlap",
+          "explanation": "The rectangles share a region."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0 0 10 10 5 5 15 15",
+          "output": "Overlap",
+          "hidden": false
+        },
+        {
+          "input": "0 0 10 10 10 0 20 10",
+          "output": "No overlap",
+          "hidden": true
+        },
+        {
+          "input": "0 0 4 4 1 1 3 3",
+          "output": "Overlap",
+          "hidden": true
+        },
+        {
+          "input": "0 0 2 2 3 3 5 5",
+          "output": "No overlap",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Separated on x means a.x2 <= b.x1 or b.x2 <= a.x1.",
+        "Separated on y works the same way.",
+        "Overlap requires both intervals to overlap strictly."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Rect {\n    int x1, y1;\n    int x2, y2;\n};\n\nbool overlaps(const Rect& a, const Rect& b) {\n    if (a.x2 <= b.x1 || b.x2 <= a.x1) {\n        return false;\n    }\n    if (a.y2 <= b.y1 || b.y2 <= a.y1) {\n        return false;\n    }\n    return true;\n}\n\nint main() {\n    int x1, y1, x2, y2, x3, y3, x4, y4;\n    cin >> x1 >> y1 >> x2 >> y2 >> x3 >> y3 >> x4 >> y4;\n\n    Rect a = {x1, y1, x2, y2};\n    Rect b = {x3, y3, x4, y4};\n\n    cout << (overlaps(a, b) ? \"Overlap\" : \"No overlap\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Strict inequalities are what exclude edge-touching rectangles.",
+        "explanationHi": "strict inequalities hi edge-touching rectangles ko exclude karte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "geometry"
+      ]
+    },
+    {
+      "id": "cpp-structs-l3-03-simplify-fraction",
+      "title": "Simplify Fraction",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Normalise a struct using a helper function.",
+      "concept": "Divide numerator and denominator by their GCD and keep the denominator positive.",
+      "statement": "Define struct Fraction with num and den. Read a fraction and print it in lowest terms:\nSimplified: <num>/<den>\n\nThe denominator can be negative in the input but must be positive in the output.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Simplified: line.",
+      "constraints": "-1000 <= num <= 1000; -1000 <= den <= 1000; den != 0",
+      "complexity": "O(log max)",
+      "starterCode": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\n/* TODO: define struct Fraction and a gcd helper */\n\nint main() {\n    int num, den;\n    cin >> num >> den;\n\n    /* TODO: simplify and print with a positive denominator */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "6 8",
+          "output": "Simplified: 3/4",
+          "explanation": "Both parts divide by two."
+        }
+      ],
+      "tests": [
+        {
+          "input": "6 8",
+          "output": "Simplified: 3/4",
+          "hidden": false
+        },
+        {
+          "input": "10 5",
+          "output": "Simplified: 2/1",
+          "hidden": true
+        },
+        {
+          "input": "-4 6",
+          "output": "Simplified: -2/3",
+          "hidden": true
+        },
+        {
+          "input": "0 5",
+          "output": "Simplified: 0/1",
+          "hidden": true
+        },
+        {
+          "input": "3 -9",
+          "output": "Simplified: -1/3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Take the GCD of the absolute values.",
+        "Divide both parts by the GCD.",
+        "If the denominator is negative, negate both parts."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\nstruct Fraction {\n    int num;\n    int den;\n};\n\nint gcdOf(int a, int b) {\n    a = abs(a);\n    b = abs(b);\n    while (b != 0) {\n        int t = a % b;\n        a = b;\n        b = t;\n    }\n    return a;\n}\n\nint main() {\n    int num, den;\n    cin >> num >> den;\n\n    Fraction f = {num, den};\n    int g = gcdOf(f.num, f.den);\n    f.num /= g;\n    f.den /= g;\n\n    if (f.den < 0) {\n        f.num = -f.num;\n        f.den = -f.den;\n    }\n\n    cout << \"Simplified: \" << f.num << \"/\" << f.den << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Sign normalisation after reduction keeps the canonical form unique.",
+        "explanationHi": "reduction ke baad sign normalisation canonical form unique rakhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-structs-l3-04-complex-multiply",
+      "title": "Complex Multiplication",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Combine struct fields with a multi-step formula.",
+      "concept": "(a + bi)(c + di) has real part ac - bd and imaginary part ad + bc.",
+      "statement": "Define struct Complex with real and imag. Read two complex numbers and print:\nProduct: <a>+<b>i\n\nUse a minus sign when the imaginary part is negative, as in Product: 23-2i.",
+      "inputFormat": "Four integers: real1 imag1 real2 imag2.",
+      "outputFormat": "One Product: line.",
+      "constraints": "-100 <= values <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\n/* TODO: define struct Complex here */\n\nint main() {\n    int r1, i1, r2, i2;\n    cin >> r1 >> i1 >> r2 >> i2;\n\n    /* TODO: multiply the two complex numbers and print */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 2 3 4",
+          "output": "Product: -5+10i",
+          "explanation": "(1 + 2i)(3 + 4i) is -5 + 10i."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2 3 4",
+          "output": "Product: -5+10i",
+          "hidden": false
+        },
+        {
+          "input": "2 -3 4 5",
+          "output": "Product: 23-2i",
+          "hidden": true
+        },
+        {
+          "input": "0 1 0 1",
+          "output": "Product: -1+0i",
+          "hidden": true
+        },
+        {
+          "input": "2 3 2 -3",
+          "output": "Product: 13+0i",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Real part: ac - bd.",
+        "Imaginary part: ad + bc.",
+        "Print the sign separately from the magnitude."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <cstdlib>\nusing namespace std;\n\nstruct Complex {\n    int real;\n    int imag;\n};\n\nint main() {\n    int r1, i1, r2, i2;\n    cin >> r1 >> i1 >> r2 >> i2;\n\n    Complex a = {r1, i1};\n    Complex b = {r2, i2};\n    Complex product;\n    product.real = a.real * b.real - a.imag * b.imag;\n    product.imag = a.real * b.imag + a.imag * b.real;\n\n    cout << \"Product: \" << product.real;\n    if (product.imag < 0) {\n        cout << \"-\" << abs(product.imag);\n    } else {\n        cout << \"+\" << product.imag;\n    }\n    cout << \"i\" << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The cross terms are easy to mix up, so writing the formula first helps.",
+        "explanationHi": "cross terms easily mix ho jate; pehle formula likhna help karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-structs-l3-05-polynomial-evaluate",
+      "title": "Polynomial Evaluate",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Store an array inside a struct and evaluate it.",
+      "concept": "Horner's method evaluates a polynomial with one multiply and one add per coefficient.",
+      "statement": "Define struct Polynomial with a coefficient count and an array of up to 10 coefficients stored highest degree first. Read n, n coefficients and x, then print:\nValue: <value>\n\nEvaluate with Horner's method.",
+      "inputFormat": "n, then n coefficients, then x.",
+      "outputFormat": "One Value: line.",
+      "constraints": "1 <= n <= 10; |coefficients| <= 100; |x| <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define struct Polynomial with count and coeff[10] */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read coefficients highest first, then x */\n\n    /* TODO: evaluate with Horner's method and print Value: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 2 3 4 2",
+          "output": "Value: 18",
+          "explanation": "2x^2 + 3x + 4 at x = 2 is 8 + 6 + 4 = 18."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 2 3 4 2",
+          "output": "Value: 18",
+          "hidden": false
+        },
+        {
+          "input": "1 5 10",
+          "output": "Value: 5",
+          "hidden": true
+        },
+        {
+          "input": "4 1 0 -2 5 3",
+          "output": "Value: 26",
+          "hidden": true
+        },
+        {
+          "input": "2 1 -1 1",
+          "output": "Value: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Store the coefficients in poly.coeff.",
+        "Start value at coeff[0].",
+        "For each later coefficient, value = value * x + coeff[i]."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nstruct Polynomial {\n    int count;\n    int coeff[10];\n};\n\nint main() {\n    Polynomial poly;\n    cin >> poly.count;\n    for (int i = 0; i < poly.count; ++i) {\n        cin >> poly.coeff[i];\n    }\n\n    int x;\n    cin >> x;\n\n    int value = poly.coeff[0];\n    for (int i = 1; i < poly.count; ++i) {\n        value = value * x + poly.coeff[i];\n    }\n\n    cout << \"Value: \" << value << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A struct can own a fixed-size array, which keeps the polynomial data together.",
+        "explanationHi": "struct fixed-size array own kar sakta; polynomial data saath rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "structs",
+        "arrays"
+      ]
+    }
+  ]
+}

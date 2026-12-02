@@ -1,0 +1,1831 @@
+{
+  "language": "python",
+  "topic": {
+    "id": "py-patterns",
+    "name": "Patterns",
+    "description": "Nested-loop visual patterns in Python: row-parity symbols, step-2 star staircases, anti-diagonals, letter checkerboards, widening star pairs, hash waves, labeled rows, alternating symbol chains, Z and X shapes, right-aligned triangles, product grids mod 10, hourglasses, snake-ordered number grids, plus shapes, ring squares, framed crosses, multiples triangles, coordinate-sum grids and input-driven histograms.",
+    "sort_order": 8
+  },
+  "questions": [
+    {
+      "id": "py-patterns-l1-01-star-hash-rows",
+      "title": "Star And Hash Rows",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Swap the row symbol based on row parity.",
+      "concept": "Odd rows (1-based) use *, even rows use #; the symbol repeats n times per row.",
+      "statement": "Read n (1-10). Print n rows of n repeated symbols: row 1, 3, 5 ... use *; row 2, 4, 6 ... use #.\n\nExample n = 3: row 1 ***, row 2 ###, row 3 ***.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of n symbols.",
+      "constraints": "1 to 10",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: for each row 1..n pick * for odd rows, # for even rows, repeat n times\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "***\n###\n***",
+          "explanation": "Rows alternate symbols; every row has length n."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "***\n###\n***",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*****\n#####\n*****\n#####\n*****",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "****\n####\n****\n####",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "'*' * n builds the whole row in one expression.",
+        "A row is odd when i % 2 == 1 (1-based counting).",
+        "Rows and columns use the same n here."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    ch = '*' if i % 2 == 1 else '#'\n    print(ch * n)",
+        "explanationEn": "The conditional expression picks the row character; string multiplication repeats it n times per line.",
+        "explanationHi": "Row parity se symbol; string * n se poori line."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops"
+      ],
+      "starterCode": "n = int(input())\n# TODO: for each row 1..n pick * for odd rows, # for even rows, repeat n times\n"
+    },
+    {
+      "id": "py-patterns-l1-02-step2-stairs",
+      "title": "Step-Two Staircase",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Print star rows whose lengths jump by 2.",
+      "concept": "Row i (1-based) holds 2i - 1 stars, left-aligned with no padding.",
+      "statement": "Read n (1-10). Print n rows, left-aligned WITHOUT leading spaces: row 1 has 1 star, row 2 has 3 stars, row 3 has 5 stars, ... row n has 2n-1 stars.\n\nExample n = 3: *, ***, *****.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of growing odd star counts.",
+      "constraints": "1 to 10",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: row i has 2*i - 1 stars, printed left-aligned\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*\n***\n*****",
+          "explanation": "Star counts 1, 3, 5 with no padding spaces."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "*\n***\n*****",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*\n***\n*****\n*******",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*\n***\n*****\n*******\n*********",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The row string is '*' * (2 * i - 1).",
+        "Unlike a centered pyramid there are NO leading spaces here.",
+        "Counts hop by two: 1, 3, 5, 7."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    print('*' * (2 * i - 1))",
+        "explanationEn": "One star-count formula per row and string multiplication make the staircase a two-liner loop.",
+        "explanationHi": "2i-1 stars per row; padding nahi, left aligned."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "triangle"
+      ],
+      "starterCode": "n = int(input())\n# TODO: row i has 2*i - 1 stars, printed left-aligned\n"
+    },
+    {
+      "id": "py-patterns-l1-03-anti-diagonal",
+      "title": "Backward Diagonal",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "March a lone star from the RIGHT edge to the LEFT.",
+      "concept": "Row i (0-based) holds (n - 1 - i) spaces and then one star.",
+      "statement": "Read n (1-10). Print an anti-diagonal: row 0 starts with (n-1) spaces then a star; each next row has one fewer leading space; the last row is just a star.\n\nExample n = 4: the star starts in column 3 and moves left each row.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows with a moving star.",
+      "constraints": "1 to 10",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\n# TODO: row i (0-based): (n - 1 - i) spaces then one star\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "   *\n  *\n *\n*",
+          "explanation": "Leading spaces shrink 3, 2, 1, 0."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "   *\n  *\n *\n*",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "  *\n *\n*",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "    *\n   *\n  *\n *\n*",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The space prefix is ' ' * (n - 1 - i).",
+        "Spaces are LEADING only - never after the star.",
+        "The final row (i = n-1) has zero spaces."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    print(' ' * (n - 1 - i) + '*')",
+        "explanationEn": "The mirrored diagonal: the space count derives straight from the row index by subtraction.",
+        "explanationHi": "Right se left shift: (n-1-i) spaces + star."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "spaces"
+      ],
+      "starterCode": "n = int(input())\n# TODO: row i (0-based): (n - 1 - i) spaces then one star\n"
+    },
+    {
+      "id": "py-patterns-l1-04-letter-checkerboard",
+      "title": "Letter Checkerboard",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Fill a square with two symbols by cell parity.",
+      "concept": "Cell (i, j) 0-based shows * when (i + j) is even and # when odd, concatenation with no separators.",
+      "statement": "Read n (1-10). Print an n by n grid where the cell at row i, column j (both 0-based) is * when (i + j) % 2 == 0, otherwise #. Symbols sit directly side by side.\n\nExample n = 2: row 0 '*#', row 1 '#*'.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of n alternating symbols.",
+      "constraints": "1 to 10",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: cell = '*' when (i + j) % 2 == 0 else '#'\n",
+      "examples": [
+        {
+          "input": "2",
+          "output": "*#\n#*",
+          "explanation": "Two-by-two alternating block."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "*#\n#*",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "*#*\n#*#\n*#*",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*#*#\n#*#*\n*#*#\n#*#*",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Build each row as a string in an inner loop, or join cell decisions.",
+        "Row 1 flips the symbols because (i + j) parity flips.",
+        "No spaces ever appear between symbols - pure concatenation."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    row = ''\n    for j in range(n):\n        row += '*' if (i + j) % 2 == 0 else '#'\n    print(row)",
+        "explanationEn": "A per-cell decision accumulates into the row string; the parity formula automates every alternation.",
+        "explanationHi": "Cell decision string me jodte jao; (i+j) even par * warna #."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "parity"
+      ],
+      "starterCode": "n = int(input())\n# TODO: cell = '*' when (i + j) % 2 == 0 else '#'\n"
+    },
+    {
+      "id": "py-patterns-l1-05-widening-twins",
+      "title": "Widening Twins",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Separate two stars by a growing gap.",
+      "concept": "Row i (0-based) is star, then i spaces, then star.",
+      "statement": "Read n (1-10). Print n rows: each row has a * at both ends with (row number) spaces between them. Row 0 has zero spaces (**), row 1 has one space, ... row n-1 has (n-1) spaces.\n\nExample n = 3: **, * *, *  *.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of paired stars.",
+      "constraints": "1 to 10",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\n# TODO: row i (0-based): star, i spaces, star\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "**\n* *\n*  *",
+          "explanation": "The gap grows by one each row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "**\n* *\n*  *",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "**",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "**\n* *\n*  *\n*   *",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "**\n* *\n*  *\n*   *\n*    *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The middle is ' ' * i squeezed between two stars.",
+        "Row 0 is the degenerate pair: ** with no gap.",
+        "Only ONE star pair per row - no fill."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    print('*' + ' ' * i + '*')",
+        "explanationEn": "Three concatenation pieces: boundary star, growing gap, boundary star.",
+        "explanationHi": "Do * ke beech i spaces; i badhta jaata hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "spaces"
+      ],
+      "starterCode": "n = int(input())\n# TODO: row i (0-based): star, i spaces, star\n"
+    },
+    {
+      "id": "py-patterns-l1-06-hash-wave",
+      "title": "Hash Wave",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Grow hashes left while stars shrink right.",
+      "concept": "Row i (0-based) is (i + 1) hashes followed by (n - i - 1) stars; the row length stays n.",
+      "statement": "Read n (1-10). Print n rows of length n: row 0 is one hash followed by (n-1) stars; each next row gains one hash on the left and loses one star on the right; the last row is all hashes.\n\nExample n = 4 starts '#***'.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n hash/star rows of length n.",
+      "constraints": "1 to 10",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: row i (0-based): (i + 1) hashes then (n - i - 1) stars\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "#***\n##**\n###*\n####",
+          "explanation": "The hash prefix grows while the star suffix shrinks."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "#***\n##**\n###*\n####",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "#",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "#**\n##*\n###",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "#****\n##***\n###**\n####*\n#####",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Row = '#' * (i + 1) + '*' * (n - i - 1).",
+        "Total width is constant n across all rows.",
+        "The two segments never mix boundaries."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    print('#' * (i + 1) + '*' * (n - i - 1))",
+        "explanationEn": "Two complementary string multiplications partition each row: growing prefix plus shrinking suffix.",
+        "explanationHi": "Aage # badhte, piche * ghat-te; length n fixed."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "grids"
+      ],
+      "starterCode": "n = int(input())\n# TODO: row i (0-based): (i + 1) hashes then (n - i - 1) stars\n"
+    },
+    {
+      "id": "py-patterns-l1-07-labeled-rows",
+      "title": "Labeled Star Rows",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Mix text labels with growth patterns.",
+      "concept": "An f-string merges a text prefix and the star triangle suffix per row.",
+      "statement": "Read n (1-9). Print n lines: line i (1-based) is\n\nLine <i>: <i stars>\n\nExample: Line 3: ***\n(exactly that text: the word Line, the number, a colon, ONE space, then i stars).",
+      "inputFormat": "One integer.",
+      "outputFormat": "n labeled lines.",
+      "constraints": "1 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: Line i: then i stars\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Line 1: *\nLine 2: **\nLine 3: ***",
+          "explanation": "Label text and star growth ride the same counter."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Line 1: *\nLine 2: **\nLine 3: ***",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Line 1: *",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "Line 1: *\nLine 2: **\nLine 3: ***\nLine 4: ****",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "Line 1: *\nLine 2: **",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The prefix is f\"Line {i}: \" with exactly one space after the colon.",
+        "The stars are '*' * i appended in the same f-string.",
+        "One line per row, i from 1 to n."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    print(f\"Line {i}: {'*' * i}\")",
+        "explanationEn": "Text and shape share one counter: the f-string renders the label while multiplication renders the row of stars.",
+        "explanationHi": "Label + stars ek f-string: Line {i}: {stars}."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "formatting"
+      ],
+      "starterCode": "n = int(input())\n# TODO: Line i: then i stars\n"
+    },
+    {
+      "id": "py-patterns-l1-08-plus-minus-row",
+      "title": "Alternating Symbols Row",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Print one chain of alternating symbols.",
+      "concept": "A single loop builds ONE line, choosing the symbol by index parity.",
+      "statement": "Read n (1-20). Print ONE line of n symbols alternating between + and - : position 0 (first) is +, position 1 is -, position 2 is +, and so on.\n\nExample n = 5: +-+-+",
+      "inputFormat": "One integer.",
+      "outputFormat": "A single alternating line.",
+      "constraints": "1 to 20",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\n# TODO: build one string of alternating + and - (start with +), print it\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "+-+-+",
+          "explanation": "Odd length ends on a plus."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "+-+-+",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "+",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "+-+-+-",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "+-",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Even positions (0-based) get +; odd get -.",
+        "The output is exactly one line with no trailing spaces.",
+        "A running string plus a parity if/else is enough - no nested loop."
+      ],
+      "solution": {
+        "code": "n = int(input())\nout = ''\nfor i in range(n):\n    out += '+' if i % 2 == 0 else '-'\nprint(out)",
+        "explanationEn": "One loop, one string: the parity test picks between the two symbols as the chain builds.",
+        "explanationHi": "Ek hi line: + - + - alternation by index."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "alternation"
+      ],
+      "starterCode": "n = int(input())\n# TODO: build one string of alternating + and - (start with +), print it\n"
+    },
+    {
+      "id": "py-patterns-l2-01-z-shape",
+      "title": "Z Shape",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Draw a Z: full top, anti-diagonal walk, full bottom.",
+      "concept": "Three zones: row 0 full stars; middle rows hold one star marching left; last row full stars.",
+      "statement": "Read n (3-10). Print a Z built from stars: row 0 and row n-1 are n stars each; each middle row r (0-based) has (n - 1 - r) spaces followed by one star.\n\nExample n = 5:\n*****\n   *\n  *\n *\n*****",
+      "inputFormat": "One integer.",
+      "outputFormat": "The Z shape.",
+      "constraints": "3 to 10 (Z needs at least 3 rows)",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nfor r in range(n):\n    if r == 0 or r == n - 1:\n        # TODO: print the full row of n stars\n    else:\n        # TODO: middle row: (n - 1 - r) spaces then one star\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "*****\n   *\n  *\n *\n*****",
+          "explanation": "The middle star walks left from column 3 to column 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "*****\n   *\n  *\n *\n*****",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "***\n *\n***",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "****\n  *\n *\n****",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "******\n    *\n   *\n  *\n *\n******",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Row 0 and row n-1 print n stars; handle them with one condition.",
+        "Middle rows reuse the backward-diagonal count (n - 1 - r) spaces.",
+        "The middle star never reaches column 0 or column n-1 - those paths belong to the Z terminals."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor r in range(n):\n    if r == 0 or r == n - 1:\n        print('*' * n)\n    else:\n        print(' ' * (n - 1 - r) + '*')",
+        "explanationEn": "The shape decomposes into two full bars and a reverse diagonal; one if statement switches between the two renderings.",
+        "explanationHi": "Upar niche full rows; beech me backward diagonal."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "shapes"
+      ],
+      "starterCode": "n = int(input())\nfor r in range(n):\n    if r == 0 or r == n - 1:\n        # TODO: print the full row of n stars\n        pass\n    else:\n        # TODO: middle row: (n - 1 - r) spaces then one star\n        pass\n"
+    },
+    {
+      "id": "py-patterns-l2-02-x-shape",
+      "title": "X Shape",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Cross two diagonals into an X.",
+      "concept": "Cell (r, c) 0-based is a star when c == r or c == n - 1 - r, spaces elsewhere.",
+      "statement": "Read odd n (5 to 9). Print an X: a star appears in row r at BOTH column r and column (n - 1 - r); every other position is a space. Rows are n characters wide.\n\nExample n = 5:\n*   *\n * *\n  *\n * *\n*   *",
+      "inputFormat": "One odd integer.",
+      "outputFormat": "The X shape.",
+      "constraints": "5 to 9, odd only",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nfor r in range(n):\n    # TODO: build the row: star when c == r or c == n - 1 - r\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "*   *\n * * \n  *  \n * * \n*   *",
+          "explanation": "Two diagonals cross mid-center."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "*   *\n * * \n  *  \n * * \n*   *",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "*     *\n *   * \n  * *  \n   *   \n  * *  \n *   * \n*     *",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "*       *\n *     * \n  *   *  \n   * *   \n    *    \n   * *   \n  *   *  \n *     * \n*       *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Loop columns 0..n-1 and decide each cell - space or star.",
+        "Odd rows below the middle mirror the rows above (symmetry check!).",
+        "Row widths are constant n; only internal spaces vary."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor r in range(n):\n    row = ''\n    for c in range(n):\n        row += '*' if c == r or c == n - 1 - r else ' '\n    print(row)",
+        "explanationEn": "Two anti-diagonal predicates OR together; the row builder prints exactly one star-pair per line except at the crossing.",
+        "explanationHi": "Do diagonals ka if: c == r ya c == n-1-r; baaki space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "shapes",
+        "cell-based"
+      ],
+      "starterCode": "n = int(input())\nfor r in range(n):\n    # TODO: build the row: star when c == r or c == n - 1 - r\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l2-03-right-aligned-triangle",
+      "title": "Right-Aligned Triangle",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Push the growing triangle to the right edge.",
+      "concept": "Row i (1-based) holds (n - i) leading spaces then i stars.",
+      "statement": "Read n (1-10). Print a right-aligned star triangle: every row is n characters wide, with the stars flush right. Row 1 has one star (n-1 spaces); row n has n stars (0 spaces).\n\nExample n = 4:\n   *\n  **\n ***\n****",
+      "inputFormat": "One integer.",
+      "outputFormat": "n right-aligned rows.",
+      "constraints": "1 to 10",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: row i: (n - i) spaces then i stars\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "   *\n  **\n ***\n****",
+          "explanation": "Leading pads 3, 2, 1, 0."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "   *\n  **\n ***\n****",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "  *\n **\n***",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "    *\n   **\n  ***\n ****\n*****",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The pad is ' ' * (n - i), the stars '*' * i.",
+        "All rows share width n - the pad shrinks as the stars grow.",
+        "No trailing spaces: the star run ends each row."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    print(' ' * (n - i) + '*' * i)",
+        "explanationEn": "Pad-then-grow reverses the visual inertia of the usual left triangle; the same n keeps every line equal width.",
+        "explanationHi": "Right side se flush: (n-i) spaces + i stars."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "triangle",
+        "spaces"
+      ],
+      "starterCode": "n = int(input())\n# TODO: row i: (n - i) spaces then i stars\n"
+    },
+    {
+      "id": "py-patterns-l2-04-product-grid",
+      "title": "Product Grid Mod Ten",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Fill a grid with last digits of row-column products.",
+      "concept": "Cell (i, j) 1-based holds (i * j) % 10; concatenated digits, n per row.",
+      "statement": "Read n (1-9). Print n rows of n concatenated digits; the digit for row i, column j (both 1-based) is (i * j) % 10 (the last digit of the product).\n\nExample n = 4: row 1 is 1 2 3 4 concatenated -> 1234.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of n digits.",
+      "constraints": "1 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: cell digit = (i * j) % 10\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "1234\n2468\n3692\n4826",
+          "explanation": "Row 3 ends with 12 -> digit 2; row 4 with 16 -> digit 6."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "1234\n2468\n3692\n4826",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "12345\n24680\n36925\n48260\n50505",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "123\n246\n369",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The % 10 trick keeps every cell exactly one digit.",
+        "Row 5 of the n=5 case includes products 5, 10, 15, 20, 25 -> digits 5 0 5 0 5.",
+        "Digits concatenate with NO separators."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    row = ''\n    for j in range(1, n + 1):\n        row += str((i * j) % 10)\n    print(row)",
+        "explanationEn": "The mod-10 rule converts uneven products into uniform single digits, so rows stay aligned without spacing.",
+        "explanationHi": "(i*j) % 10: last digit; bina space jodkar row banao."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "grids",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n# TODO: cell digit = (i * j) % 10\n"
+    },
+    {
+      "id": "py-patterns-l2-05-hourglass",
+      "title": "Hourglass",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Combine inverted pyramid and pyramid sharing the waist.",
+      "concept": "Rows 1..n pad left with (i-1) spaces and print 2(n-i+1)-1 stars; then rows k = 1..n-1 climb back out with (n-1-k) pads and (2k+1) stars.",
+      "statement": "Read n (2-9). Print an hourglass: the top half is an inverted pyramid (row 1: 2n-1 stars with no pad), a single star waist, then the climb back out to the full base.\n\nExample n = 3:\n*****\n ***\n  *\n ***\n*****",
+      "inputFormat": "One integer.",
+      "outputFormat": "The hourglass shape.",
+      "constraints": "2 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: top loop with growing pad + shrinking stars, then a climb-out loop below\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*****\n ***\n  *\n ***\n*****",
+          "explanation": "Waist at row 3; pads grow down then shrink back."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "*****\n ***\n  *\n ***\n*****",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "***\n *\n***",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "*******\n *****\n  ***\n   *\n  ***\n *****\n*******",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*********\n *******\n  *****\n   ***\n    *\n   ***\n  *****\n *******\n*********",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Top rows (i = 1..n): pad (i - 1), then 2 * (n - i + 1) - 1 stars.",
+        "Bottom rows (k = 1..n-1): pad (n - 1 - k), then 2 * k + 1 stars - the climb back out to the base.",
+        "The single-star waist row appears ONCE, printed by the top loop."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    print(' ' * (i - 1) + '*' * (2 * (n - i + 1) - 1))\nfor k in range(1, n):\n    print(' ' * (n - 1 - k) + '*' * (2 * k + 1))",
+        "explanationEn": "Two blocks share the waist row: the descent shrinks stars as pads grow; the climb-out regrows them step by step back to the base.",
+        "explanationHi": "Upad (pad badhte) aur stars ghat-te; niche pyramid wapas."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "shapes",
+        "mirror"
+      ],
+      "starterCode": "n = int(input())\n# TODO: top loop with growing pad + shrinking stars, then a climb-out loop below\n"
+    },
+    {
+      "id": "py-patterns-l2-06-snake-grid",
+      "title": "Snake Number Grid",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Alternate row direction while counting upward.",
+      "concept": "Row r (0-based) of n: even rows print r*n+1 .. r*n+n left to right; odd rows print them right to left.",
+      "statement": "Read n (2-9). Print n rows of n space-separated numbers filled in snake order: row 0 counts up 1..n; row 1 walks back down 2n..n+1; row 2 counts up n+1..2n; alternating forever.\n\nExample n = 4 rows: 1 2 3 4 then 8 7 6 5.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n snake rows.",
+      "constraints": "2 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nfor r in range(n):\n    # TODO: even r -> ascending r*n+1..; odd r -> descending (r+1)*n..\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "1 2 3 4\n8 7 6 5\n9 10 11 12\n16 15 14 13",
+          "explanation": "The finger maze: right, left, right, left."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "1 2 3 4\n8 7 6 5\n9 10 11 12\n16 15 14 13",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1 2\n4 3",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1 2 3\n6 5 4\n7 8 9",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1 2 3 4 5\n10 9 8 7 6\n11 12 13 14 15\n20 19 18 17 16\n21 22 23 24 25",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The cell value on even rows is r * n + j (j ascending 1..n).",
+        "The cell value on odd rows is (r + 1) * n - j + 1 (still j ascending 1..n!).",
+        "Keep values space separated - numbers can go two digits wide."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor r in range(n):\n    row = []\n    for j in range(1, n + 1):\n        if r % 2 == 0:\n            row.append(str(r * n + j))\n        else:\n            row.append(str((r + 1) * n - j + 1))\n    print(' '.join(row))",
+        "explanationEn": "One j-loop feeds either formula by row parity; the list fills in print order either way because the formula itself reverses.",
+        "explanationHi": "Even row me seedha count, odd row me formula hi ulta kar deta hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "grids",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\nfor r in range(n):\n    # TODO: even r -> ascending r*n+1..; odd r -> descending (r+1)*n..\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l2-07-plus-shape",
+      "title": "Plus Shape",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Draw a symmetric cross inside a square.",
+      "concept": "Cell (r, c) 0-based is a star when r == mid or c == mid (mid = n // 2); spaces elsewhere.",
+      "statement": "Read odd n (3-9). Print a plus sign of stars inside an n by n field of spaces: the middle row and the middle column are ALL stars; all other cells are spaces.\n\nExample n = 5:\n  *  \n  *  \n*****\n  *  \n  *  ",
+      "inputFormat": "One odd integer.",
+      "outputFormat": "The plus shape.",
+      "constraints": "3 to 9, odd only",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    # TODO: star when r == mid or c == mid\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "  *  \n  *  \n*****\n  *  \n  *  ",
+          "explanation": "Vertical bar meets horizontal bar at the exact center."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "  *  \n  *  \n*****\n  *  \n  *  ",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": " *\n***\n *",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "   *   \n   *   \n   *   \n*******\n   *   \n   *   \n   *   ",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "    *    \n    *    \n    *    \n    *    \n*********\n    *    \n    *    \n    *    \n    *    ",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The condition is r == mid or c == mid - a two-way OR like the X pattern.",
+        "Arm rows render identically - no special case is needed for any single row.",
+        "Internal spaces ARE part of the shape (grade them like real cells)."
+      ],
+      "solution": {
+        "code": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    row = ''\n    for c in range(n):\n        row += '*' if r == mid or c == mid else ' '\n    print(row)",
+        "explanationEn": "Center-cross predicates: one cell test distinguishes arms from background; the shape writes itself.",
+        "explanationHi": "mid row ya mid col par * ; warna space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "shapes",
+        "cell-based"
+      ],
+      "starterCode": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    # TODO: star when r == mid or c == mid\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l3-01-ring-square",
+      "title": "Ring Square",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Concentric numbered rings in a square.",
+      "concept": "Cell (i, j) 0-based holds min(i, j, n-1-i, n-1-j) + 1 - the ring distance.",
+      "statement": "Read n (1-9). Print n rows of n SPACE-SEPARATED values; the value at row i, col j (0-based) is min(i, j, n-1-i, n-1-j) + 1 (1 for the outer ring, 2 for the next, and so on).\n\nExample n = 4:\n1 1 1 1\n1 2 2 1\n1 2 2 1\n1 1 1 1",
+      "inputFormat": "One integer.",
+      "outputFormat": "n ring rows.",
+      "constraints": "1 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nfor i in range(n):\n    # TODO: value = min(i, j, n-1-i, n-1-j) + 1\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "1 1 1 1\n1 2 2 1\n1 2 2 1\n1 1 1 1",
+          "explanation": "Distance to the nearest border decides the ring number."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "1 1 1 1\n1 2 2 1\n1 2 2 1\n1 1 1 1",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1 1 1 1 1\n1 2 2 2 1\n1 2 3 2 1\n1 2 2 2 1\n1 1 1 1 1",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1 1 1\n1 2 1\n1 1 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The 4-way minimum IS the ring number: min(i, j, n - 1 - i, n - 1 - j) + 1.",
+        "Ring 2 cells sit exactly one step inside ring 1; ring 3 is two steps inside, and so on.",
+        "For n = 3 the center cell is the only ring-2 cell; everything else is ring 1."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    row = []\n    for j in range(n):\n        row.append(str(min(i, j, n - 1 - i, n - 1 - j) + 1))\n    print(' '.join(row))",
+        "explanationEn": "Space-separated ring values come from the 4-way minimum; no branch bookkeeping required.",
+        "explanationHi": "Chaar distance ka min hi ring number deta hai +1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "grids",
+        "geometry"
+      ],
+      "starterCode": "n = int(input())\nfor i in range(n):\n    # TODO: value = min(i, j, n-1-i, n-1-j) + 1\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l3-02-framed-cross",
+      "title": "Framed Cross",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Overlay a boundary frame and a plus cross.",
+      "concept": "Cell (r, c) is a star when r or c sits at an edge OR equals the middle index; the frame and the cross merge into a window-pane grid.",
+      "statement": "Read odd n (3-9). Print an n by n grid where a star appears when the cell is on the outer border (row 0, row n-1, column 0, or column n-1) OR on the middle row OR on the middle column. Everything else is a space.\n\nExample n = 5:\n*****\n* * *\n*****\n* * *\n*****",
+      "inputFormat": "One odd integer.",
+      "outputFormat": "The framed cross.",
+      "constraints": "3 to 9, odd only",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    # TODO: border OR cross decides the star\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "*****\n* * *\n*****\n* * *\n*****",
+          "explanation": "Side border columns 0 and 4 stay starred in every row, so interior rows read * * *."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "*****\n* * *\n*****\n* * *\n*****",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "***\n***\n***",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "*******\n*  *  *\n*  *  *\n*******\n*  *  *\n*  *  *\n*******",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "*********\n*   *   *\n*   *   *\n*   *   *\n*********\n*   *   *\n*   *   *\n*   *   *\n*********",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Border test: r == 0 or r == n - 1 or c == 0 or c == n - 1.",
+        "Cross test: r == mid or c == mid.",
+        "n = 3 fills the frame entirely (cross and border overlap everywhere)."
+      ],
+      "solution": {
+        "code": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    row = ''\n    for c in range(n):\n        border = r == 0 or r == n - 1 or c == 0 or c == n - 1\n        cross = r == mid or c == mid\n        row += '*' if border or cross else ' '\n    print(row)",
+        "explanationEn": "Two shape predicates OR together at each cell: the frame test plus the cross test, merged in one decision.",
+        "explanationHi": "Border ya cross me se sirf ek hit par bhi * ; kisi me bhi space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "shapes",
+        "cell-based"
+      ],
+      "starterCode": "n = int(input())\nmid = n // 2\nfor r in range(n):\n    # TODO: border OR cross decides the star\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l3-03-multiples-triangle",
+      "title": "Multiples Triangle",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Triangularize a times table.",
+      "concept": "Row i (1-based) lists the multiples of i from i*1 up to i*i, space separated.",
+      "statement": "Read n (1-9). Print n rows: row i contains i space-separated numbers - the multiples of i: i*1, i*2, ..., i*i.\n\nExample n = 4:\n1\n2 4\n3 6 9\n4 8 12 16",
+      "inputFormat": "One integer.",
+      "outputFormat": "n multiples rows.",
+      "constraints": "1 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nfor i in range(1, n + 1):\n    # TODO: row of i multiples, space separated\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "1\n2 4\n3 6 9\n4 8 12 16",
+          "explanation": "Row i times i cells wide, value i*j."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "1\n2 4\n3 6 9\n4 8 12 16",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "1\n2 4\n3 6 9\n4 8 12 16\n5 10 15 20 25",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "1\n2 4\n3 6 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The cell value is i * j with j running 1..i.",
+        "Join with ' '.join over the string list, or manage a first-space flag.",
+        "Numbers may turn two-digit at row 4+."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(1, n + 1):\n    row = [str(i * j) for j in range(1, i + 1)]\n    print(' '.join(row))",
+        "explanationEn": "The list comprehension makes the row in one shot from the row multiplier; joining handles every separator.",
+        "explanationHi": "Row i ka factor; i*j list banake join karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "triangle",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\nfor i in range(1, n + 1):\n    # TODO: row of i multiples, space separated\n    pass\n"
+    },
+    {
+      "id": "py-patterns-l3-04-coordinate-sum-grid",
+      "title": "Coordinate Sum Grid",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Map row-plus-column sums onto a square.",
+      "concept": "Cell (i, j) 0-based holds i + j; square n by n, space separated.",
+      "statement": "Read n (1-9). Print n rows of n space-separated sums: the value at row i, column j (0-based) is i + j. So row 0 counts from 0 and every next row starts and ends one higher.\n\nExample n = 3:\n0 1 2\n1 2 3\n2 3 4",
+      "inputFormat": "One integer.",
+      "outputFormat": "n rows of sums.",
+      "constraints": "1 to 9",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\n# TODO: value at (i, j) = i + j\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "0 1 2\n1 2 3\n2 3 4",
+          "explanation": "Anti-diagonals share the same sum - look at the constant diagonals."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "0 1 2\n1 2 3\n2 3 4",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "0 1 2 3\n1 2 3 4\n2 3 4 5\n3 4 5 6",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "0 1 2 3 4\n1 2 3 4 5\n2 3 4 5 6\n3 4 5 6 7\n4 5 6 7 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The loop indices ARE the cell values - no extra arithmetic.",
+        "Each anti-diagonal holds one constant value.",
+        "Row 0 starts at 0 (both coordinates zero-based)."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor i in range(n):\n    row = []\n    for j in range(n):\n        row.append(str(i + j))\n    print(' '.join(row))",
+        "explanationEn": "Pure coordinate math: the sum of the two loop counters defines each cell, which naturally produces the diagonal bands.",
+        "explanationHi": "i + j hi cell; zero-based indexing se shuru."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "grids",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n# TODO: value at (i, j) = i + j\n"
+    },
+    {
+      "id": "py-patterns-l3-05-signal-histogram",
+      "title": "Signal Histogram",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Rotate bar heights into horizontal rows.",
+      "concept": "Row k of the output corresponds to height level max - k; a column prints # exactly when its data height reaches that level.",
+      "statement": "Read n (1-12) on line 1, then n heights (1-9) on line 2. Find the max height M. Print M rows (top row first): row k (k = 0..M-1) has, for EACH of the n columns (left to right), a # when the height at that column is at least M - k, otherwise a space.\n\nExample heights 3 1 2 (M = 3):\n#  \n# #\n###\n(note: row 1 is # followed by two spaces for the two shorter bars)",
+      "inputFormat": "Line 1: n. Line 2: n heights.",
+      "outputFormat": "M histogram rows, top first.",
+      "constraints": "1 to 12 columns; heights 1 to 9",
+      "complexity": "O(n * M)",
+      "starterBody": "n = int(input())\nheights = list(map(int, input().split()))\nm = max(heights)\n# TODO: for level in m down to 1: row of # or space per column\n",
+      "examples": [
+        {
+          "input": "3\n3 1 2",
+          "output": "#  \n# #\n###",
+          "explanation": "Top row only bar 1 reaches 3; middle row bars 1 and 3 reach 2; bottom full."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\n3 1 2",
+          "output": "#  \n# #\n###",
+          "hidden": false
+        },
+        {
+          "input": "2\n2 2",
+          "output": "##\n##",
+          "hidden": true
+        },
+        {
+          "input": "1\n5",
+          "output": "#\n#\n#\n#\n#",
+          "hidden": true
+        },
+        {
+          "input": "4\n1 2 4 3",
+          "output": "  #\n  ##\n ###\n####",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Level check for row k: print # when height >= M - k.",
+        "Leading spaces matter - bar gaps show up as real cells.",
+        "Trailing spaces may appear in your output; the checker trims them, so concentrate on the leading cells."
+      ],
+      "solution": {
+        "code": "n = int(input())\nheights = list(map(int, input().split()))\nm = max(heights)\nfor k in range(m):\n    row = ''\n    for h in heights:\n        if h >= m - k:\n            row += '#'\n        else:\n            row += ' '\n    print(row)",
+        "explanationEn": "Rotated printing: rows walk top-down through levels; the level membership test supplies each cell.",
+        "explanationHi": "Level M-k tak pahunchne wale bars # ; warna space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "histogram",
+        "data"
+      ],
+      "starterCode": "n = int(input())\nheights = list(map(int, input().split()))\nm = max(heights)\n# TODO: for level in m down to 1: row of # or space per column\n"
+    },
+    {
+      "id": "py-patterns-l1-21-alternating-star-dash",
+      "title": "Alternating Star-Dash Grid",
+      "level": 1,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Use row and column parity inside a nested loop.",
+      "concept": "The character at (row, column) depends on (row + column) parity.",
+      "statement": "Read n. Print an n by n grid. A cell is * when row + column is even and - otherwise. Rows and columns are 0-based.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines, each with n characters and no spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: loop over rows and columns; choose * or - from (row + column) % 2\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "*-*\n-*-\n*-*",
+          "explanation": "The pattern alternates in both directions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "*-*-\n-*-*\n*-*-\n-*-*",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "*-\n-*",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The top-left cell is (0, 0), so it must be a star.",
+        "No spaces are printed between cells."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor row in range(n):\n    print(\"\".join(\"*\" if (row + col) % 2 == 0 else \"-\" for col in range(n)))",
+        "explanationEn": "A nested loop visits every cell once. The parity test makes the diagonal bands alternate without storing a grid.",
+        "explanationHi": "Har cell par (row + column) % 2 check karo; even par star, odd par dash."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "parity"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l2-22-consecutive-integer-pyramid",
+      "title": "Consecutive Integer Pyramid",
+      "level": 2,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Carry a counter across rows of a growing triangle.",
+      "concept": "A single counter outside both loops continues across row boundaries.",
+      "statement": "Read n. Print n rows. Row i contains i integers separated by single spaces, using the consecutive values 1, 2, 3, ... across the whole triangle.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines with space-separated integers and no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: keep one counter, print i values on row i and increment across rows\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n2 3\n4 5 6",
+          "explanation": "The counter continues from row to row."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n2 3\n4 5 6\n7 8 9 10",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n2 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Do not reset the counter at the start of each row.",
+        "Print a space before every value except the first in its row."
+      ],
+      "solution": {
+        "code": "n = int(input())\nvalue = 1\nfor row in range(1, n + 1):\n    line = []\n    for _ in range(row):\n        line.append(str(value))\n        value += 1\n    print(\" \".join(line))",
+        "explanationEn": "The outer loop controls rows and the inner loop controls how many values the row receives. The counter is shared state between them.",
+        "explanationHi": "Counter ko row ke bahar rakho; har value print karke increment karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "counter"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l2-23-multiplication-triangle",
+      "title": "Multiplication Table Triangle",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Use the row number as a multiplier inside a nested loop.",
+      "concept": "A lower-triangular table prints i products on row i.",
+      "statement": "Read n. Row i must print the products i*1, i*2, ..., i*i separated by single spaces. Print n rows in total.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated integers, no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: for row i, print i products from i*1 through i*i\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n2 4\n3 6 9",
+          "explanation": "Row 3 stops at 3*3 = 9."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n2 4\n3 6 9\n4 8 12 16",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n2 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The inner loop runs from 1 to row, not from 1 to n.",
+        "The product is row * col."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor row in range(1, n + 1):\n    print(\" \".join(str(row * col) for col in range(1, row + 1)))",
+        "explanationEn": "This is a direct nested-loop translation of a multiplication table restricted to its lower triangle.",
+        "explanationHi": "Row i par i values print karo: i*1 se i*i tak."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "multiplication"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l2-24-odd-number-triangle",
+      "title": "Odd Sequence Triangle",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Generate a continuous odd-number sequence across rows.",
+      "concept": "Odd numbers advance by two, so the next value is current + 2.",
+      "statement": "Read n. Row i contains i odd numbers separated by single spaces. Start at 1 and continue the odd sequence across the whole triangle.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated odd integers, no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: keep one odd counter, print i values on row i and add 2 after each value\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1\n3 5\n7 9 11",
+          "explanation": "The odd sequence continues across rows."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1\n3 5\n7 9 11\n13 15 17 19",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1\n3 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The counter starts at 1 and increases by 2, not by 1.",
+        "Do not reset the counter when a new row begins."
+      ],
+      "solution": {
+        "code": "n = int(input())\nodd = 1\nfor row in range(1, n + 1):\n    values = []\n    for _ in range(row):\n        values.append(str(odd))\n        odd += 2\n    print(\" \".join(values))",
+        "explanationEn": "The same shared-counter pattern as the consecutive pyramid works here, with a step of two instead of one.",
+        "explanationHi": "Odd counter 1 se shuru karo; har print ke baad 2 add karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "nested-loops",
+        "odd-numbers"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l2-25-right-aligned-inverted-triangle",
+      "title": "Right-Aligned Inverted Triangle",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Combine leading spaces with a shrinking star row.",
+      "concept": "Row i needs i leading spaces and n - i stars.",
+      "statement": "Read n. Print an inverted right triangle of stars, aligned to the right. Row i (0-based) has i leading spaces followed by n - i stars.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of spaces and stars, with no trailing spaces.",
+      "constraints": "1 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: for each row print the required spaces, then the remaining stars\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "***\n **\n  *",
+          "explanation": "The stars shrink while the leading gap grows."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "****\n ***\n  **\n   *",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "**\n *",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Row 0 has no leading spaces and n stars.",
+        "The last row has n-1 spaces and one star."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor row in range(n):\n    print(\" \" * row + \"*\" * (n - row))",
+        "explanationEn": "Two inner loops per row handle the gap and the stars. Their lengths always add up to n.",
+        "explanationHi": "Row i par i spaces aur n-i stars print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "spaces",
+        "stars"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l3-26-hollow-square-diagonals",
+      "title": "Hollow Square With Diagonals",
+      "level": 3,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Combine border and diagonal conditions in one grid.",
+      "concept": "A cell is filled when it lies on the border, the main diagonal or the anti-diagonal.",
+      "statement": "Read n. Print an n by n grid. Print * when a cell is on the border, on the main diagonal (row == column), or on the anti-diagonal (row + column == n - 1). Print a space otherwise.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines, each with n characters and no trailing spaces.",
+      "constraints": "3 <= n <= 20.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: for every cell, test border OR main diagonal OR anti-diagonal\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "*****\n** **\n* * *\n** **\n*****",
+          "explanation": "The border and both diagonals are filled."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "***\n***\n***",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "****\n****\n****\n****",
+          "hidden": false
+        },
+        {
+          "input": "6",
+          "output": "******\n**  **\n* ** *\n* ** *\n**  **\n******",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write one boolean expression for the three conditions.",
+        "The anti-diagonal condition is row + column == n - 1."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor row in range(n):\n    line = []\n    for col in range(n):\n        border = row == 0 or row == n - 1 or col == 0 or col == n - 1\n        diagonal = row == col or row + col == n - 1\n        line.append(\"*\" if border or diagonal else \" \")\n    print(\"\".join(line))",
+        "explanationEn": "The grid is generated directly from its geometry. No arrays are needed because each cell is decided independently.",
+        "explanationHi": "Border ya i == j ya i + j == n - 1 par star; warna space."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "matrix",
+        "diagonals",
+        "conditions"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l3-27-spiral-number-square",
+      "title": "Spiral Number Square",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Fill a matrix while shrinking four boundaries.",
+      "concept": "A clockwise spiral is four directional passes followed by boundary shrinkage.",
+      "statement": "Read n. Fill an n by n matrix with 1, 2, 3, ... in clockwise spiral order starting at the top-left cell and moving right. Print the matrix with single spaces between values.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of n space-separated integers, no trailing spaces.",
+      "constraints": "1 <= n <= 6.",
+      "complexity": "O(n^2) time, O(n^2) space.",
+      "starterCode": "# TODO: keep top, bottom, left and right boundaries; fill right, down, left, up and shrink\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 2 3\n8 9 4\n7 6 5",
+          "explanation": "The numbers travel around the outer ring and finish in the centre."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "1 2\n4 3",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1 2 3 4\n12 13 14 5\n11 16 15 6\n10 9 8 7",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "After filling the top row, move the top boundary down.",
+        "Guard the bottom row and left column passes so a single remaining row or column is not filled twice."
+      ],
+      "solution": {
+        "code": "n = int(input())\nmatrix = [[0] * n for _ in range(n)]\ntop, bottom, left, right = 0, n - 1, 0, n - 1\nvalue = 1\nwhile top <= bottom and left <= right:\n    for col in range(left, right + 1):\n        matrix[top][col] = value\n        value += 1\n    top += 1\n    for row in range(top, bottom + 1):\n        matrix[row][right] = value\n        value += 1\n    right -= 1\n    if top <= bottom:\n        for col in range(right, left - 1, -1):\n            matrix[bottom][col] = value\n            value += 1\n        bottom -= 1\n    if left <= right:\n        for row in range(bottom, top - 1, -1):\n            matrix[row][left] = value\n            value += 1\n        left += 1\nfor row in matrix:\n    print(\" \".join(map(str, row)))",
+        "explanationEn": "The four boundaries describe the unfilled rectangle. Each pass fills one side and shrinks that side, so every cell is written exactly once.",
+        "explanationHi": "Top, bottom, left, right boundaries rakho; right, down, left, up fill karke boundaries shrink karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "matrix",
+        "spiral",
+        "boundaries"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l3-28-number-hourglass",
+      "title": "Number Hourglass",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Build a symmetric pattern with two mirrored halves.",
+      "concept": "The top half shrinks its width while increasing indentation; the bottom half mirrors it.",
+      "statement": "Read n. Print a number hourglass. For i from 1 to n, print i-1 spaces followed by the numbers 1 through n-i+1 separated by spaces. Then mirror the rows for i from n-1 down to 1.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "2n-1 lines of numbers with leading spaces and no trailing spaces.",
+      "constraints": "1 <= n <= 9.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: write a helper for one row, then run the top and bottom halves\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "1 2 3\n 1 2\n  1\n 1 2\n1 2 3",
+          "explanation": "The middle row is the single 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "1 2\n 1\n1 2",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "1 2 3 4\n 1 2 3\n  1 2\n   1\n  1 2\n 1 2 3\n1 2 3 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A row for width w has n-w leading spaces and numbers 1..w.",
+        "The bottom half repeats the top widths in reverse, excluding the width-1 middle row."
+      ],
+      "solution": {
+        "code": "def print_row(n, width):\n    print(\" \" * (n - width) + \" \".join(str(value) for value in range(1, width + 1)))\n\n\nn = int(input())\nfor width in range(n, 0, -1):\n    print_row(n, width)\nfor width in range(2, n + 1):\n    print_row(n, width)",
+        "explanationEn": "The pattern is two triangles sharing a tip. Factoring row printing into a helper keeps the two halves symmetrical.",
+        "explanationHi": "Top half me width n se 1 tak, bottom half me 1 se n tak; har row me n-width spaces."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "symmetry",
+        "nested-loops"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l2-29-alternating-alphabet-triangle",
+      "title": "Alternating Case Alphabet Triangle",
+      "level": 2,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Carry a letter counter across rows and alternate its case.",
+      "concept": "The alphabet sequence advances continuously; only the displayed case changes per row.",
+      "statement": "Read n. Row i contains i letters separated by single spaces. Letters advance alphabetically across the whole triangle, starting at A. Odd-numbered rows print uppercase letters; even-numbered rows print lowercase letters.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines of space-separated letters, no trailing spaces.",
+      "constraints": "1 <= n <= 26 and the total number of letters does not exceed 26.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: keep a letter counter; on odd rows print uppercase, on even rows lowercase\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nb c\nD E F",
+          "explanation": "The sequence advances while the case follows the row number."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "A\nb c",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "A\nb c\nD E F\ng h i j\nK L M N O",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Advance the alphabet counter even when the displayed case changes.",
+        "In C, uppercase letters start at A and lowercase letters start at a."
+      ],
+      "solution": {
+        "code": "n = int(input())\nletter = ord('A')\nfor row in range(1, n + 1):\n    values = []\n    for _ in range(row):\n        shown = chr(letter) if row % 2 == 1 else chr(letter).lower()\n        values.append(shown)\n        letter += 1\n    print(\" \".join(values))",
+        "explanationEn": "The row parity controls case, while a separate counter controls which letter is next. Keeping those concerns separate avoids mistakes.",
+        "explanationHi": "Letter counter continuous rakho; odd row uppercase, even row lowercase print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "alphabet",
+        "case",
+        "counter"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-patterns-l3-30-hollow-number-pyramid",
+      "title": "Hollow Number Pyramid",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Combine centring, hollow interior rows and a solid base.",
+      "concept": "Hollow rows print only their edge values; the base closes the shape.",
+      "statement": "Read n. Print a hollow number pyramid. Row 1 prints a centred 1. Each middle row i prints a centred i, then spaces, then i again. The final row prints 1 2 ... n ... 2 1 as a solid base.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "n lines with leading spaces and numbers, no trailing spaces.",
+      "constraints": "1 <= n <= 9.",
+      "complexity": "O(n^2) time, O(1) extra space.",
+      "starterCode": "# TODO: centre each row with n-i spaces; special-case the first and last rows\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "   1\n  2 2\n 3   3\n1 2 3 4 3 2 1",
+          "explanation": "The middle rows are hollow and the base is solid."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": " 1\n1 2 1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "  1\n 2 2\n1 2 3 2 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first row has no inner gap; the last row has no leading spaces.",
+        "Middle row i has 2*i - 3 spaces between its two copies of i."
+      ],
+      "solution": {
+        "code": "n = int(input())\nfor row in range(1, n + 1):\n    line = \" \" * (n - row)\n    if row == 1:\n        line += \"1\"\n    elif row == n:\n        values = [str(value) for value in range(1, n + 1)]\n        values += [str(value) for value in range(n - 1, 0, -1)]\n        line += \" \".join(values)\n    else:\n        line += str(row) + \" \" * (2 * row - 3) + str(row)\n    print(line)",
+        "explanationEn": "Three row shapes are needed: the apex, the hollow middle and the solid base. Handling them separately keeps each condition clear.",
+        "explanationHi": "Pehli row centred 1; beech ki rows me i + gap + i; aakhri row solid base."
+      },
+      "edgeCases": [],
+      "tags": [
+        "patterns",
+        "pyramid",
+        "hollow",
+        "conditions"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Patterns and Loop Fundamentals",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

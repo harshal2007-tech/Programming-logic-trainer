@@ -1,0 +1,1512 @@
+{
+  "language": "python",
+  "topic": {
+    "id": "py-oop-classes",
+    "name": "OOP: Classes",
+    "description": "Python classes from the inside out: init fields and methods, per-instance counters, clamped mutations, method chaining that returns self, __str__ rendering, list-carrying objects, tolerance compares between two objects, state toggles, __add__ dunders, class-attribute pools, guarded operations with fault tallies, object composition, method overriding and a NotImplementedError base shape.",
+    "sort_order": 14
+  },
+  "questions": [
+    {
+      "id": "py-oop-classes-l1-01-cat-class",
+      "title": "Cat Class",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Declare a class with __init__ and one method.",
+      "concept": "The constructor stores the name on self; the method reads it back when called.",
+      "statement": "Define class Cat:\n\n- __init__ takes one parameter name and stores it on the object.\n- speak() prints exactly: Cat: <name> is ready\n\nRead one word (the cat name) from input, build a Cat, and call speak().\n\nExample: input Simba prints Cat: Simba is ready",
+      "inputFormat": "One word (1-15 chars, no spaces).",
+      "outputFormat": "One Cat: line.",
+      "constraints": "Name 1-15 chars",
+      "complexity": "O(1)",
+      "starterBody": "name = input()\n\nclass Cat:\n    def __init__(self, name):\n        # TODO: store name on self\n        pass\n\n    def speak(self):\n        # TODO: print Cat: <name> is ready\n        pass\n\n# TODO: build the Cat and call speak()\n",
+      "examples": [
+        {
+          "input": "Simba",
+          "output": "Cat: Simba is ready",
+          "explanation": "The constructor saves Simba; speak() reports it."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Simba",
+          "output": "Cat: Simba is ready",
+          "hidden": false
+        },
+        {
+          "input": "Manu",
+          "output": "Cat: Manu is ready",
+          "hidden": true
+        },
+        {
+          "input": "Whiskers",
+          "output": "Cat: Whiskers is ready",
+          "hidden": true
+        },
+        {
+          "input": "Tiger",
+          "output": "Cat: Tiger is ready",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "self.name = name inside __init__ is the whole storage job.",
+        "speak() builds its line from self.name - not from any outer variable.",
+        "Create the object with c = Cat(name) then call c.speak()."
+      ],
+      "solution": {
+        "code": "name = input()\n\nclass Cat:\n    def __init__(self, name):\n        self.name = name\n\n    def speak(self):\n        print('Cat: ' + self.name + ' is ready')\n\nc = Cat(name)\nc.speak()",
+        "explanationEn": "The class carries no data itself; each instance owns its name after __init__ assigns it onto self.",
+        "explanationHi": "self.name me naam save; speak() usi se chhapta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "classes"
+      ],
+      "starterCode": "name = input()\n\nclass Cat:\n    def __init__(self, name):\n        # TODO: store name on self\n        pass\n\n    def speak(self):\n        # TODO: print Cat: <name> is ready\n        pass\n\n# TODO: build the Cat and call speak()\n"
+    },
+    {
+      "id": "py-oop-classes-l1-02-bike-report",
+      "title": "Bike Report",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Store two fields of different kinds.",
+      "concept": "One __init__ saves a string and an int side by side; the method mixes both into one line.",
+      "statement": "Define class Bike:\n\n- __init__ takes brand (a word) and kmph (an integer) and stores both.\n- report() prints exactly: Bike <brand> runs <kmph> km/h\n\nRead one line containing the brand and the speed, build the Bike, and call report().\n\nExample: input Hero 60 prints Bike Hero runs 60 km/h",
+      "inputFormat": "One line: brand and kmph.",
+      "outputFormat": "One Bike line.",
+      "constraints": "Brand 1-12 chars; 0 <= kmph <= 200",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Bike:\n    def __init__(self, brand, kmph):\n        # TODO: save both values on self\n        pass\n\n    def report(self):\n        # TODO: print Bike <brand> runs <kmph> km/h\n        pass\n\n# TODO: build the Bike and call report()\n",
+      "examples": [
+        {
+          "input": "Hero 60",
+          "output": "Bike Hero runs 60 km/h",
+          "explanation": "Brand and speed both ride in one constructor call."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Hero 60",
+          "output": "Bike Hero runs 60 km/h",
+          "hidden": false
+        },
+        {
+          "input": "Splendor 70",
+          "output": "Bike Splendor runs 70 km/h",
+          "hidden": true
+        },
+        {
+          "input": "KTM 90",
+          "output": "Bike KTM runs 90 km/h",
+          "hidden": true
+        },
+        {
+          "input": "Jawa 80",
+          "output": "Bike Jawa runs 80 km/h",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "parts[0] is the brand; int(parts[1]) is the speed.",
+        "Convert the speed to a string when the report glues it in.",
+        "One constructor call passes both values in order."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Bike:\n    def __init__(self, brand, kmph):\n        self.brand = brand\n        self.kmph = kmph\n\n    def report(self):\n        print('Bike ' + self.brand + ' runs ' + str(self.kmph) + ' km/h')\n\nb = Bike(parts[0], int(parts[1]))\nb.report()",
+        "explanationEn": "Two typed fields live together on one object; the report is just a formatted read-back.",
+        "explanationHi": "Do fields (brand, kmph), report dono ko jodta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "classes"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Bike:\n    def __init__(self, brand, kmph):\n        # TODO: save both values on self\n        pass\n\n    def report(self):\n        # TODO: print Bike <brand> runs <kmph> km/h\n        pass\n\n# TODO: build the Bike and call report()\n"
+    },
+    {
+      "id": "py-oop-classes-l1-03-stamp-counter",
+      "title": "Stamp Counter",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Keep a per-object counter that grows on each call.",
+      "concept": "The count starts at zero in __init__ and gains one per stamp() call - the object remembers its own history.",
+      "statement": "Define class Stamp:\n\n- __init__ takes label and starts an internal count at 0.\n- stamp() increases the count by one and prints: <label> #<count>\n\nRead one line: a label (one word) and how many stamps k (1-8). Build the Stamp and call stamp() exactly k times.\n\nExample: input Admit 2 prints two lines: Admit #1 then Admit #2",
+      "inputFormat": "One line: label and k.",
+      "outputFormat": "k stamp lines.",
+      "constraints": "Label 1-10 chars; 1 <= k <= 8",
+      "complexity": "O(k)",
+      "starterBody": "parts = input().split()\n\nclass Stamp:\n    def __init__(self, label):\n        # TODO: save label; start count at 0\n        pass\n\n    def stamp(self):\n        # TODO: bump count and print <label> #<count>\n        pass\n\n# TODO: build the object, then stamp k times\n",
+      "examples": [
+        {
+          "input": "Admit 2",
+          "output": "Admit #1\nAdmit #2",
+          "explanation": "The object counts for itself - no outside tally."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Admit 2",
+          "output": "Admit #1\nAdmit #2",
+          "hidden": false
+        },
+        {
+          "input": "SOLD 3",
+          "output": "SOLD #1\nSOLD #2\nSOLD #3",
+          "hidden": true
+        },
+        {
+          "input": "OK 1",
+          "output": "OK #1",
+          "hidden": true
+        },
+        {
+          "input": "Go 4",
+          "output": "Go #1\nGo #2\nGo #3\nGo #4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "self.count = 0 happens once, in the constructor.",
+        "Every stamp() does self.count += 1 BEFORE printing.",
+        "A plain for loop in main runs the method k times."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Stamp:\n    def __init__(self, label):\n        self.label = label\n        self.count = 0\n\n    def stamp(self):\n        self.count += 1\n        print(self.label + ' #' + str(self.count))\n\ns = Stamp(parts[0])\nfor _ in range(int(parts[1])):\n    s.stamp()",
+        "explanationEn": "State inside the object survives between calls - that persistence is what makes the numbering grow.",
+        "explanationHi": "count object ke andar tikta hai; har stamp me badhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "state"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Stamp:\n    def __init__(self, label):\n        # TODO: save label; start count at 0\n        pass\n\n    def stamp(self):\n        # TODO: bump count and print <label> #<count>\n        pass\n\n# TODO: build the object, then stamp k times\n"
+    },
+    {
+      "id": "py-oop-classes-l1-04-robot-mode",
+      "title": "Robot Mode",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Format an id with a prefix letter.",
+      "concept": "The object stores its id and mode; the status line glues a capital R onto the id.",
+      "statement": "Define class Robot:\n\n- __init__ takes rid (a word of digits like 7) and mode (a word) and stores both.\n- status() prints exactly: R<rid>: <mode>\n\nRead one line: the robot id and its mode. Build the Robot and call status().\n\nExample: input 7 walk prints R7: walk",
+      "inputFormat": "One line: id and mode.",
+      "outputFormat": "One R: line.",
+      "constraints": "Id 1-3 digit chars; mode 1-10 chars",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Robot:\n    def __init__(self, rid, mode):\n        # TODO: store both\n        pass\n\n    def status(self):\n        # TODO: print R<rid>: <mode>\n        pass\n\n# TODO: build and call\n",
+      "examples": [
+        {
+          "input": "7 walk",
+          "output": "R7: walk",
+          "explanation": "The R prefix concatenates onto the digit word."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 walk",
+          "output": "R7: walk",
+          "hidden": false
+        },
+        {
+          "input": "3 sleep",
+          "output": "R3: sleep",
+          "hidden": true
+        },
+        {
+          "input": "1 idle",
+          "output": "R1: idle",
+          "hidden": true
+        },
+        {
+          "input": "9 charge",
+          "output": "R9: charge",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Keeping rid as a WORD means no int conversion is needed at all.",
+        "The line is glitch-free if built as R + rid + colon + space + mode.",
+        "One space sits after the colon, before the mode."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Robot:\n    def __init__(self, rid, mode):\n        self.rid = rid\n        self.mode = mode\n\n    def status(self):\n        print('R' + self.rid + ': ' + self.mode)\n\nr = Robot(parts[0], parts[1])\nr.status()",
+        "explanationEn": "Pure-string fields keep the formatting arithmetic-free; the prefix is ordinary concatenation.",
+        "explanationHi": "R + rid + : + mode - seedha jod do."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "formatting"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Robot:\n    def __init__(self, rid, mode):\n        # TODO: store both\n        pass\n\n    def status(self):\n        # TODO: print R<rid>: <mode>\n        pass\n\n# TODO: build and call\n"
+    },
+    {
+      "id": "py-oop-classes-l1-05-circle-circ",
+      "title": "Circle Circumference",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Return a computed value from a method.",
+      "concept": "The constructor stores the radius; the method computes from it and RETURNS the answer.",
+      "statement": "Define class Circle (import math for pi):\n\n- __init__ takes radius and stores it.\n- circumference() RETURNS 2 * math.pi * radius.\n\nRead one integer radius (1-100). Build the Circle, call circumference(), and print with exactly TWO decimal digits: Circ: <value>\n\nExample: radius 3 gives about 18.8495 - Circ: 18.85",
+      "inputFormat": "One integer r.",
+      "outputFormat": "One Circ: line with two decimals.",
+      "constraints": "1 <= r <= 100",
+      "complexity": "O(1)",
+      "starterBody": "import math\n\nr = int(input())\n\nclass Circle:\n    def __init__(self, radius):\n        # TODO: store radius\n        pass\n\n    def circumference(self):\n        # TODO: return 2 * math.pi * self.radius\n        pass\n\n# TODO: print Circ: with two decimals\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Circ: 18.85",
+          "explanation": "2 times pi times 3, formatted down to two digits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Circ: 18.85",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Circ: 6.28",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Circ: 31.42",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Circ: 62.83",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Grab pi from the math module: math.pi.",
+        "The method returns the raw float; the .2f format shapes it at print time.",
+        "2 * math.pi * self.radius is one line."
+      ],
+      "solution": {
+        "code": "import math\n\nr = int(input())\n\nclass Circle:\n    def __init__(self, radius):\n        self.radius = radius\n\n    def circumference(self):\n        return 2 * math.pi * self.radius\n\nc = Circle(r)\nprint('Circ: ' + f\"{c.circumference():.2f}\")",
+        "explanationEn": "Methods that return values stay reusable: the class computes, the caller formats.",
+        "explanationHi": "Method value lake aata; print me .2f."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "math"
+      ],
+      "starterCode": "import math\n\nr = int(input())\n\nclass Circle:\n    def __init__(self, radius):\n        # TODO: store radius\n        pass\n\n    def circumference(self):\n        # TODO: return 2 * math.pi * self.radius\n        pass\n\n# TODO: print Circ: with two decimals\n"
+    },
+    {
+      "id": "py-oop-classes-l1-06-team-goal",
+      "title": "Team Goal",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Mutate a field through a method call.",
+      "concept": "score(k) pushes the stored goals up by k; the report reflects the AFTER value.",
+      "statement": "Define class Team:\n\n- __init__ takes name; goals start at 0.\n- score(k) adds k to the goals.\n- cheer() prints exactly: Team <name>: <goals>\n\nRead one line: team name (one word) and k (0-10). Build the Team, call score(k) once, then cheer().\n\nExample: input India 3 prints Team India: 3",
+      "inputFormat": "One line: name and k.",
+      "outputFormat": "One Team: line.",
+      "constraints": "Name 1-12 chars; 0 <= k <= 10",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Team:\n    def __init__(self, name):\n        # TODO: store name; goals start at 0\n        pass\n\n    def score(self, k):\n        # TODO: add k goals\n        pass\n\n    def cheer(self):\n        # TODO: print Team <name>: <goals>\n        pass\n\n# TODO: build, score once, cheer\n",
+      "examples": [
+        {
+          "input": "India 3",
+          "output": "Team India: 3",
+          "explanation": "Three goals land before the cheer reads them."
+        }
+      ],
+      "tests": [
+        {
+          "input": "India 3",
+          "output": "Team India: 3",
+          "hidden": false
+        },
+        {
+          "input": "NZ 2",
+          "output": "Team NZ: 2",
+          "hidden": true
+        },
+        {
+          "input": "Oz 1",
+          "output": "Team Oz: 1",
+          "hidden": true
+        },
+        {
+          "input": "SA 0",
+          "output": "Team SA: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Order matters: score BEFORE cheer, or the zero shows instead.",
+        "Zero goals is still a valid final line.",
+        "cheer converts the stored integer with str()."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Team:\n    def __init__(self, name):\n        self.name = name\n        self.goals = 0\n\n    def score(self, k):\n        self.goals += k\n\n    def cheer(self):\n        print('Team ' + self.name + ': ' + str(self.goals))\n\nt = Team(parts[0])\nt.score(int(parts[1]))\nt.cheer()",
+        "explanationEn": "The object starts clean at zero and reaches its final state only through the methods.",
+        "explanationHi": "Goals zero se shuru; score badhata, cheer dikhaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "mutation"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Team:\n    def __init__(self, name):\n        # TODO: store name; goals start at 0\n        pass\n\n    def score(self, k):\n        # TODO: add k goals\n        pass\n\n    def cheer(self):\n        # TODO: print Team <name>: <goals>\n        pass\n\n# TODO: build, score once, cheer\n"
+    },
+    {
+      "id": "py-oop-classes-l1-07-alarm-snooze",
+      "title": "Alarm Snoozes",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Let a method advance the object state.",
+      "concept": "snooze() moves the hour up by one; ring() reports the CURRENT hour each time it runs.",
+      "statement": "Define class Alarm:\n\n- __init__ takes hour.\n- ring() prints: Ring at <hour>:00\n- snooze() adds 1 to the hour.\n\nRead one line: starting hour (0-23) and k (0-5) extra rings. Print the FIRST ring, then k times: snooze once, ring again.\n\nExample: input 8 2 prints Ring at 8:00, Ring at 9:00, Ring at 10:00 (three lines)",
+      "inputFormat": "One line: hour and k.",
+      "outputFormat": "One ring line per chime (k + 1 lines).",
+      "constraints": "0 <= hour <= 23; 0 <= k <= 5 (hour rounds past 23 freely)",
+      "complexity": "O(k)",
+      "starterBody": "parts = input().split()\n\nclass Alarm:\n    def __init__(self, hour):\n        # TODO: store hour\n        pass\n\n    def ring(self):\n        # TODO: print Ring at <hour>:00\n        pass\n\n    def snooze(self):\n        # TODO: hour += 1\n        pass\n\n# TODO: first ring, then k snooze-ring pairs\n",
+      "examples": [
+        {
+          "input": "8 2",
+          "output": "Ring at 8:00\nRing at 9:00\nRing at 10:00",
+          "explanation": "Each snooze nudges the stored hour before the next ring."
+        }
+      ],
+      "tests": [
+        {
+          "input": "8 2",
+          "output": "Ring at 8:00\nRing at 9:00\nRing at 10:00",
+          "hidden": false
+        },
+        {
+          "input": "5 1",
+          "output": "Ring at 5:00\nRing at 6:00",
+          "hidden": true
+        },
+        {
+          "input": "11 3",
+          "output": "Ring at 11:00\nRing at 12:00\nRing at 13:00\nRing at 14:00",
+          "hidden": true
+        },
+        {
+          "input": "1 0",
+          "output": "Ring at 1:00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "No wrap-time logic: the number may pass 23 freely (k is tiny).",
+        "The loop body is exactly snooze() then ring().",
+        "k = 0 means the very first ring is the entire output."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Alarm:\n    def __init__(self, hour):\n        self.hour = hour\n\n    def ring(self):\n        print('Ring at ' + str(self.hour) + ':00')\n\n    def snooze(self):\n        self.hour += 1\n\na = Alarm(int(parts[0]))\nk = int(parts[1])\na.ring()\nfor _ in range(k):\n    a.snooze()\n    a.ring()",
+        "explanationEn": "One field advances step by step while the reporter re-reads it - the class is a tiny clock.",
+        "explanationHi": "snooze ek ghanta aage; ring naya time chhapta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "state"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Alarm:\n    def __init__(self, hour):\n        # TODO: store hour\n        pass\n\n    def ring(self):\n        # TODO: print Ring at <hour>:00\n        pass\n\n    def snooze(self):\n        # TODO: hour += 1\n        pass\n\n# TODO: first ring, then k snooze-ring pairs\n"
+    },
+    {
+      "id": "py-oop-classes-l1-08-fahrenheit-class",
+      "title": "Fahrenheit Object",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Wrap a value and convert through a method.",
+      "concept": "The stored Fahrenheit reading feeds the to_c formula; the object holds it, nothing recomputes by hand outside.",
+      "statement": "Define class Temp:\n\n- __init__ takes the Fahrenheit value f and stores it.\n- to_c() RETURNS (f - 32) * 5 / 9.\n\nRead one integer Fahrenheit value (-100 to 300). Build the Temp and print with exactly ONE decimal digit: C: <value>\n\nExample: 212 converts exactly to 100 - C: 100.0",
+      "inputFormat": "One integer (Fahrenheit).",
+      "outputFormat": "One C: line with one decimal digit.",
+      "constraints": "-100 <= f <= 300",
+      "complexity": "O(1)",
+      "starterBody": "f = int(input())\n\nclass Temp:\n    def __init__(self, f):\n        # TODO: store f\n        pass\n\n    def to_c(self):\n        # TODO: return (self.f - 32) * 5 / 9\n        pass\n\n# TODO: print C: with one decimal digit\n",
+      "examples": [
+        {
+          "input": "212",
+          "output": "C: 100.0",
+          "explanation": "Boiling point: exactly one hundred on the Celsius side."
+        }
+      ],
+      "tests": [
+        {
+          "input": "212",
+          "output": "C: 100.0",
+          "hidden": false
+        },
+        {
+          "input": "32",
+          "output": "C: 0.0",
+          "hidden": true
+        },
+        {
+          "input": "98",
+          "output": "C: 36.7",
+          "hidden": true
+        },
+        {
+          "input": "50",
+          "output": "C: 10.0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Division makes a float; .1f renders one decimal digit.",
+        "98 maps to 36.666... which formats as 36.7.",
+        "Freezing 32 maps to a clean 0.0."
+      ],
+      "solution": {
+        "code": "f = int(input())\n\nclass Temp:\n    def __init__(self, f):\n        self.f = f\n\n    def to_c(self):\n        return (self.f - 32) * 5 / 9\n\nt = Temp(f)\nprint('C: ' + f\"{t.to_c():.1f}\")",
+        "explanationEn": "The unit converter hides inside the class; the call site only asks for the answer.",
+        "explanationHi": "Class ke andar hi formula; C: print bahar."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "math"
+      ],
+      "starterCode": "f = int(input())\n\nclass Temp:\n    def __init__(self, f):\n        # TODO: store f\n        pass\n\n    def to_c(self):\n        # TODO: return (self.f - 32) * 5 / 9\n        pass\n\n# TODO: print C: with one decimal digit\n"
+    },
+    {
+      "id": "py-oop-classes-l1-09-pin-vault",
+      "title": "Pin Vault",
+      "level": 1,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Let a method compare inputs against held state.",
+      "concept": "The object keeps the secret private to itself; unlock() alone decides the verdict.",
+      "statement": "Define class Vault:\n\n- __init__ takes secret (an integer) and stores it.\n- unlock(attempt) prints Open when attempt EQUALS the secret, otherwise Locked.\n\nRead one line: the secret and one attempt (both integers). Build the Vault and call unlock once.\n\nExample: input 7 7 prints Open ; input 7 3 prints Locked",
+      "inputFormat": "One line: secret and attempt.",
+      "outputFormat": "One line: Open or Locked.",
+      "constraints": "0 <= secret, attempt <= 9999",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Vault:\n    def __init__(self, secret):\n        # TODO: store secret\n        pass\n\n    def unlock(self, attempt):\n        # TODO: compare and print the verdict\n        pass\n\n# TODO: build the vault, then try the attempt\n",
+      "examples": [
+        {
+          "input": "7 7",
+          "output": "Open",
+          "explanation": "Match means the door gives way."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 7",
+          "output": "Open",
+          "hidden": false
+        },
+        {
+          "input": "7 3",
+          "output": "Locked",
+          "hidden": true
+        },
+        {
+          "input": "12 12",
+          "output": "Open",
+          "hidden": true
+        },
+        {
+          "input": "99 1",
+          "output": "Locked",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The comparison happens INSIDE the method using self.secret.",
+        "Exactly one of the two prints runs per call.",
+        "No second attempt exists - one unlock call only."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Vault:\n    def __init__(self, secret):\n        self.secret = secret\n\n    def unlock(self, attempt):\n        if attempt == self.secret:\n            print('Open')\n        else:\n            print('Locked')\n\nv = Vault(int(parts[0]))\nv.unlock(int(parts[1]))",
+        "explanationEn": "Encapsulation in miniature: the secret lives only on the object and travels nowhere else.",
+        "explanationHi": "Secret object ke paas hai hi; match par Open."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "comparison"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Vault:\n    def __init__(self, secret):\n        # TODO: store secret\n        pass\n\n    def unlock(self, attempt):\n        # TODO: compare and print the verdict\n        pass\n\n# TODO: build the vault, then try the attempt\n"
+    },
+    {
+      "id": "py-oop-classes-l1-10-cake-blow",
+      "title": "Cake Candles Clamp",
+      "level": 1,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Reduce a field with a floor of zero.",
+      "concept": "max(0, candles - blown) clamps the number so over-blowing can never make it negative.",
+      "statement": "Define class Cake:\n\n- __init__ takes candles and stores it.\n- blow(n) reduces candles by n but NEVER below zero (clamp with max).\n- state() prints Gone when candles hit 0, otherwise Left: <candles>.\n\nRead one line: starting candles (0-50) and blown k (0-50). Build the Cake, blow once, then state().\n\nExample: input 5 2 prints Left: 3 ; input 3 4 still prints Gone (never negative)",
+      "inputFormat": "One line: candles and k.",
+      "outputFormat": "One line: Gone or Left:.",
+      "constraints": "0 <= candles, k <= 50",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Cake:\n    def __init__(self, candles):\n        # TODO: store candles\n        pass\n\n    def blow(self, n):\n        # TODO: reduce with a zero floor\n        pass\n\n    def state(self):\n        # TODO: Gone at zero, else Left: <candles>\n        pass\n\n# TODO: build, blow, state\n",
+      "examples": [
+        {
+          "input": "5 2",
+          "output": "Left: 3",
+          "explanation": "Two of five candles vanish."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 2",
+          "output": "Left: 3",
+          "hidden": false
+        },
+        {
+          "input": "5 5",
+          "output": "Gone",
+          "hidden": true
+        },
+        {
+          "input": "3 4",
+          "output": "Gone",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "Gone",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "self.candles = max(0, self.candles - n) is the entire blow body.",
+        "Blowing MORE than available still ends at exactly zero.",
+        "A cake starting at zero is already Gone."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Cake:\n    def __init__(self, candles):\n        self.candles = candles\n\n    def blow(self, n):\n        self.candles = max(0, self.candles - n)\n\n    def state(self):\n        if self.candles == 0:\n            print('Gone')\n        else:\n            print('Left: ' + str(self.candles))\n\nc = Cake(int(parts[0]))\nc.blow(int(parts[1]))\nc.state()",
+        "explanationEn": "The clamp hides inside the mutator, so every outside caller gets a safe reduction for free.",
+        "explanationHi": "max(0, ...) niche zero se neeche nahi jaane deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "mutation"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Cake:\n    def __init__(self, candles):\n        # TODO: store candles\n        pass\n\n    def blow(self, n):\n        # TODO: reduce with a zero floor\n        pass\n\n    def state(self):\n        # TODO: Gone at zero, else Left: <candles>\n        pass\n\n# TODO: build, blow, state\n"
+    },
+    {
+      "id": "py-oop-classes-l2-01-chain-fluent",
+      "title": "Fluent Chain",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Chain method calls by returning self.",
+      "concept": "When a method returns self, calls glue into one chain: object.add(x).mul(2).add(b).",
+      "statement": "Define class Chain with a total that starts at 0:\n\n- add(x) adds x to the total and RETURNS self.\n- mul(k) multiplies the total by k and RETURNS self.\n\nRead two integers a and b (each -50 to 50). Run this EXACT chain on one fresh object: add(a), then mul(2), then add(b). Print: Val: <total>\n\nExample: a=3, b=5 gives 0+3=3, 3*2=6, 6+5=11 - Val: 11",
+      "inputFormat": "One line: a and b.",
+      "outputFormat": "One Val: line.",
+      "constraints": "-50 <= a, b <= 50",
+      "complexity": "O(1)",
+      "starterBody": "a, b = map(int, input().split())\n\nclass Chain:\n    def __init__(self):\n        # TODO: total starts at 0\n        pass\n\n    def add(self, x):\n        # TODO: add x, return self\n        pass\n\n    def mul(self, k):\n        # TODO: multiply by k, return self\n        pass\n\n# TODO: chain add(a).mul(2).add(b) then print Val:\n",
+      "examples": [
+        {
+          "input": "3 5",
+          "output": "Val: 11",
+          "explanation": "The single chained statement runs all three steps in order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 5",
+          "output": "Val: 11",
+          "hidden": false
+        },
+        {
+          "input": "1 1",
+          "output": "Val: 3",
+          "hidden": true
+        },
+        {
+          "input": "4 0",
+          "output": "Val: 8",
+          "hidden": true
+        },
+        {
+          "input": "10 -6",
+          "output": "Val: 14",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "return self is what lets the NEXT call ride on the result.",
+        "Order is fixed: add first, then doubling, then the second add.",
+        "The total lives on the object; read it once at the end."
+      ],
+      "solution": {
+        "code": "a, b = map(int, input().split())\n\nclass Chain:\n    def __init__(self):\n        self.total = 0\n\n    def add(self, x):\n        self.total += x\n        return self\n\n    def mul(self, k):\n        self.total *= k\n        return self\n\nc = Chain()\nc.add(a).mul(2).add(b)\nprint('Val: ' + str(c.total))",
+        "explanationEn": "Fluent interfaces come free in Python: self handed back is the handle for the next call.",
+        "explanationHi": "return self se chain judti rehti hai; aakhir me total."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "chaining"
+      ],
+      "starterCode": "a, b = map(int, input().split())\n\nclass Chain:\n    def __init__(self):\n        # TODO: total starts at 0\n        pass\n\n    def add(self, x):\n        # TODO: add x, return self\n        pass\n\n    def mul(self, k):\n        # TODO: multiply by k, return self\n        pass\n\n# TODO: chain add(a).mul(2).add(b) then print Val:\n"
+    },
+    {
+      "id": "py-oop-classes-l2-02-money-str",
+      "title": "Money With __str__",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Print an object directly by defining __str__.",
+      "concept": "When print(m) runs, Python asks m.__str__() for the text - define it once, print anywhere.",
+      "statement": "Define class Money:\n\n- __init__ takes rupees (int) and paise (int 0-99) and stores both.\n- __str__ RETURNS exactly: Rs. <rupees>.<two-digit paise>\n\nRead one line: rupees and paise. Build the Money and print the OBJECT ITSELF with print(m) - no manual string building outside the class.\n\nExample: input 5 50 prints Rs. 5.50 ; paise 5 shows as 05",
+      "inputFormat": "One line: rupees and paise.",
+      "outputFormat": "One Rs. line.",
+      "constraints": "0 <= rupees <= 100000; 0 <= paise <= 99",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Money:\n    def __init__(self, rupees, paise):\n        # TODO: store both\n        pass\n\n    def __str__(self):\n        # TODO: return Rs. <r>.<paise as two digits>\n        pass\n\n# TODO: build and print(m)\n",
+      "examples": [
+        {
+          "input": "5 50",
+          "output": "Rs. 5.50",
+          "explanation": "print(m) reaches into __str__ automatically."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 50",
+          "output": "Rs. 5.50",
+          "hidden": false
+        },
+        {
+          "input": "12 5",
+          "output": "Rs. 12.05",
+          "hidden": true
+        },
+        {
+          "input": "0 99",
+          "output": "Rs. 0.99",
+          "hidden": true
+        },
+        {
+          "input": "100 0",
+          "output": "Rs. 100.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The dunder is named __str__ and takes ONLY self.",
+        "Format the paise with a width-two, zero-filled template like f\"{self.paise:02d}\".",
+        "print(m) alone produces the whole line - that is the point of the dunder."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Money:\n    def __init__(self, rupees, paise):\n        self.rupees = rupees\n        self.paise = paise\n\n    def __str__(self):\n        return 'Rs. ' + str(self.rupees) + '.' + f\"{self.paise:02d}\"\n\nm = Money(int(parts[0]), int(parts[1]))\nprint(m)",
+        "explanationEn": "__str__ is the class-run presentation layer: one definition serves every future print of that type.",
+        "explanationHi": "__str__ kuch aisa: print(m) khud use dhoondta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "dunder"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Money:\n    def __init__(self, rupees, paise):\n        # TODO: store both\n        pass\n\n    def __str__(self):\n        # TODO: return Rs. <r>.<paise as two digits>\n        pass\n\n# TODO: build and print(m)\n"
+    },
+    {
+      "id": "py-oop-classes-l2-03-bag-items",
+      "title": "Bag Of Items",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Grow a list the object owns.",
+      "concept": "The list attribute starts empty in __init__; add() appends to THIS bag only.",
+      "statement": "Define class Bag:\n\n- __init__ starts an empty items list.\n- add(w) appends one word.\n- show() prints: Bag: <items space-joined>\n\nRead line 1: n (1-8). Read line 2: n words. Build ONE Bag, add every word in order, then show().\n\nExample: n=3 with apple dog cat prints Bag: apple dog cat",
+      "inputFormat": "Line 1: n. Line 2: n words.",
+      "outputFormat": "One Bag: line.",
+      "constraints": "1 to 8 words (no spaces in words)",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\nwords = input().split()\n\nclass Bag:\n    def __init__(self):\n        # TODO: items = []\n        pass\n\n    def add(self, w):\n        # TODO: append the word\n        pass\n\n    def show(self):\n        # TODO: print Bag: joined\n        pass\n\n# TODO: build, add all, show\n",
+      "examples": [
+        {
+          "input": "3\napple dog cat",
+          "output": "Bag: apple dog cat",
+          "explanation": "Input order is the bag order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\napple dog cat",
+          "output": "Bag: apple dog cat",
+          "hidden": false
+        },
+        {
+          "input": "1\nkiwi",
+          "output": "Bag: kiwi",
+          "hidden": true
+        },
+        {
+          "input": "4\na b c d",
+          "output": "Bag: a b c d",
+          "hidden": true
+        },
+        {
+          "input": "2\nsun moon",
+          "output": "Bag: sun moon",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The empty list begins INSIDE __init__, not outside the class.",
+        "One clean loop in main feeds every word through add().",
+        "A space join renders the stored list when show() runs."
+      ],
+      "solution": {
+        "code": "n = int(input())\nwords = input().split()\n\nclass Bag:\n    def __init__(self):\n        self.items = []\n\n    def add(self, w):\n        self.items.append(w)\n\n    def show(self):\n        print('Bag: ' + ' '.join(self.items))\n\nb = Bag()\nfor w in words:\n    b.add(w)\nb.show()",
+        "explanationEn": "Object-owned collections grow exactly where the object puts them; methods are the only door.",
+        "explanationHi": "List object ke andar; add se badhta, show se dikhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "lists"
+      ],
+      "starterCode": "n = int(input())\nwords = input().split()\n\nclass Bag:\n    def __init__(self):\n        # TODO: items = []\n        pass\n\n    def add(self, w):\n        # TODO: append the word\n        pass\n\n    def show(self):\n        # TODO: print Bag: joined\n        pass\n\n# TODO: build, add all, show\n"
+    },
+    {
+      "id": "py-oop-classes-l2-04-tolerance-compare",
+      "title": "Tolerance Compare",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Pass one OBJECT into another method.",
+      "concept": "Nothing special in the signature: method diff(self, other) reads BOTH objects fields.",
+      "statement": "Define class Therm:\n\n- __init__ takes one Celsius reading and stores it.\n- diff(other) RETURNS the absolute gap between the two readings: abs(self.c - other.c)\n\nRead two integer readings a and b on one line. Build two Thermo objects, get d = t1.diff(t2), then print:\n- Same  (when d is at most 1)\n- Apart: <d>  (otherwise)\n\nExample: 21 22 differ by 1 - Same ; 20 22 prints Apart: 2",
+      "inputFormat": "One line: a and b.",
+      "outputFormat": "One line: Same or Apart:.",
+      "constraints": "-100 <= a, b <= 100",
+      "complexity": "O(1)",
+      "starterBody": "a, b = map(int, input().split())\n\nclass Therm:\n    def __init__(self, c):\n        # TODO: store the reading\n        pass\n\n    def diff(self, other):\n        # TODO: return abs(self.c - other.c)\n        pass\n\n# TODO: two objects, d = t1.diff(t2), print the verdict\n",
+      "examples": [
+        {
+          "input": "21 22",
+          "output": "Same",
+          "explanation": "Within one degree counts as agreement."
+        }
+      ],
+      "tests": [
+        {
+          "input": "21 22",
+          "output": "Same",
+          "hidden": false
+        },
+        {
+          "input": "20 20",
+          "output": "Same",
+          "hidden": true
+        },
+        {
+          "input": "20 22",
+          "output": "Apart: 2",
+          "hidden": true
+        },
+        {
+          "input": "5 9",
+          "output": "Apart: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "other is a REAL object: use other.c just like self.c.",
+        "abs() handles the direction so 5 vs 9 and 9 vs 5 match.",
+        "The Same rule includes exactly-one-degree gaps."
+      ],
+      "solution": {
+        "code": "a, b = map(int, input().split())\n\nclass Therm:\n    def __init__(self, c):\n        self.c = c\n\n    def diff(self, other):\n        return abs(self.c - other.c)\n\nt1 = Therm(a)\nt2 = Therm(b)\nd = t1.diff(t2)\nif d <= 1:\n    print('Same')\nelse:\n    print('Apart: ' + str(d))",
+        "explanationEn": "Objects talk to objects through their public fields; the method body stays symmetric.",
+        "explanationHi": "Ek method do object padhta: self aur other."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "comparison"
+      ],
+      "starterCode": "a, b = map(int, input().split())\n\nclass Therm:\n    def __init__(self, c):\n        # TODO: store the reading\n        pass\n\n    def diff(self, other):\n        # TODO: return abs(self.c - other.c)\n        pass\n\n# TODO: two objects, d = t1.diff(t2), print the verdict\n"
+    },
+    {
+      "id": "py-oop-classes-l2-05-video-trend",
+      "title": "Video Trend",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Branch on the state the object reached.",
+      "concept": "The method reads the SAME field it has been mutating - state decides the verdict.",
+      "statement": "Define class Video:\n\n- __init__ starts views at 0.\n- watch() adds one view.\n- trend() RETURNS Hot when views reached 10 or more, else Cold.\n\nRead one integer k (0-50). Build the Video and call watch() k times. Then print two lines:\nViews: <views>\nTrend: Hot|Cold\n\nExample: k=10 prints Views: 10 then Trend: Hot",
+      "inputFormat": "One integer k.",
+      "outputFormat": "Two lines: Views: then Trend:.",
+      "constraints": "0 <= k <= 50",
+      "complexity": "O(k)",
+      "starterBody": "k = int(input())\n\nclass Video:\n    def __init__(self):\n        # TODO: views start at 0\n        pass\n\n    def watch(self):\n        # TODO: one more view\n        pass\n\n    def trend(self):\n        # TODO: Hot at 10+, else Cold\n        pass\n\n# TODO: watch k times, print Views: and Trend:\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Views: 10\nTrend: Hot",
+          "explanation": "Ten watches cross the hot line exactly."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "Views: 10\nTrend: Hot",
+          "hidden": false
+        },
+        {
+          "input": "9",
+          "output": "Views: 9\nTrend: Cold",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Views: 0\nTrend: Cold",
+          "hidden": true
+        },
+        {
+          "input": "25",
+          "output": "Views: 25\nTrend: Hot",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The boundary sits AT ten: ten views are already Hot.",
+        "Loops calling a zero-argument method fit this perfectly.",
+        "Both report lines come AFTER all the watching is done."
+      ],
+      "solution": {
+        "code": "k = int(input())\n\nclass Video:\n    def __init__(self):\n        self.views = 0\n\n    def watch(self):\n        self.views += 1\n\n    def trend(self):\n        if self.views >= 10:\n            return 'Hot'\n        return 'Cold'\n\nv = Video()\nfor _ in range(k):\n    v.watch()\nprint('Views: ' + str(v.views))\nprint('Trend: ' + v.trend())",
+        "explanationEn": "The trend method is a pure read of accumulated behavior - no extra parameters needed.",
+        "explanationHi": "Views badhte gaye; 10 par Hot warna Cold."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "state"
+      ],
+      "starterCode": "k = int(input())\n\nclass Video:\n    def __init__(self):\n        # TODO: views start at 0\n        pass\n\n    def watch(self):\n        # TODO: one more view\n        pass\n\n    def trend(self):\n        # TODO: Hot at 10+, else Cold\n        pass\n\n# TODO: watch k times, print Views: and Trend:\n"
+    },
+    {
+      "id": "py-oop-classes-l2-06-box-compare",
+      "title": "Box Volume Duel",
+      "level": 2,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Compare two instances of the same class.",
+      "concept": "One class, two independently built objects - each computes its own volume.",
+      "statement": "Define class Box:\n\n- __init__ takes w, h, d and stores all three.\n- volume() RETURNS w * h * d.\n\nRead TWO lines, each with three integers (the two boxes). Build both, compute both volumes, and print:\n- Same  (equal volumes)\n- Bigger: <larger volume>  (otherwise)\n\nExample: box (2 3 4)=24 vs (1 9 3)=27 gives Bigger: 27",
+      "inputFormat": "Line 1: w1 h1 d1. Line 2: w2 h2 d2.",
+      "outputFormat": "One line: Same or Bigger:.",
+      "constraints": "1 <= dim <= 20",
+      "complexity": "O(1)",
+      "starterBody": "parts1 = input().split()\nparts2 = input().split()\n\nclass Box:\n    def __init__(self, w, h, d):\n        # TODO: store all three\n        pass\n\n    def volume(self):\n        # TODO: return the product\n        pass\n\n# TODO: build both boxes, compare volumes, print the verdict\n",
+      "examples": [
+        {
+          "input": "2 3 4\n1 9 3",
+          "output": "Bigger: 27",
+          "explanation": "24 against 27 - the second box wins."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 3 4\n1 9 3",
+          "output": "Bigger: 27",
+          "hidden": false
+        },
+        {
+          "input": "2 2 2\n2 2 2",
+          "output": "Same",
+          "hidden": true
+        },
+        {
+          "input": "5 1 1\n2 2 2",
+          "output": "Bigger: 8",
+          "hidden": true
+        },
+        {
+          "input": "1 1 10\n2 5 1",
+          "output": "Same",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Build the class ONCE but call the constructor twice.",
+        "max(v1, v2) picks the winner in one call.",
+        "Equal volumes fall into the Same branch."
+      ],
+      "solution": {
+        "code": "parts1 = input().split()\nparts2 = input().split()\n\nclass Box:\n    def __init__(self, w, h, d):\n        self.w = w\n        self.h = h\n        self.d = d\n\n    def volume(self):\n        return self.w * self.h * self.d\n\nb1 = Box(int(parts1[0]), int(parts1[1]), int(parts1[2]))\nb2 = Box(int(parts2[0]), int(parts2[1]), int(parts2[2]))\nv1 = b1.volume()\nv2 = b2.volume()\nif v1 == v2:\n    print('Same')\nelse:\n    print('Bigger: ' + str(max(v1, v2)))",
+        "explanationEn": "Independent instances prove class definitions are templates: the same code, two private states.",
+        "explanationHi": "Ek class, do object; volume alag-alag nikaale."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "comparison"
+      ],
+      "starterCode": "parts1 = input().split()\nparts2 = input().split()\n\nclass Box:\n    def __init__(self, w, h, d):\n        # TODO: store all three\n        pass\n\n    def volume(self):\n        # TODO: return the product\n        pass\n\n# TODO: build both boxes, compare volumes, print the verdict\n"
+    },
+    {
+      "id": "py-oop-classes-l2-07-fee-default",
+      "title": "Class-Attribute Fee",
+      "level": 2,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Share one value across ALL instances.",
+      "concept": "A class attribute sits inside the class body (outside __init__) and is shared by every object built from it.",
+      "statement": "Define class Fee:\n\n- A CLASS ATTRIBUTE rate = 0.05 lives in the class body (not inside __init__).\n- __init__ takes hours and stores it.\n- bill() RETURNS self.hours * Fee.rate.\n\nRead one integer hours (0-200). Build the Fee and print with exactly TWO decimal digits: Fee: <bill>\n\nExample: hours 10 gives 10 * 0.05 = 0.50 - Fee: 0.50",
+      "inputFormat": "One integer hours.",
+      "outputFormat": "One Fee: line with two decimals.",
+      "constraints": "0 <= hours <= 200",
+      "complexity": "O(1)",
+      "starterBody": "hours = int(input())\n\nclass Fee:\n    # TODO: class attribute rate = 0.05\n    def __init__(self, hours):\n        # TODO: store hours\n        pass\n\n    def bill(self):\n        # TODO: return self.hours * Fee.rate\n        pass\n\n# TODO: print Fee: with two decimals\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Fee: 0.50",
+          "explanation": "Ten hours at the shared five-paise-per-hour rate."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "Fee: 0.50",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "Fee: 0.15",
+          "hidden": true
+        },
+        {
+          "input": "40",
+          "output": "Fee: 2.00",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Fee: 0.35",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The rate line sits at the class-body level, aligned with def - NOT inside a method.",
+        "Read it through the class name: Fee.rate.",
+        "The .2f format keeps two digits even for whole outputs like 2.00."
+      ],
+      "solution": {
+        "code": "hours = int(input())\n\nclass Fee:\n    rate = 0.05\n\n    def __init__(self, hours):\n        self.hours = hours\n\n    def bill(self):\n        return self.hours * Fee.rate\n\nf = Fee(hours)\nprint('Fee: ' + f\"{f.bill():.2f}\")",
+        "explanationEn": "Class-level attributes are constants for the whole family of instances; one edit updates every object.",
+        "explanationHi": "rate class ke level ka; sab objects wahi use karte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "class-attribute"
+      ],
+      "starterCode": "hours = int(input())\n\nclass Fee:\n    # TODO: class attribute rate = 0.05\n    def __init__(self, hours):\n        # TODO: store hours\n        pass\n\n    def bill(self):\n        # TODO: return self.hours * Fee.rate\n        pass\n\n# TODO: print Fee: with two decimals\n"
+    },
+    {
+      "id": "py-oop-classes-l2-08-gate-toggle",
+      "title": "Gate Toggles",
+      "level": 2,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Flip a boolean field repeatedly.",
+      "concept": "not is_open swaps the stored truth value; even flips cancel, odd flips decide.",
+      "statement": "Define class Gate:\n\n- __init__ leaves the gate CLOSED (is_open starts False).\n- toggle() flips the stored state once.\n\nRead one integer k (0-50). Build the Gate, call toggle() k times, then print Open when the gate ended open, else Closed.\n\nExample: k=1 ends open (Open); k=2 returns to closed (Closed)",
+      "inputFormat": "One integer k.",
+      "outputFormat": "One line: Open or Closed.",
+      "constraints": "0 <= k <= 50",
+      "complexity": "O(k)",
+      "starterBody": "k = int(input())\n\nclass Gate:\n    def __init__(self):\n        # TODO: is_open starts False\n        pass\n\n    def toggle(self):\n        # TODO: flip the boolean\n        pass\n\n# TODO: toggle k times, print the final state\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Open",
+          "explanation": "One flip on a closed gate opens it."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Open",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Closed",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Closed",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Open",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "self.is_open = not self.is_open is the whole toggle body.",
+        "Closed start plus an even number of flips stays Closed.",
+        "Zero flips never leaves the starting state."
+      ],
+      "solution": {
+        "code": "k = int(input())\n\nclass Gate:\n    def __init__(self):\n        self.is_open = False\n\n    def toggle(self):\n        self.is_open = not self.is_open\n\ng = Gate()\nfor _ in range(k):\n    g.toggle()\nif g.is_open:\n    print('Open')\nelse:\n    print('Closed')",
+        "explanationEn": "Boolean state is the cleanest object field: the flip method and the read-back need nothing else.",
+        "explanationHi": "not se ulat-te jao; sam tere par Closed, visham par Open."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "state"
+      ],
+      "starterCode": "k = int(input())\n\nclass Gate:\n    def __init__(self):\n        # TODO: is_open starts False\n        pass\n\n    def toggle(self):\n        # TODO: flip the boolean\n        pass\n\n# TODO: toggle k times, print the final state\n"
+    },
+    {
+      "id": "py-oop-classes-l2-09-lamp-clamp",
+      "title": "Lamp Brightness Clamp",
+      "level": 2,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Clamp a field at BOTH ends through methods.",
+      "concept": "bright() caps at 100, dim() floors at 0 - two mutators, one bounded field.",
+      "statement": "Define class Lamp:\n\n- __init__ takes the starting brightness (an integer).\n- bright(x) raises the brightness by x but NEVER above 100.\n- dim(x) lowers it by x but NEVER below 0.\n\nRead three integers on one line: start (0-100), raise amount a (0-200), lower amount d (0-200). Build the Lamp, call bright(a), then dim(d), then print: Bri: <v>\n\nExample: start 50, bright 30, dim 20 ends at 60 - Bri: 60",
+      "inputFormat": "One line: start, a, d.",
+      "outputFormat": "One Bri: line.",
+      "constraints": "0 <= start <= 100; 0 <= a, d <= 200",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Lamp:\n    def __init__(self, v):\n        # TODO: store start\n        pass\n\n    def bright(self, x):\n        # TODO: raise with a 100 ceiling\n        pass\n\n    def dim(self, x):\n        # TODO: lower with a 0 floor\n        pass\n\n# TODO: build, bright, dim, print Bri:\n",
+      "examples": [
+        {
+          "input": "50 30 20",
+          "output": "Bri: 60",
+          "explanation": "Up to 80, then down to 60 - no clamp hit."
+        }
+      ],
+      "tests": [
+        {
+          "input": "50 30 20",
+          "output": "Bri: 60",
+          "hidden": false
+        },
+        {
+          "input": "50 60 20",
+          "output": "Bri: 80",
+          "hidden": true
+        },
+        {
+          "input": "50 20 60",
+          "output": "Bri: 10",
+          "hidden": true
+        },
+        {
+          "input": "50 60 60",
+          "output": "Bri: 40",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use min(100, ...) in bright and max(0, ...) in dim.",
+        "Fifty plus sixty hits the ceiling; the dim STILL applies afterward.",
+        "Both clamps share the same one-line shape with different bounds."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Lamp:\n    def __init__(self, v):\n        self.v = v\n\n    def bright(self, x):\n        self.v = min(100, self.v + x)\n\n    def dim(self, x):\n        self.v = max(0, self.v - x)\n\nl = Lamp(int(parts[0]))\nl.bright(int(parts[1]))\nl.dim(int(parts[2]))\nprint('Bri: ' + str(l.v))",
+        "explanationEn": "Bounded attributes keep themselves legal no matter what the callers demand.",
+        "explanationHi": "min/max dono taraf ki seema pakde."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "mutation"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Lamp:\n    def __init__(self, v):\n        # TODO: store start\n        pass\n\n    def bright(self, x):\n        # TODO: raise with a 100 ceiling\n        pass\n\n    def dim(self, x):\n        # TODO: lower with a 0 floor\n        pass\n\n# TODO: build, bright, dim, print Bri:\n"
+    },
+    {
+      "id": "py-oop-classes-l3-01-dunder-add",
+      "title": "Adding Two Points With +",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Teach the + operator to your class.",
+      "concept": "__add__ lets p1 + p2 return a brand-new object built from the pair.",
+      "statement": "Define class Poi:\n\n- __init__ takes x and y and stores both.\n- __add__(self, other) RETURNS a NEW Poi whose x is self.x + other.x and y is self.y + other.y.\n- coords() RETURNS the text (x, y) with a comma and one space inside.\n\nRead two lines: x1 y1 and x2 y2. Build both points, compute p3 = p1 + p2 with the OPERATOR, then print: Sum: (x, y)\n\nExample: (1 2) + (3 4) prints Sum: (4, 6)",
+      "inputFormat": "Line 1: x1 y1. Line 2: x2 y2.",
+      "outputFormat": "One Sum: line with the joined point.",
+      "constraints": "-100 <= coords <= 100",
+      "complexity": "O(1)",
+      "starterBody": "x1, y1 = map(int, input().split())\nx2, y2 = map(int, input().split())\n\nclass Poi:\n    def __init__(self, x, y):\n        # TODO: store both\n        pass\n\n    def __add__(self, other):\n        # TODO: return a NEW Poi of the sums\n        pass\n\n    def coords(self):\n        # TODO: return (x, y) text\n        pass\n\n# TODO: p3 = p1 + p2, print Sum: <coords>\n",
+      "examples": [
+        {
+          "input": "1 2\n3 4",
+          "output": "Sum: (4, 6)",
+          "explanation": "The plus sign silently calls __add__."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2\n3 4",
+          "output": "Sum: (4, 6)",
+          "hidden": false
+        },
+        {
+          "input": "0 0\n0 0",
+          "output": "Sum: (0, 0)",
+          "hidden": true
+        },
+        {
+          "input": "5 5\n-2 2",
+          "output": "Sum: (3, 7)",
+          "hidden": true
+        },
+        {
+          "input": "10 10\n1 1",
+          "output": "Sum: (11, 11)",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "__add__ must CONSTRUCT and return a new Poi - never modify self.",
+        "Before and after the numbers there are ROUND brackets: (x, y).",
+        "Exactly one space follows the comma in the coords text."
+      ],
+      "solution": {
+        "code": "x1, y1 = map(int, input().split())\nx2, y2 = map(int, input().split())\n\nclass Poi:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\n    def __add__(self, other):\n        return Poi(self.x + other.x, self.y + other.y)\n\n    def coords(self):\n        return '(' + str(self.x) + ', ' + str(self.y) + ')'\n\np1 = Poi(x1, y1)\np2 = Poi(x2, y2)\np3 = p1 + p2\nprint('Sum: ' + p3.coords())",
+        "explanationEn": "Operator overloading by __add__ keeps the math look natural while the class does the real work.",
+        "explanationHi": "__add__ se + naya Poi bana ke deta; overloading hi yeh."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "dunder"
+      ],
+      "starterCode": "x1, y1 = map(int, input().split())\nx2, y2 = map(int, input().split())\n\nclass Poi:\n    def __init__(self, x, y):\n        # TODO: store both\n        pass\n\n    def __add__(self, other):\n        # TODO: return a NEW Poi of the sums\n        pass\n\n    def coords(self):\n        # TODO: return (x, y) text\n        pass\n\n# TODO: p3 = p1 + p2, print Sum: <coords>\n"
+    },
+    {
+      "id": "py-oop-classes-l3-02-pool-total",
+      "title": "Pooled Wallets",
+      "level": 3,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Accumulate through a class attribute.",
+      "concept": "Every __init__ nudges the SHARED class attribute - instances add into one common pot.",
+      "statement": "Define class Wallet:\n\n- A class attribute pool starts at 0 (in the class body).\n- __init__ takes name and balance, stores BOTH on the instance, and adds balance to Wallet.pool.\n\nRead line 1: k (1-10). Then k lines: name (one word) and balance (0-10000). Build one Wallet per line, then print: Pool: <Wallet.pool>\n\nExample: ann 500 and bob 750 pool to 1250 - Pool: 1250",
+      "inputFormat": "Line 1: k. Then k lines: name balance.",
+      "outputFormat": "One Pool: line.",
+      "constraints": "1 <= k <= 10; 0 <= balance <= 10000",
+      "complexity": "O(k)",
+      "starterBody": "k = int(input())\n\nclass Wallet:\n    # TODO: pool = 0 in the class body\n    def __init__(self, name, balance):\n        # TODO: store name/balance, add balance to Wallet.pool\n        pass\n\n# TODO: build k wallets, then print Pool: <Wallet.pool>\n",
+      "examples": [
+        {
+          "input": "2\nann 500\nbob 750",
+          "output": "Pool: 1250",
+          "explanation": "Two constructions, one shared pot."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2\nann 500\nbob 750",
+          "output": "Pool: 1250",
+          "hidden": false
+        },
+        {
+          "input": "1\nx 300",
+          "output": "Pool: 300",
+          "hidden": true
+        },
+        {
+          "input": "3\na 10\nb 20\nc 30",
+          "output": "Pool: 60",
+          "hidden": true
+        },
+        {
+          "input": "2\np 0\nq 0",
+          "output": "Pool: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The increment happens in __init__ - merely BUILDING a wallet raises the pool.",
+        "Instance storage (self.name, self.balance) and the class pot are separate jobs.",
+        "Read the final answer from the class itself: Wallet.pool."
+      ],
+      "solution": {
+        "code": "k = int(input())\n\nclass Wallet:\n    pool = 0\n\n    def __init__(self, name, balance):\n        self.name = name\n        self.balance = balance\n        Wallet.pool += balance\n\nfor _ in range(k):\n    parts = input().split()\n    Wallet(parts[0], int(parts[1]))\nprint('Pool: ' + str(Wallet.pool))",
+        "explanationEn": "Class attributes act as club accounts: every construction makes its deposit while keeping private state too.",
+        "explanationHi": "Wallet.pool sab mein common; har banaavat jod deti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "class-attribute"
+      ],
+      "starterCode": "k = int(input())\n\nclass Wallet:\n    # TODO: pool = 0 in the class body\n    def __init__(self, name, balance):\n        # TODO: store name/balance, add balance to Wallet.pool\n        pass\n\n# TODO: build k wallets, then print Pool: <Wallet.pool>\n"
+    },
+    {
+      "id": "py-oop-classes-l3-03-guarded-vault",
+      "title": "Guarded Vault Rules",
+      "level": 3,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Enforce rules inside mutators and count violations.",
+      "concept": "Deposits are bounded 1..1000 and withdrawals 1..balance; illegal calls never move the balance, only the fault counter.",
+      "statement": "Define class Vault with fields bal (starting balance) and faults (starting 0):\n\n- dep(x): if x is between 1 and 1000 (inclusive) add it to bal; else count one fault.\n- wd(x): if x is between 1 and the CURRENT balance (inclusive) subtract it; else count one fault.\n\nInput: line 1 the starting balance (0-10000); line 2 the number of operations m (1-20); then m lines each either dep <x> or wd <x>. Run them in order, then print two lines:\nBal: <final balance>\nFaults: <count>\n\nExample: start 100, ops dep 200 / wd 50 / wd 9999 gives Bal: 250 then Faults: 1",
+      "inputFormat": "Line 1: start. Line 2: m. Then m operation lines.",
+      "outputFormat": "Two lines: Bal: then Faults:.",
+      "constraints": "1 <= m <= 20; amounts 0-99999",
+      "complexity": "O(m)",
+      "starterBody": "start = int(input())\nm = int(input())\n\nclass Vault:\n    def __init__(self, start):\n        # TODO: bal and faults\n        pass\n\n    def dep(self, x):\n        # TODO: guard 1..1000, else fault\n        pass\n\n    def wd(self, x):\n        # TODO: guard 1..bal, else fault\n        pass\n\n# TODO: run the m ops, print Bal: and Faults:\n",
+      "examples": [
+        {
+          "input": "100\n3\ndep 200\nwd 50\nwd 9999",
+          "output": "Bal: 250\nFaults: 1",
+          "explanation": "The giant withdrawal bounced once; the rest went through."
+        }
+      ],
+      "tests": [
+        {
+          "input": "100\n3\ndep 200\nwd 50\nwd 9999",
+          "output": "Bal: 250\nFaults: 1",
+          "hidden": false
+        },
+        {
+          "input": "50\n2\ndep 150\nwd 75",
+          "output": "Bal: 125\nFaults: 0",
+          "hidden": true
+        },
+        {
+          "input": "10\n3\nwd 20\ndep -1\nwd 10",
+          "output": "Bal: 0\nFaults: 2",
+          "hidden": true
+        },
+        {
+          "input": "100\n2\ndep 0\ndep 1000",
+          "output": "Bal: 1100\nFaults: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A zero deposit is STILL a fault - the legal band starts at one.",
+        "Withdrawals may never exceed the balance AT THAT MOMENT.",
+        "Faults only count; balance and faults are independent."
+      ],
+      "solution": {
+        "code": "start = int(input())\nm = int(input())\n\nclass Vault:\n    def __init__(self, start):\n        self.bal = start\n        self.faults = 0\n\n    def dep(self, x):\n        if 1 <= x <= 1000:\n            self.bal += x\n        else:\n            self.faults += 1\n\n    def wd(self, x):\n        if 1 <= x <= self.bal:\n            self.bal -= x\n        else:\n            self.faults += 1\n\nv = Vault(start)\nfor _ in range(m):\n    parts = input().split()\n    if parts[0] == 'dep':\n        v.dep(int(parts[1]))\n    else:\n        v.wd(int(parts[1]))\nprint('Bal: ' + str(v.bal))\nprint('Faults: ' + str(v.faults))",
+        "explanationEn": "Validation lives inside the methods, so the balance is untouchable by any illegal path.",
+        "explanationHi": "Guards method ke andar; galat call fault count."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "encapsulation"
+      ],
+      "starterCode": "start = int(input())\nm = int(input())\n\nclass Vault:\n    def __init__(self, start):\n        # TODO: bal and faults\n        pass\n\n    def dep(self, x):\n        # TODO: guard 1..1000, else fault\n        pass\n\n    def wd(self, x):\n        # TODO: guard 1..bal, else fault\n        pass\n\n# TODO: run the m ops, print Bal: and Faults:\n"
+    },
+    {
+      "id": "py-oop-classes-l3-04-car-composition",
+      "title": "Car With An Engine",
+      "level": 3,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Compose one object inside another.",
+      "concept": "The Car holds an Engine OBJECT; the report reaches through TWO dots to its hp field.",
+      "statement": "Define TWO classes:\n\n- class Engine: __init__ takes hp and stores it.\n- class Car: __init__ takes model and an engine OBJECT, storing both; run() prints exactly: Car <model> roars with <engine.hp> hp\n\nRead one line: the model word and the hp (integer). Build the Engine FIRST, hand it to the Car constructor, then call run().\n\nExample: input Thar 120 prints Car Thar roars with 120 hp",
+      "inputFormat": "One line: model and hp.",
+      "outputFormat": "One Car line.",
+      "constraints": "Model 1-12 chars; 1 <= hp <= 2000",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Engine:\n    def __init__(self, hp):\n        # TODO: store hp\n        pass\n\nclass Car:\n    def __init__(self, model, engine):\n        # TODO: store both\n        pass\n\n    def run(self):\n        # TODO: print Car <model> roars with <hp> hp\n        pass\n\n# TODO: engine first, then Car, then run()\n",
+      "examples": [
+        {
+          "input": "Thar 120",
+          "output": "Car Thar roars with 120 hp",
+          "explanation": "The car never stores the number raw - it keeps the whole engine."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Thar 120",
+          "output": "Car Thar roars with 120 hp",
+          "hidden": false
+        },
+        {
+          "input": "Swift 90",
+          "output": "Car Swift roars with 90 hp",
+          "hidden": true
+        },
+        {
+          "input": "Bolero 80",
+          "output": "Car Bolero roars with 80 hp",
+          "hidden": true
+        },
+        {
+          "input": "Sedan 150",
+          "output": "Car Sedan roars with 150 hp",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Two dots walk the chain: self.engine.hp.",
+        "Create the Engine in its OWN statement before the Car line.",
+        "str() wraps the hp integer for the print join."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Engine:\n    def __init__(self, hp):\n        self.hp = hp\n\nclass Car:\n    def __init__(self, model, engine):\n        self.model = model\n        self.engine = engine\n\n    def run(self):\n        print('Car ' + self.model + ' roars with ' + str(self.engine.hp) + ' hp')\n\neng = Engine(int(parts[1]))\ncar = Car(parts[0], eng)\ncar.run()",
+        "explanationEn": "Composition mirrors reality: whole parts ride inside wholes, and fields are reached one hop at a time.",
+        "explanationHi": "Engine pehle bana, Car me daala; engine.hp se kaam."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "composition"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Engine:\n    def __init__(self, hp):\n        # TODO: store hp\n        pass\n\nclass Car:\n    def __init__(self, model, engine):\n        # TODO: store both\n        pass\n\n    def run(self):\n        # TODO: print Car <model> roars with <hp> hp\n        pass\n\n# TODO: engine first, then Car, then run()\n"
+    },
+    {
+      "id": "py-oop-classes-l3-05-override-speak",
+      "title": "Overriding The Voice",
+      "level": 3,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Let subclasses replace a base method.",
+      "concept": "Dog(Animal) and Cat(Animal) inherit everything, but each defines its OWN speak() - the child wins.",
+      "statement": "Define a tiny hierarchy:\n\n- class Animal: speak() returns the text ... (three dots)\n- class Dog(Animal): speak() returns Woof\n- class Cat(Animal): speak() returns Meow\n\nRead one line: kind (the word dog or cat) and name (one word). Build the matching subclass object, then print exactly:\n<name>: <speak()> (<Kind>)\n\nwhere <Kind> is Dog or Cat with a capital first letter.\n\nExample: input dog Buddy prints Buddy: Woof (Dog)",
+      "inputFormat": "One line: kind and name.",
+      "outputFormat": "One <name>: line.",
+      "constraints": "kind is dog or cat; name 1-12 chars",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Animal:\n    def speak(self):\n        # TODO: return the three-dot base text\n        pass\n\nclass Dog(Animal):\n    def speak(self):\n        # TODO: override with Woof\n        pass\n\nclass Cat(Animal):\n    def speak(self):\n        # TODO: override with Meow\n        pass\n\n# TODO: pick the class by kind, print <name>: <speak> (<Kind>)\n",
+      "examples": [
+        {
+          "input": "dog Buddy",
+          "output": "Buddy: Woof (Dog)",
+          "explanation": "The Dog version of speak() beats the inherited base."
+        }
+      ],
+      "tests": [
+        {
+          "input": "dog Buddy",
+          "output": "Buddy: Woof (Dog)",
+          "hidden": false
+        },
+        {
+          "input": "cat Lucy",
+          "output": "Lucy: Meow (Cat)",
+          "hidden": true
+        },
+        {
+          "input": "dog Yolo",
+          "output": "Yolo: Woof (Dog)",
+          "hidden": true
+        },
+        {
+          "input": "cat Bello",
+          "output": "Bello: Meow (Cat)",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The parentheses in the class header list the parent: class Dog(Animal).",
+        "The kind word decides WHICH subclass to construct.",
+        "Capitalize with kind[0].upper() + kind[1:] or build the label directly."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Animal:\n    def speak(self):\n        return '...'\n\nclass Dog(Animal):\n    def speak(self):\n        return 'Woof'\n\nclass Cat(Animal):\n    def speak(self):\n        return 'Meow'\n\nkind, name = parts[0], parts[1]\nif kind == 'dog':\n    pet = Dog()\n    label = 'Dog'\nelse:\n    pet = Cat()\n    label = 'Cat'\nprint(name + ': ' + pet.speak() + ' (' + label + ')')",
+        "explanationEn": "Same call, different voices: overriding is polymorphism in its smallest honest form.",
+        "explanationHi": "Same call, alag aawaz; child apna speak() jeet gaya."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "inheritance"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Animal:\n    def speak(self):\n        # TODO: return the three-dot base text\n        pass\n\nclass Dog(Animal):\n    def speak(self):\n        # TODO: override with Woof\n        pass\n\nclass Cat(Animal):\n    def speak(self):\n        # TODO: override with Meow\n        pass\n\n# TODO: pick the class by kind, print <name>: <speak> (<Kind>)\n"
+    },
+    {
+      "id": "py-oop-classes-l3-06-shape-hierarchy",
+      "title": "Shape Family Areas",
+      "level": 3,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Force subclasses to implement the base contract.",
+      "concept": "The base raises NotImplementedError; Sq and Tri each answer area() their own way through the one shared call site.",
+      "statement": "Define the family:\n\n- class Shape: area() RAISES NotImplementedError.\n- class Sq(Shape): __init__ takes side; area() RETURNS side * side (an int).\n- class Tri(Shape): __init__ takes base and height; area() RETURNS base * height / 2 (Python prints such floats with a .0 tail).\n\nRead one line: shape spec. Two possible specs - sq <side> or tri <base> <height> (all integers; base*height is always EVEN so no .5 ever appears). Build the right shape and print: Area: <area() as Python prints it>\n\nExample: sq 5 gives Area: 25 ; tri 6 4 gives Area: 12.0",
+      "inputFormat": "One line: sq <side> or tri <base> <height>.",
+      "outputFormat": "One Area: line.",
+      "constraints": "Side 1-100; base, height 1-100 with even product",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\n\nclass Shape:\n    def area(self):\n        # TODO: raise NotImplementedError\n        pass\n\nclass Sq(Shape):\n    def __init__(self, side):\n        # TODO: store side\n        pass\n\n    def area(self):\n        # TODO: return side * side\n        pass\n\nclass Tri(Shape):\n    def __init__(self, base, height):\n        # TODO: store both\n        pass\n\n    def area(self):\n        # TODO: return base * height / 2\n        pass\n\n# TODO: build by spec, print Area: <str(area)>\n",
+      "examples": [
+        {
+          "input": "sq 5",
+          "output": "Area: 25",
+          "explanation": "Squares return plain ints."
+        }
+      ],
+      "tests": [
+        {
+          "input": "sq 5",
+          "output": "Area: 25",
+          "hidden": false
+        },
+        {
+          "input": "tri 6 4",
+          "output": "Area: 12.0",
+          "hidden": true
+        },
+        {
+          "input": "sq 2",
+          "output": "Area: 4",
+          "hidden": true
+        },
+        {
+          "input": "tri 8 5",
+          "output": "Area: 20.0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "raise NotImplementedError has no parentheses argument needed.",
+        "The / division in area() makes Tri results floats - Python then shows 12.0.",
+        "str() on the returned value reproduces exactly what Python would print."
+      ],
+      "solution": {
+        "code": "parts = input().split()\n\nclass Shape:\n    def area(self):\n        raise NotImplementedError\n\nclass Sq(Shape):\n    def __init__(self, side):\n        self.side = side\n\n    def area(self):\n        return self.side * self.side\n\nclass Tri(Shape):\n    def __init__(self, base, height):\n        self.base = base\n        self.height = height\n\n    def area(self):\n        return self.base * self.height / 2\n\nif parts[0] == 'sq':\n    s = Sq(int(parts[1]))\n    print('Area: ' + str(s.area()))\nelse:\n    t = Tri(int(parts[1]), int(parts[2]))\n    print('Area: ' + str(t.area()))",
+        "explanationEn": "The abstract base refuses to guess; every concrete subclass supplies its own formula through one uniform call.",
+        "explanationHi": "Base mana karta; Sq aur Tri apna-apna area dete."
+      },
+      "edgeCases": [],
+      "tags": [
+        "oop",
+        "inheritance",
+        "abstract"
+      ],
+      "starterCode": "parts = input().split()\n\nclass Shape:\n    def area(self):\n        # TODO: raise NotImplementedError\n        pass\n\nclass Sq(Shape):\n    def __init__(self, side):\n        # TODO: store side\n        pass\n\n    def area(self):\n        # TODO: return side * side\n        pass\n\nclass Tri(Shape):\n    def __init__(self, base, height):\n        # TODO: store both\n        pass\n\n    def area(self):\n        # TODO: return base * height / 2\n        pass\n\n# TODO: build by spec, print Area: <str(area)>\n"
+    }
+  ]
+}

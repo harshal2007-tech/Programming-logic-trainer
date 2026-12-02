@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAVA LOGIC TRAINER - Question</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="question-container">
+    <header class="question-header">
+      <div class="question-meta">
+        <span class="question-topic" id="topicName">For Loop</span>
+        <span class="question-difficulty" id="difficultyBadge">Basic</span>
+        <span class="question-counter" id="questionCounter">Question 1 / 15</span>
+      </div>
+      <div class="question-nav">
+        <button class="btn btn-secondary btn-sm" id="prevBtn" disabled>Previous</button>
+        <button class="btn btn-secondary btn-sm" id="nextBtn">Next</button>
+      </div>
+    </header>
+    
+    <main class="question-main">
+      <section class="question-panel" id="questionPanel">
+        <!-- Question content will be rendered here -->
+      </section>
+      
+      <aside class="editor-panel">
+        <div class="editor-toolbar">
+          <button class="btn btn-primary btn-sm" id="runBtn">▶ Run Code</button>
+          <button class="btn btn-success btn-sm" id="checkBtn">✓ Check Answer</button>
+          <button class="btn btn-secondary btn-sm" id="resetBtn">↺ Reset Code</button>
+          <button class="btn btn-secondary btn-sm" id="clearBtn">Clear</button>
+          <button class="btn btn-warning btn-sm" id="hintBtn">💡 Progressive Hint</button>
+          <button class="btn btn-secondary btn-sm" id="solutionBtn">👁 Show Solution</button>
+        </div>
+        
+        <div class="editor-wrapper">
+          <div class="editor-header-bar">
+            <span class="file-label">📄 File Name: <strong>Main.java</strong></span>
+            <span class="class-label">🏗️ Class: <strong>Main</strong></span>
+          </div>
+          <textarea id="codeEditor" spellcheck="false" placeholder="Write your Java code here..."></textarea>
+        </div>
+        
+        <div class="output-section">
+          <div class="output-header">
+            <span>Output</span>
+            <span id="executionTime"></span>
+          </div>
+          <div class="output-content" id="outputContent"></div>
+          
+          <div class="result-banner" id="resultBanner">
+            <span class="icon" id="resultIcon"></span>
+            <span id="resultMessage"></span>
+          </div>
+          
+          <div class="comparison hidden" id="comparison">
+            <div class="comp-box">
+              <h5>Expected Output</h5>
+              <pre id="expectedOutput"></pre>
+            </div>
+            <div class="comp-box">
+              <h5>Your Output</h5>
+              <pre id="actualOutput"></pre>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+  
+  <!-- Solution Modal -->
+  <div class="solution-modal" id="solutionModal">
+    <div class="solution-content">
+      <div class="solution-header">
+        <h3>Solution & Explanation</h3>
+        <button class="solution-close" id="solutionClose">&times;</button>
+      </div>
+      <div class="solution-body" id="solutionBody">
+        <!-- Solution content will be rendered here -->
+      </div>
+    </div>
+  </div>
+  
+  <div class="toast-container" id="toastContainer"></div>
+  
+  <script src="/js/question.js?v=20261004"></script>
+</body>
+</html>

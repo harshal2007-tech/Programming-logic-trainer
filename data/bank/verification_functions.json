@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T05:04:01.033Z",
+ "files": {
+  "cpp/functions.json": {
+   "topic": "cpp-functions",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-functions-l1-01-prototype-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-02-void-banner",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-03-swap-references",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-04-value-vs-reference",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-05-triangle-area",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-06-clamp-value",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-07-smallest-of-three",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l1-08-cone-volume",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-01-default-power",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-02-overloaded-describe",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-03-minmax-references",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-04-array-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-05-static-counter",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-06-add-one-array",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l2-07-seconds-split",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l3-01-function-pointer-calculator",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-functions-l3-02-array-stats",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l3-03-count-primes",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l3-04-lambda-transform",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-functions-l3-05-fast-power",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}

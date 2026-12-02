@@ -1,0 +1,1501 @@
+{
+ "language": "cpp",
+ "topic": {
+  "id": "cpp-oop-inheritance",
+  "name": "OOP: Inheritance",
+  "description": "C++ inheritance and polymorphism: public derivation, protected members, base constructors, overriding, virtual dispatch, abstract classes, virtual destructors, slicing and dynamic_cast.",
+  "sort_order": 14
+ },
+ "questions": [
+  {
+   "id": "cpp-oop-inheritance-l1-01-appliance-power",
+   "title": "Appliance Power",
+   "level": 1,
+   "seq": 1,
+   "type": "coding",
+   "objective": "Inherit methods and protected state.",
+   "concept": "A derived class can use protected base members and inherited public methods.",
+   "statement": "Define class Appliance with a protected bool on, turnOn(), turnOff() and isOn(). Define class Heater : public Appliance with power() returning 1500 when on and 0 otherwise. Read n commands on/off, apply them, then print:\nPower: <value>",
+   "inputFormat": "n followed by n commands on or off.",
+   "outputFormat": "One Power: line.",
+   "constraints": "0 <= n <= 100",
+   "complexity": "O(n)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Appliance and Heater : public Appliance */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: apply n commands and print Power: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "3 on off on",
+     "output": "Power: 1500",
+     "explanation": "The last command turns the heater on."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3 on off on",
+     "output": "Power: 1500",
+     "hidden": false
+    },
+    {
+     "input": "2 off on",
+     "output": "Power: 1500",
+     "hidden": true
+    },
+    {
+     "input": "1 off",
+     "output": "Power: 0",
+     "hidden": true
+    },
+    {
+     "input": "4 on on off off",
+     "output": "Power: 0",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Make on protected so Heater can read it.",
+    "Heater inherits turnOn and turnOff unchanged.",
+    "power returns on ? 1500 : 0."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Appliance {\nprotected:\n    bool on;\npublic:\n    Appliance() {\n        on = false;\n    }\n    void turnOn() {\n        on = true;\n    }\n    void turnOff() {\n        on = false;\n    }\n    bool isOn() const {\n        return on;\n    }\n};\n\nclass Heater : public Appliance {\npublic:\n    int power() const {\n        return on ? 1500 : 0;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Heater heater;\n    for (int i = 0; i < n; ++i) {\n        string command;\n        cin >> command;\n        if (command == \"on\") {\n            heater.turnOn();\n        } else {\n            heater.turnOff();\n        }\n    }\n\n    cout << \"Power: \" << heater.power() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Public inheritance makes the base interface available through the derived object.",
+    "explanationHi": "public inheritance base interface derived object ke through available karti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-02-instrument-label",
+   "title": "Instrument Label",
+   "level": 1,
+   "seq": 2,
+   "type": "coding",
+   "objective": "Pass constructor arguments to a base class.",
+   "concept": "The derived constructor initializer list calls the base constructor before its own body.",
+   "statement": "Define class Instrument with a protected name and a getName() method. Define class Guitar : public Instrument with a strings count. Its label() returns:\nGuitar: <name> (<strings> strings)\n\nRead name and strings, then print the label.",
+   "inputFormat": "A name and a string count separated by a space.",
+   "outputFormat": "One Guitar: line.",
+   "constraints": "1 <= strings <= 12",
+   "complexity": "O(length of name)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Instrument and Guitar, forwarding name to the base constructor */\n\nint main() {\n    string name;\n    int strings;\n    cin >> name >> strings;\n\n    /* TODO: construct a Guitar and print label() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Fender 6",
+     "output": "Guitar: Fender (6 strings)",
+     "explanation": "The guitar stores its own string count and inherits the name."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Fender 6",
+     "output": "Guitar: Fender (6 strings)",
+     "hidden": false
+    },
+    {
+     "input": "Yamaha 12",
+     "output": "Guitar: Yamaha (12 strings)",
+     "hidden": true
+    },
+    {
+     "input": "Gibson 6",
+     "output": "Guitar: Gibson (6 strings)",
+     "hidden": true
+    },
+    {
+     "input": "Ibanez 7",
+     "output": "Guitar: Ibanez (7 strings)",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Instrument's constructor takes the name.",
+    "Guitar's initializer list starts with Instrument(n).",
+    "label uses getName() and to_string(strings)."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Instrument {\nprotected:\n    string name;\npublic:\n    Instrument(const string& n) : name(n) {\n    }\n    string getName() const {\n        return name;\n    }\n};\n\nclass Guitar : public Instrument {\nprivate:\n    int strings;\npublic:\n    Guitar(const string& n, int s) : Instrument(n), strings(s) {\n    }\n    string label() const {\n        return \"Guitar: \" + getName() + \" (\" + to_string(strings) + \" strings)\";\n    }\n};\n\nint main() {\n    string name;\n    int strings;\n    cin >> name >> strings;\n\n    Guitar guitar(name, strings);\n\n    cout << guitar.label() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The base part must be constructed before the derived part, so the base call comes first.",
+    "explanationHi": "derived part se pehle base part construct hota; isliye base call pehle aati."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-03-course-label",
+   "title": "Lab Course Label",
+   "level": 1,
+   "seq": 3,
+   "type": "coding",
+   "objective": "Override a base class method.",
+   "concept": "A derived method with the same signature replaces the base implementation for derived objects.",
+   "statement": "Define class Course with a protected title and a virtual label() returning \"Course: <title>\". Define class LabCourse : public Course overriding label() to return the base label followed by \" Lab\". Read a title and print the LabCourse label.",
+   "inputFormat": "One title word.",
+   "outputFormat": "One Course: line ending in Lab.",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of title)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Course and LabCourse with an overridden label */\n\nint main() {\n    string title;\n    cin >> title;\n\n    /* TODO: construct a LabCourse and print label() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Math",
+     "output": "Course: Math Lab",
+     "explanation": "The lab course reuses the base label and appends Lab."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Math",
+     "output": "Course: Math Lab",
+     "hidden": false
+    },
+    {
+     "input": "Physics",
+     "output": "Course: Physics Lab",
+     "hidden": true
+    },
+    {
+     "input": "C++",
+     "output": "Course: C++ Lab",
+     "hidden": true
+    },
+    {
+     "input": "Art",
+     "output": "Course: Art Lab",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Mark Course::label virtual.",
+    "LabCourse::label should be marked override.",
+    "Call Course::label() and append \" Lab\"."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Course {\nprotected:\n    string title;\npublic:\n    Course(const string& t) : title(t) {\n    }\n    virtual string label() const {\n        return \"Course: \" + title;\n    }\n    virtual ~Course() {\n    }\n};\n\nclass LabCourse : public Course {\npublic:\n    LabCourse(const string& t) : Course(t) {\n    }\n    string label() const override {\n        return Course::label() + \" Lab\";\n    }\n};\n\nint main() {\n    string title;\n    cin >> title;\n\n    LabCourse course(title);\n\n    cout << course.label() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Calling Course::label() explicitly avoids duplicating the base formatting.",
+    "explanationHi": "Course::label() explicitly call karne se base formatting duplicate nahi hoti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-04-email-notification",
+   "title": "Email Notification",
+   "level": 1,
+   "seq": 4,
+   "type": "coding",
+   "objective": "Override a virtual method with a different result.",
+   "concept": "The derived class supplies its own version of the inherited behavior.",
+   "statement": "Define class Notification with a protected message and a virtual send() returning \"generic: <message>\". Define EmailNotification overriding send() to return \"email: <message>\". Read a message and print the email result.",
+   "inputFormat": "One message word.",
+   "outputFormat": "One email: line.",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of message)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Notification and EmailNotification */\n\nint main() {\n    string message;\n    cin >> message;\n\n    /* TODO: construct an EmailNotification and print send() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "hi",
+     "output": "email: hi",
+     "explanation": "The derived override chooses the email prefix."
+    }
+   ],
+   "tests": [
+    {
+     "input": "hi",
+     "output": "email: hi",
+     "hidden": false
+    },
+    {
+     "input": "meeting",
+     "output": "email: meeting",
+     "hidden": true
+    },
+    {
+     "input": "alert",
+     "output": "email: alert",
+     "hidden": true
+    },
+    {
+     "input": "test",
+     "output": "email: test",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Store message in the base class.",
+    "Make send virtual in Notification.",
+    "EmailNotification overrides send and uses the email prefix."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Notification {\nprotected:\n    string message;\npublic:\n    Notification(const string& m) : message(m) {\n    }\n    virtual string send() const {\n        return \"generic: \" + message;\n    }\n    virtual ~Notification() {\n    }\n};\n\nclass EmailNotification : public Notification {\npublic:\n    EmailNotification(const string& m) : Notification(m) {\n    }\n    string send() const override {\n        return \"email: \" + message;\n    }\n};\n\nint main() {\n    string message;\n    cin >> message;\n\n    EmailNotification note(message);\n\n    cout << note.send() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The override reuses the inherited message field but changes the channel prefix.",
+    "explanationHi": "override inherited message field reuse karta par channel prefix badalta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-05-card-fee",
+   "title": "Card Payment Fee",
+   "level": 1,
+   "seq": 5,
+   "type": "coding",
+   "objective": "Override a fee calculation.",
+   "concept": "The base total calls a virtual fee, so the derived fee participates in the inherited calculation.",
+   "statement": "Define class Payment with a protected amount, a virtual fee() returning 0, and total() returning amount + fee(). Define CardPayment overriding fee() to return amount / 50 (a 2 percent integer fee). Read an amount and print:\nTotal: <value>",
+   "inputFormat": "One integer amount.",
+   "outputFormat": "One Total: line.",
+   "constraints": "0 <= amount <= 100000",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Payment and CardPayment */\n\nint main() {\n    int amount;\n    cin >> amount;\n\n    /* TODO: construct CardPayment and print total() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "100",
+     "output": "Total: 102",
+     "explanation": "The card fee is two, so the total is one hundred two."
+    }
+   ],
+   "tests": [
+    {
+     "input": "100",
+     "output": "Total: 102",
+     "hidden": false
+    },
+    {
+     "input": "250",
+     "output": "Total: 255",
+     "hidden": true
+    },
+    {
+     "input": "99",
+     "output": "Total: 100",
+     "hidden": true
+    },
+    {
+     "input": "1000",
+     "output": "Total: 1020",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "fee is virtual and returns amount / 50 in CardPayment.",
+    "total is defined once in Payment.",
+    "Integer division rounds the fee down."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Payment {\nprotected:\n    int amount;\npublic:\n    Payment(int a) : amount(a) {\n    }\n    virtual int fee() const {\n        return 0;\n    }\n    int total() const {\n        return amount + fee();\n    }\n    virtual ~Payment() {\n    }\n};\n\nclass CardPayment : public Payment {\npublic:\n    CardPayment(int a) : Payment(a) {\n    }\n    int fee() const override {\n        return amount / 50;\n    }\n};\n\nint main() {\n    int amount;\n    cin >> amount;\n\n    CardPayment payment(amount);\n\n    cout << \"Total: \" << payment.total() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Even though total is inherited, the virtual fee call reaches the card version.",
+    "explanationHi": "total inherited hai, phir bhi virtual fee call card version tak pahunchti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-06-temperature-sensor",
+   "title": "Temperature Sensor",
+   "level": 1,
+   "seq": 6,
+   "type": "coding",
+   "objective": "Read a protected field from a derived method.",
+   "concept": "Protected access lets derived classes inspect base state without exposing it publicly.",
+   "statement": "Define class Sensor with a protected int value and getValue(). Define TemperatureSensor : public Sensor with freezing() returning true when value is zero or below. Read a value and print:\nFreezing: yes\nor\nFreezing: no",
+   "inputFormat": "One integer.",
+   "outputFormat": "One Freezing: line.",
+   "constraints": "-100 <= value <= 100",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Sensor and TemperatureSensor */\n\nint main() {\n    int value;\n    cin >> value;\n\n    /* TODO: construct the sensor and print Freezing: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "-5",
+     "output": "Freezing: yes",
+     "explanation": "Negative five is at or below freezing."
+    }
+   ],
+   "tests": [
+    {
+     "input": "-5",
+     "output": "Freezing: yes",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Freezing: yes",
+     "hidden": true
+    },
+    {
+     "input": "10",
+     "output": "Freezing: no",
+     "hidden": true
+    },
+    {
+     "input": "-1",
+     "output": "Freezing: yes",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "value is protected, so TemperatureSensor can read it.",
+    "freezing returns value <= 0.",
+    "Print yes or no with a ternary."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Sensor {\nprotected:\n    int value;\npublic:\n    Sensor(int v) : value(v) {\n    }\n    int getValue() const {\n        return value;\n    }\n};\n\nclass TemperatureSensor : public Sensor {\npublic:\n    TemperatureSensor(int v) : Sensor(v) {\n    }\n    bool freezing() const {\n        return value <= 0;\n    }\n};\n\nint main() {\n    int value;\n    cin >> value;\n\n    TemperatureSensor sensor(value);\n\n    cout << \"Freezing: \" << (sensor.freezing() ? \"yes\" : \"no\") << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The derived class reads the protected field directly while outside code needs the getter.",
+    "explanationHi": "derived class protected field directly read karti; bahar wale code ko getter chahiye."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-07-warrior-damage",
+   "title": "Warrior Damage",
+   "level": 1,
+   "seq": 7,
+   "type": "coding",
+   "objective": "Mutate protected base state through a derived method.",
+   "concept": "Inherited protected state can be updated by derived behavior with clamping.",
+   "statement": "Define class GameCharacter with protected health and getHealth(). Define Warrior : public GameCharacter with takeDamage(d) reducing health but never below zero. Read starting health and damage, then print:\nHealth: <value>",
+   "inputFormat": "Two integers separated by a space.",
+   "outputFormat": "One Health: line.",
+   "constraints": "0 <= health, damage <= 1000",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define GameCharacter and Warrior */\n\nint main() {\n    int health, damage;\n    cin >> health >> damage;\n\n    /* TODO: apply damage and print Health: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "100 30",
+     "output": "Health: 70",
+     "explanation": "Thirty damage leaves seventy health."
+    }
+   ],
+   "tests": [
+    {
+     "input": "100 30",
+     "output": "Health: 70",
+     "hidden": false
+    },
+    {
+     "input": "20 25",
+     "output": "Health: 0",
+     "hidden": true
+    },
+    {
+     "input": "50 0",
+     "output": "Health: 50",
+     "hidden": true
+    },
+    {
+     "input": "5 5",
+     "output": "Health: 0",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "health is protected in the base.",
+    "Subtract damage, then clamp to zero.",
+    "getHealth is inherited."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass GameCharacter {\nprotected:\n    int health;\npublic:\n    GameCharacter(int h) : health(h) {\n    }\n    int getHealth() const {\n        return health;\n    }\n};\n\nclass Warrior : public GameCharacter {\npublic:\n    Warrior(int h) : GameCharacter(h) {\n    }\n    void takeDamage(int damage) {\n        health -= damage;\n        if (health < 0) {\n            health = 0;\n        }\n    }\n};\n\nint main() {\n    int health, damage;\n    cin >> health >> damage;\n\n    Warrior warrior(health);\n    warrior.takeDamage(damage);\n\n    cout << \"Health: \" << warrior.getHealth() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Clamping in the derived method preserves the invariant that health never goes negative.",
+    "explanationHi": "derived method me clamping health ko negative hone se rokta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-08-task-deadline",
+   "title": "Task Deadline",
+   "level": 1,
+   "seq": 8,
+   "type": "coding",
+   "objective": "Add derived fields to inherited state.",
+   "concept": "The derived object contains both the base subobject and its own new fields.",
+   "statement": "Define class Task with a protected title and getTitle(). Define DeadlineTask : public Task with days and a describe() method returning:\nTask: <title> in <days> days\n\nRead title and days, then print the description.",
+   "inputFormat": "A title and a day count separated by a space.",
+   "outputFormat": "One Task: line.",
+   "constraints": "0 <= days <= 365",
+   "complexity": "O(length of title)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Task and DeadlineTask */\n\nint main() {\n    string title;\n    int days;\n    cin >> title >> days;\n\n    /* TODO: construct a DeadlineTask and print describe() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Essay 3",
+     "output": "Task: Essay in 3 days",
+     "explanation": "The deadline task combines the inherited title with its own days."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Essay 3",
+     "output": "Task: Essay in 3 days",
+     "hidden": false
+    },
+    {
+     "input": "Lab 1",
+     "output": "Task: Lab in 1 days",
+     "hidden": true
+    },
+    {
+     "input": "Report 10",
+     "output": "Task: Report in 10 days",
+     "hidden": true
+    },
+    {
+     "input": "Quiz 2",
+     "output": "Task: Quiz in 2 days",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Pass the title to Task's constructor.",
+    "days belongs only to DeadlineTask.",
+    "describe uses title and to_string(days)."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Task {\nprotected:\n    string title;\npublic:\n    Task(const string& t) : title(t) {\n    }\n    string getTitle() const {\n        return title;\n    }\n};\n\nclass DeadlineTask : public Task {\nprivate:\n    int days;\npublic:\n    DeadlineTask(const string& t, int d) : Task(t), days(d) {\n    }\n    string describe() const {\n        return \"Task: \" + title + \" in \" + to_string(days) + \" days\";\n    }\n};\n\nint main() {\n    string title;\n    int days;\n    cin >> title >> days;\n\n    DeadlineTask task(title, days);\n\n    cout << task.describe() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The derived object has a Task part and a days part, constructed in that order.",
+    "explanationHi": "derived object me Task part aur days part hain, usi order me construct hote."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-09-car-start",
+   "title": "Car Start",
+   "level": 1,
+   "seq": 9,
+   "type": "coding",
+   "objective": "Override behavior inherited from a vehicle base.",
+   "concept": "The derived override can reuse protected base data but change the wording.",
+   "statement": "Define class Vehicle with a protected brand and a virtual start() returning \"<brand> engine starts\". Define Car overriding start() to return \"Car <brand> starts\". Read a brand and print the car start message.",
+   "inputFormat": "One brand word.",
+   "outputFormat": "One Car: line? No: print only the message, e.g. Car Toyota starts",
+   "constraints": "1-20 characters",
+   "complexity": "O(length of brand)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Vehicle and Car with an overridden start */\n\nint main() {\n    string brand;\n    cin >> brand;\n\n    /* TODO: construct a Car and print start() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Toyota",
+     "output": "Car Toyota starts",
+     "explanation": "The Car override uses the inherited brand."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Toyota",
+     "output": "Car Toyota starts",
+     "hidden": false
+    },
+    {
+     "input": "BMW",
+     "output": "Car BMW starts",
+     "hidden": true
+    },
+    {
+     "input": "Ford",
+     "output": "Car Ford starts",
+     "hidden": true
+    },
+    {
+     "input": "Kia",
+     "output": "Car Kia starts",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Car's constructor forwards the brand to Vehicle.",
+    "start is virtual in Vehicle and overridden in Car.",
+    "The output has no extra prefix."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Vehicle {\nprotected:\n    string brand;\npublic:\n    Vehicle(const string& b) : brand(b) {\n    }\n    virtual string start() const {\n        return brand + \" engine starts\";\n    }\n    virtual ~Vehicle() {\n    }\n};\n\nclass Car : public Vehicle {\npublic:\n    Car(const string& b) : Vehicle(b) {\n    }\n    string start() const override {\n        return \"Car \" + brand + \" starts\";\n    }\n};\n\nint main() {\n    string brand;\n    cin >> brand;\n\n    Car car(brand);\n\n    cout << car.start() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The output label is part of the behavior, so no extra printing prefix is needed.",
+    "explanationHi": "output label behaviour ka part hai; isliye extra printing prefix nahi chahiye."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l1-10-duplex-pages",
+   "title": "Duplex Printer",
+   "level": 1,
+   "seq": 10,
+   "type": "coding",
+   "objective": "Override an inherited state-changing method.",
+   "concept": "The derived override changes how many pages the shared page counter receives.",
+   "statement": "Define class Printer with a protected page count, a virtual print(int sheets) adding sheets, and getPages(). Define DuplexPrinter overriding print so each sheet holds two pages, using (sheets + 1) / 2 pages. Read n sheets, print them, then output:\nPages: <count>",
+   "inputFormat": "One integer number of sheets.",
+   "outputFormat": "One Pages: line.",
+   "constraints": "0 <= sheets <= 1000",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Printer and DuplexPrinter */\n\nint main() {\n    int sheets;\n    cin >> sheets;\n\n    /* TODO: print the sheets and output Pages: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "5",
+     "output": "Pages: 3",
+     "explanation": "Five sheets use three pages because the last sheet holds one page."
+    }
+   ],
+   "tests": [
+    {
+     "input": "4",
+     "output": "Pages: 2",
+     "hidden": false
+    },
+    {
+     "input": "5",
+     "output": "Pages: 3",
+     "hidden": true
+    },
+    {
+     "input": "1",
+     "output": "Pages: 1",
+     "hidden": true
+    },
+    {
+     "input": "0",
+     "output": "Pages: 0",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Printer stores pages and provides getPages().",
+    "DuplexPrinter::print adds (sheets + 1) / 2.",
+    "The inherited getPages returns the shared counter."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Printer {\nprotected:\n    int pages;\npublic:\n    Printer() : pages(0) {\n    }\n    virtual void print(int sheets) {\n        pages += sheets;\n    }\n    int getPages() const {\n        return pages;\n    }\n    virtual ~Printer() {\n    }\n};\n\nclass DuplexPrinter : public Printer {\npublic:\n    void print(int sheets) override {\n        pages += (sheets + 1) / 2;\n    }\n};\n\nint main() {\n    int sheets;\n    cin >> sheets;\n\n    DuplexPrinter printer;\n    printer.print(sheets);\n\n    cout << \"Pages: \" << printer.getPages() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The override changes the update rule while keeping the same counter and getter.",
+    "explanationHi": "override update rule badalta hai par same counter aur getter rehte."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-01-constructor-order",
+   "title": "Constructor Order",
+   "level": 2,
+   "seq": 11,
+   "type": "coding",
+   "objective": "Observe base and derived construction and destruction order.",
+   "concept": "Bases are constructed before derived bodies and destroyed after derived destructors.",
+   "statement": "Define class Base with a protected label, a constructor printing \"Base: <label>\", and a virtual destructor printing \"Base end: <label>\". Define class Derived : public Base with a constructor printing \"Derived: <label>\" and a destructor printing \"Derived end: <label>\". Read a label and construct a Derived object in main. Print all four lines produced by its lifetime.",
+   "inputFormat": "One label word.",
+   "outputFormat": "Four lines: Base, Derived, Derived end, Base end.",
+   "constraints": "1-20 characters",
+   "complexity": "O(length of label)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Base and Derived with lifetime messages */\n\nint main() {\n    string label;\n    cin >> label;\n\n    /* TODO: create a Derived object in a scope */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "x",
+     "output": "Base: x\nDerived: x\nDerived end: x\nBase end: x",
+     "explanation": "Construction runs bottom-up; destruction runs top-down."
+    }
+   ],
+   "tests": [
+    {
+     "input": "x",
+     "output": "Base: x\nDerived: x\nDerived end: x\nBase end: x",
+     "hidden": false
+    },
+    {
+     "input": "alpha",
+     "output": "Base: alpha\nDerived: alpha\nDerived end: alpha\nBase end: alpha",
+     "hidden": true
+    },
+    {
+     "input": "node",
+     "output": "Base: node\nDerived: node\nDerived end: node\nBase end: node",
+     "hidden": true
+    },
+    {
+     "input": "z",
+     "output": "Base: z\nDerived: z\nDerived end: z\nBase end: z",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Base's constructor runs before Derived's body.",
+    "Derived's destructor runs before Base's destructor.",
+    "Use a nested block so the object is destroyed before main ends."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Base {\nprotected:\n    string label;\npublic:\n    Base(const string& l) : label(l) {\n        cout << \"Base: \" << label << endl;\n    }\n    virtual ~Base() {\n        cout << \"Base end: \" << label << endl;\n    }\n};\n\nclass Derived : public Base {\npublic:\n    Derived(const string& l) : Base(l) {\n        cout << \"Derived: \" << label << endl;\n    }\n    ~Derived() {\n        cout << \"Derived end: \" << label << endl;\n    }\n};\n\nint main() {\n    string label;\n    cin >> label;\n    {\n        Derived object(label);\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "The object lifetime is a stack: base first in, base last out.",
+    "explanationHi": "object lifetime stack jaisi hai: base pehle in, base last out."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-02-virtual-dispatch",
+   "title": "Virtual Dispatch",
+   "level": 2,
+   "seq": 12,
+   "type": "coding",
+   "objective": "Dispatch through a base reference.",
+   "concept": "A virtual call through a base reference reaches the most derived override.",
+   "statement": "Define class Notification with a protected message and virtual send(). EmailNotification returns \"email: <message>\" and SmsNotification returns \"sms: <message>\". Write show(const Notification&) that prints send(). Read type (1 email, 2 sms) and a message, construct the chosen class, pass it as a base reference, and print the result.",
+   "inputFormat": "Type and message separated by a space.",
+   "outputFormat": "One email: or sms: line.",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of message)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Notification, EmailNotification, SmsNotification and show */\n\nint main() {\n    int type;\n    string message;\n    cin >> type >> message;\n\n    /* TODO: construct the chosen notification and dispatch through show */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1 hi",
+     "output": "email: hi",
+     "explanation": "Type one selects email."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1 hi",
+     "output": "email: hi",
+     "hidden": false
+    },
+    {
+     "input": "2 hi",
+     "output": "sms: hi",
+     "hidden": true
+    },
+    {
+     "input": "1 meeting",
+     "output": "email: meeting",
+     "hidden": true
+    },
+    {
+     "input": "2 alert",
+     "output": "sms: alert",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "send must be virtual in the base.",
+    "show takes const Notification&.",
+    "The reference keeps the dynamic type, so the override runs."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Notification {\nprotected:\n    string message;\npublic:\n    Notification(const string& m) : message(m) {\n    }\n    virtual string send() const {\n        return \"generic: \" + message;\n    }\n    virtual ~Notification() {\n    }\n};\n\nclass EmailNotification : public Notification {\npublic:\n    EmailNotification(const string& m) : Notification(m) {\n    }\n    string send() const override {\n        return \"email: \" + message;\n    }\n};\n\nclass SmsNotification : public Notification {\npublic:\n    SmsNotification(const string& m) : Notification(m) {\n    }\n    string send() const override {\n        return \"sms: \" + message;\n    }\n};\n\nvoid show(const Notification& note) {\n    cout << note.send() << endl;\n}\n\nint main() {\n    int type;\n    string message;\n    cin >> type >> message;\n\n    if (type == 1) {\n        EmailNotification note(message);\n        show(note);\n    } else {\n        SmsNotification note(message);\n        show(note);\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "Passing by base reference preserves polymorphism; passing by value would slice.",
+    "explanationHi": "base reference polymorphism bachata; by value pass karne se slicing hoti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "polymorphism"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-03-nonvirtual-hiding",
+   "title": "Non-Virtual Hiding",
+   "level": 2,
+   "seq": 13,
+   "type": "coding",
+   "objective": "Compare static binding with a hidden method.",
+   "concept": "Without virtual, the static type of the reference decides which method runs.",
+   "statement": "Define class Printer with a non-virtual describe() returning \"Printer\". Define ColorPrinter : public Printer with a color field and describe() returning \"ColorPrinter: <color>\". Read a color. Print three lines: a Printer object, a ColorPrinter object and a Printer reference bound to the ColorPrinter.",
+   "inputFormat": "One color word.",
+   "outputFormat": "Three lines: Printer, ColorPrinter: <color>, Printer.",
+   "constraints": "1-20 characters",
+   "complexity": "O(length of color)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Printer and ColorPrinter with a NON-virtual describe */\n\nint main() {\n    string color;\n    cin >> color;\n\n    /* TODO: print base object, derived object, and base reference to derived */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "red",
+     "output": "Printer\nColorPrinter: red\nPrinter",
+     "explanation": "The base reference calls the base method because describe is not virtual."
+    }
+   ],
+   "tests": [
+    {
+     "input": "red",
+     "output": "Printer\nColorPrinter: red\nPrinter",
+     "hidden": false
+    },
+    {
+     "input": "blue",
+     "output": "Printer\nColorPrinter: blue\nPrinter",
+     "hidden": true
+    },
+    {
+     "input": "green",
+     "output": "Printer\nColorPrinter: green\nPrinter",
+     "hidden": true
+    },
+    {
+     "input": "black",
+     "output": "Printer\nColorPrinter: black\nPrinter",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Do not mark describe virtual.",
+    "A direct ColorPrinter object still calls its own method.",
+    "A Printer& to the same object calls Printer::describe."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Printer {\npublic:\n    string describe() const {\n        return \"Printer\";\n    }\n};\n\nclass ColorPrinter : public Printer {\nprivate:\n    string color;\npublic:\n    ColorPrinter(const string& c) : color(c) {\n    }\n    string describe() const {\n        return \"ColorPrinter: \" + color;\n    }\n};\n\nint main() {\n    string color;\n    cin >> color;\n\n    Printer base;\n    ColorPrinter derived(color);\n    Printer& reference = derived;\n\n    cout << base.describe() << endl;\n    cout << derived.describe() << endl;\n    cout << reference.describe() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Hiding is resolved at compile time; only virtual functions use dynamic dispatch.",
+    "explanationHi": "hiding compile time par resolve hoti; sirf virtual functions dynamic dispatch use karte."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "polymorphism"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-04-membership-weeks",
+   "title": "Membership Weeks",
+   "level": 2,
+   "seq": 14,
+   "type": "coding",
+   "objective": "Use protected state for a derived calculation.",
+   "concept": "The derived class combines inherited protected data with its own bonus.",
+   "statement": "Define class Membership with protected weeks and getWeeks(). Define TrialMembership : public Membership with a bonus field and totalWeeks() returning weeks + bonus. Read weeks and bonus, then print:\nWeeks: <total>",
+   "inputFormat": "Two integers: weeks and bonus.",
+   "outputFormat": "One Weeks: line.",
+   "constraints": "1 <= weeks <= 100; 0 <= bonus <= 100",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Membership and TrialMembership */\n\nint main() {\n    int weeks, bonus;\n    cin >> weeks >> bonus;\n\n    /* TODO: construct the trial membership and print Weeks: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "4 2",
+     "output": "Weeks: 6",
+     "explanation": "The trial adds two bonus weeks."
+    }
+   ],
+   "tests": [
+    {
+     "input": "4 2",
+     "output": "Weeks: 6",
+     "hidden": false
+    },
+    {
+     "input": "1 0",
+     "output": "Weeks: 1",
+     "hidden": true
+    },
+    {
+     "input": "12 4",
+     "output": "Weeks: 16",
+     "hidden": true
+    },
+    {
+     "input": "8 8",
+     "output": "Weeks: 16",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Pass weeks to Membership's constructor.",
+    "bonus belongs to TrialMembership.",
+    "totalWeeks adds the protected weeks field and bonus."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Membership {\nprotected:\n    int weeks;\npublic:\n    Membership(int w) : weeks(w) {\n    }\n    int getWeeks() const {\n        return weeks;\n    }\n};\n\nclass TrialMembership : public Membership {\nprivate:\n    int bonus;\npublic:\n    TrialMembership(int w, int b) : Membership(w), bonus(b) {\n    }\n    int totalWeeks() const {\n        return weeks + bonus;\n    }\n};\n\nint main() {\n    int weeks, bonus;\n    cin >> weeks >> bonus;\n\n    TrialMembership membership(weeks, bonus);\n\n    cout << \"Weeks: \" << membership.totalWeeks() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Protected data is visible to the derived calculation but not to main.",
+    "explanationHi": "protected data derived calculation ko dikhta hai, main ko nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-05-base-report",
+   "title": "Summary Report",
+   "level": 2,
+   "seq": 15,
+   "type": "coding",
+   "objective": "Call a base implementation from an override.",
+   "concept": "Qualified calls such as Report::heading() invoke the base version explicitly.",
+   "statement": "Define class Report with a protected title and virtual heading() returning \"Report: <title>\". Define SummaryReport overriding heading() to return the base heading followed by \" (summary)\". Read a title and print the summary heading.",
+   "inputFormat": "One title word.",
+   "outputFormat": "One Report: line ending in (summary).",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of title)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Report and SummaryReport */\n\nint main() {\n    string title;\n    cin >> title;\n\n    /* TODO: construct a SummaryReport and print heading() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Sales",
+     "output": "Report: Sales (summary)",
+     "explanation": "The summary reuses the base heading and appends a suffix."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Sales",
+     "output": "Report: Sales (summary)",
+     "hidden": false
+    },
+    {
+     "input": "Budget",
+     "output": "Report: Budget (summary)",
+     "hidden": true
+    },
+    {
+     "input": "Audit",
+     "output": "Report: Audit (summary)",
+     "hidden": true
+    },
+    {
+     "input": "Plan",
+     "output": "Report: Plan (summary)",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Call Report::heading() with the class qualifier.",
+    "Append \" (summary)\" to that result.",
+    "Mark heading virtual and the override with override."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Report {\nprotected:\n    string title;\npublic:\n    Report(const string& t) : title(t) {\n    }\n    virtual string heading() const {\n        return \"Report: \" + title;\n    }\n    virtual ~Report() {\n    }\n};\n\nclass SummaryReport : public Report {\npublic:\n    SummaryReport(const string& t) : Report(t) {\n    }\n    string heading() const override {\n        return Report::heading() + \" (summary)\";\n    }\n};\n\nint main() {\n    string title;\n    cin >> title;\n\n    SummaryReport report(title);\n\n    cout << report.heading() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The qualified base call avoids infinite recursion into the override.",
+    "explanationHi": "qualified base call override me infinite recursion se bachati."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-06-abstract-shipping",
+   "title": "Abstract Shipping",
+   "level": 2,
+   "seq": 16,
+   "type": "coding",
+   "objective": "Use an abstract base class.",
+   "concept": "A pure virtual function makes the base abstract and forces derived classes to implement it.",
+   "statement": "Define abstract class Shipping with pure virtual cost(weight). StandardShipping costs weight * 10 and ExpressShipping costs weight * 10 + 50. Read type (1 standard, 2 express) and weight, construct the chosen class and print:\nCost: <value>",
+   "inputFormat": "Type and weight separated by a space.",
+   "outputFormat": "One Cost: line.",
+   "constraints": "0 <= weight <= 1000",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define abstract Shipping, StandardShipping and ExpressShipping */\n\nint main() {\n    int type, weight;\n    cin >> type >> weight;\n\n    /* TODO: construct the chosen shipping and print Cost: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1 5",
+     "output": "Cost: 50",
+     "explanation": "Standard shipping charges ten per unit of weight."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1 5",
+     "output": "Cost: 50",
+     "hidden": false
+    },
+    {
+     "input": "2 5",
+     "output": "Cost: 100",
+     "hidden": true
+    },
+    {
+     "input": "1 0",
+     "output": "Cost: 0",
+     "hidden": true
+    },
+    {
+     "input": "2 0",
+     "output": "Cost: 50",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Declare virtual int cost(int weight) const = 0;",
+    "Each derived class implements cost.",
+    "Shipping itself cannot be instantiated."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Shipping {\npublic:\n    virtual int cost(int weight) const = 0;\n    virtual ~Shipping() {\n    }\n};\n\nclass StandardShipping : public Shipping {\npublic:\n    int cost(int weight) const override {\n        return weight * 10;\n    }\n};\n\nclass ExpressShipping : public Shipping {\npublic:\n    int cost(int weight) const override {\n        return weight * 10 + 50;\n    }\n};\n\nint main() {\n    int type, weight;\n    cin >> type >> weight;\n\n    if (type == 1) {\n        StandardShipping shipping;\n        cout << \"Cost: \" << shipping.cost(weight) << endl;\n    } else {\n        ExpressShipping shipping;\n        cout << \"Cost: \" << shipping.cost(weight) << endl;\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "The pure virtual declaration defines the required interface without an implementation.",
+    "explanationHi": "pure virtual declaration implementation ke bina required interface define karti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "abstract"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-07-notification-array",
+   "title": "Notification Array",
+   "level": 2,
+   "seq": 17,
+   "type": "coding",
+   "objective": "Store different derived objects through base pointers.",
+   "concept": "An array of base pointers can hold mixed derived objects and dispatch virtually.",
+   "statement": "Define Notification with a protected message and virtual send(). EmailNotification returns \"email: <message>\"; SmsNotification returns \"sms: <message>\". Read n, then n pairs of type and message. Create the chosen objects with new, store them in a base-pointer array, print each send() in order, then delete them.",
+   "inputFormat": "n followed by n type/message pairs.",
+   "outputFormat": "n lines, one per notification.",
+   "constraints": "1 <= n <= 15",
+   "complexity": "O(n)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define the notification classes */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read pairs, store base pointers, print, delete */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "3 2 hi 1 yo 2 ok",
+     "output": "sms: hi\nemail: yo\nsms: ok",
+     "explanation": "Each pointer dispatches to the object it actually owns."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3 2 hi 1 yo 2 ok",
+     "output": "sms: hi\nemail: yo\nsms: ok",
+     "hidden": false
+    },
+    {
+     "input": "1 1 hello",
+     "output": "email: hello",
+     "hidden": true
+    },
+    {
+     "input": "2 2 a 1 b",
+     "output": "sms: a\nemail: b",
+     "hidden": true
+    },
+    {
+     "input": "3 1 x 1 y 1 z",
+     "output": "email: x\nemail: y\nemail: z",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Use Notification* items[15];",
+    "Allocate the chosen derived type with new.",
+    "Delete every pointer after printing."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Notification {\nprotected:\n    string message;\npublic:\n    Notification(const string& m) : message(m) {\n    }\n    virtual string send() const {\n        return \"generic: \" + message;\n    }\n    virtual ~Notification() {\n    }\n};\n\nclass EmailNotification : public Notification {\npublic:\n    EmailNotification(const string& m) : Notification(m) {\n    }\n    string send() const override {\n        return \"email: \" + message;\n    }\n};\n\nclass SmsNotification : public Notification {\npublic:\n    SmsNotification(const string& m) : Notification(m) {\n    }\n    string send() const override {\n        return \"sms: \" + message;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Notification* items[15];\n    for (int i = 0; i < n; ++i) {\n        int type;\n        string message;\n        cin >> type >> message;\n        if (type == 1) {\n            items[i] = new EmailNotification(message);\n        } else {\n            items[i] = new SmsNotification(message);\n        }\n    }\n\n    for (int i = 0; i < n; ++i) {\n        cout << items[i]->send() << endl;\n    }\n\n    for (int i = 0; i < n; ++i) {\n        delete items[i];\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "The virtual destructor makes deleting through the base pointer safe.",
+    "explanationHi": "virtual destructor base pointer se delete karna safe banata."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "polymorphism"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-08-laptop-base-args",
+   "title": "Laptop Base Arguments",
+   "level": 2,
+   "seq": 18,
+   "type": "coding",
+   "objective": "Forward several arguments to a base constructor.",
+   "concept": "The derived initializer list can pass multiple values to the base and initialise its own field.",
+   "statement": "Define class Device with a protected brand, year and info() returning \"<brand> <year>\". Define class Laptop : public Device with RAM. Its info() returns the base info followed by \" RAM <ram>\". Read brand, year and RAM, then print the laptop info.",
+   "inputFormat": "A brand, year and RAM separated by spaces.",
+   "outputFormat": "One line: <brand> <year> RAM <ram>.",
+   "constraints": "1-20 characters; 1900 <= year <= 2100; 1 <= ram <= 256",
+   "complexity": "O(length of brand)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Device and Laptop, forwarding brand and year */\n\nint main() {\n    string brand;\n    int year, ram;\n    cin >> brand >> year >> ram;\n\n    /* TODO: construct a Laptop and print info() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "Dell 2024 16",
+     "output": "Dell 2024 RAM 16",
+     "explanation": "The laptop reuses the device info and adds RAM."
+    }
+   ],
+   "tests": [
+    {
+     "input": "Dell 2024 16",
+     "output": "Dell 2024 RAM 16",
+     "hidden": false
+    },
+    {
+     "input": "Apple 2023 8",
+     "output": "Apple 2023 RAM 8",
+     "hidden": true
+    },
+    {
+     "input": "Lenovo 2022 32",
+     "output": "Lenovo 2022 RAM 32",
+     "hidden": true
+    },
+    {
+     "input": "Asus 2020 4",
+     "output": "Asus 2020 RAM 4",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Laptop's initializer list calls Device(b, y).",
+    "ram is a Laptop member.",
+    "info calls Device::info() and appends the RAM part."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Device {\nprotected:\n    string brand;\n    int year;\npublic:\n    Device(const string& b, int y) : brand(b), year(y) {\n    }\n    virtual string info() const {\n        return brand + \" \" + to_string(year);\n    }\n    virtual ~Device() {\n    }\n};\n\nclass Laptop : public Device {\nprivate:\n    int ram;\npublic:\n    Laptop(const string& b, int y, int r) : Device(b, y), ram(r) {\n    }\n    string info() const override {\n        return Device::info() + \" RAM \" + to_string(ram);\n    }\n};\n\nint main() {\n    string brand;\n    int year, ram;\n    cin >> brand >> year >> ram;\n\n    Laptop laptop(brand, year, ram);\n\n    cout << laptop.info() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Each constructor initialises only its own fields, while the base handles the inherited ones.",
+    "explanationHi": "har constructor sirf apne fields initialize karta; base inherited fields handle karta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l2-09-festival-discount",
+   "title": "Festival Discount",
+   "level": 2,
+   "seq": 19,
+   "type": "coding",
+   "objective": "Override a pricing method with the override specifier.",
+   "concept": "The override keyword asks the compiler to verify that a virtual method is really being overridden.",
+   "statement": "Define class Discount with virtual apply(price) returning price unchanged. Define FestivalDiscount with a percent and apply(price) returning price - price * percent / 100. Read price and percent, then print:\nFinal: <value>",
+   "inputFormat": "Price and percent separated by a space.",
+   "outputFormat": "One Final: line.",
+   "constraints": "0 <= price <= 100000; 0 <= percent <= 100",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Discount and FestivalDiscount */\n\nint main() {\n    int price, percent;\n    cin >> price >> percent;\n\n    /* TODO: construct the discount and print Final: */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "100 10",
+     "output": "Final: 90",
+     "explanation": "A ten percent discount removes ten from one hundred."
+    }
+   ],
+   "tests": [
+    {
+     "input": "100 10",
+     "output": "Final: 90",
+     "hidden": false
+    },
+    {
+     "input": "250 20",
+     "output": "Final: 200",
+     "hidden": true
+    },
+    {
+     "input": "99 10",
+     "output": "Final: 90",
+     "hidden": true
+    },
+    {
+     "input": "500 0",
+     "output": "Final: 500",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Mark apply virtual in Discount.",
+    "FestivalDiscount::apply uses override.",
+    "Integer arithmetic applies the percentage before subtracting."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Discount {\npublic:\n    virtual int apply(int price) const {\n        return price;\n    }\n    virtual ~Discount() {\n    }\n};\n\nclass FestivalDiscount : public Discount {\nprivate:\n    int percent;\npublic:\n    FestivalDiscount(int p) : percent(p) {\n    }\n    int apply(int price) const override {\n        return price - price * percent / 100;\n    }\n};\n\nint main() {\n    int price, percent;\n    cin >> price >> percent;\n\n    FestivalDiscount discount(percent);\n\n    cout << \"Final: \" << discount.apply(price) << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "The compiler rejects override if the base signature does not match exactly.",
+    "explanationHi": "agar base signature exactly match nahi karti to compiler override reject karta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-01-report-factory",
+   "title": "Report Factory",
+   "level": 3,
+   "seq": 20,
+   "type": "coding",
+   "objective": "Return an abstract base pointer from a factory.",
+   "concept": "A factory hides concrete classes behind an abstract interface and returns ownership via a base pointer.",
+   "statement": "Define abstract class Report with pure virtual render() and a virtual destructor. TextReport renders \"text: <data>\" and CsvReport renders \"csv: <data>\". Write makeReport(type, data) returning a Report*. Read type (1 text, 2 csv) and data, print the render result, then delete the report.",
+   "inputFormat": "Type and data separated by a space.",
+   "outputFormat": "One text: or csv: line.",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of data)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define abstract Report, TextReport, CsvReport and makeReport */\n\nint main() {\n    int type;\n    string data;\n    cin >> type >> data;\n\n    /* TODO: create through the factory, print, delete */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1 hello",
+     "output": "text: hello",
+     "explanation": "Type one selects the text report."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1 hello",
+     "output": "text: hello",
+     "hidden": false
+    },
+    {
+     "input": "2 hello",
+     "output": "csv: hello",
+     "hidden": true
+    },
+    {
+     "input": "1 sales",
+     "output": "text: sales",
+     "hidden": true
+    },
+    {
+     "input": "2 data",
+     "output": "csv: data",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "render is pure virtual; the destructor must be virtual.",
+    "makeReport returns new TextReport or new CsvReport.",
+    "Call render through the base pointer and delete it."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Report {\npublic:\n    virtual string render() const = 0;\n    virtual ~Report() {\n    }\n};\n\nclass TextReport : public Report {\nprivate:\n    string data;\npublic:\n    TextReport(const string& d) : data(d) {\n    }\n    string render() const override {\n        return \"text: \" + data;\n    }\n};\n\nclass CsvReport : public Report {\nprivate:\n    string data;\npublic:\n    CsvReport(const string& d) : data(d) {\n    }\n    string render() const override {\n        return \"csv: \" + data;\n    }\n};\n\nReport* makeReport(int type, const string& data) {\n    if (type == 1) {\n        return new TextReport(data);\n    }\n    return new CsvReport(data);\n}\n\nint main() {\n    int type;\n    string data;\n    cin >> type >> data;\n\n    Report* report = makeReport(type, data);\n    cout << report->render() << endl;\n    delete report;\n\n    return 0;\n}\n",
+    "explanationEn": "The caller only knows Report, so adding another report type does not change the call site.",
+    "explanationHi": "caller sirf Report jaanta; naya report type add karne se call site nahi badalti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "abstract"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-02-object-slicing",
+   "title": "Object Slicing",
+   "level": 3,
+   "seq": 21,
+   "type": "coding",
+   "objective": "Observe what happens when a derived object is copied by value into a base parameter.",
+   "concept": "Copying by value keeps only the base subobject, so virtual dispatch uses the base version.",
+   "statement": "Define class Device with a protected name and virtual kind() returning \"<name>: device\". Define Phone overriding kind() to return \"<name>: phone\". Write show(Device d) that prints d.kind(). Read a name, create a Phone, call show(phone) and then print phone.kind() directly.",
+   "inputFormat": "One name word.",
+   "outputFormat": "Two lines: <name>: device and <name>: phone.",
+   "constraints": "1-20 characters",
+   "complexity": "O(length of name)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Device, Phone and show(Device) */\n\nint main() {\n    string name;\n    cin >> name;\n\n    /* TODO: call show(phone) then print phone.kind() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "pixel",
+     "output": "pixel: device\npixel: phone",
+     "explanation": "The by-value parameter was sliced to Device, while the original Phone still dispatches to Phone."
+    }
+   ],
+   "tests": [
+    {
+     "input": "pixel",
+     "output": "pixel: device\npixel: phone",
+     "hidden": false
+    },
+    {
+     "input": "nova",
+     "output": "nova: device\nnova: phone",
+     "hidden": true
+    },
+    {
+     "input": "x",
+     "output": "x: device\nx: phone",
+     "hidden": true
+    },
+    {
+     "input": "phone",
+     "output": "phone: device\nphone: phone",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "show takes Device by value, not by reference.",
+    "The copy constructor creates a plain Device subobject.",
+    "The original Phone object is unchanged."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Device {\nprotected:\n    string name;\npublic:\n    Device(const string& n) : name(n) {\n    }\n    virtual string kind() const {\n        return name + \": device\";\n    }\n    virtual ~Device() {\n    }\n};\n\nclass Phone : public Device {\npublic:\n    Phone(const string& n) : Device(n) {\n    }\n    string kind() const override {\n        return name + \": phone\";\n    }\n};\n\nvoid show(Device device) {\n    cout << device.kind() << endl;\n}\n\nint main() {\n    string name;\n    cin >> name;\n\n    Phone phone(name);\n    show(phone);\n    cout << phone.kind() << endl;\n\n    return 0;\n}\n",
+    "explanationEn": "Passing by value loses the derived part; passing by reference or pointer preserves polymorphism.",
+    "explanationHi": "by value pass karne se derived part lost hota; reference ya pointer polymorphism bachate."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "polymorphism"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-03-virtual-destructor",
+   "title": "Virtual Destructor",
+   "level": 3,
+   "seq": 22,
+   "type": "coding",
+   "objective": "Delete a derived object through a base pointer safely.",
+   "concept": "A virtual base destructor ensures the derived destructor runs before the base destructor.",
+   "statement": "Define class Base with a protected label, a constructor storing it, and a virtual destructor printing \"Base delete: <label>\". Define Derived : public Base with a destructor printing \"Derived delete: <label>\". Read a label, allocate a Derived with new through a Base pointer, then delete it.",
+   "inputFormat": "One label word.",
+   "outputFormat": "Two lines: Derived delete: <label>, Base delete: <label>.",
+   "constraints": "1-20 characters",
+   "complexity": "O(length of label)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Base with a virtual destructor and Derived */\n\nint main() {\n    string label;\n    cin >> label;\n\n    /* TODO: Base* p = new Derived(label); delete p; */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "x",
+     "output": "Derived delete: x\nBase delete: x",
+     "explanation": "The derived destructor runs first, then the base destructor."
+    }
+   ],
+   "tests": [
+    {
+     "input": "x",
+     "output": "Derived delete: x\nBase delete: x",
+     "hidden": false
+    },
+    {
+     "input": "alpha",
+     "output": "Derived delete: alpha\nBase delete: alpha",
+     "hidden": true
+    },
+    {
+     "input": "node",
+     "output": "Derived delete: node\nBase delete: node",
+     "hidden": true
+    },
+    {
+     "input": "z",
+     "output": "Derived delete: z\nBase delete: z",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Declare virtual ~Base().",
+    "Derived's destructor prints its own line.",
+    "delete through Base* calls both destructors when the base destructor is virtual."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Base {\nprotected:\n    string label;\npublic:\n    Base(const string& l) : label(l) {\n    }\n    virtual ~Base() {\n        cout << \"Base delete: \" << label << endl;\n    }\n};\n\nclass Derived : public Base {\npublic:\n    Derived(const string& l) : Base(l) {\n    }\n    ~Derived() {\n        cout << \"Derived delete: \" << label << endl;\n    }\n};\n\nint main() {\n    string label;\n    cin >> label;\n\n    Base* pointer = new Derived(label);\n    delete pointer;\n\n    return 0;\n}\n",
+    "explanationEn": "Without virtual, deleting through Base* would skip the Derived destructor.",
+    "explanationHi": "virtual ke bina Base* se delete karne par Derived destructor skip hota."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "inheritance"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-04-dynamic-cast-media",
+   "title": "Dynamic Cast Media",
+   "level": 3,
+   "seq": 23,
+   "type": "coding",
+   "objective": "Recover a concrete type from a base pointer with dynamic_cast.",
+   "concept": "dynamic_cast checks the runtime type and returns null when the cast is invalid.",
+   "statement": "Define abstract class Media with a protected title, pure virtual describe() and a virtual destructor. Song adds artist and describes as \"Song: <title> by <artist>\"; Podcast adds episodes and describes as \"Podcast: <title> (<episodes> episodes)\". Read type (1 song, 2 podcast), title and a string or episode count. Create the object through a Media* and use dynamic_cast to print the concrete description.",
+   "inputFormat": "Type, title, then artist (type 1) or episodes (type 2).",
+   "outputFormat": "One Song: or Podcast: line.",
+   "constraints": "1-30 characters; 0 <= episodes <= 1000",
+   "complexity": "O(length of title)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define Media, Song and Podcast */\n\nint main() {\n    int type;\n    string title;\n    cin >> type >> title;\n\n    /* TODO: read the extra field, create Media*, dynamic_cast, print, delete */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1 Hey Ada",
+     "output": "Song: Hey by Ada",
+     "explanation": "The title and artist are read from the Song after a successful cast."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1 Hey Ada",
+     "output": "Song: Hey by Ada",
+     "hidden": false
+    },
+    {
+     "input": "2 Tech 10",
+     "output": "Podcast: Tech (10 episodes)",
+     "hidden": true
+    },
+    {
+     "input": "1 Ballad Bob",
+     "output": "Song: Ballad by Bob",
+     "hidden": true
+    },
+    {
+     "input": "2 News 5",
+     "output": "Podcast: News (5 episodes)",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "The base must be polymorphic (it has virtual functions).",
+    "dynamic_cast<Song*>(media) returns null when the object is not a Song.",
+    "Check the cast result before calling Song-specific getters."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Media {\nprotected:\n    string title;\npublic:\n    Media(const string& t) : title(t) {\n    }\n    virtual string describe() const = 0;\n    virtual ~Media() {\n    }\n};\n\nclass Song : public Media {\nprivate:\n    string artist;\npublic:\n    Song(const string& t, const string& a) : Media(t), artist(a) {\n    }\n    string describe() const override {\n        return \"Song: \" + title + \" by \" + artist;\n    }\n    string getArtist() const {\n        return artist;\n    }\n};\n\nclass Podcast : public Media {\nprivate:\n    int episodes;\npublic:\n    Podcast(const string& t, int e) : Media(t), episodes(e) {\n    }\n    string describe() const override {\n        return \"Podcast: \" + title + \" (\" + to_string(episodes) + \" episodes)\";\n    }\n    int getEpisodes() const {\n        return episodes;\n    }\n};\n\nint main() {\n    int type;\n    string title;\n    cin >> type >> title;\n\n    Media* media;\n    if (type == 1) {\n        string artist;\n        cin >> artist;\n        media = new Song(title, artist);\n    } else {\n        int episodes;\n        cin >> episodes;\n        media = new Podcast(title, episodes);\n    }\n\n    if (Song* song = dynamic_cast<Song*>(media)) {\n        cout << song->describe() << endl;\n    } else if (Podcast* podcast = dynamic_cast<Podcast*>(media)) {\n        cout << podcast->describe() << endl;\n    }\n\n    delete media;\n\n    return 0;\n}\n",
+    "explanationEn": "dynamic_cast is a checked cast; a static_cast would be unchecked and unsafe here.",
+    "explanationHi": "dynamic_cast checked cast hai; static_cast unchecked aur yahan unsafe hota."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "polymorphism"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-05-template-method-beverage",
+   "title": "Beverage Template",
+   "level": 3,
+   "seq": 24,
+   "type": "coding",
+   "objective": "Use a template method with a pure virtual step.",
+   "concept": "A non-virtual public method fixes the algorithm while derived classes supply one step.",
+   "statement": "Define abstract class Beverage with a public prepare() that prints boil, calls pure virtual brew(), then prints pour. Tea brews \"steep tea\"; Coffee brews \"drip coffee\". Read type (1 tea, 2 coffee), construct it and call prepare().",
+   "inputFormat": "One integer type.",
+   "outputFormat": "Three lines: boil, the brew step, pour.",
+   "constraints": "1 <= type <= 2",
+   "complexity": "O(1)",
+   "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define Beverage, Tea and Coffee */\n\nint main() {\n    int type;\n    cin >> type;\n\n    /* TODO: construct the chosen beverage and call prepare() */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1",
+     "output": "boil\nsteep tea\npour",
+     "explanation": "Tea supplies the steeping step while prepare fixes the surrounding steps."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1",
+     "output": "boil\nsteep tea\npour",
+     "hidden": false
+    },
+    {
+     "input": "2",
+     "output": "boil\ndrip coffee\npour",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "prepare is non-virtual and calls brew().",
+    "brew is pure virtual and protected or public.",
+    "Tea and Coffee each override only brew."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Beverage {\npublic:\n    void prepare() const {\n        cout << \"boil\" << endl;\n        brew();\n        cout << \"pour\" << endl;\n    }\n    virtual ~Beverage() {\n    }\nprotected:\n    virtual void brew() const = 0;\n};\n\nclass Tea : public Beverage {\nprotected:\n    void brew() const override {\n        cout << \"steep tea\" << endl;\n    }\n};\n\nclass Coffee : public Beverage {\nprotected:\n    void brew() const override {\n        cout << \"drip coffee\" << endl;\n    }\n};\n\nint main() {\n    int type;\n    cin >> type;\n\n    if (type == 1) {\n        Tea tea;\n        tea.prepare();\n    } else {\n        Coffee coffee;\n        coffee.prepare();\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "The algorithm is defined once; subclasses cannot accidentally reorder the steps.",
+    "explanationHi": "algorithm ek baar define hota; subclasses steps ka order galti se nahi badal sakte."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "abstract"
+   ]
+  },
+  {
+   "id": "cpp-oop-inheritance-l3-06-exporter-helper",
+   "title": "Exporter Helper",
+   "level": 3,
+   "seq": 25,
+   "type": "coding",
+   "objective": "Share a protected helper between abstract implementations.",
+   "concept": "An abstract base can provide concrete protected helpers alongside pure virtual operations.",
+   "statement": "Define abstract class Exporter with a protected label() returning \"Export: \" and pure virtual run(data). TextExporter prints label() followed by data. CsvExporter prints \"CSV: \" followed by data. Read type (1 text, 2 csv) and data, construct the chosen exporter, call run(data).",
+   "inputFormat": "Type and data separated by a space.",
+   "outputFormat": "One Export: or CSV: line.",
+   "constraints": "1-30 characters",
+   "complexity": "O(length of data)",
+   "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define abstract Exporter, TextExporter and CsvExporter */\n\nint main() {\n    int type;\n    string data;\n    cin >> type >> data;\n\n    /* TODO: construct the chosen exporter and call run(data) */\n\n    return 0;\n}\n",
+   "examples": [
+    {
+     "input": "1 hello",
+     "output": "Export: hello",
+     "explanation": "TextExporter uses the shared protected label."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1 hello",
+     "output": "Export: hello",
+     "hidden": false
+    },
+    {
+     "input": "2 hello",
+     "output": "CSV: hello",
+     "hidden": true
+    },
+    {
+     "input": "1 sales",
+     "output": "Export: sales",
+     "hidden": true
+    },
+    {
+     "input": "2 data",
+     "output": "CSV: data",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "label is protected and non-virtual.",
+    "run is pure virtual in Exporter.",
+    "TextExporter can call label(); CsvExporter prints its own prefix."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Exporter {\nprotected:\n    string label() const {\n        return \"Export: \";\n    }\npublic:\n    virtual void run(const string& data) const = 0;\n    virtual ~Exporter() {\n    }\n};\n\nclass TextExporter : public Exporter {\npublic:\n    void run(const string& data) const override {\n        cout << label() << data << endl;\n    }\n};\n\nclass CsvExporter : public Exporter {\npublic:\n    void run(const string& data) const override {\n        cout << \"CSV: \" << data << endl;\n    }\n};\n\nint main() {\n    int type;\n    string data;\n    cin >> type >> data;\n\n    if (type == 1) {\n        TextExporter exporter;\n        exporter.run(data);\n    } else {\n        CsvExporter exporter;\n        exporter.run(data);\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "Concrete helpers in an abstract base reduce duplication without weakening the interface.",
+    "explanationHi": "abstract base ke concrete helpers duplication kam karte bina interface weak kiye."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "oop",
+    "abstract"
+   ]
+  }
+ ]
+}

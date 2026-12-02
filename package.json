@@ -1,0 +1,132 @@
+{
+  "name": "programming-logic-trainer",
+  "productName": "Programming Logic Trainer",
+  "version": "1.0.0",
+  "description": "Programming Logic Trainer - four-language beginner-to-intermediate practice platform with a real execution verifier",
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "node backend/src/start.js",
+    "dev": "node backend/src/index.js",
+    "build:vercel": "node scripts/build-vercel.js",
+    "db:backup": "node scripts/backup-db.js",
+    "desktop": "electron .",
+    "desktop:build": "electron-builder --win nsis portable",
+    "test:desktop": "node tests/e2e_desktop.js",
+    "test:desktop:packaged": "node tests/e2e_desktop_packaged.js",
+    "test:api": "node tests/api_smoke.js",
+    "test:api:admin": "node tests/api_admin_crud.js",
+    "test:api:security": "node tests/api_security.js",
+    "test:api:queue": "node tests/api_queue.js",
+    "test:api:daily": "node tests/daily_api.js",
+    "validate:sandbox": "node scripts/validate-execution-sandbox.js",
+    "test:unit": "node --test tests/unit/executor.test.js tests/unit/interactive.test.js tests/unit/curriculum.test.js tests/unit/auth.test.js tests/unit/auth_async.test.js tests/unit/rate_limit.test.js tests/unit/executor_env.test.js tests/unit/executor_queue.test.js tests/unit/requirements.test.js tests/unit/diagnostics.test.js tests/unit/workspace.test.js tests/unit/quiz.test.js tests/unit/starters.test.js tests/unit/ui.test.js tests/unit/game.test.js tests/unit/daily.test.js",
+    "test:game": "node tests/game_api.js",
+    "test:variants": "node scripts/verify_solution_variants.js",
+    "test:load": "node tests/load_read_api.js",
+    "test:execution-load": "node tests/execution_load.js",
+    "test:interactive": "node tests/interactive_api.js",
+    "test:e2e": "node tests/e2e_smoke.js",
+    "test:e2e:ide": "node tests/e2e_ide_quiz.js",
+    "test:e2e:language": "node tests/e2e_language_service.js",
+    "test:e2e:quiz": "node tests/e2e_quiz.js",
+    "test:e2e:game": "node tests/e2e_game.js",
+    "test:e2e:daily": "node tests/e2e_daily.js",
+    "test:e2e:admin": "node tests/e2e_admin.js",
+    "test:evaluation": "node tests/evaluation_regression.js",
+    "test:evaluation:api": "node tests/evaluation_api.js",
+    "audit:starters": "node tests/audit_starters.js all",
+    "test:workspace-quiz": "node tests/api_workspace_quiz.js",
+    "test:mobile-auth": "node tests/api_mobile_auth.js",
+    "test:e2e:mobile": "node tests/e2e_mobile_adb.js",
+    "qr": "node scripts/make_qr.js",
+    "verify:bank": "node backend/src/verify_bank.js",
+    "android:sync": "npx cap sync android",
+    "android:build": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build_android.ps1"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "monaco-editor": "^0.57.0",
+    "tmp": "^0.2.3"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.5.3",
+    "@capacitor/cli": "^8.5.3",
+    "@capacitor/core": "^8.5.3",
+    "@playwright/test": "^1.64.1",
+    "electron": "^45.1.0",
+    "electron-builder": "^26.18.0",
+    "jsqr": "^1.4.0",
+    "qrcode": "^1.5.4"
+  },
+  "overrides": {
+    "dompurify": "^3.4.17"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "java",
+    "python",
+    "c",
+    "cpp",
+    "learning",
+    "practice",
+    "coding"
+  ],
+  "author": "Harshal Karchkhed",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshal2007-tech/Programming-logic-trainer.git"
+  },
+  "homepage": "https://programming-logic-trainer.vercel.app",
+  "bugs": {
+    "url": "https://github.com/harshal2007-tech/Programming-logic-trainer/issues"
+  },
+  "build": {
+    "appId": "com.plt.trainer",
+    "productName": "Programming Logic Trainer",
+    "asar": false,
+    "directories": {
+      "output": "dist/desktop"
+    },
+    "files": [
+      "desktop/**/*",
+      "backend/**/*",
+      "frontend/**/*",
+      "data/bank/**/*.json",
+      "data/quiz/**/*.json",
+      "data/solution-variants.json",
+      "vendor/clangd/**/*",
+      "package.json",
+      "!data/bank/_gen/**",
+      "!data/app.db*",
+      "!data/.cache/**",
+      "!**/*.log",
+      "!tests/**",
+      "!mobile/**",
+      "!android/**",
+      "!dist/**",
+      "!tmp/**",
+      "!**/.git/**"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "desktop/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "artifactName": "Programming-Logic-Trainer-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Programming-Logic-Trainer-Portable-${version}.${ext}"
+    }
+  }
+}

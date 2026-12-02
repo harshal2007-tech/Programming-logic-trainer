@@ -1,0 +1,26 @@
+[
+  {
+    "questionId": "java-io-l1-03-sum-four",
+    "slug": "explicit-reads",
+    "label": "Beginner — four explicit reads",
+    "level": 1,
+    "requires": [],
+    "sortOrder": 1,
+    "verified": true,
+    "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int a = sc.nextInt();\n        int b = sc.nextInt();\n        int c = sc.nextInt();\n        int d = sc.nextInt();\n\n        int total = a + b + c + d;\n        System.out.println(total);\n\n        sc.close();\n    }\n}",
+    "explanationEn": "Step 1: create one Scanner for System.in. Step 2: read exactly four integers into four named variables. Step 3: add the four variables into a total. Step 4: print the total and close the Scanner. This version deliberately uses no loop: loops are introduced in the For Loops topic later in the Java track, so it only relies on Scanner, variables and + from the topics you have already covered.",
+    "explanationHi": "चरण 1: System.in के लिए एक Scanner बनाइए। चरण 2: ठीक चार पूर्णांक पढ़कर चार नामित variables में रखिए। चरण 3: चारों variables को जोड़कर total बनाइए। चरण 4: total प्रिंट कीजिए और Scanner बंद कीजिए। यह समाधान जानबूझकर loop का उपयोग नहीं करता: Java ट्रैक में loop आगे For Loops topic में आता है, इसलिए यह केवल पहले सीखे गए Scanner, variables और + पर निर्भर करता है।"
+  },
+  {
+    "questionId": "java-io-l1-03-sum-four",
+    "slug": "loop-accumulator",
+    "label": "Advanced — loop accumulator",
+    "level": 2,
+    "requires": ["loops"],
+    "sortOrder": 2,
+    "verified": true,
+    "code": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int total = 0;\n        for (int i = 0; i < 4; i++) {\n            total += sc.nextInt();\n        }\n\n        System.out.println(total);\n        sc.close();\n    }\n}",
+    "explanationEn": "This is the accumulator pattern. Start total at 0, repeat four times, and add the next value on each pass. The same shape works when the number of values is not fixed. It uses a for loop, which is introduced in the For Loops topic later in this track, so it is offered as an advanced alternative.",
+    "explanationHi": "यह accumulator pattern है। total को 0 से शुरू कीजिए, चार बार दोहराइए, और हर बार अगला मान जोड़िए। जब मानों की संख्या तय न हो तो भी यही ढाँचा काम करता है। इसमें for loop है, जो इस ट्रैक में आगे For Loops topic में आता है, इसलिए इसे advanced विकल्प के रूप में दिया गया है।"
+  }
+]

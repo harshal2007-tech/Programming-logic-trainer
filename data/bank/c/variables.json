@@ -1,0 +1,1246 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-variables",
+    "name": "Variables & printf/scanf",
+    "description": "C variables from the tooling side: declaring types, scanf into addresses, printf format specifiers (%d, %f, %c, %s), width and flag shaping (%5d, %-4d, %05d, %+d), truncating casts, one expression evaluated two ways, mixed int/float promotion, and precision rounding at .0/.1/.9 digits.",
+    "sort_order": 1
+  },
+  "questions": [
+    {
+      "id": "c-variables-l1-01-read-label-trio",
+      "title": "Read And Label Trio",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Declare three differently-typed variables and print each with its own specifier.",
+      "concept": "%d prints an int, %f prints a double with SIX decimal digits by default, %c prints one character.",
+      "statement": "Read three values from one line: an integer n, a floating-point f, and one character c.\n\nPrint exactly three lines:\nN: <n>\nF: <f>\nC: <c>\n\nwhere F uses printf's plain %f - C prints six decimal digits by default.\n\nExample: input 7 2.5 A prints\nN: 7\nF: 2.500000\nC: A",
+      "inputFormat": "One line: integer, float, character (space separated).",
+      "outputFormat": "Three labeled lines.",
+      "constraints": "n fits in int; 0 <= f <= 10000; c is one printable letter or digit",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    double f;\n    char c;\n\n    scanf(\"%d %lf %c\", &n, &f, &c);\n\n    /* TODO: print the three labeled lines */\n",
+      "examples": [
+        {
+          "input": "7 2.5 A",
+          "output": "N: 7\nF: 2.500000\nC: A",
+          "explanation": "Plain %f shows six digits: 2.5 becomes 2.500000."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 2.5 A",
+          "output": "N: 7\nF: 2.500000\nC: A",
+          "hidden": false
+        },
+        {
+          "input": "42 0.5 Z",
+          "output": "N: 42\nF: 0.500000\nC: Z",
+          "hidden": true
+        },
+        {
+          "input": "3 1234.75 M",
+          "output": "N: 3\nF: 1234.750000\nC: M",
+          "hidden": true
+        },
+        {
+          "input": "-6 99.125 q",
+          "output": "N: -6\nF: 99.125000\nC: q",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        " Declare one int, one double, one char; scanf needs an ADDRESS: use & for each.",
+        "Read the double with %lf in scanf; %f only belongs in printf for doubles.",
+        "print with printf(\"N: %d\\n\", n) and friends, one printf per line."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    double f;\n    char c;\n\n    scanf(\"%d %lf %c\", &n, &f, &c);\n\n    printf(\"N: %d\\n\", n);\n    printf(\"F: %f\\n\", f);\n    printf(\"C: %c\\n\", c);\n\n    return 0;\n}\n",
+        "explanationEn": "Each type pairs with one specifier; %lf feeds scanf (which writes into an address) while printf shows doubles through %f with six default digits.",
+        "explanationHi": "har type ka apna specifier; scanf me & lagana zaroori, printf %f chhe ank dikhaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "scanf",
+        "types"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    double f;\n    char c;\n\n    scanf(\"%d %lf %c\", &n, &f, &c);\n\n    /* TODO: print the three labeled lines */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-02-bill-two-decimals",
+      "title": "Bill To Two Decimals",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Choose printf precision on purpose.",
+      "concept": "%.2f is the bare %f plus a dot-two in the middle: it rounds to exactly two decimal digits.",
+      "statement": "Read one floating-point amount and print it rounded to exactly two decimal digits:\nBill: <amount>\n\nThe value must always keep two digits after the dot, even for whole numbers.\n\nExample: input 37.5 prints Bill: 37.50\n(input 1234.567 would print 1234.57 - printf rounds)",
+      "inputFormat": "One float.",
+      "outputFormat": "One Bill: line.",
+      "constraints": "0 <= amount <= 100000",
+      "complexity": "O(1)",
+      "starterBody": "    double amount;\n\n    scanf(\"%lf\", &amount);\n\n    /* TODO: print Bill: with two decimals */\n",
+      "examples": [
+        {
+          "input": "37.5",
+          "output": "Bill: 37.50",
+          "explanation": "One decimal digit becomes two by adding a trailing zero."
+        }
+      ],
+      "tests": [
+        {
+          "input": "37.5",
+          "output": "Bill: 37.50",
+          "hidden": false
+        },
+        {
+          "input": "100",
+          "output": "Bill: 100.00",
+          "hidden": true
+        },
+        {
+          "input": "0.5",
+          "output": "Bill: 0.50",
+          "hidden": true
+        },
+        {
+          "input": "1234.567",
+          "output": "Bill: 1234.57",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Bill: 7.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format string is a template: \"Bill: %.2f\\n\".",
+        "Whole inputs still get .00 tail - the two is part of the format, not the value.",
+        "scanf reads doubles with %lf, not %f."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double amount;\n\n    scanf(\"%lf\", &amount);\n\n    printf(\"Bill: %.2f\\n\", amount);\n\n    return 0;\n}\n",
+        "explanationEn": "The precision digit-count lives in the format string, so every value gets the same tail shape.",
+        "explanationHi": ".2f chaudai do anke pakad leta; 100 bhi 100.00 ban jata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "precision"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double amount;\n\n    scanf(\"%lf\", &amount);\n\n    /* TODO: print Bill: with two decimals */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-03-width-pad",
+      "title": "Padding With Width",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Fit a number into a fixed-width column.",
+      "concept": "%5d reserves AT LEAST five characters and pads with spaces on the left; longer values overflow the width and print in full.",
+      "statement": "Read one integer and print it inside brackets, right-aligned in a five-character column:\n[<n>]\n\nSo 7 becomes [    7] and 42 becomes [  42]. If the number needs MORE than five characters, print it whole anyway.\n\nExample: input 42 prints [  42] (two leading spaces).",
+      "inputFormat": "One integer.",
+      "outputFormat": "One bracketed line.",
+      "constraints": "-1000000 <= n <= 1000000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: print [n with width 5] */\n",
+      "examples": [
+        {
+          "input": "42",
+          "output": "[   42]",
+          "explanation": "Two digits plus three spaces fill the five-wide column."
+        }
+      ],
+      "tests": [
+        {
+          "input": "42",
+          "output": "[   42]",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "[    7]",
+          "hidden": true
+        },
+        {
+          "input": "12345",
+          "output": "[12345]",
+          "hidden": true
+        },
+        {
+          "input": "999999",
+          "output": "[999999]",
+          "hidden": true
+        },
+        {
+          "input": "-8",
+          "output": "[   -8]",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The width sits between % and d: %5d.",
+        "Negative signs COUNT toward the width: %5d of -8 is three spaces then -8.",
+        "Width is a minimum, never a maximum - long numbers stay complete."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    printf(\"[%5d]\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Column widths make numeric tables readable; C pads on the left unless you ask for -.",
+        "explanationHi": "5d khabbi taraf space bharata; moti sankhya poori print hoti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "width"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: print [n with width 5] */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-04-whole-cast",
+      "title": "Truncate To Whole",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Cut the fraction off with an explicit cast.",
+      "concept": "(int)f truncates TOWARD ZERO: 7.9 loses its tail to 7 and -3.7 rises to -3.",
+      "statement": "Read one floating-point value and print its integer part with the fraction dropped:\nWhole: <n>\n\nUse the cast (int) - that truncates toward zero, so negatives MOVE UP (toward zero), not down.\n\nExample: input 7.9 prints Whole: 7\n(input -3.7 would print Whole: -3)",
+      "inputFormat": "One float.",
+      "outputFormat": "One Whole: line.",
+      "constraints": "-10000 <= f <= 10000",
+      "complexity": "O(1)",
+      "starterBody": "    double f;\n\n    scanf(\"%lf\", &f);\n    int whole = (int)f;\n\n    /* TODO: print Whole: <whole> */\n",
+      "examples": [
+        {
+          "input": "7.9",
+          "output": "Whole: 7",
+          "explanation": "The cast just chops; no rounding happens."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7.9",
+          "output": "Whole: 7",
+          "hidden": false
+        },
+        {
+          "input": "3.2",
+          "output": "Whole: 3",
+          "hidden": true
+        },
+        {
+          "input": "-3.7",
+          "output": "Whole: -3",
+          "hidden": true
+        },
+        {
+          "input": "0.99",
+          "output": "Whole: 0",
+          "hidden": true
+        },
+        {
+          "input": "-0.5",
+          "output": "Whole: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Assignment alone would keep the DOUBLE type - the (int) cast is what matters.",
+        "Casts chop toward zero: the sign never changes.",
+        "-0.5 is between 0 and -1; truncation lands on 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double f;\n\n    scanf(\"%lf\", &f);\n\n    printf(\"Whole: %d\\n\", (int)f);\n\n    return 0;\n}\n",
+        "explanationEn": "Casts declare intent explicitly - C never silently rounds floats to ints for you.",
+        "explanationHi": "cast ke baad bhinn sankhya khatam; negative ho to zero ki taraf jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "casts",
+        "truncation"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double f;\n\n    scanf(\"%lf\", &f);\n    int whole = (int)f;\n\n    /* TODO: print Whole: <whole> */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-05-two-kind-avg",
+      "title": "Two Kinds Of Average",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "See int division and real division side by side.",
+      "concept": "(a+b)/2 with two ints truncates; dividing by the real literal 2.0 keeps the fraction.",
+      "statement": "Read two integers a and b. Print BOTH averages on two lines:\nInt avg: <(a+b)/2 using int arithmetic>\nReal avg: <(a+b)/2.0 with two decimal digits>\n\nThe int version chops the fraction; the real version keeps it.\n\nExample: input 7 10 prints\nInt avg: 8\nReal avg: 8.50",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "Two average lines.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: two averages, int way and 2.0 way */\n",
+      "examples": [
+        {
+          "input": "7 10",
+          "output": "Int avg: 8\nReal avg: 8.50",
+          "explanation": "17/2 chops to 8; 17/2.0 keeps 8.5."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 10",
+          "output": "Int avg: 8\nReal avg: 8.50",
+          "hidden": false
+        },
+        {
+          "input": "1 2",
+          "output": "Int avg: 1\nReal avg: 1.50",
+          "hidden": true
+        },
+        {
+          "input": "20 21",
+          "output": "Int avg: 20\nReal avg: 20.50",
+          "hidden": true
+        },
+        {
+          "input": "9 9",
+          "output": "Int avg: 9\nReal avg: 9.00",
+          "hidden": true
+        },
+        {
+          "input": "101 102",
+          "output": "Int avg: 101\nReal avg: 101.50",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One expression per printf: (a + b) / 2 and then (a + b) / 2.0.",
+        "Once 2.0 sits in the division, the int sum is promoted to real math.",
+        "Format the real line with %.2f so 8.5 shows as 8.50."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Int avg: %d\\n\", (a + b) / 2);\n    printf(\"Real avg: %.2f\\n\", (a + b) / 2.0);\n\n    return 0;\n}\n",
+        "explanationEn": "Same sum, two divisors: the integer divisor truncates while 2.0 triggers floating-point promotion.",
+        "explanationHi": "2 me bhag kar ankh kat jaata; 2.0 se abhinn-ans bachi reh."
+      },
+      "edgeCases": [],
+      "tags": [
+        "integer-division",
+        "promotion"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: two averages, int way and 2.0 way */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-06-char-pair",
+      "title": "Pair Of Characters",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Read whitespace-skipping single characters.",
+      "concept": "scanf(\" %c\", ...) - the space before %c tells scanf to skip spaces and newlines first.",
+      "statement": "Read two single characters from one line (separated by a space) and print them joined by a hyphen:\nPair: <c1>-<c2>\n\nRemember the plain %c grabs the VERY next byte - including the space! Put a space before %c in the format string to skip it.\n\nExample: input X y prints Pair: X-y",
+      "inputFormat": "One line: two characters.",
+      "outputFormat": "One Pair: line.",
+      "constraints": "both are single printable letters",
+      "complexity": "O(1)",
+      "starterBody": "    char c1, c2;\n\n    scanf(\" %c %c\", &c1, &c2);\n\n    /* TODO: print Pair: c1-c2 */\n",
+      "examples": [
+        {
+          "input": "X y",
+          "output": "Pair: X-y",
+          "explanation": "The space skip lets each %c land on a letter."
+        }
+      ],
+      "tests": [
+        {
+          "input": "X y",
+          "output": "Pair: X-y",
+          "hidden": false
+        },
+        {
+          "input": "M n",
+          "output": "Pair: M-n",
+          "hidden": true
+        },
+        {
+          "input": "Z z",
+          "output": "Pair: Z-z",
+          "hidden": true
+        },
+        {
+          "input": "A B",
+          "output": "Pair: A-B",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The read line is scanf(\" %c %c\", &c1, &c2); - spaces before each %c.",
+        "One printf builds the whole line: \"Pair: %c-%c\\n\".",
+        "Forgetting the spaces would pair X with the space byte."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char c1, c2;\n\n    scanf(\" %c %c\", &c1, &c2);\n\n    printf(\"Pair: %c-%c\\n\", c1, c2);\n\n    return 0;\n}\n",
+        "explanationEn": "Whitespace directives in the format string are scanf pattern matching - the input layout matches the format, not luck.",
+        "explanationHi": "%c ke pehle space likhne se space chhape; varna space hi character ban jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "characters"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char c1, c2;\n\n    scanf(\" %c %c\", &c1, &c2);\n\n    /* TODO: print Pair: c1-c2 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-07-trio-one-line",
+      "title": "Three Ints One Line",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Feed one printf several arguments.",
+      "concept": "One format string may hold several specifiers; they consume the arguments left to right.",
+      "statement": "Read three integers from one line and print them back on ONE line with spaces:\nGot: <a> <b> <c>\n\nUse a single printf with three %d specifiers.\n\nExample: input 10 20 30 prints Got: 10 20 30",
+      "inputFormat": "One line: three integers.",
+      "outputFormat": "One Got: line.",
+      "constraints": "each fits in int",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: one printf prints all three */\n",
+      "examples": [
+        {
+          "input": "10 20 30",
+          "output": "Got: 10 20 30",
+          "explanation": "Three arguments fill three slots in order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10 20 30",
+          "output": "Got: 10 20 30",
+          "hidden": false
+        },
+        {
+          "input": "1 2 3",
+          "output": "Got: 1 2 3",
+          "hidden": true
+        },
+        {
+          "input": "-5 8 0",
+          "output": "Got: -5 8 0",
+          "hidden": true
+        },
+        {
+          "input": "100 200 300",
+          "output": "Got: 100 200 300",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Format first: \"Got: %d %d %d\\n\" then the three values in order.",
+        "printf is the ONLY statement needed to finish this question.",
+        "Order matters: the first %d takes the first argument."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    printf(\"Got: %d %d %d\\n\", a, b, c);\n\n    return 0;\n}\n",
+        "explanationEn": "Format-string slots and argument order line up one to one - extra or missing arguments are the classic silent bug.",
+        "explanationHi": "orge der ginte der pehle %d pehla number leta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "arguments"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: one printf prints all three */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l1-08-items-times-cost",
+      "title": "Items Times Cost",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Multiply two ints from input.",
+      "concept": "scanf pairs with multiplication in one short program - this is the int-to-int arithmetic core.",
+      "statement": "Read two integers: items and costPerItem (in rupees). Print the total:\nTotal: <items * costPerItem>\n\nPlain int math with one multiplication.\n\nExample: input 12 3 prints Total: 36",
+      "inputFormat": "One line: items and cost.",
+      "outputFormat": "One Total: line.",
+      "constraints": "0 <= values <= 10000 (product fits comfortably in int)",
+      "complexity": "O(1)",
+      "starterBody": "    int items, cost;\n\n    scanf(\"%d %d\", &items, &cost);\n\n    /* TODO: print the product */\n",
+      "examples": [
+        {
+          "input": "12 3",
+          "output": "Total: 36",
+          "explanation": "Twelve items at three rupees each."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12 3",
+          "output": "Total: 36",
+          "hidden": false
+        },
+        {
+          "input": "25 4",
+          "output": "Total: 100",
+          "hidden": true
+        },
+        {
+          "input": "8 9",
+          "output": "Total: 72",
+          "hidden": true
+        },
+        {
+          "input": "50 7",
+          "output": "Total: 350",
+          "hidden": true
+        },
+        {
+          "input": "999 3",
+          "output": "Total: 2997",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Read both ints with one scanf using two slots.",
+        "You never need any float for this question.",
+        "printf(\"Total: %d\\n\", items * cost) does the whole job."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int items, cost;\n\n    scanf(\"%d %d\", &items, &cost);\n\n    printf(\"Total: %d\\n\", items * cost);\n\n    return 0;\n}\n",
+        "explanationEn": "Two ints in, multiplication, one int out - no conversion needed anywhere.",
+        "explanationHi": "int guna int; seedha product chhap do."
+      },
+      "edgeCases": [],
+      "tags": [
+        "arithmetic"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int items, cost;\n\n    scanf(\"%d %d\", &items, &cost);\n\n    /* TODO: print the product */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-01-ride-rate",
+      "title": "Ride Rate",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Divide two ints into a formatted real rate.",
+      "concept": "km / hours with int operands truncates - cast OR the 0-real trick must be deliberate.",
+      "statement": "Read trip kilometres and trip hours (two integers) and print the average speed at ONE decimal digit:\nRate: <km / hours>\n\n709 / 8 must NOT print 88 - you need real arithmetic (km / (double)hours works).\n\nExample: input 240 3 prints Rate: 80.0\n(input 100 3 prints Rate: 33.3 because 33.333 rounds up at one digit)",
+      "inputFormat": "One line: km and hours (hours >= 1).",
+      "outputFormat": "One Rate: line with one decimal.",
+      "constraints": "1 <= hours; 1 <= km <= 100000; hours divide or not - both allowed",
+      "complexity": "O(1)",
+      "starterBody": "    int km, hours;\n\n    scanf(\"%d %d\", &km, &hours);\n\n    /* TODO: real division, one decimal digit */\n",
+      "examples": [
+        {
+          "input": "240 3",
+          "output": "Rate: 80.0",
+          "explanation": "An exact division still forms a float answer here."
+        }
+      ],
+      "tests": [
+        {
+          "input": "240 3",
+          "output": "Rate: 80.0",
+          "hidden": false
+        },
+        {
+          "input": "120 2",
+          "output": "Rate: 60.0",
+          "hidden": true
+        },
+        {
+          "input": "500 4",
+          "output": "Rate: 125.0",
+          "hidden": true
+        },
+        {
+          "input": "495 9",
+          "output": "Rate: 55.0",
+          "hidden": true
+        },
+        {
+          "input": "733 12",
+          "output": "Rate: 61.1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "km / (double)hours or km / (double)hours - either turns the operands real.",
+        "Without the cast you would print a truncated integer instead.",
+        "The print style is %.1f so 61.083 becomes 61.1."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int km, hours;\n\n    scanf(\"%d %d\", &km, &hours);\n\n    printf(\"Rate: %.1f\\n\", km / (double)hours);\n\n    return 0;\n}\n",
+        "explanationEn": "C operators never guess: int/int is integer division until you cast one side to double.",
+        "explanationHi": "int on int ankh kata; cast lagao tabhi asli rate banta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "casts",
+        "division"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int km, hours;\n\n    scanf(\"%d %d\", &km, &hours);\n\n    /* TODO: real division, one decimal digit */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-02-same-expr-two-ways",
+      "title": "One Expression Two Types",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Evaluate one expression in both int and real arithmetic.",
+      "concept": "(a + b) * 2 / 3 as ints truncates the 22/3 step; writing 3.0 in the last slot keeps 7.333 alive.",
+      "statement": "Read two integers a and b. Compute (a + b) * 2 / 3 both ways and print two lines:\nInt: <int arithmetic result>\nReal: <same expression with 3.0, two decimals>\n\nExample: input 7 4 gives (7+4)*2 = 22, then 22/3 = 7 (chopped) but 22/3.0 = 7.33:\nInt: 7\nReal: 7.33",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "Two lines: int and real versions.",
+      "constraints": "-1000 <= a, b <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: same shape twice - int slot 3, then real slot 3.0 */\n",
+      "examples": [
+        {
+          "input": "7 4",
+          "output": "Int: 7\nReal: 7.33",
+          "explanation": "22/3 chops 0.33; /3.0 keeps it."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 4",
+          "output": "Int: 7\nReal: 7.33",
+          "hidden": false
+        },
+        {
+          "input": "3 8",
+          "output": "Int: 7\nReal: 7.33",
+          "hidden": true
+        },
+        {
+          "input": "1 1",
+          "output": "Int: 1\nReal: 1.33",
+          "hidden": true
+        },
+        {
+          "input": "10 5",
+          "output": "Int: 10\nReal: 10.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The int line is ((a + b) * 2) / 3 with plain ints - C truncates at the division.",
+        "The real line swaps 3 for 3.0; the promotion happens right there.",
+        "Print the real side with %.2f and it lines up with the example."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Int: %d\\n\", (a + b) * 2 / 3);\n    printf(\"Real: %.2f\\n\", (a + b) * 2 / 3.0);\n\n    return 0;\n}\n",
+        "explanationEn": "Parentheses fix the order, but the DIVISOR type fixes the answer kind - int slot chops, 3.0 slot keeps.",
+        "explanationHi": "ek hi shabd, tinti ka prakaar hi uttar ka rang badalta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "integer-division",
+        "promotion"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: same shape twice - int slot 3, then real slot 3.0 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-03-left-zero-pad",
+      "title": "Left And Zero Padding",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Control padding direction and fill character.",
+      "concept": "%-5d pads with spaces on the RIGHT; %05d pads with zeros on the left (sign stays).",
+      "statement": "Read one integer n and print it in two bracketed styles on two lines:\nLft: [<n left-aligned in width 5>]\nZro: [<n zero-filled to at least 5 digits>]\n\nExample: input 42 prints\nLft: [42   ]\nZro: [00042]\n\n(input -8 prints Lft: [-8   ] and Zro: [-0008] - the minus sign is part of the value, width still 5)",
+      "inputFormat": "One integer.",
+      "outputFormat": "Two bracketed lines.",
+      "constraints": "-1000000 <= n <= 1000000",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: %-5d line then %05d line */\n",
+      "examples": [
+        {
+          "input": "42",
+          "output": "Lft: [42   ]\nZro: [00042]",
+          "explanation": "Minus pads right; zero flags left-fill with 0 digits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "42",
+          "output": "Lft: [42   ]\nZro: [00042]",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Lft: [7    ]\nZro: [00007]",
+          "hidden": true
+        },
+        {
+          "input": "123456",
+          "output": "Lft: [123456]\nZro: [123456]",
+          "hidden": true
+        },
+        {
+          "input": "-8",
+          "output": "Lft: [-8   ]\nZro: [-0008]",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The minus flag sits BEFORE the width: %-5d.",
+        "Zero filling is 0 then width: %05d.",
+        "Negative values keep their sign in both styles."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    printf(\"Lft: [%-5d]\\n\", n);\n    printf(\"Zro: [%05d]\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Flags before the width reshape the padding: - flips the side, 0 changes the fill character.",
+        "explanationHi": "(%-5d) aage se space, %05d zero se bharat; sign waise hi rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "flags"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: %-5d line then %05d line */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-04-ternary-max3",
+      "title": "Ternary Max Of Three",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Nest ?: operators to pick the largest.",
+      "concept": "((a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c)) - each ? branch may hold another ternary.",
+      "statement": "Read three integers a, b, c from one line and print the largest using ONLY ternary operators (no if statements):\nMax: <largest>\n\nExample: input 3 12 7 prints Max: 12",
+      "inputFormat": "One line: three integers.",
+      "outputFormat": "One Max: line.",
+      "constraints": "values fit in int; ties allowed",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: nested ternaries pick the max */\n",
+      "examples": [
+        {
+          "input": "3 12 7",
+          "output": "Max: 12",
+          "explanation": "The a>b branch fails, then b>c fails, leaving b."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 12 7",
+          "output": "Max: 12",
+          "hidden": false
+        },
+        {
+          "input": "5 5 5",
+          "output": "Max: 5",
+          "hidden": true
+        },
+        {
+          "input": "-1 -9 -4",
+          "output": "Max: -1",
+          "hidden": true
+        },
+        {
+          "input": "100 99 100",
+          "output": "Max: 100",
+          "hidden": true
+        },
+        {
+          "input": "2 9 9",
+          "output": "Max: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Pick between a and b first; inside EACH branch compare the winner against c.",
+        "Equal values take the same branch either way - result is identical.",
+        "The whole chain is ONE expression you can print directly."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    printf(\"Max: %d\\n\", (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c));\n\n    return 0;\n}\n",
+        "explanationEn": "Ternaries nest like tiny two-way switches; assuming strict > handles ties consistently.",
+        "explanationHi": "teen baar ? then colon; bade ko chunta hai, barabar par bhi jawab sahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "ternary",
+        "condition"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    /* TODO: nested ternaries pick the max */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-05-precision-trio",
+      "title": "Precision Trio",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Print one double at three different precisions.",
+      "concept": "The dot-number in a %f variant sets HOW MANY digits after the dot to show.",
+      "statement": "Read one floating-point value and print it at three precisions on three lines:\nP3: <three decimals>\nP1: <one decimal>\nP0: <zero decimals>\n\nRounding happens at each precision - and negatives round by magnitude like positives do.\n\nExample: input 19.876 prints\nP3: 19.876\nP1: 19.9\nP0: 20",
+      "inputFormat": "One float.",
+      "outputFormat": "Three P-labeled lines.",
+      "constraints": "-100000 <= f <= 100000",
+      "complexity": "O(1)",
+      "starterBody": "    double v;\n\n    scanf(\"%lf\", &v);\n\n    /* TODO: print at .3f then .1f then .0f */\n",
+      "examples": [
+        {
+          "input": "19.876",
+          "output": "P3: 19.876\nP1: 19.9\nP0: 20",
+          "explanation": "One value, three renderings."
+        }
+      ],
+      "tests": [
+        {
+          "input": "19.876",
+          "output": "P3: 19.876\nP1: 19.9\nP0: 20",
+          "hidden": false
+        },
+        {
+          "input": "2.375",
+          "output": "P3: 2.375\nP1: 2.4\nP0: 2",
+          "hidden": true
+        },
+        {
+          "input": "-3.1416",
+          "output": "P3: -3.142\nP1: -3.1\nP0: -3",
+          "hidden": true
+        },
+        {
+          "input": "5.5",
+          "output": "P3: 5.500\nP1: 5.5\nP0: 6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Three printfs, three formats: %.3f, %.1f, %.0f.",
+        "19.876 rounds to 19.9 at one digit, then to 20 at zero.",
+        "Zero decimals still shows the rounding, never the fraction."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double v;\n\n    scanf(\"%lf\", &v);\n\n    printf(\"P3: %.3f\\n\", v);\n    printf(\"P1: %.1f\\n\", v);\n    printf(\"P0: %.0f\\n\", v);\n\n    return 0;\n}\n",
+        "explanationEn": "Precision is presentation: the stored double never changes, only how printf renders it.",
+        "explanationHi": "ek hi man, teen ke prakaar dikhana; printf rounding karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "precision"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double v;\n\n    scanf(\"%lf\", &v);\n\n    /* TODO: print at .3f then .1f then .0f */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-06-mix-promote",
+      "title": "Int-Float Promotion",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Multiply an int by a double.",
+      "concept": "When an int meets a double in an expression, C advocates the int UP to double before computing.",
+      "statement": "Read an integer count and a floating-point price (one line). Print the multi-line total:\nMix: <count * price>\n\nMixed int*double promotes the int to double automatically - print the product with two decimals.\n\nExample: input 3 2.5 prints Mix: 7.50",
+      "inputFormat": "One line: integer and float.",
+      "outputFormat": "One Mix: line.",
+      "constraints": "0 <= count <= 100000; 0 <= price <= 10000",
+      "complexity": "O(1)",
+      "starterBody": "    int count;\n    double price;\n\n    scanf(\"%d %lf\", &count, &price);\n\n    /* TODO: mixed product with two decimals */\n",
+      "examples": [
+        {
+          "input": "3 2.5",
+          "output": "Mix: 7.50",
+          "explanation": "Int 3 rides up to 3.0 before the multiply."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 2.5",
+          "output": "Mix: 7.50",
+          "hidden": false
+        },
+        {
+          "input": "10 0.25",
+          "output": "Mix: 2.50",
+          "hidden": true
+        },
+        {
+          "input": "7 1.5",
+          "output": "Mix: 10.50",
+          "hidden": true
+        },
+        {
+          "input": "6 4.9",
+          "output": "Mix: 29.40",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf(\"%d %lf\") on one line reads both kinds.",
+        "count * price is ALREADY a double multiplication - trust the promotion.",
+        "The print format is %.2f exactly like the example."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int count;\n    double price;\n\n    scanf(\"%d %lf\", &count, &price);\n\n    printf(\"Mix: %.2f\\n\", count * price);\n\n    return 0;\n}\n",
+        "explanationEn": "Promotion rules decide silently: the smaller int type widens to match the double partner.",
+        "explanationHi": "int chhota bhai double me badhla; guna us se hi hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "promotion",
+        "arithmetic"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int count;\n    double price;\n\n    scanf(\"%d %lf\", &count, &price);\n\n    /* TODO: mixed product with two decimals */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l2-07-fuel-efficiency",
+      "title": "Fuel Efficiency",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Real-divide a trip pair into one decimal.",
+      "concept": "km per litre keeps decimals only when at least one operand is real.",
+      "statement": "Read litres used (integer l) and kilometres covered (integer km), one line. Print economy:\nEff: <km / litres, one decimal digit>\n\nExample: input 40 560 prints Eff: 14.0\n(input 20 75 prints Eff: 3.8: 3.75 rounds up at one digit)",
+      "inputFormat": "One line: litres and km (litres >= 1).",
+      "outputFormat": "One Eff: line.",
+      "constraints": "1 <= litres <= 1000; 0 <= km <= 100000",
+      "complexity": "O(1)",
+      "starterBody": "    int litres, km;\n\n    scanf(\"%d %d\", &litres, &km);\n\n    /* TODO: km / litres as a real value, one decimal */\n",
+      "examples": [
+        {
+          "input": "40 560",
+          "output": "Eff: 14.0",
+          "explanation": "Exactly 14 km per litre, shown with the .0 tail."
+        }
+      ],
+      "tests": [
+        {
+          "input": "40 560",
+          "output": "Eff: 14.0",
+          "hidden": false
+        },
+        {
+          "input": "20 75",
+          "output": "Eff: 3.8",
+          "hidden": true
+        },
+        {
+          "input": "33 100",
+          "output": "Eff: 3.0",
+          "hidden": true
+        },
+        {
+          "input": "85 680",
+          "output": "Eff: 8.0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The literal style (double)litres / 1 or just swap the operatorundai: use km / (double)litres.",
+        "33/100 is 3.0303 - .1f rounds it to 3.0.",
+        "Same lesson as Ride Rate: no cast, no decimals."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int litres, km;\n\n    scanf(\"%d %d\", &litres, &km);\n\n    printf(\"Eff: %.1f\\n\", km / (double)litres);\n\n    return 0;\n}\n",
+        "explanationEn": "One cast flips int/int to real/real - the (double) on litres is enough.",
+        "explanationHi": "litres ko double dhalo, bhag asli ban jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "casts",
+        "division"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int litres, km;\n\n    scanf(\"%d %d\", &litres, &km);\n\n    /* TODO: km / litres as a real value, one decimal */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l3-01-flag-medley",
+      "title": "Flag Medley",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Combine sign flag, left-alignment, and zero fill in one program.",
+      "concept": "%+d forces a + on positives, %-4d left-pads with spaces, %06.2f zero-fills money to six wide.",
+      "statement": "Read two integers and one float (one line) and print three lines:\nSign: <first int with a forced sign (plus on positives)>\nLeft: [<second int left-aligned in width 4>]\nZero: [<float zero-filled, width 6, two decimals>]\n\nExample: input 42 -7 3.1416 prints\nSign: +42\nLeft: [-7  ]\nZero: [003.14]\n\nNotes: %+d prints +42 but a negative value keeps ITS own minus; %06.2f of 60.55 is 060.55 (only five visible chars, so one zero pads on the left).",
+      "inputFormat": "One line: int, int, float.",
+      "outputFormat": "Three labeled lines.",
+      "constraints": "ints fit in int; 0 <= float <= 10000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n    double c;\n\n    scanf(\"%d %d %lf\", &a, &b, &c);\n\n    /* TODO: three printfs with %+d, [%-4d], [%06.2f] */\n",
+      "examples": [
+        {
+          "input": "42 -7 3.1416",
+          "output": "Sign: +42\nLeft: [-7  ]\nZero: [003.14]",
+          "explanation": "One value, three flags, three looks."
+        }
+      ],
+      "tests": [
+        {
+          "input": "42 -7 3.1416",
+          "output": "Sign: +42\nLeft: [-7  ]\nZero: [003.14]",
+          "hidden": false
+        },
+        {
+          "input": "7 -3 0.5",
+          "output": "Sign: +7\nLeft: [-3  ]\nZero: [000.50]",
+          "hidden": true
+        },
+        {
+          "input": "-100 -25 60.55",
+          "output": "Sign: -100\nLeft: [-25 ]\nZero: [060.55]",
+          "hidden": true
+        },
+        {
+          "input": "5 100 1",
+          "output": "Sign: +5\nLeft: [100 ]\nZero: [001.00]",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Sign line format is \"Sign: %+d\\n\" - the %+ forces the plus on positives.",
+        "The bracket line is \"[% -4d]\" - spelled %-4d with a LEFT brace around it.",
+        "Money line is \"[%06.2f]\" - zero fills BEFORE width 6, after the sign."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    double c;\n\n    scanf(\"%d %d %lf\", &a, &b, &c);\n\n    printf(\"Sign: %+d\\n\", a);\n    printf(\"Left: [%-4d]\\n\", b);\n    printf(\"Zero: [%06.2f]\\n\", c);\n\n    return 0;\n}\n",
+        "explanationEn": "Mid-format flags chain in any order: sign, alignment, fill, then width, then precision.",
+        "explanationHi": "flag ki jagah format ke beech; + sign, - side, 0 fill."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "flags"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    double c;\n\n    scanf(\"%d %d %lf\", &a, &b, &c);\n\n    /* TODO: three printfs with %+d, [%-4d], [%06.2f] */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l3-02-trunc-mod-chain",
+      "title": "Truncate Then Mod",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Chain a cast into division with remainder.",
+      "concept": "C % on negatives follows the DIVIDEND sign: -9 % 4 is -1, and truncation preceded it.",
+      "statement": "Read one float f and one integer k (one line). Print two lines:\nWhole: <(int)f truncates toward zero>\nMod: <whole % k>\n\nExample: input 19.2 5 prints\nWhole: 19\nMod: 4\n\n(input -9.5 4 prints Whole: -9 and Mod: -1 because C keeps the dividend sign in %)",
+      "inputFormat": "One line: float and integer (k >= 1).",
+      "outputFormat": "Two lines: Whole then Mod.",
+      "constraints": "-100000 <= f <= 100000; 1 <= k <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    double f;\n    int k;\n\n    scanf(\"%lf %d\", &f, &k);\n    int whole = (int)f;\n\n    /* TODO: Whole line, then Mod line of whole % k */\n",
+      "examples": [
+        {
+          "input": "19.2 5",
+          "output": "Whole: 19\nMod: 4",
+          "explanation": "19.2 truncates to 19; 19 % 5 is 4."
+        }
+      ],
+      "tests": [
+        {
+          "input": "19.2 5",
+          "output": "Whole: 19\nMod: 4",
+          "hidden": false
+        },
+        {
+          "input": "7.99 3",
+          "output": "Whole: 7\nMod: 1",
+          "hidden": true
+        },
+        {
+          "input": "-9.5 4",
+          "output": "Whole: -9\nMod: -1",
+          "hidden": true
+        },
+        {
+          "input": "30.5 6",
+          "output": "Whole: 30\nMod: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The cast happens FIRST - (int)-9.5 is -9, not -10.",
+        "C % takes the sign of the LEFT operand: -9 % 4 = -1.",
+        "30 % 6 is exactly 0 - zero has no sign."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double f;\n    int k;\n\n    scanf(\"%lf %d\", &f, &k);\n\n    printf(\"Whole: %d\\n\", (int)f);\n    printf(\"Mod: %d\\n\", (int)f % k);\n\n    return 0;\n}\n",
+        "explanationEn": "Two C quirks in one line: cast truncates toward zero, and % inherits the dividend sign.",
+        "explanationHi": "cast pehle; tab % ka nishaan baen vaale (dividend) ke saath rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "casts",
+        "modulo"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double f;\n    int k;\n\n    scanf(\"%lf %d\", &f, &k);\n    int whole = (int)f;\n\n    /* TODO: Whole line, then Mod line of whole % k */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l3-03-big-small-pair",
+      "title": "Big And Small Pair",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Order two doubles with ternaries only.",
+      "concept": "Ternaries work on doubles too: (a > b) ? a : b printed at two decimals.",
+      "statement": "Read two floating values from one line. WITHOUT if statements, print both the larger and the smaller:\nBig: <larger, two decimals>\nSmall: <smaller, two decimals>\n\nExample: input 3.7 -2.4 prints\nBig: 3.70\nSmall: -2.40\n\n(when values are equal both lines print the same number)",
+      "inputFormat": "One line: two floats.",
+      "outputFormat": "Two lines: Big then Small.",
+      "constraints": "-100000 <= values <= 100000",
+      "complexity": "O(1)",
+      "starterBody": "    double a, b;\n\n    scanf(\"%lf %lf\", &a, &b);\n\n    /* TODO: two ternaries, one for Big one for Small */\n",
+      "examples": [
+        {
+          "input": "3.7 -2.4",
+          "output": "Big: 3.70\nSmall: -2.40",
+          "explanation": "One comparison feeds both lines."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3.7 -2.4",
+          "output": "Big: 3.70\nSmall: -2.40",
+          "hidden": false
+        },
+        {
+          "input": "8 8",
+          "output": "Big: 8.00\nSmall: 8.00",
+          "hidden": true
+        },
+        {
+          "input": "-5.5 -9.9",
+          "output": "Big: -5.50\nSmall: -9.90",
+          "hidden": true
+        },
+        {
+          "input": "10.5 -3",
+          "output": "Big: 10.50\nSmall: -3.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Big uses (a > b) ? a : b; Small just flips the comparison or swaps operands.",
+        "Two printfs, each %.2f - no scanning tricks needed.",
+        "Values may be equal: both lines then repeat the same number."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double a, b;\n\n    scanf(\"%lf %lf\", &a, &b);\n\n    printf(\"Big: %.2f\\n\", (a > b) ? a : b);\n    printf(\"Small: %.2f\\n\", (a > b) ? b : a);\n\n    return 0;\n}\n",
+        "explanationEn": "One ternary per line, operand order deciding which value pops out; ties still print both.",
+        "explanationHi": "?: comparison float par bhi chalta; badle se choice badalti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "ternary",
+        "comparison"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double a, b;\n\n    scanf(\"%lf %lf\", &a, &b);\n\n    /* TODO: two ternaries, one for Big one for Small */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l3-04-ninth-precision",
+      "title": "Ninths Of Precision",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Watch repeating decimals at nine digits.",
+      "concept": "%.9f shows 1/3 as nine trailing 3s; %.0f rounds the SAME value down to 0.",
+      "statement": "Read two integers a and k (one line). Print a / k as doubles two ways:\nNinth: <a / k at NINE decimal places>\nWhole: <the same value with ZERO decimal places>\n\nExample: input 1 3 prints\nNinth: 0.333333333\nWhole: 0\n\n(input 22 7 gives Ninth: 3.142857143 and Whole: 3)",
+      "inputFormat": "One line: two integers (k >= 1).",
+      "outputFormat": "Two lines: Ninth then Whole.",
+      "constraints": "-10000 <= a, 1 <= k <= 10000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, k;\n\n    scanf(\"%d %d\", &a, &k);\n\n    /* TODO: divide as doubles, print .9f and .0f */\n",
+      "examples": [
+        {
+          "input": "1 3",
+          "output": "Ninth: 0.333333333\nWhole: 0",
+          "explanation": "Nine 3s, then chopped to 0."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 3",
+          "output": "Ninth: 0.333333333\nWhole: 0",
+          "hidden": false
+        },
+        {
+          "input": "2 3",
+          "output": "Ninth: 0.666666667\nWhole: 1",
+          "hidden": true
+        },
+        {
+          "input": "4 3",
+          "output": "Ninth: 1.333333333\nWhole: 1",
+          "hidden": true
+        },
+        {
+          "input": "22 7",
+          "output": "Ninth: 3.142857143\nWhole: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Cast in the division: a / (double)k opens the decimal tail.",
+        "Print once with %.9f, then again with %.0f.",
+        "0.6666666666 rounds UP to 0.666666667 at nine digits."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, k;\n\n    scanf(\"%d %d\", &a, &k);\n\n    printf(\"Ninth: %.9f\\n\", a / (double)k);\n    printf(\"Whole: %.0f\\n\", a / (double)k);\n\n    return 0;\n}\n",
+        "explanationEn": "Repeating decimals are a double fact; each precision setting chooses its own visible slice.",
+        "explanationHi": ".9f me nav anke; %.0f usi ko gol kar deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "precision",
+        "division"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, k;\n\n    scanf(\"%d %d\", &a, &k);\n\n    /* TODO: divide as doubles, print .9f and .0f */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-variables-l3-05-token-brackets",
+      "title": "Token In Brackets",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Read a word and print it width-aligned.",
+      "concept": "%7s right-aligns a string in at least seven columns; longer words print whole (width is a floor).",
+      "statement": "Read one word (letters or digits, no spaces) and print it inside brackets right-aligned in a seven-column field:\nToken: [<word>]\n\nExample: input rocket prints Token: [ rocket] (one space before it)\n(input hi prints Token: [     hi] with five spaces)",
+      "inputFormat": "One word (1-30 chars, no spaces).",
+      "outputFormat": "One Token: line.",
+      "constraints": "word length 1-30",
+      "complexity": "O(1)",
+      "starterBody": "    char word[64];\n\n    scanf(\"%63s\", word);\n\n    /* TODO: print Token: [word at width 7] */\n",
+      "examples": [
+        {
+          "input": "rocket",
+          "output": "Token: [ rocket]",
+          "explanation": "Six letters plus one pad space = seven columns."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rocket",
+          "output": "Token: [ rocket]",
+          "hidden": false
+        },
+        {
+          "input": "hi",
+          "output": "Token: [     hi]",
+          "hidden": true
+        },
+        {
+          "input": "1234567",
+          "output": "Token: [1234567]",
+          "hidden": true
+        },
+        {
+          "input": "bat",
+          "output": "Token: [    bat]",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The scan-style is %7s inside printf; scanf keeps a bounded reader like %63s.",
+        "Width is a minimum: a 7+ character word fills the brackets exactly.",
+        "Right-alignment pads on the left - the opposite of the minus flag."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char word[64];\n\n    scanf(\"%63s\", word);\n\n    printf(\"Token: [%7s]\\n\", word);\n\n    return 0;\n}\n",
+        "explanationEn": "%7s is the same width grammar as %5d but for text - and long inputs overflow safely in full.",
+        "explanationHi": "7s char ke khet me right align; lambi jeet pure chhap."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "strings"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char word[64];\n\n    scanf(\"%63s\", word);\n\n    /* TODO: print Token: [word at width 7] */\n    return 0;\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+ "startedAt": "2026-10-22T05:11:45.424Z",
+ "files": {
+  "cpp/oop-inheritance.json": {
+   "topic": "cpp-oop-inheritance",
+   "questions": 25,
+   "results": [
+    {
+     "id": "cpp-oop-inheritance-l1-01-appliance-power",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-02-instrument-label",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-03-course-label",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-04-email-notification",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-05-card-fee",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-06-temperature-sensor",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-07-warrior-damage",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-08-task-deadline",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-09-car-start",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l1-10-duplex-pages",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-01-constructor-order",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-02-virtual-dispatch",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-03-nonvirtual-hiding",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-04-membership-weeks",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-05-base-report",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-06-abstract-shipping",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-07-notification-array",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-08-laptop-base-args",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l2-09-festival-discount",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-01-report-factory",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-02-object-slicing",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-03-virtual-destructor",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-04-dynamic-cast-media",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-05-template-method-beverage",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-oop-inheritance-l3-06-exporter-helper",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 25,
+  "fail": 0,
+  "skipped": 0
+ }
+}

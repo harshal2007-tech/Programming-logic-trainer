@@ -1,0 +1,1846 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-recursion",
+    "name": "Recursion",
+    "description": "C++ recursion: base cases, recursive calls, shrinking inputs, recursion over strings and arrays, divide-and-conquer style counting, Euclid, Collatz, base conversion, grid paths and Josephus.",
+    "sort_order": 11
+  },
+  "questions": [
+    {
+      "id": "cpp-recursion-l1-01-string-length",
+      "title": "Recursive String Length",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Write a recursive string length function.",
+      "concept": "An empty string has length zero; otherwise the length is one plus the length of the rest.",
+      "statement": "Write lengthOf(s) recursively without using s.size(). Read one word and print:\nLength: <value>",
+      "inputFormat": "One word.",
+      "outputFormat": "One Length: line.",
+      "constraints": "1-30 characters",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define int lengthOf(const string& s) recursively */\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: call lengthOf and print Length: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "Length: 5",
+          "explanation": "Each call removes one character."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello",
+          "output": "Length: 5",
+          "hidden": false
+        },
+        {
+          "input": "a",
+          "output": "Length: 1",
+          "hidden": true
+        },
+        {
+          "input": "abcdef",
+          "output": "Length: 6",
+          "hidden": true
+        },
+        {
+          "input": "recursion",
+          "output": "Length: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is the empty string.",
+        "Recurse on s.substr(1).",
+        "Add one for the character removed at this level."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint lengthOf(const string& s) {\n    if (s.empty()) {\n        return 0;\n    }\n    return 1 + lengthOf(s.substr(1));\n}\n\nint main() {\n    string word;\n    cin >> word;\n\n    cout << \"Length: \" << lengthOf(word) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Each recursive call shortens the string by one until the base case is reached.",
+        "explanationHi": "har recursive call string ko ek se chhota karti; base case tak."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-02-uppercase-count",
+      "title": "Recursive Uppercase Count",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Combine a character test with a recursive call.",
+      "concept": "At each index, add one when the character is uppercase and recurse on the next index.",
+      "statement": "Write countUpper(s, i) recursively. Read one word and print the number of uppercase letters:\nUpper: <count>",
+      "inputFormat": "One word of letters.",
+      "outputFormat": "One Upper: line.",
+      "constraints": "1-50 letters",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\n/* TODO: define int countUpper(const string& s, int i) */\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: call countUpper(word, 0) and print Upper: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Hello",
+          "output": "Upper: 1",
+          "explanation": "Only H is uppercase."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Hello",
+          "output": "Upper: 1",
+          "hidden": false
+        },
+        {
+          "input": "ABC",
+          "output": "Upper: 3",
+          "hidden": true
+        },
+        {
+          "input": "abc",
+          "output": "Upper: 0",
+          "hidden": true
+        },
+        {
+          "input": "MiXeD",
+          "output": "Upper: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is i == s.size().",
+        "isupper(s[i]) is either zero or nonzero.",
+        "Recurse with i + 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint countUpper(const string& s, int i) {\n    if (i == static_cast<int>(s.size())) {\n        return 0;\n    }\n    int here = isupper(s[i]) ? 1 : 0;\n    return here + countUpper(s, i + 1);\n}\n\nint main() {\n    string word;\n    cin >> word;\n\n    cout << \"Upper: \" << countUpper(word, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The index parameter replaces substring copying and keeps the recursion cheap.",
+        "explanationHi": "index parameter substring copy bachata aur recursion sasti rakhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-03-count-zeros",
+      "title": "Recursive Zero Count",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Recurse on the remaining digits of a number.",
+      "concept": "The last digit is n % 10 and the remaining number is n / 10.",
+      "statement": "Write countZeros(n) recursively. Read a non-negative integer and print how many of its digits are zero:\nZeros: <count>\n\nThe number 0 itself has one zero digit.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Zeros: line.",
+      "constraints": "0 <= n <= 1000000000",
+      "complexity": "O(digits) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int countZeros(int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call countZeros and print Zeros: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10203",
+          "output": "Zeros: 2",
+          "explanation": "The zero digits are the second and fourth digits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10203",
+          "output": "Zeros: 2",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Zeros: 1",
+          "hidden": true
+        },
+        {
+          "input": "111",
+          "output": "Zeros: 0",
+          "hidden": true
+        },
+        {
+          "input": "1000",
+          "output": "Zeros: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Handle zero as a special base case.",
+        "For a positive single digit, no zero is counted.",
+        "Add one when n % 10 is zero, then recurse on n / 10."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint countZeros(int n) {\n    if (n == 0) {\n        return 1;\n    }\n    if (n < 10) {\n        return 0;\n    }\n    int here = (n % 10 == 0) ? 1 : 0;\n    return here + countZeros(n / 10);\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Zeros: \" << countZeros(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Zero needs its own base case because it has a single zero digit.",
+        "explanationHi": "zero ka apna base case chahiye kyunki usme ek zero digit hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-04-max-digit",
+      "title": "Recursive Max Digit",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Return the best value from recursive subproblems.",
+      "concept": "The maximum digit is the larger of the last digit and the maximum of the remaining number.",
+      "statement": "Write maxDigit(n) recursively. Read a positive integer and print its largest digit:\nMaxDigit: <value>",
+      "inputFormat": "One positive integer.",
+      "outputFormat": "One MaxDigit: line.",
+      "constraints": "1 <= n <= 1000000000",
+      "complexity": "O(digits) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int maxDigit(int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call maxDigit and print MaxDigit: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "583",
+          "output": "MaxDigit: 8",
+          "explanation": "Eight is the largest of five, eight and three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "583",
+          "output": "MaxDigit: 8",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "MaxDigit: 7",
+          "hidden": true
+        },
+        {
+          "input": "909",
+          "output": "MaxDigit: 9",
+          "hidden": true
+        },
+        {
+          "input": "1234",
+          "output": "MaxDigit: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A single digit is its own maximum.",
+        "Recurse on n / 10 for the rest.",
+        "Compare n % 10 with the recursive result."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint maxDigit(int n) {\n    if (n < 10) {\n        return n;\n    }\n    int rest = maxDigit(n / 10);\n    int last = n % 10;\n    return last > rest ? last : rest;\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"MaxDigit: \" << maxDigit(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The recursive result is a genuine subproblem answer, not an accumulator.",
+        "explanationHi": "recursive result asli subproblem answer hai, accumulator nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-05-even-index-sum",
+      "title": "Recursive Even Index Sum",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Recurse over an array with a step of two.",
+      "concept": "Adding a[i] and recursing on i + 2 visits every even index exactly once.",
+      "statement": "Write evenSum(a, n, i) recursively. Read n and n integers, then print the sum of elements at even zero-based indices:\nSum: <value>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int evenSum(const int a[], int n, int i) */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call evenSum(a, n, 0) and print Sum: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 1 2 3 4 5",
+          "output": "Sum: 9",
+          "explanation": "One plus three plus five is nine."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1 2 3 4 5",
+          "output": "Sum: 9",
+          "hidden": false
+        },
+        {
+          "input": "1 8",
+          "output": "Sum: 8",
+          "hidden": true
+        },
+        {
+          "input": "4 10 20 30 40",
+          "output": "Sum: 40",
+          "hidden": true
+        },
+        {
+          "input": "6 -1 -2 -3 -4 -5 -6",
+          "output": "Sum: -9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is i >= n.",
+        "Include a[i], then recurse on i + 2.",
+        "The step of two encodes the even-index rule."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint evenSum(const int a[], int n, int i) {\n    if (i >= n) {\n        return 0;\n    }\n    return a[i] + evenSum(a, n, i + 2);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    cout << \"Sum: \" << evenSum(a, n, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The recursion step and the loop step are the same idea: move by two.",
+        "explanationHi": "recursion step aur loop step same idea hain: do se aage badho."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-06-count-negatives",
+      "title": "Recursive Negative Count",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Shrink an array from the end recursively.",
+      "concept": "The count for n elements is the count for n - 1 plus one when the last element is negative.",
+      "statement": "Write countNegatives(a, n) recursively. Read n and n integers, then print how many are negative:\nNegatives: <count>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Negatives: line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int countNegatives(const int a[], int n) */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call countNegatives and print Negatives: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 3 -1 0 -4 2",
+          "output": "Negatives: 2",
+          "explanation": "Minus one and minus four are negative."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 3 -1 0 -4 2",
+          "output": "Negatives: 2",
+          "hidden": false
+        },
+        {
+          "input": "3 1 2 3",
+          "output": "Negatives: 0",
+          "hidden": true
+        },
+        {
+          "input": "2 -1 -2",
+          "output": "Negatives: 2",
+          "hidden": true
+        },
+        {
+          "input": "4 0 0 0 0",
+          "output": "Negatives: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is n == 0.",
+        "Look at a[n - 1].",
+        "Add one when that value is below zero."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint countNegatives(const int a[], int n) {\n    if (n == 0) {\n        return 0;\n    }\n    int here = (a[n - 1] < 0) ? 1 : 0;\n    return here + countNegatives(a, n - 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    cout << \"Negatives: \" << countNegatives(a, n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Shrinking from the end avoids passing an extra start index.",
+        "explanationHi": "end se shrink karne se extra start index pass nahi karna padta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-07-integer-log2",
+      "title": "Integer Log Base 2",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Count how many times a number can be halved.",
+      "concept": "Floor log2(n) is the number of halvings needed to reach one.",
+      "statement": "Write log2Floor(n) recursively. Read a positive integer and print its floor base-two logarithm:\nLog2: <value>",
+      "inputFormat": "One positive integer.",
+      "outputFormat": "One Log2: line.",
+      "constraints": "1 <= n <= 1000000000",
+      "complexity": "O(log n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int log2Floor(int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call log2Floor and print Log2: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Log2: 3",
+          "explanation": "Two cubed is eight and two to the fourth is sixteen."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Log2: 0",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Log2: 1",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Log2: 3",
+          "hidden": true
+        },
+        {
+          "input": "1024",
+          "output": "Log2: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One is the base case.",
+        "For n >= 2, add one and halve n.",
+        "Integer division performs the floor automatically."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint log2Floor(int n) {\n    if (n < 2) {\n        return 0;\n    }\n    return 1 + log2Floor(n / 2);\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Log2: \" << log2Floor(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Halving repeatedly is the recursive version of the bit length minus one.",
+        "explanationHi": "baar baar halving bit length minus one ka recursive version hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "math"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l1-08-char-occurrences",
+      "title": "Recursive Character Occurrences",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Count matches while recursing through a string.",
+      "concept": "At each index, compare the character with the target and add the recursive count.",
+      "statement": "Write countChar(s, target, i) recursively. Read a word and a character, then print:\nCount: <occurrences>",
+      "inputFormat": "A word and a character separated by a space.",
+      "outputFormat": "One Count: line.",
+      "constraints": "1 <= word length <= 50",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define int countChar(const string& s, char target, int i) */\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    /* TODO: call countChar(word, target, 0) and print Count: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "banana a",
+          "output": "Count: 3",
+          "explanation": "The letter a appears three times."
+        }
+      ],
+      "tests": [
+        {
+          "input": "banana a",
+          "output": "Count: 3",
+          "hidden": false
+        },
+        {
+          "input": "hello l",
+          "output": "Count: 2",
+          "hidden": true
+        },
+        {
+          "input": "abc z",
+          "output": "Count: 0",
+          "hidden": true
+        },
+        {
+          "input": "aaa a",
+          "output": "Count: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is i == s.size().",
+        "Add one when s[i] equals the target.",
+        "Recurse with i + 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countChar(const string& s, char target, int i) {\n    if (i == static_cast<int>(s.size())) {\n        return 0;\n    }\n    int here = (s[i] == target) ? 1 : 0;\n    return here + countChar(s, target, i + 1);\n}\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    cout << \"Count: \" << countChar(word, target, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "This is the recursive counterpart of a linear scan.",
+        "explanationHi": "yeh linear scan ka recursive counterpart hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-01-remove-zeros",
+      "title": "Remove Zeros Recursively",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Build a number from recursive partial results.",
+      "concept": "Remove zeros from the prefix, then append the last non-zero digit with multiply and add.",
+      "statement": "Write removeZeros(n) recursively. Read a non-negative integer and print it with all zero digits removed:\nResult: <value>",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Result: line.",
+      "constraints": "0 <= n <= 1000000000",
+      "complexity": "O(digits) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int removeZeros(int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call removeZeros and print Result: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10203",
+          "output": "Result: 123",
+          "explanation": "Both zero digits disappear."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10203",
+          "output": "Result: 123",
+          "hidden": false
+        },
+        {
+          "input": "1000",
+          "output": "Result: 1",
+          "hidden": true
+        },
+        {
+          "input": "123",
+          "output": "Result: 123",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Result: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Recurse on n / 10 first.",
+        "If the last digit is zero, return the recursive result unchanged.",
+        "Otherwise append the digit with rest * 10 + digit."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint removeZeros(int n) {\n    if (n == 0) {\n        return 0;\n    }\n    if (n < 10) {\n        return n;\n    }\n    int rest = removeZeros(n / 10);\n    int last = n % 10;\n    if (last == 0) {\n        return rest;\n    }\n    return rest * 10 + last;\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Result: \" << removeZeros(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The prefix result must be complete before the last digit can be appended.",
+        "explanationHi": "last digit append karne se pehle prefix result complete hona chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-02-replace-character",
+      "title": "Recursive Character Replace",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Rebuild a string recursively.",
+      "concept": "Transform the first character, then concatenate the transformed rest.",
+      "statement": "Write replaceChar(s, from, to, i) recursively. Read a word, the character to replace and the replacement, then print:\nResult: <word>",
+      "inputFormat": "A word and two characters separated by spaces.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1 <= word length <= 50",
+      "complexity": "O(n^2) due to string copies",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define string replaceChar(const string& s, char from, char to, int i) */\n\nint main() {\n    string word;\n    char from, to;\n    cin >> word >> from >> to;\n\n    /* TODO: call replaceChar and print Result: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "banana a o",
+          "output": "Result: bonono",
+          "explanation": "Every a becomes o."
+        }
+      ],
+      "tests": [
+        {
+          "input": "banana a o",
+          "output": "Result: bonono",
+          "hidden": false
+        },
+        {
+          "input": "hello l x",
+          "output": "Result: hexxo",
+          "hidden": true
+        },
+        {
+          "input": "abc z q",
+          "output": "Result: abc",
+          "hidden": true
+        },
+        {
+          "input": "aaa a b",
+          "output": "Result: bbb",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case returns an empty string.",
+        "Choose the replacement character for the current position.",
+        "Concatenate it with the result of the rest."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nstring replaceChar(const string& s, char from, char to, int i) {\n    if (i == static_cast<int>(s.size())) {\n        return \"\";\n    }\n    char current = (s[i] == from) ? to : s[i];\n    return string(1, current) + replaceChar(s, from, to, i + 1);\n}\n\nint main() {\n    string word;\n    char from, to;\n    cin >> word >> from >> to;\n\n    cout << \"Result: \" << replaceChar(word, from, to, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Building from the front mirrors how the original string is read.",
+        "explanationHi": "front se build karna original string ke reading order jaisa hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-03-first-occurrence",
+      "title": "Recursive First Occurrence",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Return an index from a recursive search.",
+      "concept": "Return the current index on a match, otherwise delegate to the next index; -1 means absent.",
+      "statement": "Write firstIndex(s, target, i) recursively. Read a word and a character, then print:\nIndex: <value>\n\nPrint Index: -1 when the character is absent.",
+      "inputFormat": "A word and a character separated by a space.",
+      "outputFormat": "One Index: line.",
+      "constraints": "1 <= word length <= 50",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define int firstIndex(const string& s, char target, int i) */\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    /* TODO: call firstIndex(word, target, 0) and print Index: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "banana a",
+          "output": "Index: 1",
+          "explanation": "The first a is at index one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "banana a",
+          "output": "Index: 1",
+          "hidden": false
+        },
+        {
+          "input": "hello z",
+          "output": "Index: -1",
+          "hidden": true
+        },
+        {
+          "input": "abc c",
+          "output": "Index: 2",
+          "hidden": true
+        },
+        {
+          "input": "aaa a",
+          "output": "Index: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is running past the end.",
+        "Return i immediately when s[i] matches.",
+        "Otherwise return firstIndex(s, target, i + 1)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint firstIndex(const string& s, char target, int i) {\n    if (i == static_cast<int>(s.size())) {\n        return -1;\n    }\n    if (s[i] == target) {\n        return i;\n    }\n    return firstIndex(s, target, i + 1);\n}\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    cout << \"Index: \" << firstIndex(word, target, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Returning the index directly avoids carrying an accumulator through every call.",
+        "explanationHi": "index directly return karne se har call me accumulator nahi le jana padta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-04-sorted-check",
+      "title": "Recursive Sorted Check",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Check an ordered property recursively.",
+      "concept": "An array is sorted when its last pair is ordered and the prefix is also sorted.",
+      "statement": "Write isSorted(a, n) recursively. Read n and n integers, then print:\nResult: Sorted\nor\nResult: Not sorted\n\nEqual neighbours are allowed.",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1 <= n <= 100; |values| <= 1000",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define bool isSorted(const int a[], int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: call isSorted and print Result: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 1 2 2 3 5",
+          "output": "Result: Sorted",
+          "explanation": "The sequence never decreases."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1 2 2 3 5",
+          "output": "Result: Sorted",
+          "hidden": false
+        },
+        {
+          "input": "4 1 3 2 4",
+          "output": "Result: Not sorted",
+          "hidden": true
+        },
+        {
+          "input": "1 7",
+          "output": "Result: Sorted",
+          "hidden": true
+        },
+        {
+          "input": "3 5 5 5",
+          "output": "Result: Sorted",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Arrays of zero or one element are sorted.",
+        "Check a[n - 2] <= a[n - 1] for the last pair.",
+        "Then recurse on the first n - 1 elements."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nbool isSorted(const int a[], int n) {\n    if (n <= 1) {\n        return true;\n    }\n    if (a[n - 2] > a[n - 1]) {\n        return false;\n    }\n    return isSorted(a, n - 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    cout << \"Result: \" << (isSorted(a, n) ? \"Sorted\" : \"Not sorted\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The last-pair check is enough because the prefix is handled recursively.",
+        "explanationHi": "last-pair check kaafi hai kyunki prefix recursion handle karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-05-prime",
+      "title": "Recursive Primality",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Recurse over possible divisors.",
+      "concept": "A number is prime when no divisor from two up to its square root divides it.",
+      "statement": "Write isPrime(n) using a recursive helper that tests divisors. Read n and print:\nResult: Prime\nor\nResult: Not prime",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1 <= n <= 100000",
+      "complexity": "O(sqrt(n)) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define a recursive primality helper and isPrime */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call isPrime and print Result: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "7",
+          "output": "Result: Prime",
+          "explanation": "No divisor from two upward divides seven."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7",
+          "output": "Result: Prime",
+          "hidden": false
+        },
+        {
+          "input": "9",
+          "output": "Result: Not prime",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "Result: Prime",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Result: Not prime",
+          "hidden": true
+        },
+        {
+          "input": "97",
+          "output": "Result: Prime",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Numbers below two are not prime.",
+        "Test divisors d while d * d <= n.",
+        "If n % d == 0 return false; otherwise recurse on d + 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nbool isPrimeFrom(int n, int d) {\n    if (d * d > n) {\n        return true;\n    }\n    if (n % d == 0) {\n        return false;\n    }\n    return isPrimeFrom(n, d + 1);\n}\n\nbool isPrime(int n) {\n    if (n < 2) {\n        return false;\n    }\n    return isPrimeFrom(n, 2);\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Result: \" << (isPrime(n) ? \"Prime\" : \"Not prime\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The helper carries the divisor state that the public function hides.",
+        "explanationHi": "helper wo divisor state rakhta jo public function chhupata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "primes"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-06-collatz-steps",
+      "title": "Recursive Collatz Steps",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Recurse on a changing integer state.",
+      "concept": "Each Collatz step is one call; even numbers halve and odd numbers become 3n + 1.",
+      "statement": "Write collatzSteps(n) recursively. Read n and print how many steps it takes to reach 1:\nSteps: <count>",
+      "inputFormat": "One positive integer.",
+      "outputFormat": "One Steps: line.",
+      "constraints": "1 <= n <= 1000000",
+      "complexity": "O(steps) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int collatzSteps(long long n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call collatzSteps and print Steps: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "6",
+          "output": "Steps: 8",
+          "explanation": "Six needs eight steps to reach one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Steps: 0",
+          "hidden": false
+        },
+        {
+          "input": "6",
+          "output": "Steps: 8",
+          "hidden": true
+        },
+        {
+          "input": "27",
+          "output": "Steps: 111",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "Steps: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One is the base case and needs zero steps.",
+        "For even n, recurse on n / 2.",
+        "For odd n, recurse on 3 * n + 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint collatzSteps(long long n) {\n    if (n == 1) {\n        return 0;\n    }\n    if (n % 2 == 0) {\n        return 1 + collatzSteps(n / 2);\n    }\n    return 1 + collatzSteps(3 * n + 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Steps: \" << collatzSteps(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A long long parameter keeps the intermediate 3n + 1 values safe.",
+        "explanationHi": "long long parameter intermediate 3n + 1 values ko safe rakhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "collatz"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-07-count-set-bits",
+      "title": "Recursive Set Bit Count",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Recurse on a right-shifted integer.",
+      "concept": "The lowest bit is n & 1; the rest of the number is n >> 1.",
+      "statement": "Write countBits(n) recursively. Read a non-negative integer and print how many of its binary digits are one:\nBits: <count>",
+      "inputFormat": "One non-negative integer.",
+      "outputFormat": "One Bits: line.",
+      "constraints": "0 <= n <= 1000000000",
+      "complexity": "O(number of bits) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int countBits(int n) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: call countBits and print Bits: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Bits: 2",
+          "explanation": "Five is 101 in binary, with two one bits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Bits: 0",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Bits: 2",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Bits: 3",
+          "hidden": true
+        },
+        {
+          "input": "1024",
+          "output": "Bits: 1",
+          "hidden": true
+        },
+        {
+          "input": "255",
+          "output": "Bits: 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is the base case.",
+        "n & 1 is the lowest bit.",
+        "Recurse on n >> 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint countBits(int n) {\n    if (n == 0) {\n        return 0;\n    }\n    return (n & 1) + countBits(n >> 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Bits: \" << countBits(n) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Right shifting removes the bit already counted, so the recursion terminates.",
+        "explanationHi": "right shift counted bit hata deta; isliye recursion terminate hoti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "bits"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l3-01-base-conversion",
+      "title": "Recursive Base Conversion",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Print digits in order using recursion as a stack.",
+      "concept": "Recurse on the quotient first so the most significant digit prints before the remainder.",
+      "statement": "Read n and a base from 2 to 16. Print n in that base using 0-9 and A-F:\nResult: <digits>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Result: line.",
+      "constraints": "0 <= n <= 1000000000; 2 <= base <= 16",
+      "complexity": "O(log base n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define void printBase(int n, int base) recursively */\n\nint main() {\n    int n, base;\n    cin >> n >> base;\n\n    /* TODO: print Result: and call printBase */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "10 2",
+          "output": "Result: 1010",
+          "explanation": "Ten is 1010 in binary."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10 2",
+          "output": "Result: 1010",
+          "hidden": false
+        },
+        {
+          "input": "255 16",
+          "output": "Result: FF",
+          "hidden": true
+        },
+        {
+          "input": "0 2",
+          "output": "Result: 0",
+          "hidden": true
+        },
+        {
+          "input": "100 8",
+          "output": "Result: 144",
+          "hidden": true
+        },
+        {
+          "input": "31 16",
+          "output": "Result: 1F",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The digit table is \"0123456789ABCDEF\".",
+        "Recurse on n / base before printing n % base.",
+        "Zero must still print one digit."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nvoid printBase(int n, int base) {\n    const char* digits = \"0123456789ABCDEF\";\n    if (n >= base) {\n        printBase(n / base, base);\n    }\n    cout << digits[n % base];\n}\n\nint main() {\n    int n, base;\n    cin >> n >> base;\n\n    cout << \"Result: \";\n    printBase(n, base);\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The call stack reverses the remainder order, which is exactly what positional output needs.",
+        "explanationHi": "call stack remainder order ulta karta; positional output ko yahi chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "numbers"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l3-02-grid-paths",
+      "title": "Grid Paths",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Explore a two-branch recursive search space.",
+      "concept": "From a cell, the number of paths is the sum of paths after moving right and after moving down.",
+      "statement": "Read rows and columns. Count the paths from the top-left cell to the bottom-right cell when only right and down moves are allowed:\nPaths: <count>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Paths: line.",
+      "constraints": "1 <= rows, columns <= 10",
+      "complexity": "O(binomial paths) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int paths(int row, int col, int rows, int cols) recursively */\n\nint main() {\n    int rows, cols;\n    cin >> rows >> cols;\n\n    /* TODO: call paths(0, 0, rows, cols) and print Paths: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 3",
+          "output": "Paths: 6",
+          "explanation": "A three by three grid has six monotone paths."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 1",
+          "output": "Paths: 1",
+          "hidden": false
+        },
+        {
+          "input": "2 2",
+          "output": "Paths: 2",
+          "hidden": true
+        },
+        {
+          "input": "3 3",
+          "output": "Paths: 6",
+          "hidden": true
+        },
+        {
+          "input": "2 3",
+          "output": "Paths: 3",
+          "hidden": true
+        },
+        {
+          "input": "3 4",
+          "output": "Paths: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Reaching the last row or last column leaves exactly one path.",
+        "Otherwise sum the path counts after moving right and down.",
+        "The two recursive calls represent the two possible moves."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint paths(int row, int col, int rows, int cols) {\n    if (row == rows - 1 || col == cols - 1) {\n        return 1;\n    }\n    return paths(row + 1, col, rows, cols) + paths(row, col + 1, rows, cols);\n}\n\nint main() {\n    int rows, cols;\n    cin >> rows >> cols;\n\n    cout << \"Paths: \" << paths(0, 0, rows, cols) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The recursion is a depth-first count of a binary decision tree where each node chooses right or down.",
+        "explanationHi": "recursion binary decision tree ka depth-first count hai; har node right ya down chunta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "grid"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l3-03-array-gcd",
+      "title": "GCD Of Array",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Combine a recursive GCD with an array fold.",
+      "concept": "GCD is associative, so folding gcd over the array gives the GCD of all values.",
+      "statement": "Read n and n positive integers. Print the GCD of all of them:\nGCD: <value>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One GCD: line.",
+      "constraints": "1 <= n <= 100; 1 <= values <= 1000000",
+      "complexity": "O(n log max)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int gcd(int a, int b) recursively */\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    /* TODO: fold gcd over the array and print GCD: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 12 18 24",
+          "output": "GCD: 6",
+          "explanation": "Six divides all three values."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 12 18 24",
+          "output": "GCD: 6",
+          "hidden": false
+        },
+        {
+          "input": "2 5 7",
+          "output": "GCD: 1",
+          "hidden": true
+        },
+        {
+          "input": "4 100 40 60 20",
+          "output": "GCD: 20",
+          "hidden": true
+        },
+        {
+          "input": "1 9",
+          "output": "GCD: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Euclid: gcd(a, 0) = a; otherwise gcd(b, a % b).",
+        "Start the running result with the first value.",
+        "Combine it with each later value."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint gcd(int a, int b) {\n    if (b == 0) {\n        return a;\n    }\n    return gcd(b, a % b);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    int a[105];\n    for (int i = 0; i < n; ++i) {\n        cin >> a[i];\n    }\n\n    int result = a[0];\n    for (int i = 1; i < n; ++i) {\n        result = gcd(result, a[i]);\n    }\n\n    cout << \"GCD: \" << result << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Folding with an associative operation is a standard way to extend a pairwise function.",
+        "explanationHi": "associative operation ke saath fold karna pairwise function extend karne ka standard tarika."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "gcd"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l3-04-josephus",
+      "title": "Josephus Survivor",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Implement a classic recursive recurrence.",
+      "concept": "The survivor for n people is the survivor for n - 1 shifted by k positions modulo n.",
+      "statement": "Read n and k. People stand in a circle and every k-th person is removed until one remains. Print the one-based position of the survivor:\nSurvivor: <value>\n\nUse the recurrence josephus(1) = 0 and josephus(n) = (josephus(n - 1) + k) % n.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Survivor: line.",
+      "constraints": "1 <= n <= 1000; 1 <= k <= 1000",
+      "complexity": "O(n) calls",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define int josephus(int n, int k) recursively */\n\nint main() {\n    int n, k;\n    cin >> n >> k;\n\n    /* TODO: print one-based survivor */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 2",
+          "output": "Survivor: 3",
+          "explanation": "With five people and every second removed, position three survives."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 2",
+          "output": "Survivor: 3",
+          "hidden": false
+        },
+        {
+          "input": "7 3",
+          "output": "Survivor: 4",
+          "hidden": true
+        },
+        {
+          "input": "1 5",
+          "output": "Survivor: 1",
+          "hidden": true
+        },
+        {
+          "input": "6 2",
+          "output": "Survivor: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The recurrence works with zero-based positions internally.",
+        "The base case with one person returns zero.",
+        "Add one only when printing the result."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint josephus(int n, int k) {\n    if (n == 1) {\n        return 0;\n    }\n    return (josephus(n - 1, k) + k) % n;\n}\n\nint main() {\n    int n, k;\n    cin >> n >> k;\n\n    cout << \"Survivor: \" << josephus(n, k) + 1 << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The recursion solves a smaller circle and shifts the answer back into the larger one.",
+        "explanationHi": "recursion chhota circle solve karke answer bade circle me shift karti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "josephus"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l3-05-substring-count",
+      "title": "Recursive Substring Count",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Recurse on a string search position.",
+      "concept": "After a non-overlapping match, the next search starts past the whole pattern.",
+      "statement": "Read a text word and a pattern. Count the non-overlapping occurrences recursively:\nCount: <value>",
+      "inputFormat": "Two words separated by a space.",
+      "outputFormat": "One Count: line.",
+      "constraints": "1 <= pattern length <= text length <= 100",
+      "complexity": "O(matches * text)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define int countSub(const string& text, const string& pattern, int pos) recursively */\n\nint main() {\n    string text, pattern;\n    cin >> text >> pattern;\n\n    /* TODO: call countSub and print Count: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "aaaa aa",
+          "output": "Count: 2",
+          "explanation": "Two non-overlapping pairs fit in four letters."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aaaa aa",
+          "output": "Count: 2",
+          "hidden": false
+        },
+        {
+          "input": "banana ana",
+          "output": "Count: 1",
+          "hidden": true
+        },
+        {
+          "input": "abcabcabc abc",
+          "output": "Count: 3",
+          "hidden": true
+        },
+        {
+          "input": "hello l",
+          "output": "Count: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use text.find(pattern, pos).",
+        "The base case is string::npos.",
+        "Recurse from found + pattern.size()."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countSub(const string& text, const string& pattern, int pos) {\n    int found = static_cast<int>(text.find(pattern, pos));\n    if (found == static_cast<int>(string::npos)) {\n        return 0;\n    }\n    return 1 + countSub(text, pattern, found + static_cast<int>(pattern.size()));\n}\n\nint main() {\n    string text, pattern;\n    cin >> text >> pattern;\n\n    cout << \"Count: \" << countSub(text, pattern, 0) << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Passing the next search position as a parameter makes the recursion tail-like.",
+        "explanationHi": "next search position parameter me pass karne se recursion tail-like banti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-recursion-l2-21-recursive-count-vowels",
+      "title": "Recursive Vowel Count",
+      "level": 2,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Replace a string loop with a shrinking recursive call.",
+      "concept": "A recursive scan handles one character and delegates the rest.",
+      "statement": "Read one lowercase word. Use recursion to count its vowels and print the count.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Vowels: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countVowels(word, index) and recurse on index + 1\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "education",
+          "output": "Vowels: 5",
+          "explanation": "e, u, a, i and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": false
+        },
+        {
+          "input": "banana",
+          "output": "Vowels: 3",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Vowels: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is index == word.length().",
+        "The current character contributes 1 or 0, and the rest comes from the recursive call."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countVowels(const string &word, int index) {\n    if (index == (int)word.size()) return 0;\n    char ch = word[index];\n    int current = (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') ? 1 : 0;\n    return current + countVowels(word, index + 1);\n}\n\nint main() {\n    string word;\n    cin >> word;\n    cout << \"Vowels: \" << countVowels(word, 0) << endl;\n    return 0;\n}",
+        "explanationEn": "The recursion state is just the current index. Each call handles one character, so the total work is linear.",
+        "explanationHi": "Base case index == length; current char vowel ho to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l2-22-recursive-reverse-integer",
+      "title": "Recursive Integer Reversal",
+      "level": 2,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Build a reversed number through an accumulator parameter.",
+      "concept": "An accumulator carries the partial answer into the next recursive call.",
+      "statement": "Read a non-negative integer. Use recursion to reverse its digits and print the reversed value. Leading zeros disappear naturally.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Reversed: <value>",
+      "constraints": "0 <= n <= 1000000.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define reverse(n, acc) and move one digit into acc per call\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "12345",
+          "output": "Reversed: 54321",
+          "explanation": "The digits are emitted from right to left."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Reversed: 0",
+          "hidden": false
+        },
+        {
+          "input": "1000",
+          "output": "Reversed: 1",
+          "hidden": false
+        },
+        {
+          "input": "907",
+          "output": "Reversed: 709",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The accumulator starts at 0.",
+        "The next accumulator is acc * 10 + (n % 10), and the next n is n / 10."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint reverseNumber(int n, int acc) {\n    if (n == 0) return acc;\n    return reverseNumber(n / 10, acc * 10 + n % 10);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << \"Reversed: \" << reverseNumber(n, 0) << endl;\n    return 0;\n}",
+        "explanationEn": "The accumulator removes the need to return and unwind a string. Each call shifts the previous digits left and appends the new last digit.",
+        "explanationHi": "Har call me acc = acc * 10 + n % 10, aur n = n / 10; n == 0 base case."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "accumulator"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l2-23-recursive-target-count",
+      "title": "Recursive Target Count",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Recurse through an array and accumulate matches.",
+      "concept": "Array recursion advances an index until the array is exhausted.",
+      "statement": "Read n integers and a target. Use recursion to count how many array elements equal the target.",
+      "inputFormat": "Line 1: n. Line 2: n integers. Line 3: target.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countTarget(a, index, target) with index == n as the base case\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6\n1 2 1 3 1 4\n1",
+          "output": "Count: 3",
+          "explanation": "The value 1 occurs at three positions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n5 5 5 5 5\n5",
+          "output": "Count: 5",
+          "hidden": false
+        },
+        {
+          "input": "4\n1 2 3 4\n9",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "1\n7\n7",
+          "output": "Count: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case returns 0 when index reaches n.",
+        "The current match contributes 1, then add the recursive result for index + 1."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint countTarget(const vector<int> &a, int index, int target) {\n    if (index == (int)a.size()) return 0;\n    int current = a[index] == target ? 1 : 0;\n    return current + countTarget(a, index + 1, target);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) cin >> a[i];\n    int target;\n    cin >> target;\n    cout << \"Count: \" << countTarget(a, 0, target) << endl;\n    return 0;\n}",
+        "explanationEn": "The array is not copied. The call chain carries only the index, so the extra space is the recursion stack.",
+        "explanationHi": "Index n par pahunchne par 0; match par 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l2-24-recursive-positive-sum",
+      "title": "Recursive Positive Sum",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Filter values while unwinding an array recursion.",
+      "concept": "Each recursive frame decides whether its element contributes.",
+      "statement": "Read n integers. Use recursion to add only the positive values and print the sum.",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One line: Sum: <value>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define positiveSum(a, index); add a[index] only when it is greater than zero\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "5\n-1 2 -3 4 0",
+          "output": "Sum: 6",
+          "explanation": "Only 2 and 4 are positive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4\n-1 -2 -3 -4",
+          "output": "Sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 2 3",
+          "output": "Sum: 6",
+          "hidden": false
+        },
+        {
+          "input": "6\n5 -5 5 -5 5 -5",
+          "output": "Sum: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is neither positive nor negative, so it contributes nothing.",
+        "The base case is index == n and returns 0."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint positiveSum(const vector<int> &a, int index) {\n    if (index == (int)a.size()) return 0;\n    int current = a[index] > 0 ? a[index] : 0;\n    return current + positiveSum(a, index + 1);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    vector<int> a(n);\n    for (int i = 0; i < n; ++i) cin >> a[i];\n    cout << \"Sum: \" << positiveSum(a, 0) << endl;\n    return 0;\n}",
+        "explanationEn": "The recursive frame adds either the current value or zero. This is a compact filter-and-sum pattern.",
+        "explanationHi": "Sirf value > 0 par add karo; zero aur negative skip."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "filtering",
+        "sum"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l2-25-recursive-consonant-count",
+      "title": "Recursive Consonant Count",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Classify characters across recursive string frames.",
+      "concept": "A string recursion can count a category without creating substrings.",
+      "statement": "Read one lowercase word. Use recursion to count its consonants. Treat a, e, i, o and u as vowels; every other letter is a consonant.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Consonants: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countConsonants(word, index) and test one letter per call\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "Consonants: 3",
+          "explanation": "b and the two n letters are consonants."
+        }
+      ],
+      "tests": [
+        {
+          "input": "apple",
+          "output": "Consonants: 3",
+          "hidden": false
+        },
+        {
+          "input": "rhythm",
+          "output": "Consonants: 6",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Consonants: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Consonants are the complement of the five vowels for this lowercase input.",
+        "The letter y is a consonant in this exercise."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countConsonants(const string &word, int index) {\n    if (index == (int)word.size()) return 0;\n    char ch = word[index];\n    int current = (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') ? 0 : 1;\n    return current + countConsonants(word, index + 1);\n}\n\nint main() {\n    string word;\n    cin >> word;\n    cout << \"Consonants: \" << countConsonants(word, 0) << endl;\n    return 0;\n}",
+        "explanationEn": "The index-based recursion avoids substring allocation. Each frame classifies exactly one character.",
+        "explanationHi": "Har frame ek character check kare; vowel nahi hai to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "consonants"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l2-26-recursive-big-digit-count",
+      "title": "Digits Above Five",
+      "level": 2,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Combine digit extraction with a recursive count.",
+      "concept": "Each call peels the last digit and delegates the remaining number.",
+      "statement": "Read a non-negative integer. Use recursion to count how many of its digits are greater than 5. Print the count.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "0 <= n <= 999999999.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countBigDigits(n); test n % 10 and recurse on n / 10\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "123456789",
+          "output": "Count: 4",
+          "explanation": "The digits 6, 7, 8 and 9 are greater than five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "555",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "98765",
+          "output": "Count: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is the base case and contributes no digits.",
+        "The current digit is n % 10; the remaining number is n / 10."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint countBigDigits(int n) {\n    if (n == 0) return 0;\n    int current = n % 10 > 5 ? 1 : 0;\n    return current + countBigDigits(n / 10);\n}\n\nint main() {\n    int n;\n    cin >> n;\n    cout << \"Count: \" << countBigDigits(n) << endl;\n    return 0;\n}",
+        "explanationEn": "The recursion reduces the number by one digit each call. No string conversion is needed.",
+        "explanationHi": "n == 0 base case; n % 10 > 5 par 1 + recursive call on n / 10."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l3-27-recursive-lcm",
+      "title": "LCM Through Recursive GCD",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Build one recursive function on top of another.",
+      "concept": "LCM(a, b) = a / GCD(a, b) * b; GCD is naturally recursive.",
+      "statement": "Read two positive integers a and b. Use a recursive GCD function and compute their least common multiple. Print the LCM.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One line: LCM: <value>",
+      "constraints": "1 <= a, b <= 1000.",
+      "complexity": "O(log min(a, b)) time, O(log min(a, b)) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define recursive gcd(a, b), then lcm = a / gcd(a, b) * b\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "12 18",
+          "output": "LCM: 36",
+          "explanation": "GCD(12, 18) = 6, so LCM = 12 / 6 * 18 = 36."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 7",
+          "output": "LCM: 35",
+          "hidden": false
+        },
+        {
+          "input": "6 6",
+          "output": "LCM: 6",
+          "hidden": false
+        },
+        {
+          "input": "21 6",
+          "output": "LCM: 42",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Divide before multiplying to reduce the chance of overflow.",
+        "Euclid: gcd(a, b) = gcd(b, a % b), with gcd(a, 0) = a."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nint gcd(int a, int b) {\n    if (b == 0) return a;\n    return gcd(b, a % b);\n}\n\nint lcm(int a, int b) {\n    return a / gcd(a, b) * b;\n}\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n    cout << \"LCM: \" << lcm(a, b) << endl;\n    return 0;\n}",
+        "explanationEn": "The recursive GCD supplies the shared factor, and the LCM formula combines the two numbers without enumerating multiples.",
+        "explanationHi": "Recursive gcd banao; lcm = a / gcd * b. Pehle divide karo overflow se bachne ke liye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "gcd",
+        "lcm",
+        "maths"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l3-28-recursive-binary-strings",
+      "title": "All Binary Strings Recursively",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Generate every combination with a recursive decision tree.",
+      "concept": "Each position branches into two choices: 0 or 1.",
+      "statement": "Read n. Use recursion to print every binary string of length n in lexicographic order, one string per line.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "2^n lines, each containing one binary string.",
+      "constraints": "1 <= n <= 8.",
+      "complexity": "O(n * 2^n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define generate(prefix, n); append 0 then 1, printing at length n\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "2",
+          "output": "00\n01\n10\n11",
+          "explanation": "The first choice 0 is fully expanded before the first choice 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "0\n1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "000\n001\n010\n011\n100\n101\n110\n111",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "0000\n0001\n0010\n0011\n0100\n0101\n0110\n0111\n1000\n1001\n1010\n1011\n1100\n1101\n1110\n1111",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Explore the 0 branch before the 1 branch to get lexicographic order.",
+        "The base case prints when the prefix length equals n."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nvoid generate(int n, string prefix) {\n    if ((int)prefix.size() == n) {\n        cout << prefix << endl;\n        return;\n    }\n    generate(n, prefix + \"0\");\n    generate(n, prefix + \"1\");\n}\n\nint main() {\n    int n;\n    cin >> n;\n    generate(n, \"\");\n    return 0;\n}",
+        "explanationEn": "The recursion builds a binary decision tree. The order of the two recursive calls determines the output order.",
+        "explanationHi": "Pehle 0 wali branch explore karo, phir 1 wali; length n par print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "backtracking",
+        "binary",
+        "generation"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l3-29-recursive-remove-duplicates",
+      "title": "Recursive Consecutive Cleanup",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Skip repeated adjacent characters while unwinding recursion.",
+      "concept": "A recursive string builder can compare the current character with its predecessor.",
+      "statement": "Read one lowercase word. Use recursion to remove consecutive duplicate letters, keeping one copy of each run, and print the result. Compare each character only with the immediately previous character.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line containing the cleaned word.",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth plus the output.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define removeDup(word, index); skip a character when it equals word[index-1]\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "aabbccdda",
+          "output": "abcda",
+          "explanation": "Each run contributes one letter: a, b, c, d, a."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aaabbb",
+          "output": "ab",
+          "hidden": false
+        },
+        {
+          "input": "abc",
+          "output": "abc",
+          "hidden": false
+        },
+        {
+          "input": "aabbaa",
+          "output": "aba",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first character has no previous character and is always kept.",
+        "Do not compare with the last kept character from a different run; compare with the immediate predecessor."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nvoid removeDup(const string &word, int index, string &out) {\n    if (index == (int)word.size()) return;\n    if (index == 0 || word[index] != word[index - 1]) out += word[index];\n    removeDup(word, index + 1, out);\n}\n\nint main() {\n    string word;\n    cin >> word;\n    string out;\n    removeDup(word, 0, out);\n    cout << out << endl;\n    return 0;\n}",
+        "explanationEn": "The recursion processes one character per frame. Equal adjacent characters are skipped, which leaves one representative per run.",
+        "explanationHi": "Index 0 hamesha rakho; baad me agar current == previous to skip, warna keep."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "runs",
+        "dedup"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-recursion-l3-30-recursive-word-count",
+      "title": "Recursive Word Count",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Count words by recursing over characters and tracking word state.",
+      "concept": "A word starts when a non-space follows a space or the beginning.",
+      "statement": "Read one line of lowercase words separated by single spaces. Use recursion to count the words and print the count.",
+      "inputFormat": "One line of words separated by single spaces.",
+      "outputFormat": "One line: Words: <count>",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: define countWords(text, index, insideWord) and recurse character by character\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "the quick brown fox",
+          "output": "Words: 4",
+          "explanation": "Each new non-space run starts one word."
+        }
+      ],
+      "tests": [
+        {
+          "input": "one",
+          "output": "Words: 1",
+          "hidden": false
+        },
+        {
+          "input": "a b c d e",
+          "output": "Words: 5",
+          "hidden": false
+        },
+        {
+          "input": "hello world",
+          "output": "Words: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A space ends the current word and sets insideWord to false.",
+        "A non-space while outside a word starts exactly one new word."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint countWords(const string &text, int index, bool insideWord) {\n    if (index == (int)text.size()) return 0;\n    if (text[index] == ' ') return countWords(text, index + 1, false);\n    if (!insideWord) return 1 + countWords(text, index + 1, true);\n    return countWords(text, index + 1, true);\n}\n\nint main() {\n    string line;\n    getline(cin, line);\n    cout << \"Words: \" << countWords(line, 0, false) << endl;\n    return 0;\n}",
+        "explanationEn": "The recursive state has two parts: the index and whether the previous character was inside a word. That state prevents counting every letter as a word.",
+        "explanationHi": "Space par insideWord false; non-space par agar pehle word ke andar nahi the to count++ aur insideWord true."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "words",
+        "state"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

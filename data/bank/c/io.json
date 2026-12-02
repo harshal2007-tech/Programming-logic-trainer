@@ -1,0 +1,1216 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-io",
+    "name": "scanf/printf In Practice",
+    "description": "IO mechanics in C: scanf return counts, whitespace-flexible reading across lines and layouts, assignment suppression with %*d, literal tokens (colons, dashes, words) inside format strings, bounded word reading, %% percent literals and tab building, caller-given widths with %*d, and the missing-number fallback pattern.",
+    "sort_order": 2
+  },
+  "questions": [
+    {
+      "id": "c-io-l1-01-scan-count-check",
+      "title": "Scan Count Check",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Trust scanf by checking its return value.",
+      "concept": "scanf RETURNS how many items it actually filled - catch that count in an int and print it.",
+      "statement": "Try to read two integers with ONE scanf(\"%d %d\", ...) call. Its return value tells how many slots were really filled.\n\nPrint exactly:\nRead: <count> of 2\n\nExample: input 7 8 fills both slots - Read: 2 of 2\n(input 5 fills only the first slot - Read: 1 of 2; input abc fills none - Read: 0 of 2)",
+      "inputFormat": "Either two integers, one integer, or garbage - handle all three.",
+      "outputFormat": "One Read: line.",
+      "constraints": "any input accepted by scanf",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n\n    /* TODO: int filled = scanf(\"%d %d\", &a, &b);\n       then print Read: <filled> of 2 */\n",
+      "examples": [
+        {
+          "input": "7 8",
+          "output": "Read: 2 of 2",
+          "explanation": "Both tokens were integers, so both slots filled."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 8",
+          "output": "Read: 2 of 2",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Read: 1 of 2",
+          "hidden": true
+        },
+        {
+          "input": "abc",
+          "output": "Read: 0 of 2",
+          "hidden": true
+        },
+        {
+          "input": "3 9",
+          "output": "Read: 2 of 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf is a FUNCTION - store its value: int filled = scanf(\"%d %d\", &a, &b);",
+        "The printed pair is always \"of 2\" - only the first number changes.",
+        "Do not print a or b at all; this question is about the COUNT."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    int filled = scanf(\"%d %d\", &a, &b);\n\n    printf(\"Read: %d of 2\\n\", filled);\n\n    return 0;\n}\n",
+        "explanationEn": "scanf returns the filled-slot count, which makes input validation a plain integer comparison instead of guesswork.",
+        "explanationHi": "scanf apna bharne ka gintee LAUTATA; usi gintee se beemari pata chalti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "io"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    /* TODO: int filled = scanf(\"%d %d\", &a, &b);\n       then print Read: <filled> of 2 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-02-whitespace-flex",
+      "title": "Whitespace Flex",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "See that scanf treats all whitespace the same.",
+      "concept": "A space or a newline between two numbers makes no difference to %d %d - whitespace is whitespace.",
+      "statement": "Read two integers whose separator could be a space OR a newline, then print the sum:\nSum: <a + b>\n\nExample: input \"3 4\" prints Sum: 7 - and input 3 on line 1 with 4 on line 2 ALSO prints Sum: 7. Same code, same answer.\n\n(The sample below shows the two-line layout; the same line layout works identically.)",
+      "inputFormat": "Two integers separated by any whitespace.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "-10000 <= values <= 10000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n\n    /* TODO: one scanf reads both, whatever whitespace sits between */\n",
+      "examples": [
+        {
+          "input": "3\n4",
+          "output": "Sum: 7",
+          "explanation": "The newline behaves exactly like a space for %d."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\n4",
+          "output": "Sum: 7",
+          "hidden": false
+        },
+        {
+          "input": "10\n8",
+          "output": "Sum: 18",
+          "hidden": true
+        },
+        {
+          "input": "4\n6",
+          "output": "Sum: 10",
+          "hidden": true
+        },
+        {
+          "input": "15 25",
+          "output": "Sum: 40",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One scanf(\"%d %d\", &a, &b) covers BOTH layouts - no special code needed.",
+        "The test input uses a newline separator for the first three cases.",
+        "Output stays a single Sum line regardless of input layout."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Sum: %d\\n\", a + b);\n\n    return 0;\n}\n",
+        "explanationEn": "In a scanf format, any run of whitespace matches any run of whitespace in the input - layout freedom for free.",
+        "explanationHi": "space ho ya nayi pankti, scanf ek samaan; jod nikala."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "whitespace"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    /* TODO: one scanf reads both, whatever whitespace sits between */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-03-word-and-age",
+      "title": "Word And Age",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Mix one word and one int in a single read.",
+      "concept": "%s grabs one whitespace-free token; %d grabs the next integer token - each stops at whitespace.",
+      "statement": "Read a name word and an age integer from one line. Print them in a sentence line:\n<name> is <age>\n\nExample: input Raju 17 prints Raju is 17",
+      "inputFormat": "One line: word and integer.",
+      "outputFormat": "One sentence line.",
+      "constraints": "name 1-20 chars, no spaces; age fits in int",
+      "complexity": "O(1)",
+      "starterBody": "    char name[48];\n    int age;\n\n    /* TODO: scanf %s and %d together, then the sentence */\n",
+      "examples": [
+        {
+          "input": "Raju 17",
+          "output": "Raju is 17",
+          "explanation": "Two tokens, two specifiers, one sentence."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Raju 17",
+          "output": "Raju is 17",
+          "hidden": false
+        },
+        {
+          "input": "Sana 21",
+          "output": "Sana is 21",
+          "hidden": true
+        },
+        {
+          "input": "Ash 9",
+          "output": "Ash is 9",
+          "hidden": true
+        },
+        {
+          "input": "Bhola 45",
+          "output": "Bhola is 45",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf(\"%s %d\", name, &age) - the string needs NO &, the int does.",
+        "The sentence is built with three specifiers: \"%s is %d\\n\".",
+        "%s stops at the first space; %d stops after the digits."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char name[48];\n    int age;\n\n    scanf(\"%s %d\", name, &age);\n\n    printf(\"%s is %d\\n\", name, age);\n\n    return 0;\n}\n",
+        "explanationEn": "Token specifiers self-limit at whitespace, letting mixed-type lines read in one call.",
+        "explanationHi": "%s word tak, %d anke tak; & keval anke ke saath."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "tokens"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char name[48];\n    int age;\n\n    /* TODO: scanf %s and %d together, then the sentence */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-04-glued-digit-char",
+      "title": "Glued Digit And Char",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Read tokens that touch with no space.",
+      "concept": "In \"%d%c\", %d takes digits until a non-digit, and %c takes THAT next byte even without whitespace.",
+      "statement": "Read a number and a letter that are GLUED together (no space between digits and letter), like 5x in one token. Print:\nCombo: <n><c>\n\nExample: input 5x prints Combo: 5x\n(input 12a prints Combo: 12a - all digits go to %d, then the letter)",
+      "inputFormat": "One token: digits immediately followed by one letter.",
+      "outputFormat": "One Combo: line.",
+      "constraints": "1-6 digits then one lowercase letter",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    char c;\n\n    /* TODO: %d%c reads a glued pair with no space rules */\n",
+      "examples": [
+        {
+          "input": "5x",
+          "output": "Combo: 5x",
+          "explanation": "%d stops at x; %c picks x immediately."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5x",
+          "output": "Combo: 5x",
+          "hidden": false
+        },
+        {
+          "input": "12a",
+          "output": "Combo: 12a",
+          "hidden": true
+        },
+        {
+          "input": "7z",
+          "output": "Combo: 7z",
+          "hidden": true
+        },
+        {
+          "input": "9q",
+          "output": "Combo: 9q",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format \"%d%c\" has NO space - that is exactly why the glued byte lands in c.",
+        "The output line glue: \"Combo: %d%c\\n\".",
+        "After digits stop, the very next byte (the letter) belongs to %c."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    char c;\n\n    scanf(\"%d%c\", &n, &c);\n\n    printf(\"Combo: %d%c\\n\", n, c);\n\n    return 0;\n}\n",
+        "explanationEn": "A missing whitespace directive becomes a feature here: %d leaves off at the letter, %c catches it.",
+        "explanationHi": "bina space ka format glue pair kholta: anke alag, akshar alag."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "tokens"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    char c;\n\n    /* TODO: %d%c reads a glued pair with no space rules */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-05-percent-literal",
+      "title": "Percent Literal",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Print a real % sign through printf.",
+      "concept": "A single % would start a specifer; %% prints one percent character.",
+      "statement": "Read one integer percentage and print it with a literal percent sign:\nSave: <n>%\n\nExample: input 50 prints Save: 50%\nNo newline tricks - the percent must be printed by the %% two-character escape in the format.",
+      "inputFormat": "One integer 0-100.",
+      "outputFormat": "One Save: line with a trailing percent sign.",
+      "constraints": "0 <= n <= 100",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: print Save: n then ONE percent - escape it as %% */\n",
+      "examples": [
+        {
+          "input": "50",
+          "output": "Save: 50%",
+          "explanation": "The second percent in %% is what survives to the output."
+        }
+      ],
+      "tests": [
+        {
+          "input": "50",
+          "output": "Save: 50%",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Save: 0%",
+          "hidden": true
+        },
+        {
+          "input": "25",
+          "output": "Save: 25%",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Save: 100%",
+          "hidden": true
+        },
+        {
+          "input": "75",
+          "output": "Save: 75%",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The exact format string is \"Save: %d%%\\n\".",
+        "One lone % in a printf would be treated as a bad specifer.",
+        "The printed line ends right after the percent sign."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    printf(\"Save: %d%%\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "Escapes inside format strings pair up: %% means one real percent just as \\n means newline.",
+        "explanationHi": "%% chhapne ke liye do percent likhne padte; ek akela error ban jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "escapes"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n\n    scanf(\"%d\", &n);\n\n    /* TODO: print Save: n then ONE percent - escape it as %% */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-06-tabbed-pair",
+      "title": "Tabbed Pair",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Output a real tab character.",
+      "concept": "Inside a printf string, the \\t escape moves to the next tab stop - a real column arrangement.",
+      "statement": "Read two integers from one line and print them separated by ONE tab character:\n<a><TAB><b>\n\nExample: input 5 7 prints 5 then a tab then 7 (the example block shows the tab as real spacing).\nBuild the tab with the \\t escape inside the format string.",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "One line with a tab between the numbers.",
+      "constraints": "values fit in int",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: one printf joining them inside a tab */\n",
+      "examples": [
+        {
+          "input": "5 7",
+          "output": "5\t7",
+          "explanation": "A literal tab byte sits between the two numbers."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 7",
+          "output": "5\t7",
+          "hidden": false
+        },
+        {
+          "input": "1 2",
+          "output": "1\t2",
+          "hidden": true
+        },
+        {
+          "input": "10 20",
+          "output": "10\t20",
+          "hidden": true
+        },
+        {
+          "input": "-4 3",
+          "output": "-4\t3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The escape \\t inside the format string is what prints the tab.",
+        "Careful not to use two spaces - a tab is a different byte.",
+        "The output has exactly one tab and no trailing spaces or newline text."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"%d\\t%d\\n\", a, b);\n\n    return 0;\n}\n",
+        "explanationEn": "A tab renders tighter than spaces and is the honest column separator in terminal tables.",
+        "explanationHi": "\\t tabla ke aage kood jata; codes alag, spacing alag."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "escapes"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: one printf joining them inside a tab */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-07-across-newline-word-int",
+      "title": "Across Newline",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Let one scanf cross a line break.",
+      "concept": "Whitespace directives jump newlines, so \"%s %d\" can read a word on line 1 and the number on line 2.",
+      "statement": "Line 1 contains a word; line 2 contains an integer. Read BOTH with a single scanf and print one row:\nRow: <word> <n>\n\nExample: input Raju on line 1, 17 on line 2 prints Row: Raju 17\nThe format string never mentions the newline - whitespace rules handle it.",
+      "inputFormat": "Line 1: word. Line 2: integer.",
+      "outputFormat": "One Row: line.",
+      "constraints": "word 1-20 chars; n fits in int",
+      "complexity": "O(1)",
+      "starterBody": "    char word[48];\n    int n;\n\n    /* TODO: single scanf, then one Row line */\n",
+      "examples": [
+        {
+          "input": "Raju\n17",
+          "output": "Row: Raju 17",
+          "explanation": "The %s stops at the newline, %d picks up after it."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Raju\n17",
+          "output": "Row: Raju 17",
+          "hidden": false
+        },
+        {
+          "input": "Kiran\n21",
+          "output": "Row: Kiran 21",
+          "hidden": true
+        },
+        {
+          "input": "Sid\n4",
+          "output": "Row: Sid 4",
+          "hidden": true
+        },
+        {
+          "input": "Dev\n18",
+          "output": "Row: Dev 18",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One scanf(\"%s %d\", word, &n) - the space in the format jumps the newline.",
+        "The word needs no & - char arrays are already addresses.",
+        "Print the row with \"Row: %s %d\\n\"."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char word[48];\n    int n;\n\n    scanf(\"%s %d\", word, &n);\n\n    printf(\"Row: %s %d\\n\", word, n);\n\n    return 0;\n}\n",
+        "explanationEn": "Line breaks carry no special meaning to skip-capable directives; the format describes tokens, not rows.",
+        "explanationHi": "nayi pankti sirf white; format usse kood jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "whitespace"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char word[48];\n    int n;\n\n    /* TODO: single scanf, then one Row line */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l1-08-skip-one-keep-one",
+      "title": "Skip One Keep One",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Suppress an assignment with %*d.",
+      "concept": "The Star directive (%*d) consumes a token but stores NOTHING - a dustbin conversion.",
+      "statement": "Read two integers from one line, but THROW AWAY the first one silently. Use the %*d directive (star suppresses the store). Print only the second:\nKept: <second>\n\nExample: input 99 42 prints Kept: 42 - the 99 vanishes inside scanf.",
+      "inputFormat": "One line: two integers.",
+      "outputFormat": "One Kept: line.",
+      "constraints": "values fit in int",
+      "complexity": "O(1)",
+      "starterBody": "    int kept;\n\n    /* TODO: the format eats the first number with %*d */\n",
+      "examples": [
+        {
+          "input": "99 42",
+          "output": "Kept: 42",
+          "explanation": "99 is consumed and discarded in the same call."
+        }
+      ],
+      "tests": [
+        {
+          "input": "99 42",
+          "output": "Kept: 42",
+          "hidden": false
+        },
+        {
+          "input": "12 34",
+          "output": "Kept: 34",
+          "hidden": true
+        },
+        {
+          "input": "-7 100",
+          "output": "Kept: 100",
+          "hidden": true
+        },
+        {
+          "input": "0 5",
+          "output": "Kept: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The scan format is \"%*d %d\" - star means read and throw away.",
+        "Only ONE variable is needed, because the first slot never stores.",
+        "The print is plain: \"Kept: %d\\n\"."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int kept;\n\n    scanf(\"%*d %d\", &kept);\n\n    printf(\"Kept: %d\\n\", kept);\n\n    return 0;\n}\n",
+        "explanationEn": "Suppressed conversions let one scanf both discard and capture without a dummy variable.",
+        "explanationHi": "&#42;d kudbaad me phenkta, agli wala pakadta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "suppression"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int kept;\n\n    /* TODO: the format eats the first number with %*d */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-01-mixed-lines-sum",
+      "title": "Mixed Lines Sum",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Add an int line and a float line as real math.",
+      "concept": "Once a double joins an int in C arithmetic the int promotes - then %.2f shapes the output.",
+      "statement": "Line 1 holds an integer; line 2 holds a float. Print their sum rounded to two decimals:\nMix: <sum>\n\nExample: input 4 on line 1 and 2.5 on line 2 prints Mix: 6.50\n(input -3 and 5.5 prints Mix: 2.50)",
+      "inputFormat": "Line 1: integer. Line 2: float.",
+      "outputFormat": "One Mix: line with two decimals.",
+      "constraints": "values within int/double range, sum abs <= 1e9",
+      "complexity": "O(1)",
+      "starterBody": "    int a;\n    double f;\n\n    /* TODO: read both lines with one scanf, sum, two decimals */\n",
+      "examples": [
+        {
+          "input": "4\n2.5",
+          "output": "Mix: 6.50",
+          "explanation": "The integer rides up to double before adding."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4\n2.5",
+          "output": "Mix: 6.50",
+          "hidden": false
+        },
+        {
+          "input": "10\n0.25",
+          "output": "Mix: 10.25",
+          "hidden": true
+        },
+        {
+          "input": "-3\n5.5",
+          "output": "Mix: 2.50",
+          "hidden": true
+        },
+        {
+          "input": "7\n0.05",
+          "output": "Mix: 7.05",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "One scanf handles both lines: \"%d %lf\".",
+        "The sum a + f is already double arithmetic - no cast needed.",
+        "Print with %.2f so whole sums gain the .00 tail."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a;\n    double f;\n\n    scanf(\"%d %lf\", &a, &f);\n\n    printf(\"Mix: %.2f\\n\", a + f);\n\n    return 0;\n}\n",
+        "explanationEn": "Type promotion means mixed sums are exact doubles; formatting lives only in printf.",
+        "explanationHi": "int khud ko double bana leta; jod sasta sahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "promotion",
+        "two-lines"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a;\n    double f;\n\n    /* TODO: read both lines with one scanf, sum, two decimals */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-02-floats-line-total",
+      "title": "Floats Line Total",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Sum two float tokens from one line.",
+      "concept": "A pure double line keeps full decimal precision all the way to %.2f.",
+      "statement": "Read two floating values from ONE line and sum them:\nTotal: <a + b, two decimals>\n\nExample: input 2.5 3.25 prints Total: 5.75",
+      "inputFormat": "One line: two floats.",
+      "outputFormat": "One Total: line.",
+      "constraints": "abs values <= 1e9",
+      "complexity": "O(1)",
+      "starterBody": "    double a, b;\n\n    /* TODO: one scanf, one sum, two decimals */\n",
+      "examples": [
+        {
+          "input": "2.5 3.25",
+          "output": "Total: 5.75",
+          "explanation": "One line, two %lf scans, one print."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2.5 3.25",
+          "output": "Total: 5.75",
+          "hidden": false
+        },
+        {
+          "input": "1.1 2.2",
+          "output": "Total: 3.30",
+          "hidden": true
+        },
+        {
+          "input": "-4.5 0.5",
+          "output": "Total: -4.00",
+          "hidden": true
+        },
+        {
+          "input": "100.125 0.875",
+          "output": "Total: 101.00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf(\"%lf %lf\", &a, &b) reads both tokens on the line.",
+        "The print format is \"Total: %.2f\\n\" with the raw sum.",
+        "1.1 + 2.2 is not exactly 3.3 in binary, but %.2f rounds it to 3.30."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    double a, b;\n\n    scanf(\"%lf %lf\", &a, &b);\n\n    printf(\"Total: %.2f\\n\", a + b);\n\n    return 0;\n}\n",
+        "explanationEn": "Binary floats carry tiny error; fixed precision printing is what produces the clean answer.",
+        "explanationHi": "binary me 3.3 kachcha; %.2f usse gol kar dekha deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "floats",
+        "sum"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    double a, b;\n\n    /* TODO: one scanf, one sum, two decimals */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-03-literal-dash-booking",
+      "title": "Literal Dash Booking",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Match a literal character inside the scan format.",
+      "concept": "In a scanf format, any non-whitespace character that is not a conversion must MATCH the input byte exactly - the dash in R-12.",
+      "statement": "A booking code looks like R-12: one letter, a dash, then a number. Parse it with the dash BUILT into the format:\nBooked: <letter> seat <number>\n\nExample: input R-12 prints Booked: R seat 12\nUse the format \"%c-%d\" - the dash between the specifiers must exist in the input.",
+      "inputFormat": "One token: letter, dash, integer.",
+      "outputFormat": "One Booked: line.",
+      "constraints": "letter A-Z or a-z; number 1-999",
+      "complexity": "O(1)",
+      "starterBody": "    char seat;\n    int n;\n\n    /* TODO: read letter-dash-number, print the booking */\n",
+      "examples": [
+        {
+          "input": "R-12",
+          "output": "Booked: R seat 12",
+          "explanation": "The dash is matched and discarded inside scanf."
+        }
+      ],
+      "tests": [
+        {
+          "input": "R-12",
+          "output": "Booked: R seat 12",
+          "hidden": false
+        },
+        {
+          "input": "B-7",
+          "output": "Booked: B seat 7",
+          "hidden": true
+        },
+        {
+          "input": "k-140",
+          "output": "Booked: k seat 140",
+          "hidden": true
+        },
+        {
+          "input": "A-1",
+          "output": "Booked: A seat 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format \"%c-%d\" has the dash right between the two slots.",
+        "%c opens the letter (no pending whitespace - input starts there).",
+        "The booked line is \"Booked: %c seat %d\\n\"."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char seat;\n    int n;\n\n    scanf(\"%c-%d\", &seat, &n);\n\n    printf(\"Booked: %c seat %d\\n\", seat, n);\n\n    return 0;\n}\n",
+        "explanationEn": "Formatting-by-example: the scanf pattern mirrors the input skeleton, literal characters included.",
+        "explanationHi": "format ko input ke aakar se banao; dash khud gayab ho jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "literal"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char seat;\n    int n;\n\n    /* TODO: read letter-dash-number, print the booking */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-04-space-guard-char",
+      "title": "Space Guard Char",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Guard %c with a leading space.",
+      "concept": "A bare %c right after %d would swallow the NEWLINE byte; the space directive skips it and %c catches the letter.",
+      "statement": "Line 1 holds an integer; line 2 holds ONE letter. Read them with scanf(\"%d %c\") - the space BEFORE %c matters. Print:\nGrade: <letter>\n\nExample: input 5 on line 1 and A on line 2 prints Grade: A\nWithout that space, %c would grab the newline byte instead of A.",
+      "inputFormat": "Line 1: integer. Line 2: one letter.",
+      "outputFormat": "One Grade: line.",
+      "constraints": "letter A-Z or a-z",
+      "complexity": "O(1)",
+      "starterBody": "    int n;\n    char grade;\n\n    /* TODO: read with the space before %c, print Grade */\n",
+      "examples": [
+        {
+          "input": "5\nA",
+          "output": "Grade: A",
+          "explanation": "The space in the format eats the newline; A lands in the char."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\nA",
+          "output": "Grade: A",
+          "hidden": false
+        },
+        {
+          "input": "7 C",
+          "output": "Grade: C",
+          "hidden": true
+        },
+        {
+          "input": "2 Z",
+          "output": "Grade: Z",
+          "hidden": true
+        },
+        {
+          "input": "9 M",
+          "output": "Grade: M",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Keep ONE space between %d and %c in the format string.",
+        "The %c slot is the ONLY one that corrects for stray whitespace on its own.",
+        "Print with \"Grade: %c\\n\"."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    char grade;\n\n    scanf(\"%d %c\", &n, &grade);\n\n    printf(\"Grade: %c\\n\", grade);\n\n    return 0;\n}\n",
+        "explanationEn": "Whitespace in a scan format is a matcher, not filler: it parallels any amount of input spacing.",
+        "explanationHi": "%c beech ka space kha jaata; akshar pakad me aata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "characters"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    char grade;\n\n    /* TODO: read with the space before %c, print Grade */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-05-three-tokens-row",
+      "title": "Three Tokens Row",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Reorder three mixed tokens into one decorated row.",
+      "concept": "Three specifiers in one scan fill three variables; one printf lays them out in any order.",
+      "statement": "One line holds: a word, an integer, another word. Read all three, then print them joined by pipes in the SAME order they arrived:\nRow: <word1>|<n>|<word2>\n\nExample: input Hera 3 Hindi prints Row: Hera|3|Hindi",
+      "inputFormat": "One line: word, integer, word.",
+      "outputFormat": "One Row: line with pipes.",
+      "constraints": "words 1-15 chars, no spaces",
+      "complexity": "O(1)",
+      "starterBody": "    char w1[32], w2[32];\n    int n;\n\n    /* TODO: read three tokens, print pipe row */\n",
+      "examples": [
+        {
+          "input": "Hera 3 Hindi",
+          "output": "Row: Hera|3|Hindi",
+          "explanation": "Read order and print order match perfectly."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Hera 3 Hindi",
+          "output": "Row: Hera|3|Hindi",
+          "hidden": false
+        },
+        {
+          "input": "sun 7 rain",
+          "output": "Row: sun|7|rain",
+          "hidden": true
+        },
+        {
+          "input": "A 0 Z",
+          "output": "Row: A|0|Z",
+          "hidden": true
+        },
+        {
+          "input": "top 99 end",
+          "output": "Row: top|99|end",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Scan order: %s %d %s - two char arrays and one int.",
+        "The pipes are literal characters in the printf format.",
+        "Only the FIRST array lacks the &; use &n for the integer."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char w1[32], w2[32];\n    int n;\n\n    scanf(\"%s %d %s\", w1, &n, w2);\n\n    printf(\"Row: %s|%d|%s\\n\", w1, n, w2);\n\n    return 0;\n}\n",
+        "explanationEn": "scanf fills slots left to right; printf re-renders them in any chosen layout.",
+        "explanationHi": "teen slots teen man; printf jaisa chaha vaise."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "tokens"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char w1[32], w2[32];\n    int n;\n\n    /* TODO: read three tokens, print pipe row */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-06-no-number-fallback",
+      "title": "No Number Fallback",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Handle a failed integer read gracefully.",
+      "concept": "When %d cannot match, scanf fills NOTHING and returns 0 - your variable keeps whatever you pre-set.",
+      "statement": "Read one integer token. Then print two lines:\nOk: yes\nNum: <n>\n\nWHEN the read succeeded - but if the token is NOT a number (like abc), print:\nOk: no\nNum: 0\n\nInitialize n to 0 BEFORE reading; check scanf return value to decide the two lines.\n\nExample: input abc prints Ok: no\nNum: 0\n(input 42 prints Ok: yes\nNum: 42)",
+      "inputFormat": "Either one integer token or garbage.",
+      "outputFormat": "Two lines: Ok then Num.",
+      "constraints": "n fits in int when valid",
+      "complexity": "O(1)",
+      "starterBody": "    int n = 0;\n\n    /* TODO: try reading; the scanf return decides Ok yes/no */\n",
+      "examples": [
+        {
+          "input": "abc",
+          "output": "Ok: no\nNum: 0",
+          "explanation": "The scan filled nothing, so the preset 0 survives."
+        }
+      ],
+      "tests": [
+        {
+          "input": "abc",
+          "output": "Ok: no\nNum: 0",
+          "hidden": false
+        },
+        {
+          "input": "42",
+          "output": "Ok: yes\nNum: 42",
+          "hidden": true
+        },
+        {
+          "input": "x9",
+          "output": "Ok: no\nNum: 0",
+          "hidden": true
+        },
+        {
+          "input": "-7",
+          "output": "Ok: yes\nNum: -7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "if (scanf(\"%d\", &n) == 1) is the whole branch condition.",
+        "Presetting n = 0 is what makes the fallback honest.",
+        "Two printfs, one inside each branch."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n = 0;\n\n    if (scanf(\"%d\", &n) == 1) {\n        printf(\"Ok: yes\\n\");\n    } else {\n        printf(\"Ok: no\\n\");\n    }\n    printf(\"Num: %d\\n\", n);\n\n    return 0;\n}\n",
+        "explanationEn": "The Num line is shared - the branch only changes the Ok line, and the preset keeps the fallback safe.",
+        "explanationHi": "khali lautan par pahle zero tikta; if-else sirf Ok badalta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "validation"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n = 0;\n\n    /* TODO: try reading; the scanf return decides Ok yes/no */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l2-07-first-two-words",
+      "title": "First Two Words",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Read only the leading tokens of a line.",
+      "concept": "scanf stops exactly when its format is satisfied - extra tokens on the input line are simply not read.",
+      "statement": "One line holds several words. Read ONLY the first two with one scanf and print them:\nFirst Two: <w1> <w2>\n\nEverything after the second word stays unread - scanf quits when its format is complete.\n\nExample: input sun moon stars clouds prints First Two: sun moon",
+      "inputFormat": "One line with at least two words.",
+      "outputFormat": "One First Two: line.",
+      "constraints": "words 1-20 chars; at least 2 words present",
+      "complexity": "O(1)",
+      "starterBody": "    char w1[32], w2[32];\n\n    /* TODO: read exactly two tokens, print the pair */\n",
+      "examples": [
+        {
+          "input": "sun moon stars clouds",
+          "output": "First Two: sun moon",
+          "explanation": "The remaining two words never enter the program."
+        }
+      ],
+      "tests": [
+        {
+          "input": "sun moon stars clouds",
+          "output": "First Two: sun moon",
+          "hidden": false
+        },
+        {
+          "input": "alpha beta gamma",
+          "output": "First Two: alpha beta",
+          "hidden": true
+        },
+        {
+          "input": "one two",
+          "output": "First Two: one two",
+          "hidden": true
+        },
+        {
+          "input": "red blue green yellow purple",
+          "output": "First Two: red blue",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format \"%s %s\" reads exactly two tokens, no third call needed.",
+        "Extra words in the input are simply left in the stream.",
+        "One printf with two %s slots finishes the job."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char w1[32], w2[32];\n\n    scanf(\"%s %s\", w1, w2);\n\n    printf(\"First Two: %s %s\\n\", w1, w2);\n\n    return 0;\n}\n",
+        "explanationEn": "scanf is demand-driven: it consumes only what its format requests and stops there.",
+        "explanationHi": "format jitna manga utna hi padhta; baki turant baad me."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "tokens"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char w1[32], w2[32];\n\n    /* TODO: read exactly two tokens, print the pair */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l3-01-width-on-call",
+      "title": "Width On Call",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Choose printf width at runtime with %*d.",
+      "concept": "The STAR in a printf width (%*d) says: take the width from the NEXT argument.",
+      "statement": "Read a width w (1-9) and a number n (one line). Print n right-aligned inside brackets using width w picked at runtime:\n[<n in a w-wide field>]\n\nThe printf call uses the %*d specifier: the first argument is the width, the second the value.\n\nExample: input 6 42 prints [    42] (four leading spaces: width 6 minus two digits)",
+      "inputFormat": "One line: width and number.",
+      "outputFormat": "One bracketed line.",
+      "constraints": "1 <= w <= 9; n fits in int",
+      "complexity": "O(1)",
+      "starterBody": "    int w, n;\n\n    scanf(\"%d %d\", &w, &n);\n\n    /* TODO: printf(\"[%*d]\\n\", w, n); */\n",
+      "examples": [
+        {
+          "input": "6 42",
+          "output": "[    42]",
+          "explanation": "Width 6 reserves room; 42 fills the last two slots."
+        }
+      ],
+      "tests": [
+        {
+          "input": "6 42",
+          "output": "[    42]",
+          "hidden": false
+        },
+        {
+          "input": "3 8",
+          "output": "[  8]",
+          "hidden": true
+        },
+        {
+          "input": "1 421",
+          "output": "[421]",
+          "hidden": true
+        },
+        {
+          "input": "5 123456",
+          "output": "[123456]",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format is \"[%*d]\\n\" and BOTH w and n go to printf, w first.",
+        "Width is a floor: when 123456 exceeds it, the brackets just stretch.",
+        "Right alignment is the default for %d - nothing extra to add."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int w, n;\n\n    scanf(\"%d %d\", &w, &n);\n\n    printf(\"[%*d]\\n\", w, n);\n\n    return 0;\n}\n",
+        "explanationEn": "Runtime widths make flexible table code possible: the number inside the % can itself be an argument.",
+        "explanationHi": "printf khabbi chaudai bhi chalta; pehla argument chaudai banta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "printf",
+        "width"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int w, n;\n\n    scanf(\"%d %d\", &w, &n);\n\n    /* TODO: printf(\"[%*d]\\n\", w, n); */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l3-02-swap-lines-cell",
+      "title": "Swap Lines Cell",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Reorder a two-line input into one cell row.",
+      "concept": "Word from line 1 and int from line 2 meet again in a printf that lays them out newest-first.",
+      "statement": "Line 1 holds a name word; line 2 holds an integer. Print ONE line reversing their positions:\nCell: <n> | <word>\n\nExample: input Priya on line 1 then 25 on line 2 prints\nCell: 25 | Priya\nOne scanf reads both; a pipe with spaces decorates the join.",
+      "inputFormat": "Line 1: word. Line 2: integer.",
+      "outputFormat": "One Cell: line.",
+      "constraints": "word 1-20 chars; n fits in int",
+      "complexity": "O(1)",
+      "starterBody": "    char word[40];\n    int n;\n\n    /* TODO: one scanf across lines, then the swapped cell */\n",
+      "examples": [
+        {
+          "input": "Priya\n25",
+          "output": "Cell: 25 | Priya",
+          "explanation": "Order in output is independent of order in input."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Priya\n25",
+          "output": "Cell: 25 | Priya",
+          "hidden": false
+        },
+        {
+          "input": "Task\n9",
+          "output": "Cell: 9 | Task",
+          "hidden": true
+        },
+        {
+          "input": "Row\n7",
+          "output": "Cell: 7 | Row",
+          "hidden": true
+        },
+        {
+          "input": "Ken\n101",
+          "output": "Cell: 101 | Ken",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf(\"%s %d\") again bridges the newline for you.",
+        "printf(\"%d | %s\\n\", n, word) prints the number FIRST.",
+        "The pipe has one space on each side."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char word[40];\n    int n;\n\n    scanf(\"%s %d\", word, &n);\n\n    printf(\"Cell: %d | %s\\n\", n, word);\n\n    return 0;\n}\n",
+        "explanationEn": "Variables are order-free once stored: formatting chooses the presentation order.",
+        "explanationHi": "pad to pehla, chhap to ulta; printf hi nadaan."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "printf"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char word[40];\n    int n;\n\n    /* TODO: one scanf across lines, then the swapped cell */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l3-03-chop-guard-nine",
+      "title": "Chop Guard Nine",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Bound word input with a width in scanf itself.",
+      "concept": "A width inside %9s caps how many characters scanfnputs at once - long words get chopped at nine.",
+      "statement": "Read one word but CAPTURE at most its first 9 characters using the scan width %9s. Print:\nGot: <captured>\n\nShort words print whole; longer words print ONLY their first nine characters.\n\nExample: input rocketorbits (12 chars) prints Got: rocketori\n(input hi prints Got: hi)",
+      "inputFormat": "One word (1-40 chars, no spaces).",
+      "outputFormat": "One Got: line.",
+      "constraints": "word length 1-40",
+      "complexity": "O(1)",
+      "starterBody": "    char word[16];\n\n    /* TODO: %9s is both the LIMIT and the read */\n",
+      "examples": [
+        {
+          "input": "rocketorbits",
+          "output": "Got: rocketorb",
+          "explanation": "The Guard stops at nine letters."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rocketorbits",
+          "output": "Got: rocketorb",
+          "hidden": false
+        },
+        {
+          "input": "hi",
+          "output": "Got: hi",
+          "hidden": true
+        },
+        {
+          "input": "basketball",
+          "output": "Got: basketbal",
+          "hidden": true
+        },
+        {
+          "input": "1234567890xyz",
+          "output": "Got: 123456789",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "scanf(\"%9s\", word) reads at most 9 characters of the token.",
+        "Nine chars plus the hidden NUL terminator still fits a 16-array.",
+        "The print is plain \"%s\" - no width needed here."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char word[16];\n\n    scanf(\"%9s\", word);\n\n    printf(\"Got: %s\\n\", word);\n\n    return 0;\n}\n",
+        "explanationEn": "Width-capped scans are buffer armor: the array can never overflow because scanf stops first.",
+        "explanationHi": "9s tak hi padhta; NUL bhai safe, array kabhi chhua nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "bounds"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char word[16];\n\n    /* TODO: %9s is both the LIMIT and the read */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l3-04-colon-track",
+      "title": "Colon Track",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Parse colon-separated numbers.",
+      "concept": "Colons in a scanf format match the literal colon bytes in input - then print a total line.",
+      "statement": "Read three numbers joined by colons, like 1:2:3. Use the format \"%d:%d:%d\" (literal colons inside it). Print two lines:\nTrack: <a> <b> <c>\nTotal: <a + b + c>\n\nExample: input 1:2:3 prints\nTrack: 1 2 3\nTotal: 6",
+      "inputFormat": "One line: three integers separated by colons.",
+      "outputFormat": "Two lines: Track then Total.",
+      "constraints": "0 <= each <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int a, b, c;\n\n    /* TODO: %d:%d:%d swallows the colons during matching */\n",
+      "examples": [
+        {
+          "input": "1:2:3",
+          "output": "Track: 1 2 3\nTotal: 6",
+          "explanation": "Colon bytes matched one for one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1:2:3",
+          "output": "Track: 1 2 3\nTotal: 6",
+          "hidden": false
+        },
+        {
+          "input": "5:9:2",
+          "output": "Track: 5 9 2\nTotal: 16",
+          "hidden": true
+        },
+        {
+          "input": "12:0:3",
+          "output": "Track: 12 0 3\nTotal: 15",
+          "hidden": true
+        },
+        {
+          "input": "100:200:300",
+          "output": "Track: 100 200 300\nTotal: 600",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The scan format literally contains \"%d:%d:%d\".",
+        "Printing uses ordinary spaces, NOT colons: \"Track: %d %d %d\\n\".",
+        "The total line adds the three stored numbers."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    scanf(\"%d:%d:%d\", &a, &b, &c);\n\n    printf(\"Track: %d %d %d\\n\", a, b, c);\n    printf(\"Total: %d\\n\", a + b + c);\n\n    return 0;\n}\n",
+        "explanationEn": "Separator characters can live in the format itself - the scan mirrors whatever skeleton the data uses.",
+        "explanationHi": "colon format ke andar; match hote gaye, anke bach gaye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "literal"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b, c;\n\n    /* TODO: %d:%d:%d swallows the colons during matching */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-io-l3-05-word-literals-count",
+      "title": "Word Literals Count",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Match whole WORDS inside the scan format.",
+      "concept": "Literal letter sequences in a format (like boys and girls) must appear in input exactly as written.",
+      "statement": "A line reads: <b> boys <g> girls - like 16 boys 4 girls. Read BOTH numbers with literal words inside the scan format:\nCount: <b> and <g>\n\nThe format \"%d boys %d girls\" matches the fixed words while pulling the two numbers into slots.\n\nExample: input 16 boys 4 girls prints Count: 16 and 4",
+      "inputFormat": "One line: n, boys, m, girls (exactly that layout).",
+      "outputFormat": "One Count: line.",
+      "constraints": "0 <= b, g <= 1000",
+      "complexity": "O(1)",
+      "starterBody": "    int b, g;\n\n    /* TODO: the words boys and girls sit inside the fmt */\n",
+      "examples": [
+        {
+          "input": "16 boys 4 girls",
+          "output": "Count: 16 and 4",
+          "explanation": "The words matched; only the numbers stored."
+        }
+      ],
+      "tests": [
+        {
+          "input": "16 boys 4 girls",
+          "output": "Count: 16 and 4",
+          "hidden": false
+        },
+        {
+          "input": "3 boys 9 girls",
+          "output": "Count: 3 and 9",
+          "hidden": true
+        },
+        {
+          "input": "0 boys 1 girls",
+          "output": "Count: 0 and 1",
+          "hidden": true
+        },
+        {
+          "input": "25 boys 25 girls",
+          "output": "Count: 25 and 25",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The format is \"%d boys %d girls\" - spaces around the words make matching flexible on spacing only, not on letters.",
+        "Two slots &b and &g; the words themselves bind no variable.",
+        "The print glues differently: \"Count: %d and %d\\n\"."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int b, g;\n\n    scanf(\"%d boys %d girls\", &b, &g);\n\n    printf(\"Count: %d and %d\\n\", b, g);\n\n    return 0;\n}\n",
+        "explanationEn": "Format-as-contract: whatever does not start with % must be present in the input byte for byte.",
+        "explanationHi": "shabd format ke hisse bante; paltan alag, larkiyan alag."
+      },
+      "edgeCases": [],
+      "tags": [
+        "scanf",
+        "literal"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int b, g;\n\n    /* TODO: the words boys and girls sit inside the fmt */\n    return 0;\n}\n"
+    }
+  ]
+}

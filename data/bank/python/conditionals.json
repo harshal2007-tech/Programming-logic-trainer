@@ -1,0 +1,1213 @@
+{
+  "language": "python",
+  "topic": {
+    "id": "py-conditionals",
+    "name": "Conditionals",
+    "description": "Python branching with if/elif/else: sign and zero checks, pass marks, ticket categories, string case checks, single-expression selection without builtins, grade bands, leap years, triangle types, product signs, largest of three, day categories, range membership, compound classifications, quadratic root nature, BMI categories, discount codes, AND-gated admission.",
+    "sort_order": 5
+  },
+  "questions": [
+    {
+      "id": "py-conditionals-l1-01-sign-of-n",
+      "title": "Sign Of N",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Classify an integer into three groups.",
+      "concept": "One if / elif / else chain covers mutually exclusive cases.",
+      "statement": "Read one integer. Print exactly one word:\n\nPositive   (when n > 0)\nNegative   (when n < 0)\nZero       (when n is 0)",
+      "inputFormat": "One integer.",
+      "outputFormat": "One of the three words.",
+      "constraints": "-1000000 to 1000000",
+      "complexity": "O(1)",
+      "starterBody": "n = int(input())\n# TODO: if / elif / else printing exactly one word\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Positive",
+          "explanation": "5 > 0 chooses the first branch."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Positive",
+          "hidden": false
+        },
+        {
+          "input": "-8",
+          "output": "Negative",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Zero",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Positive",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "if n > 0: Positive, elif n < 0: Negative, else Zero.",
+        "Zero is neither of the two strict comparisons.",
+        "Only ONE word may print."
+      ],
+      "solution": {
+        "code": "n = int(input())\nif n > 0:\n    print('Positive')\nelif n < 0:\n    print('Negative')\nelse:\n    print('Zero')",
+        "explanationEn": "Three mutually exclusive branches: the first true condition wins and the rest are skipped.",
+        "explanationHi": "Teen sharat me se jo pehli sahi wahi chal jaati hai; baki skip."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "sign"
+      ],
+      "starterCode": "n = int(input())\n# TODO: if / elif / else printing exactly one word\n"
+    },
+    {
+      "id": "py-conditionals-l1-02-pass-or-fail",
+      "title": "Pass Or Fail",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Apply a cut-off rule to a score.",
+      "concept": "Boundary comparisons: >= includes the cut-off itself.",
+      "statement": "Read a score from 0 to 100. Print:\n\nPass   (score 40 or more)\nFail   (score below 40)",
+      "inputFormat": "One integer score.",
+      "outputFormat": "Pass or Fail.",
+      "constraints": "0 to 100",
+      "complexity": "O(1)",
+      "starterBody": "score = int(input())\n# TODO: 40 or more passes\n",
+      "examples": [
+        {
+          "input": "72",
+          "output": "Pass",
+          "explanation": "72 clears the 40 cut-off."
+        }
+      ],
+      "tests": [
+        {
+          "input": "72",
+          "output": "Pass",
+          "hidden": false
+        },
+        {
+          "input": "40",
+          "output": "Pass",
+          "hidden": true
+        },
+        {
+          "input": "39",
+          "output": "Fail",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Fail",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "score >= 40 is Pass — the 40 itself passes.",
+        "A single if/else pair is enough.",
+        "39 sits just below the line and fails."
+      ],
+      "solution": {
+        "code": "score = int(input())\nif score >= 40:\n    print('Pass')\nelse:\n    print('Fail')",
+        "explanationEn": "The >= operator includes the boundary value, so 40 passes while 39 fails.",
+        "explanationHi": "40 bhi Pass hai (>= me), 39 Fail."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "cutoff"
+      ],
+      "starterCode": "score = int(input())\n# TODO: 40 or more passes\n"
+    },
+    {
+      "id": "py-conditionals-l1-03-ticket-type",
+      "title": "Adult Or Child",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Split ages at the adult threshold.",
+      "concept": "Same >= pattern, applied to age.",
+      "statement": "Read an age. Print exactly one word:\n\nAdult   (age 18 or more)\nChild   (age below 18)",
+      "inputFormat": "One integer age.",
+      "outputFormat": "Adult or Child.",
+      "constraints": "0 to 120",
+      "complexity": "O(1)",
+      "starterBody": "age = int(input())\n# TODO: 18 or more -> Adult\n",
+      "examples": [
+        {
+          "input": "21",
+          "output": "Adult",
+          "explanation": "21 is past 18."
+        }
+      ],
+      "tests": [
+        {
+          "input": "21",
+          "output": "Adult",
+          "hidden": false
+        },
+        {
+          "input": "18",
+          "output": "Adult",
+          "hidden": true
+        },
+        {
+          "input": "17",
+          "output": "Child",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Child",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "18 counts as Adult; 17 does not.",
+        "One comparison against the threshold.",
+        "The words have exact capitalisation."
+      ],
+      "solution": {
+        "code": "age = int(input())\nif age >= 18:\n    print('Adult')\nelse:\n    print('Child')",
+        "explanationEn": "The threshold splits the whole age range into two clean halves.",
+        "explanationHi": "Age 18 se badi ya barabar => Adult warna Child."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "cutoff"
+      ],
+      "starterCode": "age = int(input())\n# TODO: 18 or more -> Adult\n"
+    },
+    {
+      "id": "py-conditionals-l1-04-digit-breadth",
+      "title": "One Digit Or More",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Compare magnitude to a place-value boundary.",
+      "concept": "A non-negative number below 10 has exactly one digit.",
+      "statement": "Read a non-negative integer n (0-999). Print:\n\nOne digit   (n < 10)\nMore digits (n >= 10)",
+      "inputFormat": "One integer 0-999.",
+      "outputFormat": "One of the two phrases.",
+      "constraints": "0 to 999",
+      "complexity": "O(1)",
+      "starterBody": "n = int(input())\n# TODO: below 10 means one digit\n",
+      "examples": [
+        {
+          "input": "7",
+          "output": "One digit",
+          "explanation": "Single digits are below 10."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7",
+          "output": "One digit",
+          "hidden": false
+        },
+        {
+          "input": "55",
+          "output": "More digits",
+          "hidden": true
+        },
+        {
+          "input": "99",
+          "output": "More digits",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "One digit",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The phrases keep the capital O only.",
+        "9 is one digit; 10 is already two.",
+        "Zero is a single digit."
+      ],
+      "solution": {
+        "code": "n = int(input())\nif n < 10:\n    print('One digit')\nelse:\n    print('More digits')",
+        "explanationEn": "Place value keeps it trivial: 0-9 spans one digit position, everything from 10 on spans at least two.",
+        "explanationHi": "10 se chhota matlab ek hi aank; usse bade me zyada."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n# TODO: below 10 means one digit\n"
+    },
+    {
+      "id": "py-conditionals-l1-05-same-last-letter",
+      "title": "Same Last Letter",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Compare the final characters of two words with one boolean line.",
+      "concept": "Indexing into [-1] and comparison combine into a direct boolean answer.",
+      "statement": "Read two lowercase words on one line, separated by a space. Print:\n\nSame last: <True when both words end with the same letter, else False>",
+      "inputFormat": "One line, two words separated by a space.",
+      "outputFormat": "The Same last line.",
+      "constraints": "Lengths 2-12; lowercase letters only",
+      "complexity": "O(1)",
+      "starterBody": "a, b = input().split()\n# TODO: compare the last characters and print the boolean\n",
+      "examples": [
+        {
+          "input": "test sit",
+          "output": "Same last: True",
+          "explanation": "Both end with t."
+        }
+      ],
+      "tests": [
+        {
+          "input": "test sit",
+          "output": "Same last: True",
+          "hidden": false
+        },
+        {
+          "input": "cat dog",
+          "output": "Same last: False",
+          "hidden": true
+        },
+        {
+          "input": "ab xb",
+          "output": "Same last: True",
+          "hidden": true
+        },
+        {
+          "input": "hi go",
+          "output": "Same last: False",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "a[-1] is the last character of the first word.",
+        "== between the two ending characters returns the bool directly.",
+        "No if needed — print the comparison itself."
+      ],
+      "solution": {
+        "code": "a, b = input().split()\nprint(f\"Same last: {a[-1] == b[-1]}\")",
+        "explanationEn": "Both words surrender their final character to one comparison; True/False follows automatically.",
+        "explanationHi": "Dono ke aakhri akshar \"== \" se; pehle se hi bool."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "strings"
+      ],
+      "starterCode": "a, b = input().split()\n# TODO: compare the last characters and print the boolean\n"
+    },
+    {
+      "id": "py-conditionals-l1-06-bigger-of-two",
+      "title": "Bigger Of Two",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Print the larger number without helper functions.",
+      "concept": "A plain if/else realises the maximum by hand (built-ins banned here).",
+      "statement": "Read two integers a and b on one line. Print ONE line:\n\nBig: <the larger of the two numbers>\n\nDo NOT use min() or max() — write the branch yourself. With equal values either may print (they are the same number).",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "The Big line with the larger value.",
+      "constraints": "-1000 to 1000",
+      "complexity": "O(1)",
+      "starterBody": "a, b = map(int, input().split())\n# TODO: if a >= b print a else print b (after Big:)\n",
+      "examples": [
+        {
+          "input": "3 9",
+          "output": "Big: 9",
+          "explanation": "9 wins the comparison."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 9",
+          "output": "Big: 9",
+          "hidden": false
+        },
+        {
+          "input": "12 4",
+          "output": "Big: 12",
+          "hidden": true
+        },
+        {
+          "input": "-5 -9",
+          "output": "Big: -5",
+          "hidden": true
+        },
+        {
+          "input": "8 8",
+          "output": "Big: 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "With negatives remember -5 is LARGER than -9.",
+        "The branch prints one of the two read variables, nothing computed.",
+        "Equal values satisfy either branch with identical output."
+      ],
+      "solution": {
+        "code": "a, b = map(int, input().split())\nif a >= b:\n    print(f\"Big: {a}\")\nelse:\n    print(f\"Big: {b}\")",
+        "explanationEn": "The >= chooses a cover for equality; both branches print exactly one variable with the label.",
+        "explanationHi": "if-else hi kaam karta hai; max() mana hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "branching"
+      ],
+      "starterCode": "a, b = map(int, input().split())\n# TODO: if a >= b print a else print b (after Big:)\n"
+    },
+    {
+      "id": "py-conditionals-l1-07-free-or-bill",
+      "title": "Free Entry Or Bill",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Branch between a free case and a computed bill.",
+      "concept": "One condition tests a special case; the else branch computes.",
+      "statement": "Read an integer count of visitors. Print:\n\nFree                      (count is 0)\nBill: <count * 10>        (for any count 1 or more)\n\n10 rupees per visitor, but zero visitors pay nothing (and the Bill line does NOT print).",
+      "inputFormat": "One integer.",
+      "outputFormat": "Free, or the Bill line.",
+      "constraints": "0 to 100",
+      "complexity": "O(1)",
+      "starterBody": "count = int(input())\n# TODO: count == 0 -> Free, otherwise Bill: count * 10\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Bill: 30",
+          "explanation": "Three visitors pay 30."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Bill: 30",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Free",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Bill: 10",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Bill: 70",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The special (free) case tests equality with 0.",
+        "Money is count * 10 — always whole rupees.",
+        "Exactly one line prints."
+      ],
+      "solution": {
+        "code": "count = int(input())\nif count == 0:\n    print('Free')\nelse:\n    print(f\"Bill: {count * 10}\")",
+        "explanationEn": "Equality guard first (Free), arithmetic in the else only when at least one visitor came.",
+        "explanationHi": "0 par Free, warna count * 10 ka bill."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "money"
+      ],
+      "starterCode": "count = int(input())\n# TODO: count == 0 -> Free, otherwise Bill: count * 10\n"
+    },
+    {
+      "id": "py-conditionals-l1-08-case-finder",
+      "title": "Upper Or Lower Letter",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Determine letter case by direct character comparison.",
+      "concept": "Characters compare by their code value; all lowercase letters sit above capital Z.",
+      "statement": "Read one line whose FIRST character is a letter. Print:\n\nUpper   (the first character is a capital A-Z)\nLower   (the first character is a lowercase a-z)",
+      "inputFormat": "One line starting with a letter.",
+      "outputFormat": "Upper or Lower.",
+      "constraints": "The first character is an English letter",
+      "complexity": "O(1)",
+      "starterBody": "ch = input()[0]\n# TODO: compare ch >= 'a' means lowercase\n",
+      "examples": [
+        {
+          "input": "g",
+          "output": "Lower",
+          "explanation": "Lowercase letters compare beyond capital Z."
+        }
+      ],
+      "tests": [
+        {
+          "input": "g",
+          "output": "Lower",
+          "hidden": false
+        },
+        {
+          "input": "G",
+          "output": "Upper",
+          "hidden": true
+        },
+        {
+          "input": "m",
+          "output": "Lower",
+          "hidden": true
+        },
+        {
+          "input": "Z",
+          "output": "Upper",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "ch >= \"a\" separates the lowercase block since uppercase letters all compare below it.",
+        "Take just the first character with input()[0].",
+        "Z is the largest uppercase letter — still Upper."
+      ],
+      "solution": {
+        "code": "ch = input()[0]\nif ch >= 'a':\n    print('Lower')\nelse:\n    print('Upper')",
+        "explanationEn": "Character ordering by code: the whole lowercase block outranks capital Z, so one >= test suffices.",
+        "explanationHi": "Chota/bada comparison code ke hisaab se: a-z sab capital se bade."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "strings"
+      ],
+      "starterCode": "ch = input()[0]\n# TODO: compare ch >= 'a' means lowercase\n"
+    },
+    {
+      "id": "py-conditionals-l2-01-grade-band",
+      "title": "Grade Band",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Map a score onto five ordered bands with elif chain.",
+      "concept": "Ordered elifs from the top down keep each band condition simple.",
+      "statement": "Read a score 0-100. Print exactly one letter:\n\nA   (90 or more)\nB   (80-89)\nC   (60-79)\nD   (40-59)\nF   (below 40)",
+      "inputFormat": "One integer score.",
+      "outputFormat": "One letter.",
+      "constraints": "0 to 100",
+      "complexity": "O(1)",
+      "starterBody": "score = int(input())\n# TODO: if/elif/elif/elif/else chain from A downwards\n",
+      "examples": [
+        {
+          "input": "72",
+          "output": "C",
+          "explanation": "72 lands in the 60-79 band."
+        }
+      ],
+      "tests": [
+        {
+          "input": "72",
+          "output": "C",
+          "hidden": false
+        },
+        {
+          "input": "90",
+          "output": "A",
+          "hidden": true
+        },
+        {
+          "input": "89",
+          "output": "B",
+          "hidden": true
+        },
+        {
+          "input": "39",
+          "output": "F",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the highest threshold first; every later elif inherits \"below the previous one\".",
+        "Chained order A, B, C, D, F keeps every condition a single >= (with an else at the bottom).",
+        "89 misses A by one and lands in B."
+      ],
+      "solution": {
+        "code": "score = int(input())\nif score >= 90:\n    print('A')\nelif score >= 80:\n    print('B')\nelif score >= 60:\n    print('C')\nelif score >= 40:\n    print('D')\nelse:\n    print('F')",
+        "explanationEn": "Top-down elifs mean \"still greater than or equal to the band edge — but already below the previous band\", so each branch stays one comparison.",
+        "explanationHi": "Upar se neeche adsmart: pehli sharat jo hit kare wahi band."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "elif"
+      ],
+      "starterCode": "score = int(input())\n# TODO: if/elif/elif/elif/else chain from A downwards\n"
+    },
+    {
+      "id": "py-conditionals-l2-02-leap-check",
+      "title": "Leap Year Check",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Apply the full leap-year rule in one boolean expression.",
+      "concept": "Leap = divisible by 4 AND (not a century OR divisible by 400).",
+      "statement": "Read a year. Print:\n\nLeap: <True or False>\n\nRule: the year must divide by 4, but a whole-century year only leaps when it divides by 400.",
+      "inputFormat": "One year (1583 to 3000).",
+      "outputFormat": "The Leap line.",
+      "constraints": "1583 to 3000",
+      "complexity": "O(1)",
+      "starterBody": "year = int(input())\n# TODO: leap = divisible by 4 and (not century or divisible by 400)\n",
+      "examples": [
+        {
+          "input": "2024",
+          "output": "Leap: True",
+          "explanation": "Divides by 4, no century issue."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2024",
+          "output": "Leap: True",
+          "hidden": false
+        },
+        {
+          "input": "1900",
+          "output": "Leap: False",
+          "hidden": true
+        },
+        {
+          "input": "2000",
+          "output": "Leap: True",
+          "hidden": true
+        },
+        {
+          "input": "2023",
+          "output": "Leap: False",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "1900 divides by 100 but not by 400 — NOT a leap year.",
+        "2000 is the rare century exception that does divide by 400.",
+        "y % 4 == 0 is the base condition; the century part is (y % 100 != 0) or (y % 400 == 0)."
+      ],
+      "solution": {
+        "code": "year = int(input())\nleap = (year % 4 == 0) and ((year % 100 != 0) or (year % 400 == 0))\nprint(f\"Leap: {leap}\")",
+        "explanationEn": "The and/or nesting encodes the calendar rule exactly; both 2000 and 1900 test the century clause and differ.",
+        "explanationHi": "4 se bhaag + (100 na ho YA 400 ho) — isi se 1900 nahi, 2000 leap."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "boolean",
+        "calendar"
+      ],
+      "starterCode": "year = int(input())\n# TODO: leap = divisible by 4 and (not century or divisible by 400)\n"
+    },
+    {
+      "id": "py-conditionals-l2-03-triangle-kind",
+      "title": "Triangle Kind",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Classify a triangle by side equality.",
+      "concept": "Equality tests from most specific to least: all equal, then any pair.",
+      "statement": "Read three positive side lengths a, b, c on one line. Print exactly one word:\n\nEquilateral   (all three sides equal)\nIsosceles     (exactly two sides equal)\nScalene       (no equal sides)",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One of the three words.",
+      "constraints": "1 to 1000 each",
+      "complexity": "O(1)",
+      "starterBody": "a, b, c = map(int, input().split())\n# TODO: all equal first, then any pair equal, else scalene\n",
+      "examples": [
+        {
+          "input": "5 5 5",
+          "output": "Equilateral",
+          "explanation": "All sides match."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 5 5",
+          "output": "Equilateral",
+          "hidden": false
+        },
+        {
+          "input": "4 4 7",
+          "output": "Isosceles",
+          "hidden": true
+        },
+        {
+          "input": "3 4 5",
+          "output": "Scalene",
+          "hidden": true
+        },
+        {
+          "input": "6 9 6",
+          "output": "Isosceles",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "a == b == c chains all three at once.",
+        "Isosceles means ANY pair matches: a==b or b==c or a==c.",
+        "6 9 6 has two 6s — not Equilateral, still Isosceles."
+      ],
+      "solution": {
+        "code": "a, b, c = map(int, input().split())\nif a == b == c:\n    print('Equilateral')\nelif a == b or b == c or a == c:\n    print('Isosceles')\nelse:\n    print('Scalene')",
+        "explanationEn": "Most-specific condition first; the or-chain then sweeps every pair, and whatever survives is Scalene.",
+        "explanationHi": "Pahle teen barabar, phir koi ek zodd; har taraf matmilan to Scalene."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "geometry"
+      ],
+      "starterCode": "a, b, c = map(int, input().split())\n# TODO: all equal first, then any pair equal, else scalene\n"
+    },
+    {
+      "id": "py-conditionals-l2-04-sign-product",
+      "title": "Product Sign",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Decide the sign of a multiplication without printing the product.",
+      "concept": "Sign rules: same signs multiply to positive, mixed to negative, any zero kills it.",
+      "statement": "Read two integers a and b on one line. Print:\n\nSign: Positive    (product a*b > 0)\nSign: Negative    (product a*b < 0)\nSign: Zero        (product is 0)",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Sign line.",
+      "constraints": "-1000 to 1000",
+      "complexity": "O(1)",
+      "starterBody": "a, b = map(int, input().split())\n# TODO: compare the product against 0\n",
+      "examples": [
+        {
+          "input": "5 3",
+          "output": "Sign: Positive",
+          "explanation": "Two positives multiply positive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 3",
+          "output": "Sign: Positive",
+          "hidden": false
+        },
+        {
+          "input": "-4 6",
+          "output": "Sign: Negative",
+          "hidden": true
+        },
+        {
+          "input": "0 9",
+          "output": "Sign: Zero",
+          "hidden": true
+        },
+        {
+          "input": "-2 -3",
+          "output": "Sign: Positive",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "-2 * -3 is positive: two negations cancel.",
+        "A single zero operand forces Zero regardless of the other.",
+        "You may compute p = a * b once and branch on p."
+      ],
+      "solution": {
+        "code": "a, b = map(int, input().split())\np = a * b\nif p > 0:\n    print('Sign: Positive')\nelif p < 0:\n    print('Sign: Negative')\nelse:\n    print('Sign: Zero')",
+        "explanationEn": "The product collapses the two operands into one value whose sign alone is decided.",
+        "explanationHi": "Product nikaalo, his aab signs pe sharpen teeno case."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "arithmetic"
+      ],
+      "starterCode": "a, b = map(int, input().split())\n# TODO: compare the product against 0\n"
+    },
+    {
+      "id": "py-conditionals-l2-05-largest-three",
+      "title": "Largest Of Three",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Pick the maximum from three variables with explicit branches.",
+      "concept": "Compare down the list; ties resolve to the first match (any of the equal ones is fine).",
+      "statement": "Read three integers a, b, c on one line. Print:\n\nMax: <the largest value>\n\nDo NOT use max() — write the branch logic yourself.",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "The Max line.",
+      "constraints": "-1000 to 1000",
+      "complexity": "O(1)",
+      "starterBody": "a, b, c = map(int, input().split())\n# TODO: nested/ordered comparisons to keep the largest\n",
+      "examples": [
+        {
+          "input": "7 2 9",
+          "output": "Max: 9",
+          "explanation": "9 beats both others."
+        }
+      ],
+      "tests": [
+        {
+          "input": "7 2 9",
+          "output": "Max: 9",
+          "hidden": false
+        },
+        {
+          "input": "-1 -5 -3",
+          "output": "Max: -1",
+          "hidden": true
+        },
+        {
+          "input": "4 4 1",
+          "output": "Max: 4",
+          "hidden": true
+        },
+        {
+          "input": "0 0 0",
+          "output": "Max: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start by assuming a is the best, then dethrone it.",
+        "Or compare in a chain: if a >= b and a >= c -> a is an answer.",
+        "All-equal inputs print whatever branch fires — same value either way."
+      ],
+      "solution": {
+        "code": "a, b, c = map(int, input().split())\nbest = a\nif b > best:\n    best = b\nif c > best:\n    best = c\nprint(f\"Max: {best}\")",
+        "explanationEn": "A running best variable beats explicit nesting; strict > keeps earlier discovered equal values.",
+        "explanationHi": "best variable aage badhaate jaana — stricT > me barabar par pehla bachta hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "branching"
+      ],
+      "starterCode": "a, b, c = map(int, input().split())\n# TODO: nested/ordered comparisons to keep the largest\n"
+    },
+    {
+      "id": "py-conditionals-l2-06-fare-tier",
+      "title": "Fare Tier",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Place an age into one of three fare classes.",
+      "concept": "Two thresholds split the age axis into three elif regions.",
+      "statement": "Read an age. Print exactly one word:\n\nHalf    (age below 12)\nFull    (age 12 up to 59)\nSenior  (age 60 or more)",
+      "inputFormat": "One integer age.",
+      "outputFormat": "One of the three words.",
+      "constraints": "0 to 120",
+      "complexity": "O(1)",
+      "starterBody": "age = int(input())\n# TODO: three regions with two cutoffs (12 and 60)\n",
+      "examples": [
+        {
+          "input": "30",
+          "output": "Full",
+          "explanation": "Ages 12-59 travel full fare."
+        }
+      ],
+      "tests": [
+        {
+          "input": "30",
+          "output": "Full",
+          "hidden": false
+        },
+        {
+          "input": "8",
+          "output": "Half",
+          "hidden": true
+        },
+        {
+          "input": "12",
+          "output": "Full",
+          "hidden": true
+        },
+        {
+          "input": "70",
+          "output": "Senior",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "12 itself is Full — below 12 is Half.",
+        "60 strictly starts Senior.",
+        "Order your elifs so each covers what remains."
+      ],
+      "solution": {
+        "code": "age = int(input())\nif age < 12:\n    print('Half')\nelif age < 60:\n    print('Full')\nelse:\n    print('Senior')",
+        "explanationEn": "First split at 12; everything that falls past it then splits at 60.",
+        "explanationHi": "12 se neeche Half; 60 se kam Full; aage 60+ Senior."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "elif"
+      ],
+      "starterCode": "age = int(input())\n# TODO: three regions with two cutoffs (12 and 60)\n"
+    },
+    {
+      "id": "py-conditionals-l2-07-range-gate",
+      "title": "Two Digit Range",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Test membership of a value in a closed interval.",
+      "concept": "A chained comparison 10 <= n <= 99 does both tests in one expression.",
+      "statement": "Read one integer n. Print:\n\nIn range    (10 <= n <= 99)\nOut of range (otherwise)",
+      "inputFormat": "One integer.",
+      "outputFormat": "One of the two phrases.",
+      "constraints": "-100000 to 100000",
+      "complexity": "O(1)",
+      "starterBody": "n = int(input())\n# TODO: chained comparison 10 <= n <= 99\n",
+      "examples": [
+        {
+          "input": "55",
+          "output": "In range",
+          "explanation": "55 lies between 10 and 99."
+        }
+      ],
+      "tests": [
+        {
+          "input": "55",
+          "output": "In range",
+          "hidden": false
+        },
+        {
+          "input": "10",
+          "output": "In range",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Out of range",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Out of range",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Both bounds are inclusive.",
+        "Write n is BETWEEN 10 and 99 as one chained comparison.",
+        "Exactly 100 fails by one."
+      ],
+      "solution": {
+        "code": "n = int(input())\nif 10 <= n <= 99:\n    print('In range')\nelse:\n    print('Out of range')",
+        "explanationEn": "The chained form evaluates the middle once and joins both inequalities with and.",
+        "explanationHi": "10 <= n <= 99 — dono sharat ek saath."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "range"
+      ],
+      "starterCode": "n = int(input())\n# TODO: chained comparison 10 <= n <= 99\n"
+    },
+    {
+      "id": "py-conditionals-l3-01-leap-and-parity",
+      "title": "Leap And Parity",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Combine the leap rule with even/odd into one compound label.",
+      "concept": "Two independent classifications join into FOUR possible outputs.",
+      "statement": "Read a year. Print one combined label (single space between words):\n\nLeap even | Leap odd | Common even | Common odd\n\nLeap shares the leap-year rule (divide by 4, century needs 400); even means the year divides by 2.",
+      "inputFormat": "One year (1583 to 3000).",
+      "outputFormat": "One two-word label.",
+      "constraints": "1583 to 3000",
+      "complexity": "O(1)",
+      "starterBody": "year = int(input())\n# TODO: compute leap and even booleans, print the right pair\n",
+      "examples": [
+        {
+          "input": "2024",
+          "output": "Leap even",
+          "explanation": "2024 leaps and divides by 2."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2024",
+          "output": "Leap even",
+          "hidden": false
+        },
+        {
+          "input": "2000",
+          "output": "Leap even",
+          "hidden": true
+        },
+        {
+          "input": "1901",
+          "output": "Common odd",
+          "hidden": true
+        },
+        {
+          "input": "2023",
+          "output": "Common odd",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Decide leap first (2020-like rule), then evenness — or vice versa.",
+        "Every leap year checked here is even, but keep the logic general anyway.",
+        "1900-style centuries matter: 1901 is Common odd."
+      ],
+      "solution": {
+        "code": "year = int(input())\nleap = (year % 4 == 0) and ((year % 100 != 0) or (year % 400 == 0))\neven = year % 2 == 0\nif leap and even:\n    print('Leap even')\nelif leap and not even:\n    print('Leap odd')\nelif even and not leap:\n    print('Common even')\nelse:\n    print('Common odd')",
+        "explanationEn": "Two booleans give four jointly exclusive outcomes; the elif chain lists each combination in a guarded order.",
+        "explanationHi": "Do bool, chaar case: leap/even combos hi output."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "calendar"
+      ],
+      "starterCode": "year = int(input())\n# TODO: compute leap and even booleans, print the right pair\n"
+    },
+    {
+      "id": "py-conditionals-l3-02-root-nature",
+      "title": "Root Nature",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Classify quadratic roots by the discriminant sign.",
+      "concept": "D = b² - 4ac drives the case split: two/one/none.",
+      "statement": "Read three integers a, b, c on one line (a is never 0). Print:\n\nTwo roots    (D = b*b - 4*a*c > 0)\nOne root     (D = 0)\nNo real roots (D < 0)",
+      "inputFormat": "Three integers separated by spaces.",
+      "outputFormat": "One of the three phrases.",
+      "constraints": "a from -50 to 50 and a != 0; b, c from -50 to 50",
+      "complexity": "O(1)",
+      "starterBody": "a, b, c = map(int, input().split())\nd = b * b - 4 * a * c\n# TODO: branch on the sign of d\n",
+      "examples": [
+        {
+          "input": "1 5 6",
+          "output": "Two roots",
+          "explanation": "D = 25 - 24 = 1, strictly positive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 5 6",
+          "output": "Two roots",
+          "hidden": false
+        },
+        {
+          "input": "1 2 1",
+          "output": "One root",
+          "hidden": true
+        },
+        {
+          "input": "1 1 1",
+          "output": "No real roots",
+          "hidden": true
+        },
+        {
+          "input": "2 4 2",
+          "output": "One root",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compute d once, then three-way branch.",
+        "Test 2: 4 - 4 = 0 exactly.",
+        "Test 3: 1 - 4 = -3 dips below zero."
+      ],
+      "solution": {
+        "code": "a, b, c = map(int, input().split())\nd = b * b - 4 * a * c\nif d > 0:\n    print('Two roots')\nelif d == 0:\n    print('One root')\nelse:\n    print('No real roots')",
+        "explanationEn": "The discriminant formula becomes one multiplication-heavy expression; its sign occupies exactly one of the three branches.",
+        "explanationHi": "d = b² - 4ac; d ke sign ke hisaab se teen jawab."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "quadratic"
+      ],
+      "starterCode": "a, b, c = map(int, input().split())\nd = b * b - 4 * a * c\n# TODO: branch on the sign of d\n"
+    },
+    {
+      "id": "py-conditionals-l3-03-bmi-category",
+      "title": "BMI With Category",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Compute BMI and classify immediately.",
+      "concept": "One computed value feeds a four-band classification chain.",
+      "statement": "Read weight (kg) and height (m) on one line, both with decimals. Print two lines:\n\nBMI: <value with exactly 1 decimal place>\nThen exactly ONE word for the band:\nUnder   (bmi < 18.5)\nNormal  (18.5 <= bmi < 25)\nOver    (25 <= bmi < 30)\nObese   (bmi >= 30)",
+      "inputFormat": "Two decimals separated by a space.",
+      "outputFormat": "BMI line, then the band word.",
+      "constraints": "Height 0.1 to 2.5; weight 1 to 200 (test values sit away from band edges)",
+      "complexity": "O(1)",
+      "starterBody": "w, h = map(float, input().split())\nbmi = w / (h * h)\n# TODO: print BMI with 1 decimal, then the band with if/elif/else\n",
+      "examples": [
+        {
+          "input": "70 1.75",
+          "output": "BMI: 22.9\nNormal",
+          "explanation": "22.86 prints as 22.9 and lands in Normal."
+        }
+      ],
+      "tests": [
+        {
+          "input": "70 1.75",
+          "output": "BMI: 22.9\nNormal",
+          "hidden": false
+        },
+        {
+          "input": "45 1.7",
+          "output": "BMI: 15.6\nUnder",
+          "hidden": true
+        },
+        {
+          "input": "90 1.8",
+          "output": "BMI: 27.8\nOver",
+          "hidden": true
+        },
+        {
+          "input": "100 1.7",
+          "output": "BMI: 34.6\nObese",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Round the DISPLAY only; classify with the unrounded bmi.",
+        "22.857 prints 22.9 — that is a display rule, not the label rule.",
+        "The four words cap it: Under, Normal, Over, Obese."
+      ],
+      "solution": {
+        "code": "w, h = map(float, input().split())\nbmi = w / (h * h)\nprint(f\"BMI: {bmi:.1f}\")\nif bmi < 18.5:\n    print('Under')\nelif bmi < 25:\n    print('Normal')\nelif bmi < 30:\n    print('Over')\nelse:\n    print('Obese')",
+        "explanationEn": "The value is computed once; formatting and classification are two separate consumers of the same variable.",
+        "explanationHi": "Ek baar BMI nilkla; chhapepo 1 decimal, warna choot band."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "health"
+      ],
+      "starterCode": "w, h = map(float, input().split())\nbmi = w / (h * h)\n# TODO: print BMI with 1 decimal, then the band with if/elif/else\n"
+    },
+    {
+      "id": "py-conditionals-l3-04-discount-code",
+      "title": "Discount Code",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Case-match a coupon string against known codes.",
+      "concept": "String equality branches select the discount percentage.",
+      "statement": "Read a price (integer rupees) and a coupon code on one line. Print:\n\nPay: <price after discount>\n\nCodes: SAVE10 takes 10 percent off, SAVE25 takes 25 percent off, NONE (or any other word) pays full — the code must match EXACTLY.",
+      "inputFormat": "One line: price and code separated by a space.",
+      "outputFormat": "The Pay line.",
+      "constraints": "Price 1 to 100000; code word is uppercase letters",
+      "complexity": "O(1)",
+      "starterBody": "parts = input().split()\nprice = int(parts[0])\ncode = parts[1]\n# TODO: match code to the discount and print the payable amount\n",
+      "examples": [
+        {
+          "input": "100 SAVE10",
+          "output": "Pay: 90",
+          "explanation": "Ten percent off 100 leaves 90."
+        }
+      ],
+      "tests": [
+        {
+          "input": "100 SAVE10",
+          "output": "Pay: 90",
+          "hidden": false
+        },
+        {
+          "input": "200 SAVE25",
+          "output": "Pay: 150",
+          "hidden": true
+        },
+        {
+          "input": "100 NONE",
+          "output": "Pay: 100",
+          "hidden": true
+        },
+        {
+          "input": "80 SAVE25",
+          "output": "Pay: 60",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "if code == \"SAVE10\": elif code == \"SAVE25\": else full price.",
+        "Payments stay whole rupees here (test prices divide exactly).",
+        "Exactness: save10 would NOT match SAVE10."
+      ],
+      "solution": {
+        "code": "parts = input().split()\nprice = int(parts[0])\ncode = parts[1]\nif code == 'SAVE10':\n    pay = price - price * 10 // 100\nelif code == 'SAVE25':\n    pay = price - price * 25 // 100\nelse:\n    pay = price\nprint(f\"Pay: {pay}\")",
+        "explanationEn": "String equality drives the branch; the integer arithmetic 100 - 10//100-style deduction keeps results exact.",
+        "explanationHi": "Code se percent; whole rupaye me hi ghat."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "strings",
+        "money"
+      ],
+      "starterCode": "parts = input().split()\nprice = int(parts[0])\ncode = parts[1]\n# TODO: match code to the discount and print the payable amount\n"
+    },
+    {
+      "id": "py-conditionals-l3-05-admission-gate",
+      "title": "Both Or Out",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Admit only when two independent conditions hold together.",
+      "concept": "The and operator makes a gate: one failure rejects everything.",
+      "statement": "Read marks and attendance as two integers on one line. Print:\n\nAdmitted   (marks >= 40 AND attendance >= 75)\nRejected   (any other combination)",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "Admitted or Rejected.",
+      "constraints": "marks 0-100; attendance 0-100",
+      "complexity": "O(1)",
+      "starterBody": "marks, att = map(int, input().split())\n# TODO: both conditions must hold for Admitted\n",
+      "examples": [
+        {
+          "input": "50 80",
+          "output": "Admitted",
+          "explanation": "Both gates open."
+        }
+      ],
+      "tests": [
+        {
+          "input": "50 80",
+          "output": "Admitted",
+          "hidden": false
+        },
+        {
+          "input": "39 80",
+          "output": "Rejected",
+          "hidden": true
+        },
+        {
+          "input": "50 74",
+          "output": "Rejected",
+          "hidden": true
+        },
+        {
+          "input": "40 75",
+          "output": "Admitted",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "marks >= 40 and att >= 75 is the condition — literally that.",
+        "39 with a perfect attendance still loses: one miss is enough.",
+        "A single if/else outputs the word."
+      ],
+      "solution": {
+        "code": "marks, att = map(int, input().split())\nif marks >= 40 and att >= 75:\n    print('Admitted')\nelse:\n    print('Rejected')",
+        "explanationEn": "and demands BOTH operands true; the tests show each side failing alone and both passing at the boundary.",
+        "explanationHi": "and me dono chahiye; ek bhi kam ho to Rejected."
+      },
+      "edgeCases": [],
+      "tags": [
+        "conditionals",
+        "boolean"
+      ],
+      "starterCode": "marks, att = map(int, input().split())\n# TODO: both conditions must hold for Admitted\n"
+    }
+  ]
+}

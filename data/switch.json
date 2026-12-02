@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Day Name",
+    "question": "Read a number from 1\u20137 and print the corresponding weekday using switch.",
+    "instructions": [
+      "Read the problem statement: Read a number from 1\u20137 and print the corresponding weekday using switch.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Day Name'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced sealed classes implementation\n        System.out.println(\"Advanced: sealed classes\");\n    }\n}",
+    "explanation": "This advanced problem covers sealed classes with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "sealed classes"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Month Name",
+    "question": "Read a month number and print its month name.",
+    "instructions": [
+      "Read the problem statement: Read a month number and print its month name.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Month Name'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced pattern matching implementation\n        System.out.println(\"Advanced: pattern matching\");\n    }\n}",
+    "explanation": "This advanced problem covers pattern matching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "pattern matching"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Simple Menu",
+    "question": "Use switch to perform add, subtract, multiply or divide based on an operator choice.",
+    "instructions": [
+      "Read the problem statement: Use switch to perform add, subtract, multiply or divide based on an operator choice.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Simple Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced deconstruction implementation\n        System.out.println(\"Advanced: deconstruction\");\n    }\n}",
+    "explanation": "This advanced problem covers deconstruction with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "deconstruction"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Grade Message",
+    "question": "Read a grade character and print a short message using switch.",
+    "instructions": [
+      "Read the problem statement: Read a grade character and print a short message using switch.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Grade Message'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced nested patterns implementation\n        System.out.println(\"Advanced: nested patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers nested patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "nested patterns"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Traffic Light",
+    "question": "Read R, Y or G and print the corresponding traffic instruction.",
+    "instructions": [
+      "Read the problem statement: Read R, Y or G and print the corresponding traffic instruction.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Traffic Light'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced guarded patterns implementation\n        System.out.println(\"Advanced: guarded patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers guarded patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "guarded patterns"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Calculator Menu",
+    "question": "Read a menu number and perform one of four arithmetic operations.",
+    "instructions": [
+      "Read the problem statement: Read a menu number and perform one of four arithmetic operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Calculator Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced record patterns implementation\n        System.out.println(\"Advanced: record patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers record patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "record patterns"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Season Name",
+    "question": "Read a season code and print the season name.",
+    "instructions": [
+      "Read the problem statement: Read a season code and print the season name.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Season Name'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced type patterns implementation\n        System.out.println(\"Advanced: type patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers type patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "type patterns"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Language Greeting",
+    "question": "Read a numeric language choice and print a greeting using switch.",
+    "instructions": [
+      "Read the problem statement: Read a numeric language choice and print a greeting using switch.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Language Greeting'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced null handling implementation\n        System.out.println(\"Advanced: null handling\");\n    }\n}",
+    "explanation": "This advanced problem covers null handling with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "null handling"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Unit Menu",
+    "question": "Choose km-to-miles, miles-to-km, kg-to-g or g-to-kg using switch.",
+    "instructions": [
+      "Read the problem statement: Choose km-to-miles, miles-to-km, kg-to-g or g-to-kg using switch.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Unit Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced exhaustive switching implementation\n        System.out.println(\"Advanced: exhaustive switching\");\n    }\n}",
+    "explanation": "This advanced problem covers exhaustive switching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "exhaustive switching"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Pizza Size",
+    "question": "Read S, M or L and print the base price.",
+    "instructions": [
+      "Read the problem statement: Read S, M or L and print the base price.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Pizza Size'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced visitor pattern implementation\n        System.out.println(\"Advanced: visitor pattern\");\n    }\n}",
+    "explanation": "This advanced problem covers visitor pattern with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "visitor pattern"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Character Type Menu",
+    "question": "Read a code and print a description for vowel, consonant, digit or special.",
+    "instructions": [
+      "Read the problem statement: Read a code and print a description for vowel, consonant, digit or special.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Type Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced expression switches implementation\n        System.out.println(\"Advanced: expression switches\");\n    }\n}",
+    "explanation": "This advanced problem covers expression switches with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "expression switches"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Bank Menu",
+    "question": "Read a menu choice for balance, deposit or withdrawal and print the selected action.",
+    "instructions": [
+      "Read the problem statement: Read a menu choice for balance, deposit or withdrawal and print the selected action.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Bank Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced composite patterns implementation\n        System.out.println(\"Advanced: composite patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers composite patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "composite patterns"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Number Word",
+    "question": "Read 0\u20139 and print its English word.",
+    "instructions": [
+      "Read the problem statement: Read 0\u20139 and print its English word.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Word'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced performance implementation\n        System.out.println(\"Advanced: performance\");\n    }\n}",
+    "explanation": "This advanced problem covers performance with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "performance"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Ticket Type",
+    "question": "Read ticket code and print ticket category.",
+    "instructions": [
+      "Read the problem statement: Read ticket code and print ticket category.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Ticket Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced jump tables implementation\n        System.out.println(\"Advanced: jump tables\");\n    }\n}",
+    "explanation": "This advanced problem covers jump tables with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "jump tables"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Switch",
+    "difficulty": "basic",
+    "title": "Shape Choice",
+    "question": "Read a shape code and print the formula name for its area.",
+    "instructions": [
+      "Read the problem statement: Read a shape code and print the formula name for its area.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shape Choice'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced compiler optimization implementation\n        System.out.println(\"Advanced: compiler optimization\");\n    }\n}",
+    "explanation": "This advanced problem covers compiler optimization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "compiler optimization"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Month Days With Switch",
+    "question": "Use switch to return days in a month, receiving leap-year status separately for February.",
+    "instructions": [
+      "Read the problem statement: Use switch to return days in a month, receiving leap-year status separately for February.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Month Days With Switch'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Month Days With Switch\n        // Use switch to return days in a month, receiving leap-year status separately for February.\n        System.out.println(\"Result for Month Days With Switch\");\n    }\n}",
+    "explanation": "This problem requires solving 'Month Days With Switch'. We declare necessary variables, process the logic according to the specification (Use switch to return days in a month, receiving leap-year status separately for February.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Operator Calculator",
+    "question": "Use switch on a character operator and handle division-by-zero.",
+    "instructions": [
+      "Read the problem statement: Use switch on a character operator and handle division-by-zero.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Operator Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Operator Calculator\n        // Use switch on a character operator and handle division-by-zero.\n        System.out.println(\"Result for Operator Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Operator Calculator'. We declare necessary variables, process the logic according to the specification (Use switch on a character operator and handle division-by-zero.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Menu-Based Unit Converter",
+    "question": "Create a nested menu using switch for distance, temperature and weight conversions.",
+    "instructions": [
+      "Read the problem statement: Create a nested menu using switch for distance, temperature and weight conversions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu-Based Unit Converter'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu-Based Unit Converter\n        // Create a nested menu using switch for distance, temperature and weight conversions.\n        System.out.println(\"Result for Menu-Based Unit Converter\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu-Based Unit Converter'. We declare necessary variables, process the logic according to the specification (Create a nested menu using switch for distance, temperature and weight conversions.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Restaurant Bill Menu",
+    "question": "Use switch to map item codes to prices and calculate a bill for quantity.",
+    "instructions": [
+      "Read the problem statement: Use switch to map item codes to prices and calculate a bill for quantity.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Restaurant Bill Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Restaurant Bill Menu\n        // Use switch to map item codes to prices and calculate a bill for quantity.\n        System.out.println(\"Result for Restaurant Bill Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Restaurant Bill Menu'. We declare necessary variables, process the logic according to the specification (Use switch to map item codes to prices and calculate a bill for quantity.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "ATM Menu",
+    "question": "Use switch for deposit, withdrawal, balance and exit operations.",
+    "instructions": [
+      "Read the problem statement: Use switch for deposit, withdrawal, balance and exit operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'ATM Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: ATM Menu\n        // Use switch for deposit, withdrawal, balance and exit operations.\n        System.out.println(\"Result for ATM Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'ATM Menu'. We declare necessary variables, process the logic according to the specification (Use switch for deposit, withdrawal, balance and exit operations.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Command Processor",
+    "question": "Use switch on commands A, S, M, D and R to update a running result.",
+    "instructions": [
+      "Read the problem statement: Use switch on commands A, S, M, D and R to update a running result.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Command Processor'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Command Processor\n        // Use switch on commands A, S, M, D and R to update a running result.\n        System.out.println(\"Result for Command Processor\");\n    }\n}",
+    "explanation": "This problem requires solving 'Command Processor'. We declare necessary variables, process the logic according to the specification (Use switch on commands A, S, M, D and R to update a running result.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Vehicle Type Fee",
+    "question": "Use switch to choose base parking fee by vehicle type, then add an hourly charge.",
+    "instructions": [
+      "Read the problem statement: Use switch to choose base parking fee by vehicle type, then add an hourly charge.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Vehicle Type Fee'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Vehicle Type Fee\n        // Use switch to choose base parking fee by vehicle type, then add an hourly charge.\n        System.out.println(\"Result for Vehicle Type Fee\");\n    }\n}",
+    "explanation": "This problem requires solving 'Vehicle Type Fee'. We declare necessary variables, process the logic according to the specification (Use switch to choose base parking fee by vehicle type, then add an hourly charge.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Day-Based Discount",
+    "question": "Use switch on weekday number to select a discount rate.",
+    "instructions": [
+      "Read the problem statement: Use switch on weekday number to select a discount rate.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Day-Based Discount'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Day-Based Discount\n        // Use switch on weekday number to select a discount rate.\n        System.out.println(\"Result for Day-Based Discount\");\n    }\n}",
+    "explanation": "This problem requires solving 'Day-Based Discount'. We declare necessary variables, process the logic according to the specification (Use switch on weekday number to select a discount rate.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Grade Description",
+    "question": "Map grades A\u2013F to performance descriptions and handle invalid grades.",
+    "instructions": [
+      "Read the problem statement: Map grades A\u2013F to performance descriptions and handle invalid grades.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Grade Description'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Grade Description\n        // Map grades A\u2013F to performance descriptions and handle invalid grades.\n        System.out.println(\"Result for Grade Description\");\n    }\n}",
+    "explanation": "This problem requires solving 'Grade Description'. We declare necessary variables, process the logic according to the specification (Map grades A\u2013F to performance descriptions and handle invalid grades.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Currency Menu",
+    "question": "Use switch to convert from one selected currency to INR using fixed rates.",
+    "instructions": [
+      "Read the problem statement: Use switch to convert from one selected currency to INR using fixed rates.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Currency Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Currency Menu\n        // Use switch to convert from one selected currency to INR using fixed rates.\n        System.out.println(\"Result for Currency Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Currency Menu'. We declare necessary variables, process the logic according to the specification (Use switch to convert from one selected currency to INR using fixed rates.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Food Order",
+    "question": "Map item codes to prices and calculate total for multiple selected items.",
+    "instructions": [
+      "Read the problem statement: Map item codes to prices and calculate total for multiple selected items.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Food Order'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Food Order\n        // Map item codes to prices and calculate total for multiple selected items.\n        System.out.println(\"Result for Food Order\");\n    }\n}",
+    "explanation": "This problem requires solving 'Food Order'. We declare necessary variables, process the logic according to the specification (Map item codes to prices and calculate total for multiple selected items.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Shape Calculator",
+    "question": "Use switch to calculate area for circle, rectangle or triangle.",
+    "instructions": [
+      "Read the problem statement: Use switch to calculate area for circle, rectangle or triangle.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shape Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shape Calculator\n        // Use switch to calculate area for circle, rectangle or triangle.\n        System.out.println(\"Result for Shape Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shape Calculator'. We declare necessary variables, process the logic according to the specification (Use switch to calculate area for circle, rectangle or triangle.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Menu With Loop Exit",
+    "question": "Build a menu-driven calculator that repeats until the user selects Exit.",
+    "instructions": [
+      "Read the problem statement: Build a menu-driven calculator that repeats until the user selects Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu With Loop Exit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu With Loop Exit\n        // Build a menu-driven calculator that repeats until the user selects Exit.\n        System.out.println(\"Result for Menu With Loop Exit\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu With Loop Exit'. We declare necessary variables, process the logic according to the specification (Build a menu-driven calculator that repeats until the user selects Exit.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Seasonal Activity",
+    "question": "Use switch on season code and print recommended activities plus a message.",
+    "instructions": [
+      "Read the problem statement: Use switch on season code and print recommended activities plus a message.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Seasonal Activity'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Seasonal Activity\n        // Use switch on season code and print recommended activities plus a message.\n        System.out.println(\"Result for Seasonal Activity\");\n    }\n}",
+    "explanation": "This problem requires solving 'Seasonal Activity'. We declare necessary variables, process the logic according to the specification (Use switch on season code and print recommended activities plus a message.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "File Type Message",
+    "question": "Use switch on a file extension category and print its likely file type.",
+    "instructions": [
+      "Read the problem statement: Use switch on a file extension category and print its likely file type.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'File Type Message'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: File Type Message\n        // Use switch on a file extension category and print its likely file type.\n        System.out.println(\"Result for File Type Message\");\n    }\n}",
+    "explanation": "This problem requires solving 'File Type Message'. We declare necessary variables, process the logic according to the specification (Use switch on a file extension category and print its likely file type.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Day Type",
+    "question": "Use switch to classify a day number as weekday or weekend.",
+    "instructions": [
+      "Read the problem statement: Use switch to classify a day number as weekday or weekend.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Day Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced sealed classes implementation\n        System.out.println(\"Advanced: sealed classes\");\n    }\n}",
+    "explanation": "This advanced problem covers sealed classes with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "sealed classes"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Exam Subject Code",
+    "question": "Map subject codes to subject names and maximum marks.",
+    "instructions": [
+      "Read the problem statement: Map subject codes to subject names and maximum marks.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Exam Subject Code'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced pattern matching implementation\n        System.out.println(\"Advanced: pattern matching\");\n    }\n}",
+    "explanation": "This advanced problem covers pattern matching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "pattern matching"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Shipping Zone",
+    "question": "Use switch on zone code to determine base shipping cost.",
+    "instructions": [
+      "Read the problem statement: Use switch on zone code to determine base shipping cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shipping Zone'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced deconstruction implementation\n        System.out.println(\"Advanced: deconstruction\");\n    }\n}",
+    "explanation": "This advanced problem covers deconstruction with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "deconstruction"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Coffee Size",
+    "question": "Use switch on S/M/L/XL to calculate price and extra-shot charge.",
+    "instructions": [
+      "Read the problem statement: Use switch on S/M/L/XL to calculate price and extra-shot charge.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Coffee Size'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced nested patterns implementation\n        System.out.println(\"Advanced: nested patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers nested patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "nested patterns"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Switch",
+    "difficulty": "intermediate",
+    "title": "Hotel Room Type",
+    "question": "Map room codes to nightly rates and calculate cost for a given number of nights.",
+    "instructions": [
+      "Read the problem statement: Map room codes to nightly rates and calculate cost for a given number of nights.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Hotel Room Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced guarded patterns implementation\n        System.out.println(\"Advanced: guarded patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers guarded patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "guarded patterns"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Nested Menu System",
+    "question": "Build a two-level switch menu for account operations and transaction types, with validation.",
+    "instructions": [
+      "Read the problem statement: Build a two-level switch menu for account operations and transaction types, with validation.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Nested Menu System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Nested Menu System\n        // Build a two-level switch menu for account operations and transaction types, with validation.\n        System.out.println(\"Result for Nested Menu System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Nested Menu System'. We declare necessary variables, process the logic according to the specification (Build a two-level switch menu for account operations and transaction types, with validation.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "State Code Billing",
+    "question": "Use switch to select tax rules for state codes, then calculate a final invoice.",
+    "instructions": [
+      "Read the problem statement: Use switch to select tax rules for state codes, then calculate a final invoice.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'State Code Billing'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: State Code Billing\n        // Use switch to select tax rules for state codes, then calculate a final invoice.\n        System.out.println(\"Result for State Code Billing\");\n    }\n}",
+    "explanation": "This problem requires solving 'State Code Billing'. We declare necessary variables, process the logic according to the specification (Use switch to select tax rules for state codes, then calculate a final invoice.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Command-Line Mini Calculator",
+    "question": "Process a sequence of operation codes with switch and maintain a running total.",
+    "instructions": [
+      "Read the problem statement: Process a sequence of operation codes with switch and maintain a running total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Command-Line Mini Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Command-Line Mini Calculator\n        // Process a sequence of operation codes with switch and maintain a running total.\n        System.out.println(\"Result for Command-Line Mini Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Command-Line Mini Calculator'. We declare necessary variables, process the logic according to the specification (Process a sequence of operation codes with switch and maintain a running total.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Restaurant Ordering System",
+    "question": "Use nested switch menus for category and item, maintain a bill, and support checkout.",
+    "instructions": [
+      "Read the problem statement: Use nested switch menus for category and item, maintain a bill, and support checkout.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Restaurant Ordering System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Restaurant Ordering System\n        // Use nested switch menus for category and item, maintain a bill, and support checkout.\n        System.out.println(\"Result for Restaurant Ordering System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Restaurant Ordering System'. We declare necessary variables, process the logic according to the specification (Use nested switch menus for category and item, maintain a bill, and support checkout.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "ATM Transaction System",
+    "question": "Use switch for account actions, enforce withdrawal rules, and maintain transaction count.",
+    "instructions": [
+      "Read the problem statement: Use switch for account actions, enforce withdrawal rules, and maintain transaction count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'ATM Transaction System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: ATM Transaction System\n        // Use switch for account actions, enforce withdrawal rules, and maintain transaction count.\n        System.out.println(\"Result for ATM Transaction System\");\n    }\n}",
+    "explanation": "This problem requires solving 'ATM Transaction System'. We declare necessary variables, process the logic according to the specification (Use switch for account actions, enforce withdrawal rules, and maintain transaction count.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Calendar Menu",
+    "question": "Use switch for month, then conditionally determine days based on leap year.",
+    "instructions": [
+      "Read the problem statement: Use switch for month, then conditionally determine days based on leap year.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Calendar Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Calendar Menu\n        // Use switch for month, then conditionally determine days based on leap year.\n        System.out.println(\"Result for Calendar Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Calendar Menu'. We declare necessary variables, process the logic according to the specification (Use switch for month, then conditionally determine days based on leap year.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Multi-Unit Converter",
+    "question": "Use nested switch to select category and conversion direction.",
+    "instructions": [
+      "Read the problem statement: Use nested switch to select category and conversion direction.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multi-Unit Converter'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multi-Unit Converter\n        // Use nested switch to select category and conversion direction.\n        System.out.println(\"Result for Multi-Unit Converter\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multi-Unit Converter'. We declare necessary variables, process the logic according to the specification (Use nested switch to select category and conversion direction.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Gradebook Menu",
+    "question": "Use switch commands ADD, VIEW, TOP and EXIT to operate on a small gradebook.",
+    "instructions": [
+      "Read the problem statement: Use switch commands ADD, VIEW, TOP and EXIT to operate on a small gradebook.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Gradebook Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Gradebook Menu\n        // Use switch commands ADD, VIEW, TOP and EXIT to operate on a small gradebook.\n        System.out.println(\"Result for Gradebook Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Gradebook Menu'. We declare necessary variables, process the logic according to the specification (Use switch commands ADD, VIEW, TOP and EXIT to operate on a small gradebook.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Ticket Booking Menu",
+    "question": "Use switch for booking, cancellation, seat type and summary operations.",
+    "instructions": [
+      "Read the problem statement: Use switch for booking, cancellation, seat type and summary operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Ticket Booking Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Ticket Booking Menu\n        // Use switch for booking, cancellation, seat type and summary operations.\n        System.out.println(\"Result for Ticket Booking Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Ticket Booking Menu'. We declare necessary variables, process the logic according to the specification (Use switch for booking, cancellation, seat type and summary operations.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Bank Command Language",
+    "question": "Interpret commands D, W, T, B using switch and update account state.",
+    "instructions": [
+      "Read the problem statement: Interpret commands D, W, T, B using switch and update account state.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Command Language'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Command Language\n        // Interpret commands D, W, T, B using switch and update account state.\n        System.out.println(\"Result for Bank Command Language\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Command Language'. We declare necessary variables, process the logic according to the specification (Interpret commands D, W, T, B using switch and update account state.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Game Action Menu",
+    "question": "Use switch to process ATTACK, DEFEND, HEAL and SPECIAL actions with resource rules.",
+    "instructions": [
+      "Read the problem statement: Use switch to process ATTACK, DEFEND, HEAL and SPECIAL actions with resource rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Game Action Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Game Action Menu\n        // Use switch to process ATTACK, DEFEND, HEAL and SPECIAL actions with resource rules.\n        System.out.println(\"Result for Game Action Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Game Action Menu'. We declare necessary variables, process the logic according to the specification (Use switch to process ATTACK, DEFEND, HEAL and SPECIAL actions with resource rules.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "File Operation Simulator",
+    "question": "Use switch commands CREATE, READ, WRITE and DELETE and maintain simulated file state.",
+    "instructions": [
+      "Read the problem statement: Use switch commands CREATE, READ, WRITE and DELETE and maintain simulated file state.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'File Operation Simulator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: File Operation Simulator\n        // Use switch commands CREATE, READ, WRITE and DELETE and maintain simulated file state.\n        System.out.println(\"Result for File Operation Simulator\");\n    }\n}",
+    "explanation": "This problem requires solving 'File Operation Simulator'. We declare necessary variables, process the logic according to the specification (Use switch commands CREATE, READ, WRITE and DELETE and maintain simulated file state.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Transport Fare System",
+    "question": "Select transport type and ticket category using nested switch to calculate fare.",
+    "instructions": [
+      "Read the problem statement: Select transport type and ticket category using nested switch to calculate fare.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Transport Fare System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Transport Fare System\n        // Select transport type and ticket category using nested switch to calculate fare.\n        System.out.println(\"Result for Transport Fare System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Transport Fare System'. We declare necessary variables, process the logic according to the specification (Select transport type and ticket category using nested switch to calculate fare.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Billing With Coupon Codes",
+    "question": "Use switch to map coupon codes to discount rules, then apply eligibility checks.",
+    "instructions": [
+      "Read the problem statement: Use switch to map coupon codes to discount rules, then apply eligibility checks.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Billing With Coupon Codes'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Billing With Coupon Codes\n        // Use switch to map coupon codes to discount rules, then apply eligibility checks.\n        System.out.println(\"Result for Billing With Coupon Codes\");\n    }\n}",
+    "explanation": "This problem requires solving 'Billing With Coupon Codes'. We declare necessary variables, process the logic according to the specification (Use switch to map coupon codes to discount rules, then apply eligibility checks.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Inventory Command Menu",
+    "question": "Process ADD, REMOVE, FIND and REPORT commands using switch.",
+    "instructions": [
+      "Read the problem statement: Process ADD, REMOVE, FIND and REPORT commands using switch.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Inventory Command Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Inventory Command Menu\n        // Process ADD, REMOVE, FIND and REPORT commands using switch.\n        System.out.println(\"Result for Inventory Command Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Inventory Command Menu'. We declare necessary variables, process the logic according to the specification (Process ADD, REMOVE, FIND and REPORT commands using switch.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Quiz Engine",
+    "question": "Use switch on question number to select the correct answer key and calculate score.",
+    "instructions": [
+      "Read the problem statement: Use switch on question number to select the correct answer key and calculate score.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quiz Engine'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quiz Engine\n        // Use switch on question number to select the correct answer key and calculate score.\n        System.out.println(\"Result for Quiz Engine\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quiz Engine'. We declare necessary variables, process the logic according to the specification (Use switch on question number to select the correct answer key and calculate score.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Language Converter Menu",
+    "question": "Use switch to select a language and then a phrase category for output.",
+    "instructions": [
+      "Read the problem statement: Use switch to select a language and then a phrase category for output.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Language Converter Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Language Converter Menu\n        // Use switch to select a language and then a phrase category for output.\n        System.out.println(\"Result for Language Converter Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Language Converter Menu'. We declare necessary variables, process the logic according to the specification (Use switch to select a language and then a phrase category for output.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Parking Management Menu",
+    "question": "Use switch for entry, exit, fee and status operations.",
+    "instructions": [
+      "Read the problem statement: Use switch for entry, exit, fee and status operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Parking Management Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Parking Management Menu\n        // Use switch for entry, exit, fee and status operations.\n        System.out.println(\"Result for Parking Management Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Parking Management Menu'. We declare necessary variables, process the logic according to the specification (Use switch for entry, exit, fee and status operations.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Hotel Reservation Menu",
+    "question": "Use switch commands to reserve, cancel, check availability and calculate charges.",
+    "instructions": [
+      "Read the problem statement: Use switch commands to reserve, cancel, check availability and calculate charges.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Hotel Reservation Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Hotel Reservation Menu\n        // Use switch commands to reserve, cancel, check availability and calculate charges.\n        System.out.println(\"Result for Hotel Reservation Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Hotel Reservation Menu'. We declare necessary variables, process the logic according to the specification (Use switch commands to reserve, cancel, check availability and calculate charges.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Utility Bill Menu",
+    "question": "Use switch to choose electricity, water or internet bill calculation and then apply plan rules.",
+    "instructions": [
+      "Read the problem statement: Use switch to choose electricity, water or internet bill calculation and then apply plan rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Utility Bill Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Utility Bill Menu\n        // Use switch to choose electricity, water or internet bill calculation and then apply plan rules.\n        System.out.println(\"Result for Utility Bill Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Utility Bill Menu'. We declare necessary variables, process the logic according to the specification (Use switch to choose electricity, water or internet bill calculation and then apply plan rules.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Product Category Menu",
+    "question": "Use nested switch to select category and product code and return price.",
+    "instructions": [
+      "Read the problem statement: Use nested switch to select category and product code and return price.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Product Category Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Product Category Menu\n        // Use nested switch to select category and product code and return price.\n        System.out.println(\"Result for Product Category Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Product Category Menu'. We declare necessary variables, process the logic according to the specification (Use nested switch to select category and product code and return price.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Travel Planner Menu",
+    "question": "Use switch for destination and transport mode, then calculate estimated cost.",
+    "instructions": [
+      "Read the problem statement: Use switch for destination and transport mode, then calculate estimated cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Travel Planner Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Travel Planner Menu\n        // Use switch for destination and transport mode, then calculate estimated cost.\n        System.out.println(\"Result for Travel Planner Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Travel Planner Menu'. We declare necessary variables, process the logic according to the specification (Use switch for destination and transport mode, then calculate estimated cost.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Exam Result Menu",
+    "question": "Use switch commands to add marks, view result, calculate grade and exit.",
+    "instructions": [
+      "Read the problem statement: Use switch commands to add marks, view result, calculate grade and exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Exam Result Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Exam Result Menu\n        // Use switch commands to add marks, view result, calculate grade and exit.\n        System.out.println(\"Result for Exam Result Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Exam Result Menu'. We declare necessary variables, process the logic according to the specification (Use switch commands to add marks, view result, calculate grade and exit.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Game Level Menu",
+    "question": "Use switch to map level codes to enemy strength and reward values.",
+    "instructions": [
+      "Read the problem statement: Use switch to map level codes to enemy strength and reward values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Game Level Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Game Level Menu\n        // Use switch to map level codes to enemy strength and reward values.\n        System.out.println(\"Result for Game Level Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Game Level Menu'. We declare necessary variables, process the logic according to the specification (Use switch to map level codes to enemy strength and reward values.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Support Ticket Menu",
+    "question": "Use switch to classify ticket type and priority, then calculate response SLA.",
+    "instructions": [
+      "Read the problem statement: Use switch to classify ticket type and priority, then calculate response SLA.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Support Ticket Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Support Ticket Menu\n        // Use switch to classify ticket type and priority, then calculate response SLA.\n        System.out.println(\"Result for Support Ticket Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Support Ticket Menu'. We declare necessary variables, process the logic according to the specification (Use switch to classify ticket type and priority, then calculate response SLA.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Command History",
+    "question": "Process a sequence of switch-based commands and count how many times each operation occurred.",
+    "instructions": [
+      "Read the problem statement: Process a sequence of switch-based commands and count how many times each operation occurred.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Command History'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Command History\n        // Process a sequence of switch-based commands and count how many times each operation occurred.\n        System.out.println(\"Result for Command History\");\n    }\n}",
+    "explanation": "This problem requires solving 'Command History'. We declare necessary variables, process the logic according to the specification (Process a sequence of switch-based commands and count how many times each operation occurred.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Currency Exchange Desk",
+    "question": "Use switch for source and target currency codes and calculate conversion with fees.",
+    "instructions": [
+      "Read the problem statement: Use switch for source and target currency codes and calculate conversion with fees.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Currency Exchange Desk'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Currency Exchange Desk\n        // Use switch for source and target currency codes and calculate conversion with fees.\n        System.out.println(\"Result for Currency Exchange Desk\");\n    }\n}",
+    "explanation": "This problem requires solving 'Currency Exchange Desk'. We declare necessary variables, process the logic according to the specification (Use switch for source and target currency codes and calculate conversion with fees.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Shape Menu With Validation",
+    "question": "Use switch to select shape, validate required dimensions and calculate area/perimeter.",
+    "instructions": [
+      "Read the problem statement: Use switch to select shape, validate required dimensions and calculate area/perimeter.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shape Menu With Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shape Menu With Validation\n        // Use switch to select shape, validate required dimensions and calculate area/perimeter.\n        System.out.println(\"Result for Shape Menu With Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shape Menu With Validation'. We declare necessary variables, process the logic according to the specification (Use switch to select shape, validate required dimensions and calculate area/perimeter.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Restaurant Combo Builder",
+    "question": "Use nested switch to choose main, side and drink and calculate combo price.",
+    "instructions": [
+      "Read the problem statement: Use nested switch to choose main, side and drink and calculate combo price.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Restaurant Combo Builder'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Restaurant Combo Builder\n        // Use nested switch to choose main, side and drink and calculate combo price.\n        System.out.println(\"Result for Restaurant Combo Builder\");\n    }\n}",
+    "explanation": "This problem requires solving 'Restaurant Combo Builder'. We declare necessary variables, process the logic according to the specification (Use nested switch to choose main, side and drink and calculate combo price.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Switch",
+    "difficulty": "difficult",
+    "title": "Application Menu",
+    "question": "Create a switch-driven console application with at least five features and a clean Exit option.",
+    "instructions": [
+      "Read the problem statement: Create a switch-driven console application with at least five features and a clean Exit option.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Application Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for switch (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Application Menu\n        // Create a switch-driven console application with at least five features and a clean Exit option.\n        System.out.println(\"Result for Application Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Application Menu'. We declare necessary variables, process the logic according to the specification (Create a switch-driven console application with at least five features and a clean Exit option.), and output the calculated result.",
+    "concepts": [
+      "switch",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

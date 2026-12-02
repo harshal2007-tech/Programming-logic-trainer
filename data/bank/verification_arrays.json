@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T05:01:11.465Z",
+ "files": {
+  "cpp/arrays.json": {
+   "topic": "cpp-arrays",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-arrays-l1-01-average",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-02-range",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-03-even-index-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-04-absolute-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-05-alternating-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-06-first-negative-index",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-07-above-average",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l1-08-missing-number",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-01-prefix-sums",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-02-adjacent-differences",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-03-palindrome",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-04-first-peak",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-05-delete-at-position",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-06-matrix-diagonal",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l2-07-matrix-row-maxima",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l3-01-merge-sorted",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l3-02-kadane",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l3-03-equilibrium-index",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l3-04-transpose",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-arrays-l3-05-inversions",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}

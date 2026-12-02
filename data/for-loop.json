@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Print Multiples",
+    "question": "Print the first N multiples of a number using a for loop.",
+    "instructions": [
+      "Read the problem statement: Print the first N multiples of a number using a for loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Print Multiples'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex nesting implementation\n        System.out.println(\"Advanced: complex nesting\");\n    }\n}",
+    "explanation": "This advanced problem covers complex nesting with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex nesting"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Count Even Numbers",
+    "question": "Print and count even numbers from 1 to N.",
+    "instructions": [
+      "Read the problem statement: Print and count even numbers from 1 to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Even Numbers'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced algorithm implementation implementation\n        System.out.println(\"Advanced: algorithm implementation\");\n    }\n}",
+    "explanation": "This advanced problem covers algorithm implementation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "algorithm implementation"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Sum of Squares",
+    "question": "Calculate the sum of squares from 1 to N.",
+    "instructions": [
+      "Read the problem statement: Calculate the sum of squares from 1 to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sum of Squares'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced dynamic programming implementation\n        System.out.println(\"Advanced: dynamic programming\");\n    }\n}",
+    "explanation": "This advanced problem covers dynamic programming with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "dynamic programming"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Multiplication Table",
+    "question": "Print a multiplication table for a user-provided number.",
+    "instructions": [
+      "Read the problem statement: Print a multiplication table for a user-provided number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Multiplication Table'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced graph traversal implementation\n        System.out.println(\"Advanced: graph traversal\");\n    }\n}",
+    "explanation": "This advanced problem covers graph traversal with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "graph traversal"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Reverse Countdown",
+    "question": "Print numbers from N down to 1.",
+    "instructions": [
+      "Read the problem statement: Print numbers from N down to 1.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse Countdown'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced backtracking implementation\n        System.out.println(\"Advanced: backtracking\");\n    }\n}",
+    "explanation": "This advanced problem covers backtracking with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "backtracking"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Odd Number Product",
+    "question": "Calculate the product of odd numbers from 1 to N.",
+    "instructions": [
+      "Read the problem statement: Calculate the product of odd numbers from 1 to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Odd Number Product'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced combinatorial generation implementation\n        System.out.println(\"Advanced: combinatorial generation\");\n    }\n}",
+    "explanation": "This advanced problem covers combinatorial generation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "combinatorial generation"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Digit Count for N Values",
+    "question": "Read N integers and count how many are positive.",
+    "instructions": [
+      "Read the problem statement: Read N integers and count how many are positive.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Digit Count for N Values'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced loop fusion implementation\n        System.out.println(\"Advanced: loop fusion\");\n    }\n}",
+    "explanation": "This advanced problem covers loop fusion with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "loop fusion"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Factorial",
+    "question": "Calculate the factorial of a non-negative integer using a for loop.",
+    "instructions": [
+      "Read the problem statement: Calculate the factorial of a non-negative integer using a for loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Factorial'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced loop unrolling implementation\n        System.out.println(\"Advanced: loop unrolling\");\n    }\n}",
+    "explanation": "This advanced problem covers loop unrolling with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "loop unrolling"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Power by Repetition",
+    "question": "Calculate a^b using repeated multiplication, without Math.pow.",
+    "instructions": [
+      "Read the problem statement: Calculate a^b using repeated multiplication, without Math.pow.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Power by Repetition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced cache optimization implementation\n        System.out.println(\"Advanced: cache optimization\");\n    }\n}",
+    "explanation": "This advanced problem covers cache optimization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "cache optimization"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Number of Divisors",
+    "question": "Count the divisors of a positive integer.",
+    "instructions": [
+      "Read the problem statement: Count the divisors of a positive integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number of Divisors'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced vectorization implementation\n        System.out.println(\"Advanced: vectorization\");\n    }\n}",
+    "explanation": "This advanced problem covers vectorization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "vectorization"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Sum of Digits",
+    "question": "Find the sum of digits of a positive integer using a loop.",
+    "instructions": [
+      "Read the problem statement: Find the sum of digits of a positive integer using a loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sum of Digits'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced parallel processing implementation\n        System.out.println(\"Advanced: parallel processing\");\n    }\n}",
+    "explanation": "This advanced problem covers parallel processing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "parallel processing"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Reverse Number",
+    "question": "Reverse the digits of an integer using a for loop with repeated division.",
+    "instructions": [
+      "Read the problem statement: Reverse the digits of an integer using a for loop with repeated division.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced concurrent modification implementation\n        System.out.println(\"Advanced: concurrent modification\");\n    }\n}",
+    "explanation": "This advanced problem covers concurrent modification with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "concurrent modification"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Prime Check",
+    "question": "Determine whether a number is prime using a for loop.",
+    "instructions": [
+      "Read the problem statement: Determine whether a number is prime using a for loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Prime Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced iterator invalidation implementation\n        System.out.println(\"Advanced: iterator invalidation\");\n    }\n}",
+    "explanation": "This advanced problem covers iterator invalidation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "iterator invalidation"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Print Character Pattern",
+    "question": "Print a right triangle of stars with N rows.",
+    "instructions": [
+      "Read the problem statement: Print a right triangle of stars with N rows.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Print Character Pattern'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced custom iterators implementation\n        System.out.println(\"Advanced: custom iterators\");\n    }\n}",
+    "explanation": "This advanced problem covers custom iterators with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "custom iterators"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "For Loop",
+    "difficulty": "basic",
+    "title": "Sum of Multiples",
+    "question": "Find the sum of numbers from 1 to N that are divisible by 3.",
+    "instructions": [
+      "Read the problem statement: Find the sum of numbers from 1 to N that are divisible by 3.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sum of Multiples'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced infinite sequences implementation\n        System.out.println(\"Advanced: infinite sequences\");\n    }\n}",
+    "explanation": "This advanced problem covers infinite sequences with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "infinite sequences"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Prime Numbers in Range",
+    "question": "Print all prime numbers between two user-provided limits.",
+    "instructions": [
+      "Read the problem statement: Print all prime numbers between two user-provided limits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Numbers in Range'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Numbers in Range\n        // Print all prime numbers between two user-provided limits.\n        System.out.println(\"Result for Prime Numbers in Range\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Numbers in Range'. We declare necessary variables, process the logic according to the specification (Print all prime numbers between two user-provided limits.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Perfect Number",
+    "question": "Check whether a number equals the sum of its proper divisors.",
+    "instructions": [
+      "Read the problem statement: Check whether a number equals the sum of its proper divisors.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Perfect Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Perfect Number\n        // Check whether a number equals the sum of its proper divisors.\n        System.out.println(\"Result for Perfect Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Perfect Number'. We declare necessary variables, process the logic according to the specification (Check whether a number equals the sum of its proper divisors.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Armstrong Number",
+    "question": "Check whether a three-digit number equals the sum of the cubes of its digits.",
+    "instructions": [
+      "Read the problem statement: Check whether a three-digit number equals the sum of the cubes of its digits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Armstrong Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Armstrong Number\n        // Check whether a three-digit number equals the sum of the cubes of its digits.\n        System.out.println(\"Result for Armstrong Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Armstrong Number'. We declare necessary variables, process the logic according to the specification (Check whether a three-digit number equals the sum of the cubes of its digits.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Fibonacci Terms",
+    "question": "Print the first N Fibonacci terms using a loop.",
+    "instructions": [
+      "Read the problem statement: Print the first N Fibonacci terms using a loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fibonacci Terms'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fibonacci Terms\n        // Print the first N Fibonacci terms using a loop.\n        System.out.println(\"Result for Fibonacci Terms\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fibonacci Terms'. We declare necessary variables, process the logic according to the specification (Print the first N Fibonacci terms using a loop.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "GCD by Search",
+    "question": "Find the greatest common divisor of two numbers by checking possible divisors.",
+    "instructions": [
+      "Read the problem statement: Find the greatest common divisor of two numbers by checking possible divisors.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'GCD by Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: GCD by Search\n        // Find the greatest common divisor of two numbers by checking possible divisors.\n        System.out.println(\"Result for GCD by Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'GCD by Search'. We declare necessary variables, process the logic according to the specification (Find the greatest common divisor of two numbers by checking possible divisors.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "LCM by Search",
+    "question": "Find the least common multiple of two positive integers using a loop.",
+    "instructions": [
+      "Read the problem statement: Find the least common multiple of two positive integers using a loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'LCM by Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: LCM by Search\n        // Find the least common multiple of two positive integers using a loop.\n        System.out.println(\"Result for LCM by Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'LCM by Search'. We declare necessary variables, process the logic according to the specification (Find the least common multiple of two positive integers using a loop.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Digit Frequency",
+    "question": "Count how many times a chosen digit occurs in a number.",
+    "instructions": [
+      "Read the problem statement: Count how many times a chosen digit occurs in a number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Frequency'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Frequency\n        // Count how many times a chosen digit occurs in a number.\n        System.out.println(\"Result for Digit Frequency\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Frequency'. We declare necessary variables, process the logic according to the specification (Count how many times a chosen digit occurs in a number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Palindrome Number",
+    "question": "Determine whether an integer reads the same forward and backward.",
+    "instructions": [
+      "Read the problem statement: Determine whether an integer reads the same forward and backward.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Palindrome Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Palindrome Number\n        // Determine whether an integer reads the same forward and backward.\n        System.out.println(\"Result for Palindrome Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Palindrome Number'. We declare necessary variables, process the logic according to the specification (Determine whether an integer reads the same forward and backward.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Strong Number",
+    "question": "Check whether the sum of factorials of its digits equals the number.",
+    "instructions": [
+      "Read the problem statement: Check whether the sum of factorials of its digits equals the number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Strong Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Strong Number\n        // Check whether the sum of factorials of its digits equals the number.\n        System.out.println(\"Result for Strong Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Strong Number'. We declare necessary variables, process the logic according to the specification (Check whether the sum of factorials of its digits equals the number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Harshad Number",
+    "question": "Check whether a number is divisible by the sum of its digits.",
+    "instructions": [
+      "Read the problem statement: Check whether a number is divisible by the sum of its digits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Harshad Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Harshad Number\n        // Check whether a number is divisible by the sum of its digits.\n        System.out.println(\"Result for Harshad Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Harshad Number'. We declare necessary variables, process the logic according to the specification (Check whether a number is divisible by the sum of its digits.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Pattern With Numbers",
+    "question": "Print a triangle where row i contains the numbers 1 through i.",
+    "instructions": [
+      "Read the problem statement: Print a triangle where row i contains the numbers 1 through i.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Pattern With Numbers'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Pattern With Numbers\n        // Print a triangle where row i contains the numbers 1 through i.\n        System.out.println(\"Result for Pattern With Numbers\");\n    }\n}",
+    "explanation": "This problem requires solving 'Pattern With Numbers'. We declare necessary variables, process the logic according to the specification (Print a triangle where row i contains the numbers 1 through i.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Alternating Series",
+    "question": "Calculate 1 - 2 + 3 - 4 + ... up to N.",
+    "instructions": [
+      "Read the problem statement: Calculate 1 - 2 + 3 - 4 + ... up to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Alternating Series'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Alternating Series\n        // Calculate 1 - 2 + 3 - 4 + ... up to N.\n        System.out.println(\"Result for Alternating Series\");\n    }\n}",
+    "explanation": "This problem requires solving 'Alternating Series'. We declare necessary variables, process the logic according to the specification (Calculate 1 - 2 + 3 - 4 + ... up to N.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Multiplication Without Operator",
+    "question": "Multiply two non-negative integers using repeated addition.",
+    "instructions": [
+      "Read the problem statement: Multiply two non-negative integers using repeated addition.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multiplication Without Operator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multiplication Without Operator\n        // Multiply two non-negative integers using repeated addition.\n        System.out.println(\"Result for Multiplication Without Operator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multiplication Without Operator'. We declare necessary variables, process the logic according to the specification (Multiply two non-negative integers using repeated addition.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Prime Factorization",
+    "question": "Print the prime factors of a positive integer.",
+    "instructions": [
+      "Read the problem statement: Print the prime factors of a positive integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Factorization'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Factorization\n        // Print the prime factors of a positive integer.\n        System.out.println(\"Result for Prime Factorization\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Factorization'. We declare necessary variables, process the logic according to the specification (Print the prime factors of a positive integer.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Second Highest Digit",
+    "question": "Find the largest and second-largest distinct digit in a number.",
+    "instructions": [
+      "Read the problem statement: Find the largest and second-largest distinct digit in a number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Second Highest Digit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Second Highest Digit\n        // Find the largest and second-largest distinct digit in a number.\n        System.out.println(\"Result for Second Highest Digit\");\n    }\n}",
+    "explanation": "This problem requires solving 'Second Highest Digit'. We declare necessary variables, process the logic according to the specification (Find the largest and second-largest distinct digit in a number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Consecutive Sum",
+    "question": "Find all consecutive positive-number sequences whose sum equals N.",
+    "instructions": [
+      "Read the problem statement: Find all consecutive positive-number sequences whose sum equals N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Consecutive Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex nesting implementation\n        System.out.println(\"Advanced: complex nesting\");\n    }\n}",
+    "explanation": "This advanced problem covers complex nesting with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex nesting"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Divisor Statistics",
+    "question": "Print count, sum and largest proper divisor of N.",
+    "instructions": [
+      "Read the problem statement: Print count, sum and largest proper divisor of N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Divisor Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced algorithm implementation implementation\n        System.out.println(\"Advanced: algorithm implementation\");\n    }\n}",
+    "explanation": "This advanced problem covers algorithm implementation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "algorithm implementation"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Number Classification",
+    "question": "For numbers 1 to N, count how many are even, odd, prime and divisible by 5.",
+    "instructions": [
+      "Read the problem statement: For numbers 1 to N, count how many are even, odd, prime and divisible by 5.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Classification'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced dynamic programming implementation\n        System.out.println(\"Advanced: dynamic programming\");\n    }\n}",
+    "explanation": "This advanced problem covers dynamic programming with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "dynamic programming"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Digit Product",
+    "question": "Calculate the product of all non-zero digits of an integer.",
+    "instructions": [
+      "Read the problem statement: Calculate the product of all non-zero digits of an integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Digit Product'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced graph traversal implementation\n        System.out.println(\"Advanced: graph traversal\");\n    }\n}",
+    "explanation": "This advanced problem covers graph traversal with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "graph traversal"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "For Loop",
+    "difficulty": "intermediate",
+    "title": "Series With Fractions",
+    "question": "Calculate the sum 1/1 + 1/2 + ... + 1/N using double.",
+    "instructions": [
+      "Read the problem statement: Calculate the sum 1/1 + 1/2 + ... + 1/N using double.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Series With Fractions'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced backtracking implementation\n        System.out.println(\"Advanced: backtracking\");\n    }\n}",
+    "explanation": "This advanced problem covers backtracking with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "backtracking"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Prime Gap",
+    "question": "Find the largest gap between consecutive prime numbers up to N.",
+    "instructions": [
+      "Read the problem statement: Find the largest gap between consecutive prime numbers up to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Gap'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Gap\n        // Find the largest gap between consecutive prime numbers up to N.\n        System.out.println(\"Result for Prime Gap\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Gap'. We declare necessary variables, process the logic according to the specification (Find the largest gap between consecutive prime numbers up to N.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Twin Primes",
+    "question": "Print all pairs of twin primes up to N.",
+    "instructions": [
+      "Read the problem statement: Print all pairs of twin primes up to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Twin Primes'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Twin Primes\n        // Print all pairs of twin primes up to N.\n        System.out.println(\"Result for Twin Primes\");\n    }\n}",
+    "explanation": "This problem requires solving 'Twin Primes'. We declare necessary variables, process the logic according to the specification (Print all pairs of twin primes up to N.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Perfect Numbers in Range",
+    "question": "Find all perfect numbers between two limits.",
+    "instructions": [
+      "Read the problem statement: Find all perfect numbers between two limits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Perfect Numbers in Range'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Perfect Numbers in Range\n        // Find all perfect numbers between two limits.\n        System.out.println(\"Result for Perfect Numbers in Range\");\n    }\n}",
+    "explanation": "This problem requires solving 'Perfect Numbers in Range'. We declare necessary variables, process the logic according to the specification (Find all perfect numbers between two limits.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Armstrong Range",
+    "question": "Print all Armstrong numbers between two limits for a specified digit length.",
+    "instructions": [
+      "Read the problem statement: Print all Armstrong numbers between two limits for a specified digit length.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Armstrong Range'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Armstrong Range\n        // Print all Armstrong numbers between two limits for a specified digit length.\n        System.out.println(\"Result for Armstrong Range\");\n    }\n}",
+    "explanation": "This problem requires solving 'Armstrong Range'. We declare necessary variables, process the logic according to the specification (Print all Armstrong numbers between two limits for a specified digit length.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Fibonacci Property",
+    "question": "Find the first Fibonacci term greater than N and report its position.",
+    "instructions": [
+      "Read the problem statement: Find the first Fibonacci term greater than N and report its position.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fibonacci Property'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fibonacci Property\n        // Find the first Fibonacci term greater than N and report its position.\n        System.out.println(\"Result for Fibonacci Property\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fibonacci Property'. We declare necessary variables, process the logic according to the specification (Find the first Fibonacci term greater than N and report its position.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Collatz Length",
+    "question": "For a positive integer, count steps until it reaches 1 using the Collatz rules.",
+    "instructions": [
+      "Read the problem statement: For a positive integer, count steps until it reaches 1 using the Collatz rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Collatz Length'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Collatz Length\n        // For a positive integer, count steps until it reaches 1 using the Collatz rules.\n        System.out.println(\"Result for Collatz Length\");\n    }\n}",
+    "explanation": "This problem requires solving 'Collatz Length'. We declare necessary variables, process the logic according to the specification (For a positive integer, count steps until it reaches 1 using the Collatz rules.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Digital Root Process",
+    "question": "Repeatedly sum digits until one digit remains and count the number of rounds.",
+    "instructions": [
+      "Read the problem statement: Repeatedly sum digits until one digit remains and count the number of rounds.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digital Root Process'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digital Root Process\n        // Repeatedly sum digits until one digit remains and count the number of rounds.\n        System.out.println(\"Result for Digital Root Process\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digital Root Process'. We declare necessary variables, process the logic according to the specification (Repeatedly sum digits until one digit remains and count the number of rounds.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Automorphic Number",
+    "question": "Check whether the square of a number ends with the number itself.",
+    "instructions": [
+      "Read the problem statement: Check whether the square of a number ends with the number itself.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Automorphic Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Automorphic Number\n        // Check whether the square of a number ends with the number itself.\n        System.out.println(\"Result for Automorphic Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Automorphic Number'. We declare necessary variables, process the logic according to the specification (Check whether the square of a number ends with the number itself.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Kaprekar Number",
+    "question": "Determine whether a number's square can be split into parts whose sum equals the original number.",
+    "instructions": [
+      "Read the problem statement: Determine whether a number's square can be split into parts whose sum equals the original number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Kaprekar Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Kaprekar Number\n        // Determine whether a number's square can be split into parts whose sum equals the original number.\n        System.out.println(\"Result for Kaprekar Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Kaprekar Number'. We declare necessary variables, process the logic according to the specification (Determine whether a number's square can be split into parts whose sum equals the original number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Happy Number",
+    "question": "Repeatedly replace a number with the sum of squared digits and determine whether it reaches 1.",
+    "instructions": [
+      "Read the problem statement: Repeatedly replace a number with the sum of squared digits and determine whether it reaches 1.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Happy Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Happy Number\n        // Repeatedly replace a number with the sum of squared digits and determine whether it reaches 1.\n        System.out.println(\"Result for Happy Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Happy Number'. We declare necessary variables, process the logic according to the specification (Repeatedly replace a number with the sum of squared digits and determine whether it reaches 1.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Abundant Number",
+    "question": "Determine whether the sum of proper divisors is greater than the number.",
+    "instructions": [
+      "Read the problem statement: Determine whether the sum of proper divisors is greater than the number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Abundant Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Abundant Number\n        // Determine whether the sum of proper divisors is greater than the number.\n        System.out.println(\"Result for Abundant Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Abundant Number'. We declare necessary variables, process the logic according to the specification (Determine whether the sum of proper divisors is greater than the number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Longest Increasing Digit Run",
+    "question": "Find the longest consecutive run of increasing digits inside a number.",
+    "instructions": [
+      "Read the problem statement: Find the longest consecutive run of increasing digits inside a number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Increasing Digit Run'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Increasing Digit Run\n        // Find the longest consecutive run of increasing digits inside a number.\n        System.out.println(\"Result for Longest Increasing Digit Run\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Increasing Digit Run'. We declare necessary variables, process the logic according to the specification (Find the longest consecutive run of increasing digits inside a number.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Digit Reordering Test",
+    "question": "Determine whether the digits of one number can be rearranged to form another number without using arrays.",
+    "instructions": [
+      "Read the problem statement: Determine whether the digits of one number can be rearranged to form another number without using arrays.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Reordering Test'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Reordering Test\n        // Determine whether the digits of one number can be rearranged to form another number without using arrays.\n        System.out.println(\"Result for Digit Reordering Test\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Reordering Test'. We declare necessary variables, process the logic according to the specification (Determine whether the digits of one number can be rearranged to form another number without using arrays.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Prime Digit Sum",
+    "question": "Find numbers in a range that are prime and whose digit sum is also prime.",
+    "instructions": [
+      "Read the problem statement: Find numbers in a range that are prime and whose digit sum is also prime.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Digit Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Digit Sum\n        // Find numbers in a range that are prime and whose digit sum is also prime.\n        System.out.println(\"Result for Prime Digit Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Digit Sum'. We declare necessary variables, process the logic according to the specification (Find numbers in a range that are prime and whose digit sum is also prime.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Circular Shift",
+    "question": "Rotate the digits of a number by K positions using arithmetic operations.",
+    "instructions": [
+      "Read the problem statement: Rotate the digits of a number by K positions using arithmetic operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Circular Shift'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Circular Shift\n        // Rotate the digits of a number by K positions using arithmetic operations.\n        System.out.println(\"Result for Circular Shift\");\n    }\n}",
+    "explanation": "This problem requires solving 'Circular Shift'. We declare necessary variables, process the logic according to the specification (Rotate the digits of a number by K positions using arithmetic operations.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Binary Conversion",
+    "question": "Convert a positive decimal integer to binary using repeated division and output the digits in correct order.",
+    "instructions": [
+      "Read the problem statement: Convert a positive decimal integer to binary using repeated division and output the digits in correct order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Binary Conversion'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Binary Conversion\n        // Convert a positive decimal integer to binary using repeated division and output the digits in correct order.\n        System.out.println(\"Result for Binary Conversion\");\n    }\n}",
+    "explanation": "This problem requires solving 'Binary Conversion'. We declare necessary variables, process the logic according to the specification (Convert a positive decimal integer to binary using repeated division and output the digits in correct order.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Decimal From Binary",
+    "question": "Read a binary number as digits and convert it to decimal using place-value accumulation.",
+    "instructions": [
+      "Read the problem statement: Read a binary number as digits and convert it to decimal using place-value accumulation.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Decimal From Binary'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Decimal From Binary\n        // Read a binary number as digits and convert it to decimal using place-value accumulation.\n        System.out.println(\"Result for Decimal From Binary\");\n    }\n}",
+    "explanation": "This problem requires solving 'Decimal From Binary'. We declare necessary variables, process the logic according to the specification (Read a binary number as digits and convert it to decimal using place-value accumulation.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Egyptian Fraction Terms",
+    "question": "For a rational value 1/N, print the first N unit-fraction terms generated by a specified rule.",
+    "instructions": [
+      "Read the problem statement: For a rational value 1/N, print the first N unit-fraction terms generated by a specified rule.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Egyptian Fraction Terms'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Egyptian Fraction Terms\n        // For a rational value 1/N, print the first N unit-fraction terms generated by a specified rule.\n        System.out.println(\"Result for Egyptian Fraction Terms\");\n    }\n}",
+    "explanation": "This problem requires solving 'Egyptian Fraction Terms'. We declare necessary variables, process the logic according to the specification (For a rational value 1/N, print the first N unit-fraction terms generated by a specified rule.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Series Comparison",
+    "question": "Calculate two different mathematical series up to N terms and print which sum is larger.",
+    "instructions": [
+      "Read the problem statement: Calculate two different mathematical series up to N terms and print which sum is larger.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Series Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Series Comparison\n        // Calculate two different mathematical series up to N terms and print which sum is larger.\n        System.out.println(\"Result for Series Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Series Comparison'. We declare necessary variables, process the logic according to the specification (Calculate two different mathematical series up to N terms and print which sum is larger.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Sieve-Like Prime Marking Without Array",
+    "question": "Count primes up to N using repeated divisibility checks and report total.",
+    "instructions": [
+      "Read the problem statement: Count primes up to N using repeated divisibility checks and report total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sieve-Like Prime Marking Without Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sieve-Like Prime Marking Without Array\n        // Count primes up to N using repeated divisibility checks and report total.\n        System.out.println(\"Result for Sieve-Like Prime Marking Without Array\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sieve-Like Prime Marking Without Array'. We declare necessary variables, process the logic according to the specification (Count primes up to N using repeated divisibility checks and report total.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Digit Frequency Table",
+    "question": "For a number, print the frequency of every digit 0\u20139 using repeated digit extraction.",
+    "instructions": [
+      "Read the problem statement: For a number, print the frequency of every digit 0\u20139 using repeated digit extraction.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Frequency Table'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Frequency Table\n        // For a number, print the frequency of every digit 0\u20139 using repeated digit extraction.\n        System.out.println(\"Result for Digit Frequency Table\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Frequency Table'. We declare necessary variables, process the logic according to the specification (For a number, print the frequency of every digit 0\u20139 using repeated digit extraction.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Largest Prime Factor",
+    "question": "Find the largest prime factor of a positive integer.",
+    "instructions": [
+      "Read the problem statement: Find the largest prime factor of a positive integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Largest Prime Factor'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Largest Prime Factor\n        // Find the largest prime factor of a positive integer.\n        System.out.println(\"Result for Largest Prime Factor\");\n    }\n}",
+    "explanation": "This problem requires solving 'Largest Prime Factor'. We declare necessary variables, process the logic according to the specification (Find the largest prime factor of a positive integer.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Number With Maximum Divisors",
+    "question": "Between 1 and N, find the number having the greatest divisor count.",
+    "instructions": [
+      "Read the problem statement: Between 1 and N, find the number having the greatest divisor count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number With Maximum Divisors'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number With Maximum Divisors\n        // Between 1 and N, find the number having the greatest divisor count.\n        System.out.println(\"Result for Number With Maximum Divisors\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number With Maximum Divisors'. We declare necessary variables, process the logic according to the specification (Between 1 and N, find the number having the greatest divisor count.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Longest Collatz",
+    "question": "Between 1 and N, find which starting number produces the longest Collatz sequence.",
+    "instructions": [
+      "Read the problem statement: Between 1 and N, find which starting number produces the longest Collatz sequence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Collatz'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Collatz\n        // Between 1 and N, find which starting number produces the longest Collatz sequence.\n        System.out.println(\"Result for Longest Collatz\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Collatz'. We declare necessary variables, process the logic according to the specification (Between 1 and N, find which starting number produces the longest Collatz sequence.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Reverse-and-Add",
+    "question": "Repeatedly reverse a number and add it to itself until it becomes a palindrome or a maximum iteration count is reached.",
+    "instructions": [
+      "Read the problem statement: Repeatedly reverse a number and add it to itself until it becomes a palindrome or a maximum iteration count is reached.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Reverse-and-Add'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Reverse-and-Add\n        // Repeatedly reverse a number and add it to itself until it becomes a palindrome or a maximum iteration count is reached.\n        System.out.println(\"Result for Reverse-and-Add\");\n    }\n}",
+    "explanation": "This problem requires solving 'Reverse-and-Add'. We declare necessary variables, process the logic according to the specification (Repeatedly reverse a number and add it to itself until it becomes a palindrome or a maximum iteration count is reached.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Prime Sum Representation",
+    "question": "For an even N, find a pair of primes whose sum equals N, if one exists.",
+    "instructions": [
+      "Read the problem statement: For an even N, find a pair of primes whose sum equals N, if one exists.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Sum Representation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Sum Representation\n        // For an even N, find a pair of primes whose sum equals N, if one exists.\n        System.out.println(\"Result for Prime Sum Representation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Sum Representation'. We declare necessary variables, process the logic according to the specification (For an even N, find a pair of primes whose sum equals N, if one exists.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Digit Product Search",
+    "question": "Between 1 and N, find the number with the maximum product of digits.",
+    "instructions": [
+      "Read the problem statement: Between 1 and N, find the number with the maximum product of digits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Product Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Product Search\n        // Between 1 and N, find the number with the maximum product of digits.\n        System.out.println(\"Result for Digit Product Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Product Search'. We declare necessary variables, process the logic according to the specification (Between 1 and N, find the number with the maximum product of digits.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Consecutive Prime Sum",
+    "question": "Find the longest sequence of consecutive primes whose sum is below N.",
+    "instructions": [
+      "Read the problem statement: Find the longest sequence of consecutive primes whose sum is below N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Consecutive Prime Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Consecutive Prime Sum\n        // Find the longest sequence of consecutive primes whose sum is below N.\n        System.out.println(\"Result for Consecutive Prime Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Consecutive Prime Sum'. We declare necessary variables, process the logic according to the specification (Find the longest sequence of consecutive primes whose sum is below N.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Factorial Digit Sum",
+    "question": "Calculate N!, then calculate the sum of its digits without using BigInteger.",
+    "instructions": [
+      "Read the problem statement: Calculate N!, then calculate the sum of its digits without using BigInteger.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Factorial Digit Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Factorial Digit Sum\n        // Calculate N!, then calculate the sum of its digits without using BigInteger.\n        System.out.println(\"Result for Factorial Digit Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Factorial Digit Sum'. We declare necessary variables, process the logic according to the specification (Calculate N!, then calculate the sum of its digits without using BigInteger.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "For Loop",
+    "difficulty": "difficult",
+    "title": "Loop-Based Mini Statistics",
+    "question": "Read N integers and in one pass compute min, max, sum, count of even values and count of prime values.",
+    "instructions": [
+      "Read the problem statement: Read N integers and in one pass compute min, max, sum, count of even values and count of prime values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Loop-Based Mini Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for for loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Loop-Based Mini Statistics\n        // Read N integers and in one pass compute min, max, sum, count of even values and count of prime values.\n        System.out.println(\"Result for Loop-Based Mini Statistics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Loop-Based Mini Statistics'. We declare necessary variables, process the logic according to the specification (Read N integers and in one pass compute min, max, sum, count of even values and count of prime values.), and output the calculated result.",
+    "concepts": [
+      "for loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

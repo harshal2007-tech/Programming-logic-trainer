@@ -1,0 +1,1827 @@
+{
+  "language": "python",
+  "topic": {
+    "id": "py-recursion",
+    "name": "Recursion",
+    "description": "Self-calling functions: vertical letter printing, even and odd number sums via recursion, digit counts, digit hunts, echo lines, prefix ladders, multiplication by repeated addition, alternating list sums, list products, power-of-two chains, recursive list flips, digital roots, recursive binary search, binomial coefficients, happy-number chasing, parenthesis balancing, sorted-list merging, Ackermann values and largest power of two.",
+    "sort_order": 12
+  },
+  "questions": [
+    {
+      "id": "py-recursion-l1-01-letters-down",
+      "title": "Letters Down",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Print every letter vertically by self-calling.",
+      "concept": "The recursive parameter marks the current position; the call advances it by one until it reaches the length.",
+      "statement": "Write a RECURSIVE function (no loops) that prints the characters of a word one per line, in order. Read one word (1-10 characters, no spaces).\n\nExample: cat prints\nc\na\nt",
+      "inputFormat": "One word.",
+      "outputFormat": "One character per line.",
+      "constraints": "Word 1-10 chars",
+      "complexity": "O(len)",
+      "starterBody": "w = input()\n\ndef show(word, i):\n    # TODO: base case i == len(word); otherwise print and recurse with i + 1\n    pass\n\nshow(w, 0)\n",
+      "examples": [
+        {
+          "input": "cat",
+          "output": "c\na\nt",
+          "explanation": "Three self-calls after the first: i grows 0, 1, 2 then stops."
+        }
+      ],
+      "tests": [
+        {
+          "input": "cat",
+          "output": "c\na\nt",
+          "hidden": false
+        },
+        {
+          "input": "hi",
+          "output": "h\ni",
+          "hidden": true
+        },
+        {
+          "input": "z",
+          "output": "z",
+          "hidden": true
+        },
+        {
+          "input": "ab",
+          "output": "a\nb",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: if i == len(word): return.",
+        "Print word[i], then call show(word, i + 1).",
+        "The first call starts the chain: show(w, 0)."
+      ],
+      "solution": {
+        "code": "w = input()\n\ndef show(word, i):\n    if i == len(word):\n        return\n    print(word[i])\n    show(word, i + 1)\n\nshow(w, 0)",
+        "explanationEn": "Each call handles exactly one character and delegates the rest; the index parameter is the progress bar.",
+        "explanationHi": "Ek call - ek letter; i badhta jaata hai, base par ruk jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings"
+      ],
+      "starterCode": "w = input()\n\ndef show(word, i):\n    # TODO: base case i == len(word); otherwise print and recurse with i + 1\n    pass\n\nshow(w, 0)\n"
+    },
+    {
+      "id": "py-recursion-l1-02-even-sum-rec",
+      "title": "Even Total By Recursion",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Sum the first n even numbers recursively.",
+      "concept": "f(n) = f(n - 1) + 2n with base f(0) = 0 - the self-call shrinks n by one each round.",
+      "statement": "Write a RECURSIVE function (no loops) returning the sum of the first n EVEN positive numbers: 2 + 4 + ... + 2n. Read n (0-30) and print: Total: <sum>\n\nExample: n=5 gives 2+4+6+8+10 = 30 - Total: 30",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Total: line.",
+      "constraints": "0 <= n <= 30",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\n\ndef even_total(k):\n    # TODO: base 0; else even_total(k - 1) + 2*k\n    pass\n\nprint('Total: ' + str(even_total(n)))\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Total: 30",
+          "explanation": "The five evens 2 through 10 total thirty."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Total: 30",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Total: 2",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Total: 56",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Total: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base: even_total(0) returns 0.",
+        "The n-th even number is 2n - add it AFTER the self-call returns.",
+        "Total = 2 + 4 + ... + 2n = n * (n + 1) sanity check."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef even_total(k):\n    if k == 0:\n        return 0\n    return even_total(k - 1) + 2 * k\n\nprint('Total: ' + str(even_total(n)))",
+        "explanationEn": "The recursion unwraps to k = 0, then stacks the evens back on as the frames return - 2k added per level.",
+        "explanationHi": "Har level 2k jodta; base zero khali total deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef even_total(k):\n    # TODO: base 0; else even_total(k - 1) + 2*k\n    pass\n\nprint('Total: ' + str(even_total(n)))\n"
+    },
+    {
+      "id": "py-recursion-l1-03-digit-count-rec",
+      "title": "Digit Count By Recursion",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Count decimal digits by halving the number.",
+      "concept": "f(n) = 1 + count(n // 10) with base n < 10 - each call strips one digit.",
+      "statement": "Write a RECURSIVE function (no loops) that counts how many decimal digits a positive integer has. Read n (1-999999) and print: Digits: <c>\n\nExample: 12345 counts 5 digits - Digits: 5",
+      "inputFormat": "One integer n (1-999999).",
+      "outputFormat": "One Digits: line.",
+      "constraints": "1 <= n <= 999999",
+      "complexity": "O(digits)",
+      "starterBody": "n = int(input())\n\ndef count_digits(k):\n    # TODO: base k < 10 returns 1; else 1 + recurse on k // 10\n    pass\n\nprint('Digits: ' + str(count_digits(n)))\n",
+      "examples": [
+        {
+          "input": "12345",
+          "output": "Digits: 5",
+          "explanation": "Five calls strip 5 // 10 five times down to a single digit."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12345",
+          "output": "Digits: 5",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Digits: 1",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Digits: 3",
+          "hidden": true
+        },
+        {
+          "input": "999999",
+          "output": "Digits: 6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Any single digit number is one digit - that is the base case.",
+        "k // 10 removes the last digit; keep counting on the rest.",
+        "Count one for the current digit IN ADDITION to the recurse."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef count_digits(k):\n    if k < 10:\n        return 1\n    return 1 + count_digits(k // 10)\n\nprint('Digits: ' + str(count_digits(n)))",
+        "explanationEn": "Each division discards a digit and contributes one to the tally when the frame returns.",
+        "explanationHi": "k // 10 se digit kate; base par ek dijiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef count_digits(k):\n    # TODO: base k < 10 returns 1; else 1 + recurse on k // 10\n    pass\n\nprint('Digits: ' + str(count_digits(n)))\n"
+    },
+    {
+      "id": "py-recursion-l1-04-odd-sum-rec",
+      "title": "Odd Stack Sum",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Sum the first n odd numbers recursively.",
+      "concept": "f(n) = f(n - 1) + (2n - 1), base f(0) = 0 - the running triangle of odds.",
+      "statement": "Write a RECURSIVE function (no loops) returning 1 + 3 + 5 + ... + (2n - 1) - the first n odd numbers. Read n (0-30) and print: Total: <sum>\n\nExample: n=5 gives 1+3+5+7+9 = 25 - Total: 25",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Total: line.",
+      "constraints": "0 <= n <= 30",
+      "complexity": "O(n)",
+      "starterBody": "n = int(input())\n\ndef odd_total(k):\n    # TODO: base 0; else odd_total(k - 1) + (2*k - 1)\n    pass\n\nprint('Total: ' + str(odd_total(n)))\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Total: 25",
+          "explanation": "The first five odds reach exactly 25 (five squared)."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Total: 25",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Total: 1",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Total: 49",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Total: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The n-th odd number is 2n - 1.",
+        "The classical identity: the sum of the first n odds equals n squared.",
+        "Base case zero returns zero - nothing to stack."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef odd_total(k):\n    if k == 0:\n        return 0\n    return odd_total(k - 1) + (2 * k - 1)\n\nprint('Total: ' + str(odd_total(n)))",
+        "explanationEn": "Self-calls accumulate one odd term per level; the unrolled result is algebraically n * n.",
+        "explanationHi": "2k-1 jodkar unroll; kuli n ka square banta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef odd_total(k):\n    # TODO: base 0; else odd_total(k - 1) + (2*k - 1)\n    pass\n\nprint('Total: ' + str(odd_total(n)))\n"
+    },
+    {
+      "id": "py-recursion-l1-05-echo-lines",
+      "title": "Echo Lines",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Repeat a printed line k times by recursion.",
+      "concept": "Each call prints one copy and decrements the counter; zero stops the chain.",
+      "statement": "Write a RECURSIVE function (no loops) that prints the given word exactly k times, one per line. Read a word (1-8 chars) and k (1-8) on one line.\n\nExample: yo with k=3 prints\nyo\nyo\nyo",
+      "inputFormat": "One line: word and k.",
+      "outputFormat": "k identical lines.",
+      "constraints": "Word 1-8 chars; k 1-8",
+      "complexity": "O(k)",
+      "starterBody": "parts = input().split()\nw = parts[0]\nk = int(parts[1])\n\ndef echo(word, left):\n    # TODO: base left == 0; else print and recurse with left - 1\n    pass\n\necho(w, k)\n",
+      "examples": [
+        {
+          "input": "yo 3",
+          "output": "yo\nyo\nyo",
+          "explanation": "Three decrements from 3 to 0."
+        }
+      ],
+      "tests": [
+        {
+          "input": "yo 3",
+          "output": "yo\nyo\nyo",
+          "hidden": false
+        },
+        {
+          "input": "go 1",
+          "output": "go",
+          "hidden": true
+        },
+        {
+          "input": "up 4",
+          "output": "up\nup\nup\nup",
+          "hidden": true
+        },
+        {
+          "input": "z 8",
+          "output": "z\nz\nz\nz\nz\nz\nz\nz",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "left == 0 is the stop sign - return immediately.",
+        "Print FIRST, then recurse with left - 1.",
+        "k = 1 prints a single line after one call."
+      ],
+      "solution": {
+        "code": "parts = input().split()\nw = parts[0]\nk = int(parts[1])\n\ndef echo(word, left):\n    if left == 0:\n        return\n    print(word)\n    echo(word, left - 1)\n\necho(w, k)",
+        "explanationEn": "The counter parameter is both the work-meter and the base-case trigger; one print per frame.",
+        "explanationHi": "Har call left ghata kar print; zero par hum."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "printing"
+      ],
+      "starterCode": "parts = input().split()\nw = parts[0]\nk = int(parts[1])\n\ndef echo(word, left):\n    # TODO: base left == 0; else print and recurse with left - 1\n    pass\n\necho(w, k)\n"
+    },
+    {
+      "id": "py-recursion-l1-06-prefix-ladder",
+      "title": "Prefix Ladder",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Grow printable prefixes by recursion.",
+      "concept": "The slice word[:i] grows as i climbs from 1 to the full length through self-calls.",
+      "statement": "Write a RECURSIVE function (no loops) that prints all PREFIXES of a word by length: first 1 char, first 2 chars, ... up to the whole word. Read one word (1-10 chars, no spaces).\n\nExample: bio prints\nb\nbi\nbio",
+      "inputFormat": "One word.",
+      "outputFormat": "One prefix per line, shortest first.",
+      "constraints": "Word 1-10 chars",
+      "complexity": "O(n^2)",
+      "starterBody": "w = input()\n\ndef ladder(word, i):\n    # TODO: base i > len(word); print word[:i], recurse i + 1\n    pass\n\nladder(w, 1)\n",
+      "examples": [
+        {
+          "input": "bio",
+          "output": "b\nbi\nbio",
+          "explanation": "Slices of length 1, 2, then 3."
+        }
+      ],
+      "tests": [
+        {
+          "input": "bio",
+          "output": "b\nbi\nbio",
+          "hidden": false
+        },
+        {
+          "input": "z",
+          "output": "z",
+          "hidden": true
+        },
+        {
+          "input": "hi",
+          "output": "h\nhi",
+          "hidden": true
+        },
+        {
+          "input": "abcd",
+          "output": "a\nab\nabc\nabcd",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start the first call at i = 1 (a one-character prefix).",
+        "Stop when i exceeds len(word).",
+        "word[:i] IS the line to print each time."
+      ],
+      "solution": {
+        "code": "w = input()\n\ndef ladder(word, i):\n    if i > len(word):\n        return\n    print(word[:i])\n    ladder(word, i + 1)\n\nladder(w, 1)",
+        "explanationEn": "The slice endpoint is the recursion meter: every frame prints a longer prefix until the word finishes itself.",
+        "explanationHi": "Har call i badha kar lamba prefix."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings"
+      ],
+      "starterCode": "w = input()\n\ndef ladder(word, i):\n    # TODO: base i > len(word); print word[:i], recurse i + 1\n    pass\n\nladder(w, 1)\n"
+    },
+    {
+      "id": "py-recursion-l1-07-times-by-add",
+      "title": "Multiply By Adding",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Recreate multiplication through recursive addition.",
+      "concept": "f(a, b) = a + f(a, b - 1) with base f(a, 0) = 0 - b counts down a stacks added.",
+      "statement": "Write a RECURSIVE function (no loops, no * multiplication of the two values) that returns a times b by adding a together b times. Read a (0-9) and b (0-9) on one line and print: Product: <p>\n\nExample: 3 4 means 3+3+3+3 = 12 - Product: 12",
+      "inputFormat": "One line: a and b.",
+      "outputFormat": "One Product: line.",
+      "constraints": "0 <= a, b <= 9",
+      "complexity": "O(b)",
+      "starterBody": "a, b = map(int, input().split())\n\ndef productions(x, times):\n    # TODO: base times == 0 returns 0; else x + productions(x, times - 1)\n    pass\n\nprint('Product: ' + str(productions(a, b)))\n",
+      "examples": [
+        {
+          "input": "3 4",
+          "output": "Product: 12",
+          "explanation": "Four additions of three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 4",
+          "output": "Product: 12",
+          "hidden": false
+        },
+        {
+          "input": "5 0",
+          "output": "Product: 0",
+          "hidden": true
+        },
+        {
+          "input": "2 7",
+          "output": "Product: 14",
+          "hidden": true
+        },
+        {
+          "input": "6 3",
+          "output": "Product: 18",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero times anything is the base case: return 0.",
+        "times - 1 keeps the countdown; add a per level.",
+        "a = 0 simply stacks zeros."
+      ],
+      "solution": {
+        "code": "a, b = map(int, input().split())\n\ndef productions(x, times):\n    if times == 0:\n        return 0\n    return x + productions(x, times - 1)\n\nprint('Product: ' + str(productions(a, b)))",
+        "explanationEn": "Multiplication unrolled into additions: one term per recursive frame until the counter empties.",
+        "explanationHi": "Har level a jod te; times zero par 0."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "a, b = map(int, input().split())\n\ndef productions(x, times):\n    # TODO: base times == 0 returns 0; else x + productions(x, times - 1)\n    pass\n\nprint('Product: ' + str(productions(a, b)))\n"
+    },
+    {
+      "id": "py-recursion-l1-08-alt-sign-rec",
+      "title": "Alternating List Sum",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Add and subtract list values in turn.",
+      "concept": "Slice recursion over a list: head is added or subtracted depending on position parity.",
+      "statement": "Write a RECURSIVE function (no loops) computing v1 - v2 + v3 - v4 + ... (alternating signs, first value positive). Read n (1-30), then n integers, and print: Alt: <result>\n\nExample: 1 2 3 4 gives 1 - 2 + 3 - 4 = -2 - Alt: -2",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One Alt: line.",
+      "constraints": "1 to 30 values (-99 to 99)",
+      "complexity": "O(n^2) via slicing",
+      "starterBody": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef alt_sub(items, flip):\n    # TODO: base empty list returns 0; else +/- head and recurse on tail\n    pass\n\nprint('Alt: ' + str(alt_sub(values, False)))\n",
+      "examples": [
+        {
+          "input": "4\n1 2 3 4",
+          "output": "Alt: -2",
+          "explanation": "+1 - 2 + 3 - 4 nets to negative two."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4\n1 2 3 4",
+          "output": "Alt: -2",
+          "hidden": false
+        },
+        {
+          "input": "2\n5 5",
+          "output": "Alt: 0",
+          "hidden": true
+        },
+        {
+          "input": "1\n7",
+          "output": "Alt: 7",
+          "hidden": true
+        },
+        {
+          "input": "5\n2 2 2 2 2",
+          "output": "Alt: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Track a flip boolean: False means ADD the head, True means SUBTRACT it.",
+        "Recurse on items[1:] with the flipped boolean.",
+        "An empty list must return 0 - that is the base case."
+      ],
+      "solution": {
+        "code": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef alt_sub(items, flip):\n    if not items:\n        return 0\n    head = items[0] if not flip else -items[0]\n    return head + alt_sub(items[1:], not flip)\n\nprint('Alt: ' + str(alt_sub(values, False)))",
+        "explanationEn": "One sliced head per frame carries its sign decision to the running sum; the tail shrinks until nothing remains.",
+        "explanationHi": "Pehla +, dursa -, waise hi; khali list par 0."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "lists"
+      ],
+      "starterCode": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef alt_sub(items, flip):\n    # TODO: base empty list returns 0; else +/- head and recurse on tail\n    pass\n\nprint('Alt: ' + str(alt_sub(values, False)))\n"
+    },
+    {
+      "id": "py-recursion-l2-01-digit-hunt",
+      "title": "Digit Hunt",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Count a specific digit inside a number.",
+      "concept": "Modulo peels the last digit for comparison; the recursion continues on the number divided by ten.",
+      "statement": "Write a RECURSIVE function (no loops) counting how many times the digit d appears inside the decimal representation of n. Read n (0-999999) on line 1 and d (0-9) on line 2, then print: Found: <c>\n\nExample: n=1221, d=2 gives Found: 2",
+      "inputFormat": "Line 1: n. Line 2: d.",
+      "outputFormat": "One Found: line.",
+      "constraints": "0 <= n <= 999999; 0 <= d <= 9",
+      "complexity": "O(digits)",
+      "starterBody": "n = int(input())\nd = int(input())\n\ndef hunt(k, want):\n    # TODO: base k == 0 returns 0; check k % 10, recurse on k // 10\n    pass\n\nprint('Found: ' + str(hunt(n, d)))\n",
+      "examples": [
+        {
+          "input": "1221\n2",
+          "output": "Found: 2",
+          "explanation": "Twos sit at two positions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1221\n2",
+          "output": "Found: 2",
+          "hidden": false
+        },
+        {
+          "input": "100\n0",
+          "output": "Found: 2",
+          "hidden": true
+        },
+        {
+          "input": "456\n9",
+          "output": "Found: 0",
+          "hidden": true
+        },
+        {
+          "input": "5\n5",
+          "output": "Found: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base: k == 0 returns 0 (nothing left to peel).",
+        "k % 10 IS the last digit; compare it with want.",
+        "Zero counts only when d == 0 and n contains zeros in the middle or at the end."
+      ],
+      "solution": {
+        "code": "n = int(input())\nd = int(input())\n\ndef hunt(k, want):\n    if k == 0:\n        return 0\n    hit = 1 if k % 10 == want else 0\n    return hit + hunt(k // 10, want)\n\nprint('Found: ' + str(hunt(n, d)))",
+        "explanationEn": "Peel-compare-recurse: each frame checks one digit position and hands the shrunk number onward.",
+        "explanationHi": "k % 10 milan; k // 10 aage."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\nd = int(input())\n\ndef hunt(k, want):\n    # TODO: base k == 0 returns 0; check k % 10, recurse on k // 10\n    pass\n\nprint('Found: ' + str(hunt(n, d)))\n"
+    },
+    {
+      "id": "py-recursion-l2-02-list-product-rec",
+      "title": "List Product",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Multiply a whole list recursively.",
+      "concept": "Head times recursive tail, with the multiplicative identity 1 as the empty-case base.",
+      "statement": "Write a RECURSIVE function (no loops) returning the product of all list values. Read n (1-20), then n integers (0-9), and print: Product: <p>\n\nExample: 2 3 4 multiplies to 24 - Product: 24",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One Product: line.",
+      "constraints": "1 to 20 values (0-9)",
+      "complexity": "O(n^2) via slicing",
+      "starterBody": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef prod(items):\n    # TODO: base empty returns 1; else head * prod(tail)\n    pass\n\nprint('Product: ' + str(prod(values)))\n",
+      "examples": [
+        {
+          "input": "3\n2 3 4",
+          "output": "Product: 24",
+          "explanation": "2 * 3 * 4 stacks left to right through the frames."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\n2 3 4",
+          "output": "Product: 24",
+          "hidden": false
+        },
+        {
+          "input": "1\n5",
+          "output": "Product: 5",
+          "hidden": true
+        },
+        {
+          "input": "4\n1 1 1 1",
+          "output": "Product: 1",
+          "hidden": true
+        },
+        {
+          "input": "3\n2 0 5",
+          "output": "Product: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Empty list returns 1 (multiplying by 1 changes nothing).",
+        "One zero anywhere collapses the whole product to zero.",
+        "head * prod(items[1:]) is the body."
+      ],
+      "solution": {
+        "code": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef prod(items):\n    if not items:\n        return 1\n    return items[0] * prod(items[1:])\n\nprint('Product: ' + str(prod(values)))",
+        "explanationEn": "The multiplicative identity anchors the base; each frame multiplies its head into the tail result.",
+        "explanationHi": "Khali list par 1; har frame head * tail."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "lists"
+      ],
+      "starterCode": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef prod(items):\n    # TODO: base empty returns 1; else head * prod(tail)\n    pass\n\nprint('Product: ' + str(prod(values)))\n"
+    },
+    {
+      "id": "py-recursion-l2-03-pow-two-check",
+      "title": "Power Of Two Check",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Verify a number by recursive halving.",
+      "concept": "Even numbers halve toward 1 (True); odd non-one numbers fail instantly - zero fails.",
+      "statement": "Write a RECURSIVE function (no loops) that returns True when n is a power of two (1, 2, 4, 8, ...) and False otherwise. Read n (0-1000000) and print: Pow2: <True or False>\n\nExample: 8 halves 4, 2, 1 -> Pow2: True",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Pow2: line.",
+      "constraints": "0 <= n <= 1000000",
+      "complexity": "O(log n)",
+      "starterBody": "n = int(input())\n\ndef pow2(k):\n    # TODO: base k == 1 True, k == 0 False, odd k False; else pow2(k // 2)\n    pass\n\nprint('Pow2: ' + str(pow2(n)))\n",
+      "examples": [
+        {
+          "input": "8",
+          "output": "Pow2: True",
+          "explanation": "8 -> 4 -> 2 -> 1 concludes yes."
+        }
+      ],
+      "tests": [
+        {
+          "input": "8",
+          "output": "Pow2: True",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Pow2: True",
+          "hidden": true
+        },
+        {
+          "input": "6",
+          "output": "Pow2: False",
+          "hidden": true
+        },
+        {
+          "input": "16",
+          "output": "Pow2: True",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Order the guards: 1 means success, 0 fails, odd k (bigger than 1) fails.",
+        "Every even k suspiciously becomes k // 2.",
+        "Powers of two in binary are a single 1 followed by zeros - halving eats the zeros."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef pow2(k):\n    if k == 1:\n        return True\n    if k == 0 or k % 2 == 1:\n        return False\n    return pow2(k // 2)\n\nprint('Pow2: ' + str(pow2(n)))",
+        "explanationEn": "The chain keeps halving until land is reached: one wins, zero or odd loses.",
+        "explanationHi": "Aadha karte jaao; 1 par True, odd/zero par False."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef pow2(k):\n    # TODO: base k == 1 True, k == 0 False, odd k False; else pow2(k // 2)\n    pass\n\nprint('Pow2: ' + str(pow2(n)))\n"
+    },
+    {
+      "id": "py-recursion-l2-04-list-flip-rec",
+      "title": "Recursive List Flip",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Reverse a list by recursion building.",
+      "concept": "f(v) = f(tail) + [head] - the head hops behind the already-reversed tail.",
+      "statement": "Write a RECURSIVE function (no loops, no slicing shortcuts like [::-1]) that returns the list in REVERSED order. Read n (1-20), then n integers (-99 to 99), print the reversed list space-joined on ONE line.\n\nExample: 1 2 3 becomes 3 2 1",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One reversed line.",
+      "constraints": "1 to 20 values (-99 to 99)",
+      "complexity": "O(n^2)",
+      "starterBody": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef flip(items):\n    # TODO: base empty returns []; else flip(tail) with head appended at END\n    pass\n\nprint(' '.join(map(str, flip(values))))\n",
+      "examples": [
+        {
+          "input": "3\n1 2 3",
+          "output": "3 2 1",
+          "explanation": "Each head slides to the back as frames unwind."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\n1 2 3",
+          "output": "3 2 1",
+          "hidden": false
+        },
+        {
+          "input": "1\n7",
+          "output": "7",
+          "hidden": true
+        },
+        {
+          "input": "4\n1 2 3 4",
+          "output": "4 3 2 1",
+          "hidden": true
+        },
+        {
+          "input": "2\n5 5",
+          "output": "5 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is the empty list: return [].",
+        "flip(items[1:]) + [items[0]] - note the head APPENDS last.",
+        "A single-element list flips into itself."
+      ],
+      "solution": {
+        "code": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef flip(items):\n    if not items:\n        return []\n    return flip(items[1:]) + [items[0]]\n\nprint(' '.join(map(str, flip(values))))",
+        "explanationEn": "Recursion peels heads from the front during descent and glues them back at the rear on the way up.",
+        "explanationHi": "Tail pehle flip; head piche jod."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "lists"
+      ],
+      "starterCode": "n = int(input())\nvalues = list(map(int, input().split()))\n\ndef flip(items):\n    # TODO: base empty returns []; else flip(tail) with head appended at END\n    pass\n\nprint(' '.join(map(str, flip(values))))\n"
+    },
+    {
+      "id": "py-recursion-l2-05-digital-root",
+      "title": "Digital Root",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Fold digit sums until one digit survives.",
+      "concept": "A recursive wrapper around a digit-sum helper: keep applying until the number dips below ten.",
+      "statement": "Write a RECURSIVE function (no loops in the wrapper) returning the DIGITAL ROOT of n: add its digits, then add the digits of THAT result, repeating until one digit remains (use a helper - its digits loop or recursion is fine). Read n (1-99999) and print: Root: <r>\n\nExample: 9875 -> 9+8+7+5 = 29 -> 2+9 = 11 -> 1+1 = 2 - Root: 2",
+      "inputFormat": "One integer n (1-99999).",
+      "outputFormat": "One Root: line.",
+      "constraints": "1 <= n <= 99999",
+      "complexity": "O(digits^2)-ish",
+      "starterBody": "n = int(input())\n\ndef digit_sum(k):\n    # TODO: peel digits and return the total (loop allowed here)\n    pass\n\ndef root(k):\n    # TODO: base k < 10 returns k; else root(digit_sum(k))\n    pass\n\nprint('Root: ' + str(root(n)))\n",
+      "examples": [
+        {
+          "input": "9875",
+          "output": "Root: 2",
+          "explanation": "Three fold rounds end at 2."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9875",
+          "output": "Root: 2",
+          "hidden": false
+        },
+        {
+          "input": "6",
+          "output": "Root: 6",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Root: 1",
+          "hidden": true
+        },
+        {
+          "input": "999",
+          "output": "Root: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Numbers 1..9 are already roots - that is the base case.",
+        "digit_sum(k) feeds the next self-call: root(digit_sum(k)).",
+        "999 collapses to 9 in one round (digits 9+9+9 = 27, then 2+7 = 9)."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef digit_sum(k):\n    total = 0\n    while k > 0:\n        total += k % 10\n        k //= 10\n    return total\n\ndef root(k):\n    if k < 10:\n        return k\n    return root(digit_sum(k))\n\nprint('Root: ' + str(root(n)))",
+        "explanationEn": "The wrapper recurses on progressively smaller sums until the value fits in a single digit.",
+        "explanationHi": "Sum banaooo; jab tak ek digit na rahe, aur sum."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef digit_sum(k):\n    # TODO: peel digits and return the total (loop allowed here)\n    pass\n\ndef root(k):\n    # TODO: base k < 10 returns k; else root(digit_sum(k))\n    pass\n\nprint('Root: ' + str(root(n)))\n"
+    },
+    {
+      "id": "py-recursion-l2-06-binary-search-rec",
+      "title": "Recursive Binary Search",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Hunt an index by recursive halving.",
+      "concept": "Compare the midpoint, then recurse into the matching half; report the index or -1.",
+      "statement": "Write a RECURSIVE binary search (no loops). Input: line 1 n (1-50), line 2 n sorted ascending distinct integers, line 3 target x. Print:\n\nPos: <i>   (the 0-based index of x)\nPos: -1    (when x is absent)\n\nExample: list 1 3 5 7 9, target 7 -> Pos: 3",
+      "inputFormat": "Line 1: n. Line 2: n sorted values. Line 3: x.",
+      "outputFormat": "One Pos: line.",
+      "constraints": "1 to 50 values, ascending distinct",
+      "complexity": "O(log n)",
+      "starterBody": "n = int(input())\nvalues = list(map(int, input().split()))\nx = int(input())\n\ndef bsearch(items, lo, hi, want):\n    # TODO: base lo > hi returns -1; compare mid, recurse half\n    pass\n\nprint('Pos: ' + str(bsearch(values, 0, n - 1, x)))\n",
+      "examples": [
+        {
+          "input": "5\n1 3 5 7 9\n7",
+          "output": "Pos: 3",
+          "explanation": "Midpoint 5 is low; the right half finds 7 at index 3."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n1 3 5 7 9\n7",
+          "output": "Pos: 3",
+          "hidden": false
+        },
+        {
+          "input": "5\n1 3 5 7 9\n2",
+          "output": "Pos: -1",
+          "hidden": true
+        },
+        {
+          "input": "1\n4\n4",
+          "output": "Pos: 0",
+          "hidden": true
+        },
+        {
+          "input": "2\n10 20\n20",
+          "output": "Pos: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "When lo > hi the range is empty: return -1.",
+        "mid = (lo + hi) // 2; equal wins, smaller compares right, larger compares left.",
+        "Keep the SAME index space (lo/hi are list indices, not values)."
+      ],
+      "solution": {
+        "code": "n = int(input())\nvalues = list(map(int, input().split()))\nx = int(input())\n\ndef bsearch(items, lo, hi, want):\n    if lo > hi:\n        return -1\n    mid = (lo + hi) // 2\n    if items[mid] == want:\n        return mid\n    if items[mid] < want:\n        return bsearch(items, mid + 1, hi, want)\n    return bsearch(items, lo, mid - 1, want)\n\nprint('Pos: ' + str(bsearch(values, 0, n - 1, x)))",
+        "explanationEn": "Each call discards half the range; the index space survives intact because lo and hi travel with the call.",
+        "explanationHi": "Beech compare; aadha chhod do; na mile to -1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "searching"
+      ],
+      "starterCode": "n = int(input())\nvalues = list(map(int, input().split()))\nx = int(input())\n\ndef bsearch(items, lo, hi, want):\n    # TODO: base lo > hi returns -1; compare mid, recurse half\n    pass\n\nprint('Pos: ' + str(bsearch(values, 0, n - 1, x)))\n"
+    },
+    {
+      "id": "py-recursion-l2-07-binomial-rec",
+      "title": "Binomial Coefficient",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Compute choose(n, k) with the recursion triangle.",
+      "concept": "C(n, k) = C(n - 1, k - 1) + C(n - 1, k) with edges C(n, 0) = C(n, n) = 1 - two base walls.",
+      "statement": "Write a RECURSIVE function (no loops) computing the binomial coefficient C(n, k). Input n (1-12) and k (0-12) with k <= n. Print: Ways: <c>\n\nExample: C(5, 2) = 10 - Ways: 10",
+      "inputFormat": "One line: n and k.",
+      "outputFormat": "One Ways: line.",
+      "constraints": "1 <= n <= 12; 0 <= k <= n",
+      "complexity": "O(2^n) worst case (n <= 12 keeps it fast)",
+      "starterBody": "n, k = map(int, input().split())\n\ndef choose(nn, kk):\n    # TODO: edges kk == 0 or kk == nn return 1; sum the two self-calls\n    pass\n\nprint('Ways: ' + str(choose(n, k)))\n",
+      "examples": [
+        {
+          "input": "5 2",
+          "output": "Ways: 10",
+          "explanation": "Ten two-picker selections from five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 2",
+          "output": "Ways: 10",
+          "hidden": false
+        },
+        {
+          "input": "4 4",
+          "output": "Ways: 1",
+          "hidden": true
+        },
+        {
+          "input": "6 3",
+          "output": "Ways: 20",
+          "hidden": true
+        },
+        {
+          "input": "3 0",
+          "output": "Ways: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Two edges in one guard: kk == 0 or kk == nn returns 1.",
+        "choose(nn - 1, kk - 1) + choose(nn - 1, kk) is the heart.",
+        "The k = 0 edge fires before any split happens."
+      ],
+      "solution": {
+        "code": "n, k = map(int, input().split())\n\ndef choose(nn, kk):\n    if kk == 0 or kk == nn:\n        return 1\n    return choose(nn - 1, kk - 1) + choose(nn - 1, kk)\n\nprint('Ways: ' + str(choose(n, k)))",
+        "explanationEn": "Pascal's triangle emerges from the two base walls and a two-way split; no table needed at n <= 12.",
+        "explanationHi": "Do kinaar, aur do kadam - Pascal triangle khud banta hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "combinatorics"
+      ],
+      "starterCode": "n, k = map(int, input().split())\n\ndef choose(nn, kk):\n    # TODO: edges kk == 0 or kk == nn return 1; sum the two self-calls\n    pass\n\nprint('Ways: ' + str(choose(n, k)))\n"
+    },
+    {
+      "id": "py-recursion-l3-01-happy-depth",
+      "title": "Happy Number Chase",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Recursively fold squared digit sums to a yes/no.",
+      "concept": "Squares of digits sum to a new number; hitting 1 wins, hitting 4 loops forever (False).",
+      "statement": "A HAPPY number reaches 1 by repeated sums of squared digits (any other cycle fails - treat 4 as the bouncer). Write a recursive checker. Read n (1-10000) and print:\n\nHappy: True   (reaches 1)\nHappy: False  (gets stuck in the 4-cycle)\n\nExample: 19 -> 82 -> 68 -> 100 -> 1: Happy: True",
+      "inputFormat": "One integer n (1-10000).",
+      "outputFormat": "One Happy: line.",
+      "constraints": "1 <= n <= 10000",
+      "complexity": "O(log n) rounds, tiny",
+      "starterBody": "n = int(input())\n\ndef sq_digit_sum(k):\n    # TODO: peel digits, add digit*digit, return total (loop allowed)\n    pass\n\ndef happy(k):\n    # TODO: k == 1 True, k == 4 False, else happy(sq_digit_sum(k))\n    pass\n\nprint('Happy: ' + str(happy(n)))\n",
+      "examples": [
+        {
+          "input": "19",
+          "output": "Happy: True",
+          "explanation": "The chain lands on 1 exactly."
+        }
+      ],
+      "tests": [
+        {
+          "input": "19",
+          "output": "Happy: True",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Happy: True",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "Happy: False",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "Happy: False",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The digit-square helper may use a loop; ONLY the happy() chain must self-call.",
+        "Landing on 4 is the proof of an unhappy cycle - return False there.",
+        "Squares of digits never make numbers grow very large; the chain shrinks or cycles."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef sq_digit_sum(k):\n    total = 0\n    while k > 0:\n        d = k % 10\n        total += d * d\n        k //= 10\n    return total\n\ndef happy(k):\n    if k == 1:\n        return True\n    if k == 4:\n        return False\n    return happy(sq_digit_sum(k))\n\nprint('Happy: ' + str(happy(n)))",
+        "explanationEn": "Watching for the 4-cycle converts an infinite loop risk into a two-word base-case pair.",
+        "explanationHi": "1 par jeet, 4 par haar; beech me phir sum."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef sq_digit_sum(k):\n    # TODO: peel digits, add digit*digit, return total (loop allowed)\n    pass\n\ndef happy(k):\n    # TODO: k == 1 True, k == 4 False, else happy(sq_digit_sum(k))\n    pass\n\nprint('Happy: ' + str(happy(n)))\n"
+    },
+    {
+      "id": "py-recursion-l3-02-paren-balance",
+      "title": "Paren Balance",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Judge nesting with a recursive depth walk.",
+      "concept": "Count open depth character by character; a dip below zero or a nonzero end breaks balance.",
+      "statement": "Write a RECURSIVE function (no loops, no stack structures) checking whether a string of ( and ) characters is balanced. Balanced means: never more closers than opens at any prefix, and the final depth is zero. Read the string (2-10 chars, only '(' and ')') and print:\n\nBalanced: True  (or False)\n\nExample: (()) is balanced; )() is not.",
+      "inputFormat": "One string of parentheses.",
+      "outputFormat": "One Balanced: line.",
+      "constraints": "2 to 10 chars of ( )",
+      "complexity": "O(len)",
+      "starterBody": "s = input()\n\ndef walk(rest, depth):\n    # TODO: depth < 0 False; empty rest returns depth == 0; head ( or ) adjusts and recurses\n    pass\n\nprint('Balanced: ' + str(walk(s, 0)))\n",
+      "examples": [
+        {
+          "input": "(())",
+          "output": "Balanced: True",
+          "explanation": "Depth climbs 1, 2, dips 1, 0 - never negative, ends at zero."
+        }
+      ],
+      "tests": [
+        {
+          "input": "(())",
+          "output": "Balanced: True",
+          "hidden": false
+        },
+        {
+          "input": "()()",
+          "output": "Balanced: True",
+          "hidden": true
+        },
+        {
+          "input": ")(",
+          "output": "Balanced: False",
+          "hidden": true
+        },
+        {
+          "input": "((",
+          "output": "Balanced: False",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A closer arriving at depth 0 makes depth NEGATIVE - bail out with False.",
+        "Empty rest with depth == 0 is the success case; anything else fails.",
+        "Open raises the carried depth by one, closer drops it by one before the self-call."
+      ],
+      "solution": {
+        "code": "s = input()\n\ndef walk(rest, depth):\n    if depth < 0:\n        return False\n    if not rest:\n        return depth == 0\n    head = rest[0]\n    return walk(rest[1:], depth + 1 if head == '(' else depth - 1)\n\nprint('Balanced: ' + str(walk(s, 0)))",
+        "explanationEn": "The carried depth is the whole state machine; one negative touch or a stranded surplus ends the walk.",
+        "explanationHi": "Depth sath; zero se niche gaya to false; khatam par zero hona zaroori."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings"
+      ],
+      "starterCode": "s = input()\n\ndef walk(rest, depth):\n    # TODO: depth < 0 False; empty rest returns depth == 0; head ( or ) adjusts and recurses\n    pass\n\nprint('Balanced: ' + str(walk(s, 0)))\n"
+    },
+    {
+      "id": "py-recursion-l3-03-merge-sorted-rec",
+      "title": "Recursive Merge",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Fuse two sorted lists recursively.",
+      "concept": "Compare heads, move the smaller into a merged list, recurse on the remainders; drain leftovers at the end.",
+      "statement": "Write a RECURSIVE function (no loops) merging two ASCENDING lists into one ascending list. Input: line 1: n and line 2: n ascending values; line 3: m and line 4: m ascending values (n >= 1, m >= 1). Print the merged list space-joined on ONE line.\n\nExample: 1 3 5 with 2 4 merges to 1 2 3 4 5",
+      "inputFormat": "Line 1: n. Line 2: n values. Line 3: m. Line 4: m values.",
+      "outputFormat": "One merged line.",
+      "constraints": "1 <= n, m <= 30; values -1000 to 1000 ascending",
+      "complexity": "O(n + m)",
+      "starterBody": "n = int(input())\na = list(map(int, input().split()))\nm = int(input())\nb = list(map(int, input().split()))\n\ndef merge(x, y):\n    # TODO: base cases when one side empties; else compare heads\n    pass\n\nprint(' '.join(map(str, merge(a, b))))\n",
+      "examples": [
+        {
+          "input": "3\n1 3 5\n2\n2 4",
+          "output": "1 2 3 4 5",
+          "explanation": "Heads interleave correctly: 1, 2, 3, 4, then 5."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3\n1 3 5\n2\n2 4",
+          "output": "1 2 3 4 5",
+          "hidden": false
+        },
+        {
+          "input": "1\n1\n1\n9",
+          "output": "1 9",
+          "hidden": true
+        },
+        {
+          "input": "2\n2 8\n3\n3 3 3",
+          "output": "2 3 3 3 8",
+          "hidden": true
+        },
+        {
+          "input": "2\n1 2\n1\n10",
+          "output": "1 2 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "When either list runs dry, return the other one UNCHANGED - that is the base case.",
+        "Head of x smaller: [x[0]] + merge(x[1:], y).",
+        "Equal heads may come from either side; moving x first is fine."
+      ],
+      "solution": {
+        "code": "n = int(input())\na = list(map(int, input().split()))\nm = int(input())\nb = list(map(int, input().split()))\n\ndef merge(x, y):\n    if not x:\n        return y\n    if not y:\n        return x\n    if x[0] <= y[0]:\n        return [x[0]] + merge(x[1:], y)\n    return [y[0]] + merge(x, y[1:])\n\nprint(' '.join(map(str, merge(a, b))))",
+        "explanationEn": "The merge is a two-way recursion with symmetric drains; ordering falls out of head comparisons alone.",
+        "explanationHi": "Chhota sira aage; koi khatam ho to dusra seedha."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "lists",
+        "merging"
+      ],
+      "starterCode": "n = int(input())\na = list(map(int, input().split()))\nm = int(input())\nb = list(map(int, input().split()))\n\ndef merge(x, y):\n    # TODO: base cases when one side empties; else compare heads\n    pass\n\nprint(' '.join(map(str, merge(a, b))))\n"
+    },
+    {
+      "id": "py-recursion-l3-04-ackermann-small",
+      "title": "Ackermann Mini",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Evaluate the famous two-parameter recursion (small inputs).",
+      "concept": "Nested self-calls on BOTH parameters make depth unpredictable yet computable for m <= 2.",
+      "statement": "The ACKERMANN function:\n\nA(0, n) = n + 1\nA(m, 0) = A(m - 1, 1)          (m > 0)\nA(m, n) = A(m - 1, A(m, n - 1))  (m > 0, n > 0)\n\nWrite it with recursion (no loops) and evaluate small values: m (0-2) and n (0-4) on one line. Print: A: <value>\n\nExample: A(2, 3) = 9 - A: 9",
+      "inputFormat": "One line: m and n.",
+      "outputFormat": "One A: line.",
+      "constraints": "0 <= m <= 2; 0 <= n <= 4",
+      "complexity": "small but wild growth for m >= 3 (not tested)",
+      "starterBody": "m, n = map(int, input().split())\n\ndef ack(mm, nn):\n    # TODO: three rules, all recursive (no loops)\n    pass\n\nprint('A: ' + str(ack(m, n)))\n",
+      "examples": [
+        {
+          "input": "2 3",
+          "output": "A: 9",
+          "explanation": "A(2, 3) folds down to 2n + 3 = 9."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 3",
+          "output": "A: 9",
+          "hidden": false
+        },
+        {
+          "input": "2 0",
+          "output": "A: 3",
+          "hidden": true
+        },
+        {
+          "input": "1 5",
+          "output": "A: 7",
+          "hidden": true
+        },
+        {
+          "input": "0 4",
+          "output": "A: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Rule one is instant: m == 0 returns n + 1.",
+        "For n == 0 recurse on (m - 1, 1); otherwise the NESTED call A(m, n - 1) feeds the outer one.",
+        "m = 2 grows as +2 each step: 2n + 3 overall."
+      ],
+      "solution": {
+        "code": "m, n = map(int, input().split())\n\ndef ack(mm, nn):\n    if mm == 0:\n        return nn + 1\n    if nn == 0:\n        return ack(mm - 1, 1)\n    return ack(mm - 1, ack(mm, nn - 1))\n\nprint('A: ' + str(ack(m, n)))",
+        "explanationEn": "Nested recursion multiplies call trees; staying at m <= 2 keeps the depth humanly bounded.",
+        "explanationHi": "Teeno rules; beech wala nested call sabse pehle."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "m, n = map(int, input().split())\n\ndef ack(mm, nn):\n    # TODO: three rules, all recursive (no loops)\n    pass\n\nprint('A: ' + str(ack(m, n)))\n"
+    },
+    {
+      "id": "py-recursion-l3-05-largest-two-power",
+      "title": "Largest Power Of Two",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Descend by halving to find the highest reachable power of two.",
+      "concept": "f(n) = 2 * f(n // 2) with base f(1) = 1 rebuilds the greatest power of two not exceeding n.",
+      "statement": "Write a RECURSIVE function (no loops) returning the LARGEST power of two that does not exceed n. Read n (1-1000000) and print: Big: <p>\n\nExample: 10 hides 8 below it - Big: 8",
+      "inputFormat": "One integer n (1-1000000).",
+      "outputFormat": "One Big: line.",
+      "constraints": "1 <= n <= 1000000",
+      "complexity": "O(log n)",
+      "starterBody": "n = int(input())\n\ndef big(k):\n    # TODO: base k == 1 returns 1; else 2 * big(k // 2)\n    pass\n\nprint('Big: ' + str(big(n)))\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Big: 8",
+          "explanation": "Descending 10 -> 5 -> 2 -> 1 then doubling back picks 8."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "Big: 8",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Big: 1",
+          "hidden": true
+        },
+        {
+          "input": "17",
+          "output": "Big: 16",
+          "hidden": true
+        },
+        {
+          "input": "32",
+          "output": "Big: 32",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The floor-halving chain reaches 1; its ladder of doublings is the answer.",
+        "Exact powers land precisely (n = 32 answers 32).",
+        "One call per halving - the depth is the binary digit count."
+      ],
+      "solution": {
+        "code": "n = int(input())\n\ndef big(k):\n    if k == 1:\n        return 1\n    return 2 * big(k // 2)\n\nprint('Big: ' + str(big(n)))",
+        "explanationEn": "Halving discards low bits during descent; the ascent doubles back only as far as the floor division allows.",
+        "explanationHi": "Aadhe karte karte 1; upar double karke jawab."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "numbers"
+      ],
+      "starterCode": "n = int(input())\n\ndef big(k):\n    # TODO: base k == 1 returns 1; else 2 * big(k // 2)\n    pass\n\nprint('Big: ' + str(big(n)))\n"
+    },
+    {
+      "id": "py-recursion-l2-21-recursive-count-vowels",
+      "title": "Recursive Vowel Count",
+      "level": 2,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Replace a string loop with a shrinking recursive call.",
+      "concept": "A recursive scan handles one character and delegates the rest.",
+      "statement": "Read one lowercase word. Use recursion to count its vowels and print the count.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Vowels: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define countVowels(word, index) and recurse on index + 1\n",
+      "examples": [
+        {
+          "input": "education",
+          "output": "Vowels: 5",
+          "explanation": "e, u, a, i and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": false
+        },
+        {
+          "input": "banana",
+          "output": "Vowels: 3",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Vowels: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is index == word.length().",
+        "The current character contributes 1 or 0, and the rest comes from the recursive call."
+      ],
+      "solution": {
+        "code": "def count_vowels(word, index):\n    if index == len(word):\n        return 0\n    current = 1 if word[index] in \"aeiou\" else 0\n    return current + count_vowels(word, index + 1)\n\n\nword = input().strip()\nprint(f\"Vowels: {count_vowels(word, 0)}\")",
+        "explanationEn": "The recursion state is just the current index. Each call handles one character, so the total work is linear.",
+        "explanationHi": "Base case index == length; current char vowel ho to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l2-22-recursive-reverse-integer",
+      "title": "Recursive Integer Reversal",
+      "level": 2,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Build a reversed number through an accumulator parameter.",
+      "concept": "An accumulator carries the partial answer into the next recursive call.",
+      "statement": "Read a non-negative integer. Use recursion to reverse its digits and print the reversed value. Leading zeros disappear naturally.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Reversed: <value>",
+      "constraints": "0 <= n <= 1000000.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "# TODO: define reverse(n, acc) and move one digit into acc per call\n",
+      "examples": [
+        {
+          "input": "12345",
+          "output": "Reversed: 54321",
+          "explanation": "The digits are emitted from right to left."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Reversed: 0",
+          "hidden": false
+        },
+        {
+          "input": "1000",
+          "output": "Reversed: 1",
+          "hidden": false
+        },
+        {
+          "input": "907",
+          "output": "Reversed: 709",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The accumulator starts at 0.",
+        "The next accumulator is acc * 10 + (n % 10), and the next n is n / 10."
+      ],
+      "solution": {
+        "code": "def reverse_number(n, acc):\n    if n == 0:\n        return acc\n    return reverse_number(n // 10, acc * 10 + n % 10)\n\n\nn = int(input())\nprint(f\"Reversed: {reverse_number(n, 0)}\")",
+        "explanationEn": "The accumulator removes the need to return and unwind a string. Each call shifts the previous digits left and appends the new last digit.",
+        "explanationHi": "Har call me acc = acc * 10 + n % 10, aur n = n / 10; n == 0 base case."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "accumulator"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l2-23-recursive-target-count",
+      "title": "Recursive Target Count",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Recurse through an array and accumulate matches.",
+      "concept": "Array recursion advances an index until the array is exhausted.",
+      "statement": "Read n integers and a target. Use recursion to count how many array elements equal the target.",
+      "inputFormat": "Line 1: n. Line 2: n integers. Line 3: target.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define countTarget(a, index, target) with index == n as the base case\n",
+      "examples": [
+        {
+          "input": "6\n1 2 1 3 1 4\n1",
+          "output": "Count: 3",
+          "explanation": "The value 1 occurs at three positions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n5 5 5 5 5\n5",
+          "output": "Count: 5",
+          "hidden": false
+        },
+        {
+          "input": "4\n1 2 3 4\n9",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "1\n7\n7",
+          "output": "Count: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case returns 0 when index reaches n.",
+        "The current match contributes 1, then add the recursive result for index + 1."
+      ],
+      "solution": {
+        "code": "def count_target(values, index, target):\n    if index == len(values):\n        return 0\n    current = 1 if values[index] == target else 0\n    return current + count_target(values, index + 1, target)\n\n\nn = int(input())\nvalues = list(map(int, input().split()))\ntarget = int(input())\nprint(f\"Count: {count_target(values, 0, target)}\")",
+        "explanationEn": "The array is not copied. The call chain carries only the index, so the extra space is the recursion stack.",
+        "explanationHi": "Index n par pahunchne par 0; match par 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l2-24-recursive-positive-sum",
+      "title": "Recursive Positive Sum",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Filter values while unwinding an array recursion.",
+      "concept": "Each recursive frame decides whether its element contributes.",
+      "statement": "Read n integers. Use recursion to add only the positive values and print the sum.",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One line: Sum: <value>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define positiveSum(a, index); add a[index] only when it is greater than zero\n",
+      "examples": [
+        {
+          "input": "5\n-1 2 -3 4 0",
+          "output": "Sum: 6",
+          "explanation": "Only 2 and 4 are positive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4\n-1 -2 -3 -4",
+          "output": "Sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 2 3",
+          "output": "Sum: 6",
+          "hidden": false
+        },
+        {
+          "input": "6\n5 -5 5 -5 5 -5",
+          "output": "Sum: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is neither positive nor negative, so it contributes nothing.",
+        "The base case is index == n and returns 0."
+      ],
+      "solution": {
+        "code": "def positive_sum(values, index):\n    if index == len(values):\n        return 0\n    current = values[index] if values[index] > 0 else 0\n    return current + positive_sum(values, index + 1)\n\n\nn = int(input())\nvalues = list(map(int, input().split()))\nprint(f\"Sum: {positive_sum(values, 0)}\")",
+        "explanationEn": "The recursive frame adds either the current value or zero. This is a compact filter-and-sum pattern.",
+        "explanationHi": "Sirf value > 0 par add karo; zero aur negative skip."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "filtering",
+        "sum"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l2-25-recursive-consonant-count",
+      "title": "Recursive Consonant Count",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Classify characters across recursive string frames.",
+      "concept": "A string recursion can count a category without creating substrings.",
+      "statement": "Read one lowercase word. Use recursion to count its consonants. Treat a, e, i, o and u as vowels; every other letter is a consonant.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Consonants: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define countConsonants(word, index) and test one letter per call\n",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "Consonants: 3",
+          "explanation": "b and the two n letters are consonants."
+        }
+      ],
+      "tests": [
+        {
+          "input": "apple",
+          "output": "Consonants: 3",
+          "hidden": false
+        },
+        {
+          "input": "rhythm",
+          "output": "Consonants: 6",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Consonants: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Consonants are the complement of the five vowels for this lowercase input.",
+        "The letter y is a consonant in this exercise."
+      ],
+      "solution": {
+        "code": "def count_consonants(word, index):\n    if index == len(word):\n        return 0\n    current = 1 if word[index] not in \"aeiou\" else 0\n    return current + count_consonants(word, index + 1)\n\n\nword = input().strip()\nprint(f\"Consonants: {count_consonants(word, 0)}\")",
+        "explanationEn": "The index-based recursion avoids substring allocation. Each frame classifies exactly one character.",
+        "explanationHi": "Har frame ek character check kare; vowel nahi hai to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "consonants"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l2-26-recursive-big-digit-count",
+      "title": "Digits Above Five",
+      "level": 2,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Combine digit extraction with a recursive count.",
+      "concept": "Each call peels the last digit and delegates the remaining number.",
+      "statement": "Read a non-negative integer. Use recursion to count how many of its digits are greater than 5. Print the count.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "0 <= n <= 999999999.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "# TODO: define countBigDigits(n); test n % 10 and recurse on n / 10\n",
+      "examples": [
+        {
+          "input": "123456789",
+          "output": "Count: 4",
+          "explanation": "The digits 6, 7, 8 and 9 are greater than five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "555",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "98765",
+          "output": "Count: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is the base case and contributes no digits.",
+        "The current digit is n % 10; the remaining number is n / 10."
+      ],
+      "solution": {
+        "code": "def count_big_digits(n):\n    if n == 0:\n        return 0\n    current = 1 if n % 10 > 5 else 0\n    return current + count_big_digits(n // 10)\n\n\nn = int(input())\nprint(f\"Count: {count_big_digits(n)}\")",
+        "explanationEn": "The recursion reduces the number by one digit each call. No string conversion is needed.",
+        "explanationHi": "n == 0 base case; n % 10 > 5 par 1 + recursive call on n / 10."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l3-27-recursive-lcm",
+      "title": "LCM Through Recursive GCD",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Build one recursive function on top of another.",
+      "concept": "LCM(a, b) = a / GCD(a, b) * b; GCD is naturally recursive.",
+      "statement": "Read two positive integers a and b. Use a recursive GCD function and compute their least common multiple. Print the LCM.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One line: LCM: <value>",
+      "constraints": "1 <= a, b <= 1000.",
+      "complexity": "O(log min(a, b)) time, O(log min(a, b)) call-stack depth.",
+      "starterCode": "# TODO: define recursive gcd(a, b), then lcm = a / gcd(a, b) * b\n",
+      "examples": [
+        {
+          "input": "12 18",
+          "output": "LCM: 36",
+          "explanation": "GCD(12, 18) = 6, so LCM = 12 / 6 * 18 = 36."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 7",
+          "output": "LCM: 35",
+          "hidden": false
+        },
+        {
+          "input": "6 6",
+          "output": "LCM: 6",
+          "hidden": false
+        },
+        {
+          "input": "21 6",
+          "output": "LCM: 42",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Divide before multiplying to reduce the chance of overflow.",
+        "Euclid: gcd(a, b) = gcd(b, a % b), with gcd(a, 0) = a."
+      ],
+      "solution": {
+        "code": "def gcd(a, b):\n    if b == 0:\n        return a\n    return gcd(b, a % b)\n\n\ndef lcm(a, b):\n    return a // gcd(a, b) * b\n\n\na, b = map(int, input().split())\nprint(f\"LCM: {lcm(a, b)}\")",
+        "explanationEn": "The recursive GCD supplies the shared factor, and the LCM formula combines the two numbers without enumerating multiples.",
+        "explanationHi": "Recursive gcd banao; lcm = a / gcd * b. Pehle divide karo overflow se bachne ke liye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "gcd",
+        "lcm",
+        "maths"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l3-28-recursive-binary-strings",
+      "title": "All Binary Strings Recursively",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Generate every combination with a recursive decision tree.",
+      "concept": "Each position branches into two choices: 0 or 1.",
+      "statement": "Read n. Use recursion to print every binary string of length n in lexicographic order, one string per line.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "2^n lines, each containing one binary string.",
+      "constraints": "1 <= n <= 8.",
+      "complexity": "O(n * 2^n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define generate(prefix, n); append 0 then 1, printing at length n\n",
+      "examples": [
+        {
+          "input": "2",
+          "output": "00\n01\n10\n11",
+          "explanation": "The first choice 0 is fully expanded before the first choice 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "0\n1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "000\n001\n010\n011\n100\n101\n110\n111",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "0000\n0001\n0010\n0011\n0100\n0101\n0110\n0111\n1000\n1001\n1010\n1011\n1100\n1101\n1110\n1111",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Explore the 0 branch before the 1 branch to get lexicographic order.",
+        "The base case prints when the prefix length equals n."
+      ],
+      "solution": {
+        "code": "def generate(n, prefix):\n    if len(prefix) == n:\n        print(prefix)\n        return\n    generate(n, prefix + \"0\")\n    generate(n, prefix + \"1\")\n\n\nn = int(input())\ngenerate(n, \"\")",
+        "explanationEn": "The recursion builds a binary decision tree. The order of the two recursive calls determines the output order.",
+        "explanationHi": "Pehle 0 wali branch explore karo, phir 1 wali; length n par print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "backtracking",
+        "binary",
+        "generation"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l3-29-recursive-remove-duplicates",
+      "title": "Recursive Consecutive Cleanup",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Skip repeated adjacent characters while unwinding recursion.",
+      "concept": "A recursive string builder can compare the current character with its predecessor.",
+      "statement": "Read one lowercase word. Use recursion to remove consecutive duplicate letters, keeping one copy of each run, and print the result. Compare each character only with the immediately previous character.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line containing the cleaned word.",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth plus the output.",
+      "starterCode": "# TODO: define removeDup(word, index); skip a character when it equals word[index-1]\n",
+      "examples": [
+        {
+          "input": "aabbccdda",
+          "output": "abcda",
+          "explanation": "Each run contributes one letter: a, b, c, d, a."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aaabbb",
+          "output": "ab",
+          "hidden": false
+        },
+        {
+          "input": "abc",
+          "output": "abc",
+          "hidden": false
+        },
+        {
+          "input": "aabbaa",
+          "output": "aba",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first character has no previous character and is always kept.",
+        "Do not compare with the last kept character from a different run; compare with the immediate predecessor."
+      ],
+      "solution": {
+        "code": "def remove_dup(word, index):\n    if index == len(word):\n        return \"\"\n    if index > 0 and word[index] == word[index - 1]:\n        return remove_dup(word, index + 1)\n    return word[index] + remove_dup(word, index + 1)\n\n\nword = input().strip()\nprint(remove_dup(word, 0))",
+        "explanationEn": "The recursion processes one character per frame. Equal adjacent characters are skipped, which leaves one representative per run.",
+        "explanationHi": "Index 0 hamesha rakho; baad me agar current == previous to skip, warna keep."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "runs",
+        "dedup"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "py-recursion-l3-30-recursive-word-count",
+      "title": "Recursive Word Count",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Count words by recursing over characters and tracking word state.",
+      "concept": "A word starts when a non-space follows a space or the beginning.",
+      "statement": "Read one line of lowercase words separated by single spaces. Use recursion to count the words and print the count.",
+      "inputFormat": "One line of words separated by single spaces.",
+      "outputFormat": "One line: Words: <count>",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "# TODO: define countWords(text, index, insideWord) and recurse character by character\n",
+      "examples": [
+        {
+          "input": "the quick brown fox",
+          "output": "Words: 4",
+          "explanation": "Each new non-space run starts one word."
+        }
+      ],
+      "tests": [
+        {
+          "input": "one",
+          "output": "Words: 1",
+          "hidden": false
+        },
+        {
+          "input": "a b c d e",
+          "output": "Words: 5",
+          "hidden": false
+        },
+        {
+          "input": "hello world",
+          "output": "Words: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A space ends the current word and sets insideWord to false.",
+        "A non-space while outside a word starts exactly one new word."
+      ],
+      "solution": {
+        "code": "def count_words(text, index, inside_word):\n    if index == len(text):\n        return 0\n    if text[index] == \" \":\n        return count_words(text, index + 1, False)\n    if not inside_word:\n        return 1 + count_words(text, index + 1, True)\n    return count_words(text, index + 1, True)\n\n\nline = input().strip()\nprint(f\"Words: {count_words(line, 0, False)}\")",
+        "explanationEn": "The recursive state has two parts: the index and whether the previous character was inside a word. That state prevents counting every letter as a word.",
+        "explanationHi": "Space par insideWord false; non-space par agar pehle word ke andar nahi the to count++ aur insideWord true."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "words",
+        "state"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

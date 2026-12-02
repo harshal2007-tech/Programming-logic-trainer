@@ -1,0 +1,1848 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-strings",
+    "name": "Strings",
+    "description": "C++ std::string work: size and indexing, front/back, concatenation, substr, find, character classification, case conversion, stringstream tokenising, parsing with stoi and building transformed strings.",
+    "sort_order": 9
+  },
+  "questions": [
+    {
+      "id": "cpp-strings-l1-01-greeting",
+      "title": "Greeting Builder",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Concatenate two string inputs.",
+      "concept": "std::string supports + for concatenation and can be printed directly.",
+      "statement": "Read a first name and a last name. Print:\nHello, <first> <last>!",
+      "inputFormat": "Two words separated by a space.",
+      "outputFormat": "One greeting line.",
+      "constraints": "1-20 letters per name",
+      "complexity": "O(length)",
+      "starterBody": "    string first, last;\n    cin >> first >> last;\n\n    /* TODO: print Hello, first last! */",
+      "examples": [
+        {
+          "input": "Ada Lovelace",
+          "output": "Hello, Ada Lovelace!",
+          "explanation": "The names are joined with a space."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Ada Lovelace",
+          "output": "Hello, Ada Lovelace!",
+          "hidden": false
+        },
+        {
+          "input": "Alan Turing",
+          "output": "Hello, Alan Turing!",
+          "hidden": true
+        },
+        {
+          "input": "Grace Hopper",
+          "output": "Hello, Grace Hopper!",
+          "hidden": true
+        },
+        {
+          "input": "Linus Torvalds",
+          "output": "Hello, Linus Torvalds!",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Build the message with + between the parts.",
+        "Remember the comma after Hello and the exclamation mark at the end.",
+        "Print the whole result once with endl."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string first, last;\n    cin >> first >> last;\n\n    cout << \"Hello, \" << first << \" \" << last << \"!\" << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Stream insertion can join several strings and literals without an intermediate variable.",
+        "explanationHi": "stream insertion kai strings aur literals ko bina intermediate variable join karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string first, last;\n    cin >> first >> last;\n\n    /* TODO: print Hello, first last! */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l1-02-first-last-char",
+      "title": "First And Last Character",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Access the ends of a string.",
+      "concept": "front() and back() read the first and last characters safely.",
+      "statement": "Read one word. Print its first and last characters:\nFirst: <char> Last: <char>",
+      "inputFormat": "One word.",
+      "outputFormat": "One First/Last line.",
+      "constraints": "1-50 characters",
+      "complexity": "O(1)",
+      "starterBody": "    string word;\n    cin >> word;\n\n    /* TODO: print word.front() and word.back() */",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "First: h Last: o",
+          "explanation": "The word starts at h and ends at o."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello",
+          "output": "First: h Last: o",
+          "hidden": false
+        },
+        {
+          "input": "A",
+          "output": "First: A Last: A",
+          "hidden": true
+        },
+        {
+          "input": "code",
+          "output": "First: c Last: e",
+          "hidden": true
+        },
+        {
+          "input": "xyz",
+          "output": "First: x Last: z",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "word[0] also works, but front() states the intent.",
+        "back() is the last character, at index size() - 1.",
+        "A one-character word has the same first and last character."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    cout << \"First: \" << word.front() << \" Last: \" << word.back() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "front and back are clearer than repeating size() arithmetic.",
+        "explanationHi": "front aur back size() arithmetic repeat karne se saaf hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: print word.front() and word.back() */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l1-03-case-count",
+      "title": "Upper And Lower Count",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Classify characters with cctype.",
+      "concept": "isupper and islower test case without manual ASCII ranges.",
+      "statement": "Read one word. Count uppercase and lowercase letters:\nUpper: <count> Lower: <count>",
+      "inputFormat": "One word of letters.",
+      "outputFormat": "One Upper/Lower line.",
+      "constraints": "1-50 letters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: count isupper and islower characters */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Hello",
+          "output": "Upper: 1 Lower: 4",
+          "explanation": "Only the H is uppercase."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Hello",
+          "output": "Upper: 1 Lower: 4",
+          "hidden": false
+        },
+        {
+          "input": "ABC",
+          "output": "Upper: 3 Lower: 0",
+          "hidden": true
+        },
+        {
+          "input": "abc",
+          "output": "Upper: 0 Lower: 3",
+          "hidden": true
+        },
+        {
+          "input": "MiXeD",
+          "output": "Upper: 3 Lower: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Include cctype for isupper and islower.",
+        "Loop over every character.",
+        "Use two separate counters."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    int upper = 0;\n    int lower = 0;\n    for (size_t i = 0; i < word.size(); ++i) {\n        if (isupper(word[i])) {\n            upper++;\n        } else if (islower(word[i])) {\n            lower++;\n        }\n    }\n\n    cout << \"Upper: \" << upper << \" Lower: \" << lower << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The cctype predicates keep the code readable and portable.",
+        "explanationHi": "cctype predicates code ko readable aur portable rakhte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "chars"
+      ]
+    },
+    {
+      "id": "cpp-strings-l1-04-digit-count",
+      "title": "Digit Count",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Count digits inside a string.",
+      "concept": "isdigit identifies characters between zero and nine.",
+      "statement": "Read one word that may contain letters and digits. Count the digit characters:\nDigits: <count>",
+      "inputFormat": "One word.",
+      "outputFormat": "One Digits: line.",
+      "constraints": "1-50 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string text;\n    cin >> text;\n\n    /* TODO: count characters where isdigit is true */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "abc123",
+          "output": "Digits: 3",
+          "explanation": "The last three characters are digits."
+        }
+      ],
+      "tests": [
+        {
+          "input": "abc123",
+          "output": "Digits: 3",
+          "hidden": false
+        },
+        {
+          "input": "2026",
+          "output": "Digits: 4",
+          "hidden": true
+        },
+        {
+          "input": "hello",
+          "output": "Digits: 0",
+          "hidden": true
+        },
+        {
+          "input": "a1b2c3d4",
+          "output": "Digits: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "isdigit returns a nonzero value for 0-9.",
+        "Count only characters, not numeric values.",
+        "A string with no digits prints zero."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string text;\n    cin >> text;\n\n    int count = 0;\n    for (size_t i = 0; i < text.size(); ++i) {\n        if (isdigit(text[i])) {\n            count++;\n        }\n    }\n\n    cout << \"Digits: \" << count << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Digit characters are still characters; cctype is the right tool.",
+        "explanationHi": "digit characters bhi characters hain; cctype sahi tool hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "chars"
+      ]
+    },
+    {
+      "id": "cpp-strings-l1-05-remove-spaces",
+      "title": "Remove Spaces",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Filter characters while preserving order.",
+      "concept": "Build a new string containing every character except spaces.",
+      "statement": "Read one full line. Remove every space and print:\nResult: <text>",
+      "inputFormat": "One line of text.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-100 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    /* TODO: append every character that is not a space */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "a b c",
+          "output": "Result: abc",
+          "explanation": "The spaces are dropped and the letters close up."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a b c",
+          "output": "Result: abc",
+          "hidden": false
+        },
+        {
+          "input": " hello world ",
+          "output": "Result: helloworld",
+          "hidden": true
+        },
+        {
+          "input": "no-spaces",
+          "output": "Result: no-spaces",
+          "hidden": true
+        },
+        {
+          "input": "  a  b  ",
+          "output": "Result: ab",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use getline so spaces are actually read.",
+        "Compare each character with a space literal.",
+        "Append kept characters to a new string."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    string result;\n    for (size_t i = 0; i < line.size(); ++i) {\n        if (line[i] != ' ') {\n            result += line[i];\n        }\n    }\n\n    cout << \"Result: \" << result << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Filtering into a new string is simpler than erasing from the original while iterating.",
+        "explanationHi": "nayi string me filter karna original se erase karne se simple hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "getline"
+      ]
+    },
+    {
+      "id": "cpp-strings-l1-06-swap-adjacent",
+      "title": "Swap Adjacent Pairs",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Swap neighbouring characters in place.",
+      "concept": "Advance by two and exchange positions i and i + 1.",
+      "statement": "Read one word. Swap each adjacent pair of characters (0 with 1, 2 with 3, and so on). If the length is odd, the final character stays in place:\nResult: <word>",
+      "inputFormat": "One word.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-50 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: loop i += 2 while i + 1 < size; swap word[i] and word[i+1] */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "abcdef",
+          "output": "Result: badcfe",
+          "explanation": "Each pair is exchanged."
+        }
+      ],
+      "tests": [
+        {
+          "input": "abcdef",
+          "output": "Result: badcfe",
+          "hidden": false
+        },
+        {
+          "input": "hello",
+          "output": "Result: ehllo",
+          "hidden": true
+        },
+        {
+          "input": "abc",
+          "output": "Result: bac",
+          "hidden": true
+        },
+        {
+          "input": "a",
+          "output": "Result: a",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Step the loop by two.",
+        "Only swap when i + 1 is still in range.",
+        "std::swap exchanges the two characters."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    for (size_t i = 0; i + 1 < word.size(); i += 2) {\n        swap(word[i], word[i + 1]);\n    }\n\n    cout << \"Result: \" << word << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The loop condition protects the odd-length tail automatically.",
+        "explanationHi": "loop condition odd-length tail ko automatically protect karti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings"
+      ]
+    },
+    {
+      "id": "cpp-strings-l1-07-pluralize",
+      "title": "Pluralize",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Apply suffix rules with substr and back.",
+      "concept": "English plurals need es after s/x/z/ch/sh, ies after consonant-y, and s otherwise.",
+      "statement": "Read one lowercase noun. Print its plural:\nPlural: <word>\n\nRules:\n- words ending in s, x, z, ch or sh add es\n- words ending in a consonant plus y replace y with ies\n- words ending in a vowel plus y just add s\n- everything else adds s",
+      "inputFormat": "One lowercase word.",
+      "outputFormat": "One Plural: line.",
+      "constraints": "1-30 lowercase letters",
+      "complexity": "O(length)",
+      "starterBody": "    string word;\n    cin >> word;\n\n    /* TODO: inspect the ending and build the plural */",
+      "examples": [
+        {
+          "input": "city",
+          "output": "Plural: cities",
+          "explanation": "A consonant before y becomes ies."
+        }
+      ],
+      "tests": [
+        {
+          "input": "cat",
+          "output": "Plural: cats",
+          "hidden": false
+        },
+        {
+          "input": "bus",
+          "output": "Plural: buses",
+          "hidden": true
+        },
+        {
+          "input": "box",
+          "output": "Plural: boxes",
+          "hidden": true
+        },
+        {
+          "input": "city",
+          "output": "Plural: cities",
+          "hidden": true
+        },
+        {
+          "input": "toy",
+          "output": "Plural: toys",
+          "hidden": true
+        },
+        {
+          "input": "church",
+          "output": "Plural: churches",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the two-character endings ch and sh with substr.",
+        "For y, inspect the character before it.",
+        "Vowels are a, e, i, o and u."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    string plural;\n    string ending = word.size() >= 2 ? word.substr(word.size() - 2) : \"\";\n\n    if (ending == \"ch\" || ending == \"sh\") {\n        plural = word + \"es\";\n    } else if (word.back() == 'y' && word.size() >= 2) {\n        char before = word[word.size() - 2];\n        bool vowel = (before == 'a' || before == 'e' || before == 'i' || before == 'o' || before == 'u');\n        if (vowel) {\n            plural = word + \"s\";\n        } else {\n            plural = word.substr(0, word.size() - 1) + \"ies\";\n        }\n    } else if (word.back() == 's' || word.back() == 'x' || word.back() == 'z') {\n        plural = word + \"es\";\n    } else {\n        plural = word + \"s\";\n    }\n\n    cout << \"Plural: \" << plural << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The two-character endings must be checked before the single-character ones.",
+        "explanationHi": "do-character endings single-character se pehle check karne padte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: inspect the ending and build the plural */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l1-08-capitalize-first",
+      "title": "Capitalize First",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Modify just the first character of a line.",
+      "concept": "A lowercase letter becomes uppercase by subtracting 32 from its ASCII code.",
+      "statement": "Read one full line. Capitalize only its first character and leave the rest unchanged:\nResult: <line>\n\nIf the first character is not a lowercase letter, leave it alone.",
+      "inputFormat": "One line of text.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-100 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    /* TODO: if the first char is a-z, subtract 32 */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "hello world",
+          "output": "Result: Hello world",
+          "explanation": "Only the h is capitalised."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello world",
+          "output": "Result: Hello world",
+          "hidden": false
+        },
+        {
+          "input": "java is fun",
+          "output": "Result: Java is fun",
+          "hidden": true
+        },
+        {
+          "input": "a",
+          "output": "Result: A",
+          "hidden": true
+        },
+        {
+          "input": "123abc",
+          "output": "Result: 123abc",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check line[0] before changing it.",
+        "Lowercase letters are between a and z.",
+        "Only the first index is touched."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    if (!line.empty() && line[0] >= 'a' && line[0] <= 'z') {\n        line[0] = char(line[0] - 32);\n    }\n\n    cout << \"Result: \" << line << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Restricting the change to index zero is why the rest of the sentence stays intact.",
+        "explanationHi": "sirf index zero badalne se baaki sentence intact rehta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "getline"
+      ]
+    },
+    {
+      "id": "cpp-strings-l2-01-substring-count",
+      "title": "Substring Occurrences",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Count non-overlapping matches with find.",
+      "concept": "After a match, advance the search position by the pattern length to avoid overlap.",
+      "statement": "Read a text word and a pattern (two words). Count the non-overlapping occurrences of the pattern:\nCount: <value>",
+      "inputFormat": "Two words separated by a space.",
+      "outputFormat": "One Count: line.",
+      "constraints": "1 <= pattern length <= text length <= 100",
+      "complexity": "O(text * pattern)",
+      "starterBody": "    string text, pattern;\n    cin >> text >> pattern;\n\n    /* TODO: find from pos; on match count++ and pos += pattern.size() */",
+      "examples": [
+        {
+          "input": "aaaa aa",
+          "output": "Count: 2",
+          "explanation": "Two non-overlapping pairs fit in four letters."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aaaa aa",
+          "output": "Count: 2",
+          "hidden": false
+        },
+        {
+          "input": "banana ana",
+          "output": "Count: 1",
+          "hidden": true
+        },
+        {
+          "input": "hello l",
+          "output": "Count: 2",
+          "hidden": true
+        },
+        {
+          "input": "abcabcabc abc",
+          "output": "Count: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "text.find(pattern, pos) returns npos when there is no match.",
+        "After a match, move pos past the whole pattern.",
+        "Do not advance by one or banana/ana would count twice."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string text, pattern;\n    cin >> text >> pattern;\n\n    int count = 0;\n    size_t pos = 0;\n    while ((pos = text.find(pattern, pos)) != string::npos) {\n        count++;\n        pos += pattern.size();\n    }\n\n    cout << \"Count: \" << count << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Advancing by the pattern size is the definition of non-overlapping counting.",
+        "explanationHi": "pattern size se aage badhna hi non-overlapping counting hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "find"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string text, pattern;\n    cin >> text >> pattern;\n\n    /* TODO: find from pos; on match count++ and pos += pattern.size() */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l2-02-character-positions",
+      "title": "Character Positions",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Report every index where a character occurs.",
+      "concept": "A linear scan collects positions in increasing order without any sorting.",
+      "statement": "Read a word and a character. Print every zero-based position of that character separated by spaces:\nPositions: 1 3 5\n\nPrint Positions: None when it never appears.",
+      "inputFormat": "A word and a character separated by a space.",
+      "outputFormat": "One Positions: line.",
+      "constraints": "1 <= word length <= 100",
+      "complexity": "O(length)",
+      "starterBody": "    string word;\n    char target;\n    cin >> word >> target;\n\n    /* TODO: scan indices; print matches; track whether any were found */",
+      "examples": [
+        {
+          "input": "banana a",
+          "output": "Positions: 1 3 5",
+          "explanation": "The letter a appears at three indices."
+        }
+      ],
+      "tests": [
+        {
+          "input": "banana a",
+          "output": "Positions: 1 3 5",
+          "hidden": false
+        },
+        {
+          "input": "hello z",
+          "output": "Positions: None",
+          "hidden": true
+        },
+        {
+          "input": "aaa a",
+          "output": "Positions: 0 1 2",
+          "hidden": true
+        },
+        {
+          "input": "abc b",
+          "output": "Positions: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a boolean found flag.",
+        "Index i is a match when word[i] == target.",
+        "Print a space before every position except the first."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    bool found = false;\n    cout << \"Positions:\";\n    for (size_t i = 0; i < word.size(); ++i) {\n        if (word[i] == target) {\n            cout << \" \" << i;\n            found = true;\n        }\n    }\n    if (!found) {\n        cout << \" None\";\n    }\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Collecting during a left-to-right scan keeps positions naturally sorted.",
+        "explanationHi": "left-to-right scan me collect karne se positions naturally sorted rehti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "find"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string word;\n    char target;\n    cin >> word >> target;\n\n    /* TODO: scan indices; print matches; track whether any were found */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l2-03-mask-email",
+      "title": "Mask Email",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Use find and substr to split a string.",
+      "concept": "Everything before @ is the local part; everything from @ onward is preserved.",
+      "statement": "Read an email address. Keep the first two characters of the local part, replace every remaining local character with a star, and keep the domain:\nMasked: al***@example.com\n\nIf the local part is shorter than two characters, keep it as it is.",
+      "inputFormat": "One email address without spaces.",
+      "outputFormat": "One Masked: line.",
+      "constraints": "1-100 characters; contains exactly one @",
+      "complexity": "O(length)",
+      "starterBody": "    string email;\n    cin >> email;\n\n    /* TODO: split at '@'; mask local characters after the first two */",
+      "examples": [
+        {
+          "input": "alice@example.com",
+          "output": "Masked: al***@example.com",
+          "explanation": "Three letters are hidden after al."
+        }
+      ],
+      "tests": [
+        {
+          "input": "alice@example.com",
+          "output": "Masked: al***@example.com",
+          "hidden": false
+        },
+        {
+          "input": "bob@x.com",
+          "output": "Masked: bo*@x.com",
+          "hidden": true
+        },
+        {
+          "input": "a@b.com",
+          "output": "Masked: a@b.com",
+          "hidden": true
+        },
+        {
+          "input": "longname@site.org",
+          "output": "Masked: lo******@site.org",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Find the @ position with email.find('@').",
+        "The domain part includes the @.",
+        "Build the stars with string(count, '*')."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string email;\n    cin >> email;\n\n    size_t at = email.find('@');\n    string local = email.substr(0, at);\n    string domain = email.substr(at);\n\n    size_t keep = local.size() > 2 ? 2 : local.size();\n    string masked = local.substr(0, keep);\n    if (local.size() > keep) {\n        masked += string(local.size() - keep, '*');\n    }\n\n    cout << \"Masked: \" << masked << domain << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Splitting once at @ avoids fragile character-by-character parsing.",
+        "explanationHi": "@ par ek split fragile character-by-character parsing se bachata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "substr"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string email;\n    cin >> email;\n\n    /* TODO: split at '@'; mask local characters after the first two */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l2-04-acronym",
+      "title": "Acronym Builder",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Tokenise a line with stringstream.",
+      "concept": "stringstream extracts whitespace-separated words; the first letter of each forms the acronym.",
+      "statement": "Read one full line of words. Build an acronym from the first letter of each word and print it in uppercase:\nAcronym: PNG",
+      "inputFormat": "One line of words.",
+      "outputFormat": "One Acronym: line.",
+      "constraints": "1-10 words; letters only",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <sstream>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    /* TODO: stringstream >> word; append toupper(word[0]) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "portable network graphics",
+          "output": "Acronym: PNG",
+          "explanation": "The initials spell PNG."
+        }
+      ],
+      "tests": [
+        {
+          "input": "portable network graphics",
+          "output": "Acronym: PNG",
+          "hidden": false
+        },
+        {
+          "input": "application programming interface",
+          "output": "Acronym: API",
+          "hidden": true
+        },
+        {
+          "input": "hello",
+          "output": "Acronym: H",
+          "hidden": true
+        },
+        {
+          "input": "as soon as possible",
+          "output": "Acronym: ASAP",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "getline reads the whole line including spaces.",
+        "stringstream turns the line into word-by-word extraction.",
+        "toupper converts the first letter before appending."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <sstream>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    string acronym;\n    stringstream ss(line);\n    string word;\n    while (ss >> word) {\n        acronym += char(toupper(word[0]));\n    }\n\n    cout << \"Acronym: \" << acronym << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "stringstream is the standard C++ way to split on whitespace without manual index work.",
+        "explanationHi": "stringstream whitespace split ka standard C++ tarika hai; manual index nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "stringstream"
+      ]
+    },
+    {
+      "id": "cpp-strings-l2-05-alternating-case",
+      "title": "Alternating Case",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Transform case using index parity.",
+      "concept": "Even indices become uppercase and odd indices become lowercase.",
+      "statement": "Read one word. Make characters at even zero-based indices uppercase and characters at odd indices lowercase:\nResult: <word>",
+      "inputFormat": "One word of letters.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-50 letters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: even index -> toupper; odd index -> tolower */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "Result: HeLlO",
+          "explanation": "Uppercase letters land on indices zero, two and four."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello",
+          "output": "Result: HeLlO",
+          "hidden": false
+        },
+        {
+          "input": "abcdef",
+          "output": "Result: AbCdEf",
+          "hidden": true
+        },
+        {
+          "input": "ABC",
+          "output": "Result: AbC",
+          "hidden": true
+        },
+        {
+          "input": "a",
+          "output": "Result: A",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use i % 2 to choose the conversion.",
+        "toupper and tolower return int, so cast back to char.",
+        "Assign the converted character back into the string."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    for (size_t i = 0; i < word.size(); ++i) {\n        if (i % 2 == 0) {\n            word[i] = char(toupper(word[i]));\n        } else {\n            word[i] = char(tolower(word[i]));\n        }\n    }\n\n    cout << \"Result: \" << word << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Index parity gives the alternation without any extra state variable.",
+        "explanationHi": "index parity alternation deti hai; extra state variable nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "chars"
+      ]
+    },
+    {
+      "id": "cpp-strings-l2-06-isogram",
+      "title": "Isogram Check",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Detect repeated letters with a seen table.",
+      "concept": "An isogram has no repeated letters, so a boolean table of 26 slots is enough.",
+      "statement": "Read one lowercase word. Print:\nResult: Isogram\nor\nResult: Not isogram\n\nAn isogram contains no repeated letters.",
+      "inputFormat": "One lowercase word.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-50 lowercase letters",
+      "complexity": "O(length)",
+      "starterBody": "    string word;\n    cin >> word;\n\n    /* TODO: bool seen[26]; mark word[i] - 'a'; reject repeats */",
+      "examples": [
+        {
+          "input": "lumberjacks",
+          "output": "Result: Isogram",
+          "explanation": "Every letter appears at most once."
+        }
+      ],
+      "tests": [
+        {
+          "input": "lumberjacks",
+          "output": "Result: Isogram",
+          "hidden": false
+        },
+        {
+          "input": "hello",
+          "output": "Result: Not isogram",
+          "hidden": true
+        },
+        {
+          "input": "abc",
+          "output": "Result: Isogram",
+          "hidden": true
+        },
+        {
+          "input": "aabc",
+          "output": "Result: Not isogram",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Map a letter to an index with word[i] - 'a'.",
+        "If the slot is already true, the word is not an isogram.",
+        "Stop at the first repeat."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    bool seen[26] = {false};\n    bool isogram = true;\n    for (size_t i = 0; i < word.size(); ++i) {\n        int index = word[i] - 'a';\n        if (seen[index]) {\n            isogram = false;\n            break;\n        }\n        seen[index] = true;\n    }\n\n    cout << \"Result: \" << (isogram ? \"Isogram\" : \"Not isogram\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A fixed 26-slot table is both fast and small for lowercase letters.",
+        "explanationHi": "lowercase letters ke liye 26-slot table fast aur chhoti hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: bool seen[26]; mark word[i] - 'a'; reject repeats */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l2-07-common-prefix",
+      "title": "Longest Common Prefix",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Compare two strings until they diverge.",
+      "concept": "Only indices below both lengths can match, so the loop bound is the shorter length.",
+      "statement": "Read two words. Print their longest common prefix:\nPrefix: <prefix>\n\nPrint Prefix: None when they share no starting character.",
+      "inputFormat": "Two words separated by a space.",
+      "outputFormat": "One Prefix: line.",
+      "constraints": "1-50 characters each",
+      "complexity": "O(min lengths)",
+      "starterBody": "    string a, b;\n    cin >> a >> b;\n\n    /* TODO: compare while i is below both sizes and characters match */",
+      "examples": [
+        {
+          "input": "flower flow",
+          "output": "Prefix: flow",
+          "explanation": "Flow is the shared beginning."
+        }
+      ],
+      "tests": [
+        {
+          "input": "flower flow",
+          "output": "Prefix: flow",
+          "hidden": false
+        },
+        {
+          "input": "abc xyz",
+          "output": "Prefix: None",
+          "hidden": true
+        },
+        {
+          "input": "interview internet",
+          "output": "Prefix: inter",
+          "hidden": true
+        },
+        {
+          "input": "a a",
+          "output": "Prefix: a",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Find the shorter length first.",
+        "Stop at the first mismatching character.",
+        "Use substr(0, i) to take the matched part."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string a, b;\n    cin >> a >> b;\n\n    size_t limit = a.size() < b.size() ? a.size() : b.size();\n    size_t i = 0;\n    while (i < limit && a[i] == b[i]) {\n        i++;\n    }\n\n    if (i == 0) {\n        cout << \"Prefix: None\" << endl;\n    } else {\n        cout << \"Prefix: \" << a.substr(0, i) << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "The first mismatch is exactly where the common prefix ends.",
+        "explanationHi": "pehla mismatch hi common prefix ka end hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "substr"
+      ],
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string a, b;\n    cin >> a >> b;\n\n    /* TODO: compare while i is below both sizes and characters match */    return 0;\n}\n"
+    },
+    {
+      "id": "cpp-strings-l3-01-rle-decode",
+      "title": "Run-Length Decode",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Parse count-letter pairs into repeated output.",
+      "concept": "Accumulate consecutive digits into a count, then emit that many copies of the following letter.",
+      "statement": "Read a run-length encoded string of count-letter pairs, such as 3a2b1c. Expand it:\nResult: aaabbc\n\nCounts can have more than one digit.",
+      "inputFormat": "One encoded string of digits and lowercase letters.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-100 characters; counts between 1 and 99",
+      "complexity": "O(expanded length)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string encoded;\n    cin >> encoded;\n\n    /* TODO: accumulate digits; on a letter append count copies */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3a2b1c",
+          "output": "Result: aaabbc",
+          "explanation": "Three a, two b, one c."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3a2b1c",
+          "output": "Result: aaabbc",
+          "hidden": false
+        },
+        {
+          "input": "1z",
+          "output": "Result: z",
+          "hidden": true
+        },
+        {
+          "input": "10a",
+          "output": "Result: aaaaaaaaaa",
+          "hidden": true
+        },
+        {
+          "input": "2a3b2c",
+          "output": "Result: aabbbcc",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Keep the current count in an integer starting at zero.",
+        "For a digit, count = count * 10 + (ch - '0').",
+        "For a letter, append string(count, ch) and reset count."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string encoded;\n    cin >> encoded;\n\n    string result;\n    int count = 0;\n    for (size_t i = 0; i < encoded.size(); ++i) {\n        char ch = encoded[i];\n        if (ch >= '0' && ch <= '9') {\n            count = count * 10 + (ch - '0');\n        } else {\n            result += string(count, ch);\n            count = 0;\n        }\n    }\n\n    cout << \"Result: \" << result << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The digit accumulator is what allows counts like ten to span two characters.",
+        "explanationHi": "digit accumulator hi das jaisi counts ko do characters me handle karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "parsing"
+      ]
+    },
+    {
+      "id": "cpp-strings-l3-02-camel-to-snake",
+      "title": "Camel To Snake",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Insert separators before uppercase letters.",
+      "concept": "Each uppercase letter marks a word boundary in lowerCamelCase.",
+      "statement": "Read a lowerCamelCase word. Convert it to snake_case:\nResult: my_variable_name\n\nInsert an underscore before every uppercase letter and lowercase it.",
+      "inputFormat": "One lowerCamelCase word.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-50 letters; starts lowercase; uppercase letters are single",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: append '_' and the lowercased char for uppercase letters */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "camelCase",
+          "output": "Result: camel_case",
+          "explanation": "The C starts a new word."
+        }
+      ],
+      "tests": [
+        {
+          "input": "camelCase",
+          "output": "Result: camel_case",
+          "hidden": false
+        },
+        {
+          "input": "myVariableName",
+          "output": "Result: my_variable_name",
+          "hidden": true
+        },
+        {
+          "input": "hello",
+          "output": "Result: hello",
+          "hidden": true
+        },
+        {
+          "input": "aB",
+          "output": "Result: a_b",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check isupper for each character.",
+        "Uppercase letters become an underscore plus tolower(ch).",
+        "Lowercase letters are appended unchanged."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    string result;\n    for (size_t i = 0; i < word.size(); ++i) {\n        char ch = word[i];\n        if (isupper(ch)) {\n            result += '_';\n            result += char(tolower(ch));\n        } else {\n            result += ch;\n        }\n    }\n\n    cout << \"Result: \" << result << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Word boundaries in camel case are exactly the uppercase characters.",
+        "explanationHi": "camel case me word boundaries uppercase characters hi hain."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "chars"
+      ]
+    },
+    {
+      "id": "cpp-strings-l3-03-identifier-validation",
+      "title": "Identifier Validation",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Check character classes position by position.",
+      "concept": "The first character must be a letter or underscore; later ones may also be digits.",
+      "statement": "Read one word. Print whether it is a valid C++ identifier:\nResult: Valid\nor\nResult: Invalid\n\nRules: the first character is a letter or underscore; every later character is a letter, digit or underscore.",
+      "inputFormat": "One word without spaces.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-50 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    /* TODO: validate the first character, then the rest */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "myVar",
+          "output": "Result: Valid",
+          "explanation": "It starts with a letter and uses only identifier characters."
+        }
+      ],
+      "tests": [
+        {
+          "input": "myVar",
+          "output": "Result: Valid",
+          "hidden": false
+        },
+        {
+          "input": "_temp1",
+          "output": "Result: Valid",
+          "hidden": true
+        },
+        {
+          "input": "1abc",
+          "output": "Result: Invalid",
+          "hidden": true
+        },
+        {
+          "input": "my-var",
+          "output": "Result: Invalid",
+          "hidden": true
+        },
+        {
+          "input": "hello",
+          "output": "Result: Valid",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "isalpha and isdigit come from cctype.",
+        "The underscore is a valid identifier character everywhere.",
+        "Reject immediately on the first invalid character."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n\n    bool valid = true;\n    for (size_t i = 0; i < word.size(); ++i) {\n        char ch = word[i];\n        bool first = (i == 0);\n        bool ok = isalpha(ch) || ch == '_';\n        if (!first) {\n            ok = ok || isdigit(ch);\n        }\n        if (!ok) {\n            valid = false;\n            break;\n        }\n    }\n\n    cout << \"Result: \" << (valid ? \"Valid\" : \"Invalid\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The extra digit rule applies only after the first character.",
+        "explanationHi": "extra digit rule sirf pehle character ke baad lagta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "validation"
+      ]
+    },
+    {
+      "id": "cpp-strings-l3-04-csv-sum",
+      "title": "CSV Integer Sum",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Tokenise comma-separated values and parse integers.",
+      "concept": "getline with a delimiter splits the line; stoi converts each token.",
+      "statement": "Read one line of comma-separated integers, which may be negative. Print their sum:\nSum: <value>",
+      "inputFormat": "One line such as 1,-2,3.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "1-20 values; |values| <= 10000",
+      "complexity": "O(line length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    /* TODO: stringstream + getline(ss, token, ','); stoi each token */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1,2,3",
+          "output": "Sum: 6",
+          "explanation": "Three comma-separated values add to six."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1,2,3",
+          "output": "Sum: 6",
+          "hidden": false
+        },
+        {
+          "input": "10,-5,2",
+          "output": "Sum: 7",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Sum: 7",
+          "hidden": true
+        },
+        {
+          "input": "-1,-2,-3",
+          "output": "Sum: -6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Create a stringstream from the line.",
+        "getline(ss, token, ',') yields one token at a time.",
+        "stoi handles an optional minus sign."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <sstream>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    int sum = 0;\n    stringstream ss(line);\n    string token;\n    while (getline(ss, token, ',')) {\n        sum += stoi(token);\n    }\n\n    cout << \"Sum: \" << sum << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Delimiter-aware getline is much safer than splitting by hand.",
+        "explanationHi": "delimiter-aware getline manually split karne se kaafi safe hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "parsing"
+      ]
+    },
+    {
+      "id": "cpp-strings-l3-05-pangram",
+      "title": "Pangram Check",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Track letter coverage across a sentence.",
+      "concept": "A pangram uses all 26 letters; a boolean table records which ones have appeared.",
+      "statement": "Read one full line. Print whether it contains every letter of the alphabet at least once, ignoring case:\nResult: Pangram\nor\nResult: Not pangram",
+      "inputFormat": "One line of text.",
+      "outputFormat": "One Result: line.",
+      "constraints": "1-200 characters",
+      "complexity": "O(length)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    /* TODO: mark seen[tolower(ch) - 'a'] for letters; then require all 26 */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "the quick brown fox jumps over the lazy dog",
+          "output": "Result: Pangram",
+          "explanation": "The sentence uses every letter at least once."
+        }
+      ],
+      "tests": [
+        {
+          "input": "the quick brown fox jumps over the lazy dog",
+          "output": "Result: Pangram",
+          "hidden": false
+        },
+        {
+          "input": "hello world",
+          "output": "Result: Not pangram",
+          "hidden": true
+        },
+        {
+          "input": "abcdefghijklmnopqrstuvwxyz",
+          "output": "Result: Pangram",
+          "hidden": true
+        },
+        {
+          "input": "The five boxing wizards jump quickly",
+          "output": "Result: Pangram",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Ignore non-letters and case.",
+        "The index for a letter is tolower(ch) - 'a'.",
+        "After the scan, all 26 slots must be true."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <cctype>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n\n    bool seen[26] = {false};\n    for (size_t i = 0; i < line.size(); ++i) {\n        char ch = line[i];\n        if (isalpha(ch)) {\n            seen[tolower(ch) - 'a'] = true;\n        }\n    }\n\n    bool pangram = true;\n    for (int i = 0; i < 26; ++i) {\n        if (!seen[i]) {\n            pangram = false;\n            break;\n        }\n    }\n\n    cout << \"Result: \" << (pangram ? \"Pangram\" : \"Not pangram\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The second loop turns 26 independent flags into one yes/no answer.",
+        "explanationHi": "doosra loop 26 flags ko ek yes/no answer banata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "strings",
+        "frequency"
+      ]
+    },
+    {
+      "id": "cpp-strings-l1-21-count-long-words",
+      "title": "Long-Word Counter",
+      "level": 1,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Split a sentence and compare each word length with a threshold.",
+      "concept": "Tokenising a line turns a text problem into a simple per-word comparison.",
+      "statement": "Read one line of words separated by single spaces, then read an integer k. Count how many words are longer than k characters.",
+      "inputFormat": "Line 1: a sentence of lowercase words. Line 2: k.",
+      "outputFormat": "One line: Long words: <count>",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50; 0 <= k <= 50.",
+      "complexity": "O(total characters) time, O(number of words) space when split.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: read the line and k, split on spaces and count words with length > k\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "the quick brown fox\n4",
+          "output": "Long words: 2",
+          "explanation": "quick and brown both have 5 characters."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a bb ccc dddd\n2",
+          "output": "Long words: 2",
+          "hidden": false
+        },
+        {
+          "input": "one\n5",
+          "output": "Long words: 0",
+          "hidden": false
+        },
+        {
+          "input": "alpha beta gamma\n0",
+          "output": "Long words: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a strict greater-than comparison, not greater-than-or-equal.",
+        "The input uses single spaces, so a simple split is safe."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <sstream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n    int k;\n    cin >> k;\n    istringstream stream(line);\n    string word;\n    int count = 0;\n    while (stream >> word) {\n        if ((int)word.size() > k) count++;\n    }\n    cout << \"Long words: \" << count << endl;\n    return 0;\n}",
+        "explanationEn": "Each word is independent. Splitting once and comparing lengths is O(total characters) and keeps the logic easy to test.",
+        "explanationHi": "Line ko spaces par split karo aur har word ki length k se strictly badi hone par count badhao."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "split",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l1-22-digit-sum-text",
+      "title": "Digit Sum Inside Text",
+      "level": 1,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Inspect every character and add only the digits.",
+      "concept": "A character digit has a numeric value equal to its code minus the code of zero.",
+      "statement": "Read one line of text. Add every digit character it contains and print the total. Non-digit characters are ignored.",
+      "inputFormat": "One line of text containing letters, spaces, punctuation and digits.",
+      "outputFormat": "One line: Digit sum: <total>",
+      "constraints": "The line has at most 500 characters; the answer fits in a 32-bit integer.",
+      "complexity": "O(length of line) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: read the whole line and add each character that is a digit\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "a1b2c3",
+          "output": "Digit sum: 6",
+          "explanation": "1 + 2 + 3 = 6."
+        }
+      ],
+      "tests": [
+        {
+          "input": "no digits",
+          "output": "Digit sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "999",
+          "output": "Digit sum: 27",
+          "hidden": false
+        },
+        {
+          "input": "Room 42, floor 7",
+          "output": "Digit sum: 13",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use isdigit in C/C++ or Character.isDigit in Java.",
+        "Convert a digit character to its value by subtracting the character zero."
+      ],
+      "solution": {
+        "code": "#include <cctype>\n#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n    int sum = 0;\n    for (char ch : line) {\n        if (isdigit((unsigned char)ch)) sum += ch - '0';\n    }\n    cout << \"Digit sum: \" << sum << endl;\n    return 0;\n}",
+        "explanationEn": "A single character scan is enough. Do not parse the whole line as a number because letters and spaces are mixed in.",
+        "explanationHi": "Har character check karo; digit mile to uski numeric value total me add karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "characters",
+        "digits"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l2-23-consonants-even-positions",
+      "title": "Consonants on Even Ground",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Combine index parity with character classification.",
+      "concept": "Even positions are 0, 2, 4 and so on; consonants are letters that are not vowels.",
+      "statement": "Read one lowercase word. Count the consonants that appear at 0-based even indices. Treat a, e, i, o and u as vowels.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= word length <= 100; the word contains lowercase English letters only.",
+      "complexity": "O(n) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: loop with i += 2 and test whether the letter is a consonant\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "Count: 3",
+          "explanation": "Indices 0, 2 and 4 hold b, n and n, all consonants."
+        }
+      ],
+      "tests": [
+        {
+          "input": "apple",
+          "output": "Count: 1",
+          "hidden": false
+        },
+        {
+          "input": "xyz",
+          "output": "Count: 2",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Count: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Positions are zero-based, so the first character is at an even index.",
+        "Check the even-index condition before the consonant condition."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n    int count = 0;\n    for (int i = 0; i < (int)word.size(); i += 2) {\n        char ch = word[i];\n        if (ch != 'a' && ch != 'e' && ch != 'i' && ch != 'o' && ch != 'u') count++;\n    }\n    cout << \"Count: \" << count << endl;\n    return 0;\n}",
+        "explanationEn": "Two independent filters are combined: the index must be even and the character must not be a vowel. Both checks are constant time.",
+        "explanationHi": "0-based even index par hi consonant count karo; pehla character index 0 hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "indices",
+        "vowels",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l2-24-most-frequent-character",
+      "title": "Most Frequent Letter",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Count letters and resolve ties alphabetically.",
+      "concept": "A 26-slot frequency table is enough for lowercase English letters.",
+      "statement": "Read one lowercase word. Print its most frequent letter and that frequency. If several letters tie, choose the alphabetically smallest one.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Most frequent: <letter> (<count>)",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n + 26) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: count letters in a 26-slot table, then scan from a to z\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "Most frequent: a (3)",
+          "explanation": "a appears 3 times, n twice and b once."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aabbcc",
+          "output": "Most frequent: a (2)",
+          "hidden": false
+        },
+        {
+          "input": "zzxxy",
+          "output": "Most frequent: x (2)",
+          "hidden": false
+        },
+        {
+          "input": "q",
+          "output": "Most frequent: q (1)",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Scan letters from a to z and replace the answer only on a strictly larger count.",
+        "A strict comparison keeps the alphabetically smallest letter on a tie."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n    vector<int> counts(26, 0);\n    for (char ch : word) counts[ch - 'a']++;\n    int best = 0;\n    for (int i = 1; i < 26; ++i) {\n        if (counts[i] > counts[best]) best = i;\n    }\n    cout << \"Most frequent: \" << (char)('a' + best) << \" (\" << counts[best] << \")\" << endl;\n    return 0;\n}",
+        "explanationEn": "The frequency table removes the need for sorting. Scanning in alphabetical order gives the tie-break for free.",
+        "explanationHi": "a se z tak scan karo; sirf strictly zyada count par answer badlo, isse tie me chhota letter rahega."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "frequency",
+        "tie-break"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l2-25-swap-first-last-word",
+      "title": "Swap the End Words",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Split a line, exchange the boundary words and rebuild it.",
+      "concept": "A sentence can be treated as an ordered list of words.",
+      "statement": "Read one line of words separated by single spaces. Print the same line with the first and last words swapped. If there is only one word, print it unchanged.",
+      "inputFormat": "One line of lowercase words separated by single spaces.",
+      "outputFormat": "One line containing the rebuilt sentence.",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50.",
+      "complexity": "O(total characters) time, O(number of words) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: split the line into words, swap the first and last entries, then join with spaces\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "one two three four",
+          "output": "four two three one",
+          "explanation": "The outer words trade places; the middle stays in order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello world",
+          "output": "world hello",
+          "hidden": false
+        },
+        {
+          "input": "single",
+          "output": "single",
+          "hidden": false
+        },
+        {
+          "input": "a b c",
+          "output": "c b a",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Handle the one-word case before swapping to avoid swapping an element with itself.",
+        "Join the words with exactly one space and no trailing space."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n    istringstream stream(line);\n    vector<string> words;\n    string word;\n    while (stream >> word) words.push_back(word);\n    if (words.size() > 1) swap(words.front(), words.back());\n    for (size_t i = 0; i < words.size(); ++i) {\n        if (i > 0) cout << \" \";\n        cout << words[i];\n    }\n    cout << endl;\n    return 0;\n}",
+        "explanationEn": "Splitting, swapping two entries and joining preserves the middle order. The one-word case needs no special swap because the ends are the same word.",
+        "explanationHi": "Words me split karo, pehla aur aakhri swap karo, phir single space se join karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "split",
+        "words"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l3-26-reverse-only-vowels",
+      "title": "Reverse Only the Vowels",
+      "level": 3,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Use two pointers while leaving consonants fixed.",
+      "concept": "Opposite pointers can exchange only the positions that satisfy a predicate.",
+      "statement": "Read one lowercase word. Reverse the order of its vowels while keeping every consonant in its original position. Print the resulting word.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line containing the transformed word.",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) space for the mutable character array.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: place left and right pointers, skip consonants, swap vowels\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "holle",
+          "explanation": "The vowels e and o exchange places."
+        }
+      ],
+      "tests": [
+        {
+          "input": "leetcode",
+          "output": "leotcede",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "uoiea",
+          "hidden": false
+        },
+        {
+          "input": "xyz",
+          "output": "xyz",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Move the left pointer forward until it reaches a vowel, and the right pointer backward until it reaches a vowel.",
+        "Stop when the pointers meet or cross."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nbool isVowel(char ch) {\n    return ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u';\n}\n\nint main() {\n    string word;\n    cin >> word;\n    int left = 0, right = (int)word.size() - 1;\n    while (left < right) {\n        while (left < right && !isVowel(word[left])) left++;\n        while (left < right && !isVowel(word[right])) right--;\n        if (left < right) {\n            swap(word[left], word[right]);\n            left++;\n            right--;\n        }\n    }\n    cout << word << endl;\n    return 0;\n}",
+        "explanationEn": "The two-pointer pattern touches each character at most once. Consonants never move because only vowel positions are swapped.",
+        "explanationHi": "Left aur right pointer sirf vowels par rukenge; dono vowels ko swap karke aage badho."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "two-pointer",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l3-27-first-non-repeating",
+      "title": "First Unique Letter",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Count first, then rescan to find the earliest count of one.",
+      "concept": "A frequency table plus a second scan finds the first non-repeating element.",
+      "statement": "Read one lowercase word. Print the first letter that appears exactly once. If every letter repeats, print None.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: First unique: <letter> or First unique: None",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: count all letters, then scan the word again for the first count equal to one\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "swiss",
+          "output": "First unique: w",
+          "explanation": "s repeats, w appears once and comes before i."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aabbcc",
+          "output": "First unique: None",
+          "hidden": false
+        },
+        {
+          "input": "leetcode",
+          "output": "First unique: l",
+          "hidden": false
+        },
+        {
+          "input": "z",
+          "output": "First unique: z",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first scan builds counts; the second scan preserves the original order.",
+        "Do not sort the word, because sorting would change which unique letter comes first."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n    vector<int> counts(26, 0);\n    for (char ch : word) counts[ch - 'a']++;\n    int answer = -1;\n    for (char ch : word) {\n        if (counts[ch - 'a'] == 1) {\n            answer = ch;\n            break;\n        }\n    }\n    if (answer == -1) cout << \"First unique: None\" << endl;\n    else cout << \"First unique: \" << (char)answer << endl;\n    return 0;\n}",
+        "explanationEn": "Frequency alone does not give the first occurrence. The second left-to-right scan is what makes the answer order-sensitive.",
+        "explanationHi": "Pehle counts banao, phir original order me dobara scan karke count 1 wala pehla letter pakdo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "frequency",
+        "first-occurrence"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l3-28-remove-duplicate-letters",
+      "title": "Keep the First Appearance",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Remove repeated letters while preserving first-occurrence order.",
+      "concept": "A seen table lets one pass keep the first copy of each character.",
+      "statement": "Read one lowercase word. Remove every repeated letter after its first appearance, keeping the remaining letters in their original order. Print the result.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line containing the filtered word.",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(1) extra space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: mark letters as seen and append only the first copy\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "ban",
+          "explanation": "b, a and n are kept the first time; later copies are skipped."
+        }
+      ],
+      "tests": [
+        {
+          "input": "mississippi",
+          "output": "misp",
+          "hidden": false
+        },
+        {
+          "input": "abcabc",
+          "output": "abc",
+          "hidden": false
+        },
+        {
+          "input": "aaaa",
+          "output": "a",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Do not sort: the required order is the original first-appearance order.",
+        "A boolean table for 26 letters is enough."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <vector>\nusing namespace std;\n\nint main() {\n    string word;\n    cin >> word;\n    vector<bool> seen(26, false);\n    string result;\n    for (char ch : word) {\n        if (!seen[ch - 'a']) {\n            seen[ch - 'a'] = true;\n            result += ch;\n        }\n    }\n    cout << result << endl;\n    return 0;\n}",
+        "explanationEn": "The first time a letter is read it is emitted and marked. Later copies are ignored, which preserves the original order.",
+        "explanationHi": "Pehli baar aane wale letter ko output me lo aur mark karo; baad wale skip."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "hashing",
+        "dedup",
+        "order"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l3-29-balanced-brackets",
+      "title": "Bracket Balance Check",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Use a stack to match opening and closing brackets.",
+      "concept": "The most recent unmatched opening bracket must match the next closing bracket.",
+      "statement": "Read a string made only of the characters ( ) [ ] { }. Print Balanced if every opening bracket is closed by the matching type in the correct order, otherwise print Not balanced.",
+      "inputFormat": "One string without spaces.",
+      "outputFormat": "One line: Balanced or Not balanced",
+      "constraints": "1 <= string length <= 1000; only bracket characters appear.",
+      "complexity": "O(n) time, O(n) space for the stack.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: push opening brackets; on a closing bracket, check the stack top\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "{[()]}",
+          "output": "Balanced",
+          "explanation": "Every closing bracket matches the most recent opening bracket."
+        }
+      ],
+      "tests": [
+        {
+          "input": "()",
+          "output": "Balanced",
+          "hidden": false
+        },
+        {
+          "input": "(]",
+          "output": "Not balanced",
+          "hidden": false
+        },
+        {
+          "input": "((()))",
+          "output": "Balanced",
+          "hidden": false
+        },
+        {
+          "input": ")(",
+          "output": "Not balanced",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A closing bracket with an empty stack is already invalid.",
+        "At the end, the stack must be empty; otherwise some opening brackets were never closed."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <stack>\n#include <string>\nusing namespace std;\n\nbool matches(char open, char close) {\n    return (open == '(' && close == ')')\n        || (open == '[' && close == ']')\n        || (open == '{' && close == '}');\n}\n\nint main() {\n    string text;\n    cin >> text;\n    stack<char> st;\n    bool ok = true;\n    for (char ch : text) {\n        if (ch == '(' || ch == '[' || ch == '{') {\n            st.push(ch);\n        } else {\n            if (st.empty() || !matches(st.top(), ch)) {\n                ok = false;\n                break;\n            }\n            st.pop();\n        }\n    }\n    if (!st.empty()) ok = false;\n    cout << (ok ? \"Balanced\" : \"Not balanced\") << endl;\n    return 0;\n}",
+        "explanationEn": "A stack models nesting exactly. Each character is pushed or popped once, so the check is linear.",
+        "explanationHi": "Opening bracket stack me push karo; closing par top se match karo; end me stack empty hona chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "stack",
+        "brackets",
+        "validation"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "cpp-strings-l3-30-word-frequency-order",
+      "title": "Words in First-Appearance Order",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Count words while preserving the order in which they first appear.",
+      "concept": "A map alone loses order; keep a separate order list or use an insertion-ordered map.",
+      "statement": "Read one line of lowercase words separated by single spaces. For every distinct word, print the word and its frequency. Use first-appearance order, one word per line.",
+      "inputFormat": "One line of words separated by single spaces.",
+      "outputFormat": "One line per distinct word: <word>: <count>",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50.",
+      "complexity": "O(total characters) time, O(number of distinct words) space.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    // TODO: split the line, count with a map, and remember the first-seen order\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "the cat the dog the cat",
+          "output": "the: 3\ncat: 2\ndog: 1",
+          "explanation": "the appeared first, then cat, then dog."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a b a",
+          "output": "a: 2\nb: 1",
+          "hidden": false
+        },
+        {
+          "input": "one",
+          "output": "one: 1",
+          "hidden": false
+        },
+        {
+          "input": "x y z x y x",
+          "output": "x: 3\ny: 2\nz: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Insertion-ordered maps in Java and Python preserve first appearance automatically.",
+        "In C++, keep a vector of words in encounter order and a separate count map."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <sstream>\n#include <string>\n#include <unordered_map>\n#include <vector>\nusing namespace std;\n\nint main() {\n    string line;\n    getline(cin, line);\n    istringstream stream(line);\n    vector<string> order;\n    unordered_map<string, int> counts;\n    string word;\n    while (stream >> word) {\n        if (counts.find(word) == counts.end()) order.push_back(word);\n        counts[word]++;\n    }\n    for (const string &entry : order) {\n        cout << entry << \": \" << counts[entry] << endl;\n    }\n    return 0;\n}",
+        "explanationEn": "The output order is not alphabetical and not by frequency. It is the order of first encounter, which is why a separate order list is needed in languages without insertion-ordered maps.",
+        "explanationHi": "Word ka count map me rakho, par output ke liye pehli baar milne ka order yaad rakho."
+      },
+      "edgeCases": [],
+      "tags": [
+        "strings",
+        "frequency",
+        "map",
+        "order"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Strings (Basic and Medium)",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

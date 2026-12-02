@@ -1,0 +1,30 @@
+# Railway upload context. Keep only what the Dockerfile copies; the repository
+# contains large local build artifacts (mobile, desktop, vendor, dist).
+# Leading slashes anchor these patterns to the repository root; without them
+# "docs" would also match dist/docs and "android" would match dist/android.
+.git
+.github
+node_modules
+/mobile
+/android
+/desktop
+/tests
+/test-results
+/tmp
+/backups
+/docs
+/vendor
+/scripts/*
+!/scripts/validate-execution-sandbox.js
+/dist/desktop
+/dist/screenshots
+/dist/android/*
+!/dist/android/app-public-release.apk
+/dist-vercel
+/data/app.db
+/data/app.db-*
+/data/.cache
+*.log
+.env
+.env.*
+!.env.example

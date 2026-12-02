@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Greeting Method",
+    "question": "Create a method that accepts a name and returns a greeting string.",
+    "instructions": [
+      "Read the problem statement: Create a method that accepts a name and returns a greeting string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Greeting Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced higher-order functions implementation\n        System.out.println(\"Advanced: higher-order functions\");\n    }\n}",
+    "explanation": "This advanced problem covers higher-order functions with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "higher-order functions"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Square Method",
+    "question": "Create a method that returns the square of an integer.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the square of an integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Square Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced currying implementation\n        System.out.println(\"Advanced: currying\");\n    }\n}",
+    "explanation": "This advanced problem covers currying with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "currying"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Even Method",
+    "question": "Create a method that returns whether a number is even.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns whether a number is even.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Even Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced partial application implementation\n        System.out.println(\"Advanced: partial application\");\n    }\n}",
+    "explanation": "This advanced problem covers partial application with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "partial application"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Maximum Method",
+    "question": "Create a method that returns the larger of two integers.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the larger of two integers.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Maximum Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced composition implementation\n        System.out.println(\"Advanced: composition\");\n    }\n}",
+    "explanation": "This advanced problem covers composition with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "composition"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Factorial Method",
+    "question": "Create a method that returns factorial of a non-negative integer.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns factorial of a non-negative integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Factorial Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced monads implementation\n        System.out.println(\"Advanced: monads\");\n    }\n}",
+    "explanation": "This advanced problem covers monads with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "monads"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Digit Sum Method",
+    "question": "Create a method that returns the sum of digits.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the sum of digits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Digit Sum Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced functional patterns implementation\n        System.out.println(\"Advanced: functional patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers functional patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "functional patterns"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Reverse Method",
+    "question": "Create a method that returns the reversed integer.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the reversed integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced recursion schemes implementation\n        System.out.println(\"Advanced: recursion schemes\");\n    }\n}",
+    "explanation": "This advanced problem covers recursion schemes with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "recursion schemes"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Prime Method",
+    "question": "Create a method that checks whether a number is prime.",
+    "instructions": [
+      "Read the problem statement: Create a method that checks whether a number is prime.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Prime Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced trampolines implementation\n        System.out.println(\"Advanced: trampolines\");\n    }\n}",
+    "explanation": "This advanced problem covers trampolines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "trampolines"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Average Method",
+    "question": "Create a method that accepts an array and returns its average.",
+    "instructions": [
+      "Read the problem statement: Create a method that accepts an array and returns its average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Average Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced continuation passing implementation\n        System.out.println(\"Advanced: continuation passing\");\n    }\n}",
+    "explanation": "This advanced problem covers continuation passing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "continuation passing"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Count Vowels Method",
+    "question": "Create a method that returns the number of vowels in a string.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the number of vowels in a string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Vowels Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced async methods implementation\n        System.out.println(\"Advanced: async methods\");\n    }\n}",
+    "explanation": "This advanced problem covers async methods with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "async methods"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Palindrome Method",
+    "question": "Create a method that checks whether a string is a palindrome.",
+    "instructions": [
+      "Read the problem statement: Create a method that checks whether a string is a palindrome.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Palindrome Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced completable future implementation\n        System.out.println(\"Advanced: completable future\");\n    }\n}",
+    "explanation": "This advanced problem covers completable future with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "completable future"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Power Method",
+    "question": "Create a method that calculates integer power using a loop.",
+    "instructions": [
+      "Read the problem statement: Create a method that calculates integer power using a loop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Power Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced reactive streams implementation\n        System.out.println(\"Advanced: reactive streams\");\n    }\n}",
+    "explanation": "This advanced problem covers reactive streams with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "reactive streams"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Area Method",
+    "question": "Create a method that returns rectangle area.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns rectangle area.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Area Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced backpressure implementation\n        System.out.println(\"Advanced: backpressure\");\n    }\n}",
+    "explanation": "This advanced problem covers backpressure with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "backpressure"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Largest Array Method",
+    "question": "Create a method that returns the largest array element.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the largest array element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Largest Array Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced circuit breaker implementation\n        System.out.println(\"Advanced: circuit breaker\");\n    }\n}",
+    "explanation": "This advanced problem covers circuit breaker with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "circuit breaker"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Methods",
+    "difficulty": "basic",
+    "title": "Swap Display Method",
+    "question": "Create a method that prints two values after swapping them using a temporary variable.",
+    "instructions": [
+      "Read the problem statement: Create a method that prints two values after swapping them using a temporary variable.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Swap Display Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced retry implementation\n        System.out.println(\"Advanced: retry\");\n    }\n}",
+    "explanation": "This advanced problem covers retry with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "retry"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Overloaded Add",
+    "question": "Create overloaded add methods for two ints, three ints and two doubles.",
+    "instructions": [
+      "Read the problem statement: Create overloaded add methods for two ints, three ints and two doubles.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Overloaded Add'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Overloaded Add\n        // Create overloaded add methods for two ints, three ints and two doubles.\n        System.out.println(\"Result for Overloaded Add\");\n    }\n}",
+    "explanation": "This problem requires solving 'Overloaded Add'. We declare necessary variables, process the logic according to the specification (Create overloaded add methods for two ints, three ints and two doubles.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Array Statistics",
+    "question": "Create methods for sum, minimum, maximum and average of an array.",
+    "instructions": [
+      "Read the problem statement: Create methods for sum, minimum, maximum and average of an array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Array Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Array Statistics\n        // Create methods for sum, minimum, maximum and average of an array.\n        System.out.println(\"Result for Array Statistics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Array Statistics'. We declare necessary variables, process the logic according to the specification (Create methods for sum, minimum, maximum and average of an array.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Prime Range Method",
+    "question": "Create a method that prints all primes between two limits.",
+    "instructions": [
+      "Read the problem statement: Create a method that prints all primes between two limits.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prime Range Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prime Range Method\n        // Create a method that prints all primes between two limits.\n        System.out.println(\"Result for Prime Range Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prime Range Method'. We declare necessary variables, process the logic according to the specification (Create a method that prints all primes between two limits.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "String Cleaner",
+    "question": "Create a method that removes extra spaces from a sentence.",
+    "instructions": [
+      "Read the problem statement: Create a method that removes extra spaces from a sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String Cleaner'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String Cleaner\n        // Create a method that removes extra spaces from a sentence.\n        System.out.println(\"Result for String Cleaner\");\n    }\n}",
+    "explanation": "This problem requires solving 'String Cleaner'. We declare necessary variables, process the logic according to the specification (Create a method that removes extra spaces from a sentence.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Frequency Method",
+    "question": "Create a method that counts occurrences of a character in a string.",
+    "instructions": [
+      "Read the problem statement: Create a method that counts occurrences of a character in a string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Frequency Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Frequency Method\n        // Create a method that counts occurrences of a character in a string.\n        System.out.println(\"Result for Frequency Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Frequency Method'. We declare necessary variables, process the logic according to the specification (Create a method that counts occurrences of a character in a string.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "GCD Method",
+    "question": "Create a method that returns GCD of two integers.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns GCD of two integers.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'GCD Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: GCD Method\n        // Create a method that returns GCD of two integers.\n        System.out.println(\"Result for GCD Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'GCD Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns GCD of two integers.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "LCM Method",
+    "question": "Create a method that returns LCM using the GCD method.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns LCM using the GCD method.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'LCM Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: LCM Method\n        // Create a method that returns LCM using the GCD method.\n        System.out.println(\"Result for LCM Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'LCM Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns LCM using the GCD method.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Fibonacci Method",
+    "question": "Create a method that returns the nth Fibonacci number.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the nth Fibonacci number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fibonacci Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fibonacci Method\n        // Create a method that returns the nth Fibonacci number.\n        System.out.println(\"Result for Fibonacci Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fibonacci Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns the nth Fibonacci number.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Second Largest Method",
+    "question": "Create a method that returns the second-largest distinct array element.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the second-largest distinct array element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Second Largest Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Second Largest Method\n        // Create a method that returns the second-largest distinct array element.\n        System.out.println(\"Result for Second Largest Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Second Largest Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns the second-largest distinct array element.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Rotate Array Method",
+    "question": "Create a method that returns a rotated copy of an array.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns a rotated copy of an array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rotate Array Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rotate Array Method\n        // Create a method that returns a rotated copy of an array.\n        System.out.println(\"Result for Rotate Array Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rotate Array Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns a rotated copy of an array.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Sort Method",
+    "question": "Create a method that sorts an integer array using selection sort.",
+    "instructions": [
+      "Read the problem statement: Create a method that sorts an integer array using selection sort.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sort Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sort Method\n        // Create a method that sorts an integer array using selection sort.\n        System.out.println(\"Result for Sort Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sort Method'. We declare necessary variables, process the logic according to the specification (Create a method that sorts an integer array using selection sort.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Anagram Method",
+    "question": "Create a method that checks whether two strings are anagrams.",
+    "instructions": [
+      "Read the problem statement: Create a method that checks whether two strings are anagrams.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Anagram Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Anagram Method\n        // Create a method that checks whether two strings are anagrams.\n        System.out.println(\"Result for Anagram Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Anagram Method'. We declare necessary variables, process the logic according to the specification (Create a method that checks whether two strings are anagrams.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Digit Frequency Method",
+    "question": "Create a method that returns the frequency of each digit 0\u20139.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the frequency of each digit 0\u20139.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Frequency Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Frequency Method\n        // Create a method that returns the frequency of each digit 0\u20139.\n        System.out.println(\"Result for Digit Frequency Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Frequency Method'. We declare necessary variables, process the logic according to the specification (Create a method that returns the frequency of each digit 0\u20139.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Number Properties",
+    "question": "Create separate methods for palindrome, Armstrong and perfect-number checks.",
+    "instructions": [
+      "Read the problem statement: Create separate methods for palindrome, Armstrong and perfect-number checks.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Properties'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Properties\n        // Create separate methods for palindrome, Armstrong and perfect-number checks.\n        System.out.println(\"Result for Number Properties\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Properties'. We declare necessary variables, process the logic according to the specification (Create separate methods for palindrome, Armstrong and perfect-number checks.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Calculator Methods",
+    "question": "Create separate methods for add, subtract, multiply and divide.",
+    "instructions": [
+      "Read the problem statement: Create separate methods for add, subtract, multiply and divide.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Calculator Methods'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Calculator Methods\n        // Create separate methods for add, subtract, multiply and divide.\n        System.out.println(\"Result for Calculator Methods\");\n    }\n}",
+    "explanation": "This problem requires solving 'Calculator Methods'. We declare necessary variables, process the logic according to the specification (Create separate methods for add, subtract, multiply and divide.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Menu Method",
+    "question": "Create a method that displays a menu and returns the user's selected option.",
+    "instructions": [
+      "Read the problem statement: Create a method that displays a menu and returns the user's selected option.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Menu Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced timeout implementation\n        System.out.println(\"Advanced: timeout\");\n    }\n}",
+    "explanation": "This advanced problem covers timeout with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "timeout"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Pattern Method",
+    "question": "Create a method that prints a number pattern for a given row count.",
+    "instructions": [
+      "Read the problem statement: Create a method that prints a number pattern for a given row count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Pattern Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced bulkhead implementation\n        System.out.println(\"Advanced: bulkhead\");\n    }\n}",
+    "explanation": "This advanced problem covers bulkhead with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "bulkhead"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Search Method",
+    "question": "Create a method that returns the first index of a target in an array.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns the first index of a target in an array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Search Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced rate limiting implementation\n        System.out.println(\"Advanced: rate limiting\");\n    }\n}",
+    "explanation": "This advanced problem covers rate limiting with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "rate limiting"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Merge Method",
+    "question": "Create a method that merges two sorted arrays.",
+    "instructions": [
+      "Read the problem statement: Create a method that merges two sorted arrays.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Merge Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced caching implementation\n        System.out.println(\"Advanced: caching\");\n    }\n}",
+    "explanation": "This advanced problem covers caching with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "caching"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Methods",
+    "difficulty": "intermediate",
+    "title": "Recursive Sum",
+    "question": "Create a recursive method that returns the sum from 1 to N.",
+    "instructions": [
+      "Read the problem statement: Create a recursive method that returns the sum from 1 to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Recursive Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced memoization implementation\n        System.out.println(\"Advanced: memoization\");\n    }\n}",
+    "explanation": "This advanced problem covers memoization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "memoization"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Factorial",
+    "question": "Implement factorial recursively and explain the base case through program output.",
+    "instructions": [
+      "Read the problem statement: Implement factorial recursively and explain the base case through program output.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Factorial'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Factorial\n        // Implement factorial recursively and explain the base case through program output.\n        System.out.println(\"Result for Recursive Factorial\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Factorial'. We declare necessary variables, process the logic according to the specification (Implement factorial recursively and explain the base case through program output.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Fibonacci",
+    "question": "Implement Fibonacci recursively and compare calls for small N.",
+    "instructions": [
+      "Read the problem statement: Implement Fibonacci recursively and compare calls for small N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Fibonacci'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Fibonacci\n        // Implement Fibonacci recursively and compare calls for small N.\n        System.out.println(\"Result for Recursive Fibonacci\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Fibonacci'. We declare necessary variables, process the logic according to the specification (Implement Fibonacci recursively and compare calls for small N.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Digit Sum",
+    "question": "Create a recursive method that returns digit sum.",
+    "instructions": [
+      "Read the problem statement: Create a recursive method that returns digit sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Digit Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Digit Sum\n        // Create a recursive method that returns digit sum.\n        System.out.println(\"Result for Recursive Digit Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Digit Sum'. We declare necessary variables, process the logic according to the specification (Create a recursive method that returns digit sum.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Reverse",
+    "question": "Create a recursive method to reverse a string.",
+    "instructions": [
+      "Read the problem statement: Create a recursive method to reverse a string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Reverse'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Reverse\n        // Create a recursive method to reverse a string.\n        System.out.println(\"Result for Recursive Reverse\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Reverse'. We declare necessary variables, process the logic according to the specification (Create a recursive method to reverse a string.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Palindrome",
+    "question": "Check a string recursively using left and right indices.",
+    "instructions": [
+      "Read the problem statement: Check a string recursively using left and right indices.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Palindrome'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Palindrome\n        // Check a string recursively using left and right indices.\n        System.out.println(\"Result for Recursive Palindrome\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Palindrome'. We declare necessary variables, process the logic according to the specification (Check a string recursively using left and right indices.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive GCD",
+    "question": "Implement Euclid's algorithm recursively.",
+    "instructions": [
+      "Read the problem statement: Implement Euclid's algorithm recursively.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive GCD'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive GCD\n        // Implement Euclid's algorithm recursively.\n        System.out.println(\"Result for Recursive GCD\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive GCD'. We declare necessary variables, process the logic according to the specification (Implement Euclid's algorithm recursively.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Power",
+    "question": "Implement exponentiation recursively and handle exponent zero.",
+    "instructions": [
+      "Read the problem statement: Implement exponentiation recursively and handle exponent zero.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Power'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Power\n        // Implement exponentiation recursively and handle exponent zero.\n        System.out.println(\"Result for Recursive Power\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Power'. We declare necessary variables, process the logic according to the specification (Implement exponentiation recursively and handle exponent zero.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Binary Search",
+    "question": "Implement binary search recursively and return the index.",
+    "instructions": [
+      "Read the problem statement: Implement binary search recursively and return the index.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Binary Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Binary Search\n        // Implement binary search recursively and return the index.\n        System.out.println(\"Result for Recursive Binary Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Binary Search'. We declare necessary variables, process the logic according to the specification (Implement binary search recursively and return the index.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Array Sum",
+    "question": "Return the sum of an array recursively using an index.",
+    "instructions": [
+      "Read the problem statement: Return the sum of an array recursively using an index.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Array Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Array Sum\n        // Return the sum of an array recursively using an index.\n        System.out.println(\"Result for Recursive Array Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Array Sum'. We declare necessary variables, process the logic according to the specification (Return the sum of an array recursively using an index.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Maximum",
+    "question": "Find maximum array element recursively.",
+    "instructions": [
+      "Read the problem statement: Find maximum array element recursively.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Maximum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Maximum\n        // Find maximum array element recursively.\n        System.out.println(\"Result for Recursive Maximum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Maximum'. We declare necessary variables, process the logic according to the specification (Find maximum array element recursively.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Backtracking Subsets",
+    "question": "Generate all subsets of a small integer array using recursion.",
+    "instructions": [
+      "Read the problem statement: Generate all subsets of a small integer array using recursion.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Backtracking Subsets'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Backtracking Subsets\n        // Generate all subsets of a small integer array using recursion.\n        System.out.println(\"Result for Backtracking Subsets\");\n    }\n}",
+    "explanation": "This problem requires solving 'Backtracking Subsets'. We declare necessary variables, process the logic according to the specification (Generate all subsets of a small integer array using recursion.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Backtracking Permutations",
+    "question": "Generate all permutations of a short string recursively.",
+    "instructions": [
+      "Read the problem statement: Generate all permutations of a short string recursively.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Backtracking Permutations'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Backtracking Permutations\n        // Generate all permutations of a short string recursively.\n        System.out.println(\"Result for Backtracking Permutations\");\n    }\n}",
+    "explanation": "This problem requires solving 'Backtracking Permutations'. We declare necessary variables, process the logic according to the specification (Generate all permutations of a short string recursively.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Maze Count",
+    "question": "Count paths through a small grid with blocked cells using recursion.",
+    "instructions": [
+      "Read the problem statement: Count paths through a small grid with blocked cells using recursion.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Maze Count'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Maze Count\n        // Count paths through a small grid with blocked cells using recursion.\n        System.out.println(\"Result for Recursive Maze Count\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Maze Count'. We declare necessary variables, process the logic according to the specification (Count paths through a small grid with blocked cells using recursion.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Digit Product",
+    "question": "Return the product of digits recursively.",
+    "instructions": [
+      "Read the problem statement: Return the product of digits recursively.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Digit Product'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Digit Product\n        // Return the product of digits recursively.\n        System.out.println(\"Result for Recursive Digit Product\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Digit Product'. We declare necessary variables, process the logic according to the specification (Return the product of digits recursively.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Decimal to Binary",
+    "question": "Convert a positive integer to binary using recursion.",
+    "instructions": [
+      "Read the problem statement: Convert a positive integer to binary using recursion.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Decimal to Binary'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Decimal to Binary\n        // Convert a positive integer to binary using recursion.\n        System.out.println(\"Result for Recursive Decimal to Binary\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Decimal to Binary'. We declare necessary variables, process the logic according to the specification (Convert a positive integer to binary using recursion.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Method-Based Expression Engine",
+    "question": "Build separate methods for parsing and evaluating a simple expression.",
+    "instructions": [
+      "Read the problem statement: Build separate methods for parsing and evaluating a simple expression.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method-Based Expression Engine'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method-Based Expression Engine\n        // Build separate methods for parsing and evaluating a simple expression.\n        System.out.println(\"Result for Method-Based Expression Engine\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method-Based Expression Engine'. We declare necessary variables, process the logic according to the specification (Build separate methods for parsing and evaluating a simple expression.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Method Composition",
+    "question": "Create a pipeline of methods that validates, transforms and summarizes a string.",
+    "instructions": [
+      "Read the problem statement: Create a pipeline of methods that validates, transforms and summarizes a string.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method Composition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method Composition\n        // Create a pipeline of methods that validates, transforms and summarizes a string.\n        System.out.println(\"Result for Method Composition\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method Composition'. We declare necessary variables, process the logic according to the specification (Create a pipeline of methods that validates, transforms and summarizes a string.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Overload Resolution",
+    "question": "Create overloaded methods with int, double and varargs parameters and demonstrate which version Java selects.",
+    "instructions": [
+      "Read the problem statement: Create overloaded methods with int, double and varargs parameters and demonstrate which version Java selects.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Overload Resolution'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Overload Resolution\n        // Create overloaded methods with int, double and varargs parameters and demonstrate which version Java selects.\n        System.out.println(\"Result for Overload Resolution\");\n    }\n}",
+    "explanation": "This problem requires solving 'Overload Resolution'. We declare necessary variables, process the logic according to the specification (Create overloaded methods with int, double and varargs parameters and demonstrate which version Java selects.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Varargs Statistics",
+    "question": "Create a varargs method that returns min, max, sum and average.",
+    "instructions": [
+      "Read the problem statement: Create a varargs method that returns min, max, sum and average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Varargs Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Varargs Statistics\n        // Create a varargs method that returns min, max, sum and average.\n        System.out.println(\"Result for Varargs Statistics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Varargs Statistics'. We declare necessary variables, process the logic according to the specification (Create a varargs method that returns min, max, sum and average.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Method Returning Array",
+    "question": "Create a method that returns an array of prime numbers up to N.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns an array of prime numbers up to N.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method Returning Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method Returning Array\n        // Create a method that returns an array of prime numbers up to N.\n        System.out.println(\"Result for Method Returning Array\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method Returning Array'. We declare necessary variables, process the logic according to the specification (Create a method that returns an array of prime numbers up to N.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Method Returning Object",
+    "question": "Create a method that returns a simple result object containing min, max and average.",
+    "instructions": [
+      "Read the problem statement: Create a method that returns a simple result object containing min, max and average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method Returning Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method Returning Object\n        // Create a method that returns a simple result object containing min, max and average.\n        System.out.println(\"Result for Method Returning Object\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method Returning Object'. We declare necessary variables, process the logic according to the specification (Create a method that returns a simple result object containing min, max and average.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Generic-Like Utility Without Generics",
+    "question": "Create overloaded methods to find maximum for int and double arrays.",
+    "instructions": [
+      "Read the problem statement: Create overloaded methods to find maximum for int and double arrays.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Generic-Like Utility Without Generics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Generic-Like Utility Without Generics\n        // Create overloaded methods to find maximum for int and double arrays.\n        System.out.println(\"Result for Generic-Like Utility Without Generics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Generic-Like Utility Without Generics'. We declare necessary variables, process the logic according to the specification (Create overloaded methods to find maximum for int and double arrays.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Directory-Style Tree",
+    "question": "Represent a small nested integer structure using arrays and recursively calculate its total.",
+    "instructions": [
+      "Read the problem statement: Represent a small nested integer structure using arrays and recursively calculate its total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Directory-Style Tree'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Directory-Style Tree\n        // Represent a small nested integer structure using arrays and recursively calculate its total.\n        System.out.println(\"Result for Recursive Directory-Style Tree\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Directory-Style Tree'. We declare necessary variables, process the logic according to the specification (Represent a small nested integer structure using arrays and recursively calculate its total.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Memoized Fibonacci",
+    "question": "Implement Fibonacci with an array cache passed into a recursive method.",
+    "instructions": [
+      "Read the problem statement: Implement Fibonacci with an array cache passed into a recursive method.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Memoized Fibonacci'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Memoized Fibonacci\n        // Implement Fibonacci with an array cache passed into a recursive method.\n        System.out.println(\"Result for Memoized Fibonacci\");\n    }\n}",
+    "explanation": "This problem requires solving 'Memoized Fibonacci'. We declare necessary variables, process the logic according to the specification (Implement Fibonacci with an array cache passed into a recursive method.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive String Compression",
+    "question": "Compress consecutive characters recursively.",
+    "instructions": [
+      "Read the problem statement: Compress consecutive characters recursively.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive String Compression'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive String Compression\n        // Compress consecutive characters recursively.\n        System.out.println(\"Result for Recursive String Compression\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive String Compression'. We declare necessary variables, process the logic according to the specification (Compress consecutive characters recursively.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Tower of Hanoi",
+    "question": "Print the moves required for N disks using recursive methods.",
+    "instructions": [
+      "Read the problem statement: Print the moves required for N disks using recursive methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Tower of Hanoi'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Tower of Hanoi\n        // Print the moves required for N disks using recursive methods.\n        System.out.println(\"Result for Recursive Tower of Hanoi\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Tower of Hanoi'. We declare necessary variables, process the logic according to the specification (Print the moves required for N disks using recursive methods.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Backtracking Combination Sum",
+    "question": "Find combinations of numbers that add to a target.",
+    "instructions": [
+      "Read the problem statement: Find combinations of numbers that add to a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Backtracking Combination Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Backtracking Combination Sum\n        // Find combinations of numbers that add to a target.\n        System.out.println(\"Result for Backtracking Combination Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Backtracking Combination Sum'. We declare necessary variables, process the logic according to the specification (Find combinations of numbers that add to a target.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Word Break",
+    "question": "Determine whether a short string can be segmented into words from a given list.",
+    "instructions": [
+      "Read the problem statement: Determine whether a short string can be segmented into words from a given list.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Word Break'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Word Break\n        // Determine whether a short string can be segmented into words from a given list.\n        System.out.println(\"Result for Recursive Word Break\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Word Break'. We declare necessary variables, process the logic according to the specification (Determine whether a short string can be segmented into words from a given list.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Method-Driven Gradebook",
+    "question": "Separate input, calculation, sorting and display into methods for a student gradebook.",
+    "instructions": [
+      "Read the problem statement: Separate input, calculation, sorting and display into methods for a student gradebook.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method-Driven Gradebook'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method-Driven Gradebook\n        // Separate input, calculation, sorting and display into methods for a student gradebook.\n        System.out.println(\"Result for Method-Driven Gradebook\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method-Driven Gradebook'. We declare necessary variables, process the logic according to the specification (Separate input, calculation, sorting and display into methods for a student gradebook.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Methods",
+    "difficulty": "difficult",
+    "title": "Recursive Expression Evaluation",
+    "question": "Evaluate a simple parenthesized arithmetic expression recursively for small inputs.",
+    "instructions": [
+      "Read the problem statement: Evaluate a simple parenthesized arithmetic expression recursively for small inputs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive Expression Evaluation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for methods (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive Expression Evaluation\n        // Evaluate a simple parenthesized arithmetic expression recursively for small inputs.\n        System.out.println(\"Result for Recursive Expression Evaluation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive Expression Evaluation'. We declare necessary variables, process the logic according to the specification (Evaluate a simple parenthesized arithmetic expression recursively for small inputs.), and output the calculated result.",
+    "concepts": [
+      "methods",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

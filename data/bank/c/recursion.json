@@ -1,0 +1,1806 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-recursion",
+    "name": "Recursion",
+    "description": "Recursion in C: base cases, recursive calls, the call stack, print-before vs print-after unwinding, digit recursion, string recursion with pointers, array recursion with indexes, divide and conquer merge sort, combinatorial counting (subsets, Catalan parentheses, grid paths) and the Josephus recurrence.",
+    "sort_order": 12
+  },
+  "questions": [
+    {
+      "id": "c-recursion-l1-01-digits-in-order",
+      "title": "Digits In Order",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Use the unwinding phase of recursion.",
+      "concept": "Recursing on n / 10 first defers printing, so digits emerge from most significant to least.",
+      "statement": "Read a non-negative integer n. Print its digits one per line, in normal left-to-right order.\n\nUse a recursive function void print_digits(int n): recurse on n / 10 first, then print n % 10.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One digit per line.",
+      "constraints": "0 <= n <= 999999",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void print_digits(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call print_digits(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "123",
+          "output": "1\n2\n3",
+          "explanation": "The deepest call handles the first digit."
+        }
+      ],
+      "tests": [
+        {
+          "input": "123",
+          "output": "1\n2\n3",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "7",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "405",
+          "output": "4\n0\n5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is n < 10: print n and stop.",
+        "Make the recursive call BEFORE printing n % 10.",
+        "Zero is a single digit and must still print once."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid print_digits(int n) {\n    if (n < 10) {\n        printf(\"%d\\n\", n);\n        return;\n    }\n    print_digits(n / 10);\n    printf(\"%d\\n\", n % 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    print_digits(n);\n\n    return 0;\n}\n",
+        "explanationEn": "Output after the recursive call runs during unwinding, which reverses the natural digit order.",
+        "explanationHi": "recursive call ke baad print unwinding me hota, isliye order seedha."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-02-star-line",
+      "title": "Star Line Recursion",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Replace a loop with recursion.",
+      "concept": "Print one star, then recurse with n - 1; the base case n == 0 stops the line.",
+      "statement": "Read n (1-50). Print n stars on one line using a recursive function void stars(int n). Do not use a loop.\n\nExample: n = 3 prints ***.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One line of stars.",
+      "constraints": "1 <= n <= 50",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void stars(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call stars(n), then print a newline */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "***",
+          "explanation": "One star per recursive call."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "***",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "*",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "*****",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "**",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is n <= 0: return without printing.",
+        "Print the star before the recursive call.",
+        "The newline belongs in main, after the recursive call returns."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid stars(int n) {\n    if (n <= 0) return;\n    printf(\"*\");\n    stars(n - 1);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    stars(n);\n    printf(\"\\n\");\n\n    return 0;\n}\n",
+        "explanationEn": "Printing before the call produces output in the same order the calls descend.",
+        "explanationHi": "call se pehle print se output descending order me."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "output"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-03-even-descent",
+      "title": "Even Descent",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Recurse with a reduced problem size.",
+      "concept": "Sum the even numbers up to n by subtracting 2 at each even level; odd n first steps down to the next even.",
+      "statement": "Read n (0-1000). Compute the sum of all even numbers from 2 through n using recursion (no loops).\n\nOutput: EvenSum: <value>\n\nExample: n = 5 gives 2 + 4 = 6.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One EvenSum: line.",
+      "constraints": "0 <= n <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int even_sum(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print EvenSum: even_sum(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "EvenSum: 6",
+          "explanation": "The evens are two and four."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "EvenSum: 6",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "EvenSum: 0",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "EvenSum: 30",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "EvenSum: 6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: n <= 0 returns 0.",
+        "If n is odd, return even_sum(n - 1).",
+        "If n is even, return n + even_sum(n - 2)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint even_sum(int n) {\n    if (n <= 0) return 0;\n    if (n % 2 != 0) return even_sum(n - 1);\n    return n + even_sum(n - 2);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"EvenSum: %d\\n\", even_sum(n));\n\n    return 0;\n}\n",
+        "explanationEn": "Each call must make progress toward the base case: n drops by one or two.",
+        "explanationHi": "har call base ki taraf badhti; n ek ya do kam."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "sum"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-04-digit-sum",
+      "title": "Digit Sum Recursion",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Recurse on n / 10 while combining n % 10.",
+      "concept": "The sum of digits is the last digit plus the digit sum of the remaining prefix.",
+      "statement": "Read a non-negative integer n. Compute the sum of its digits using recursion.\n\nOutput: DigitSum: <value>\n\nExample: 1234 -> 10.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One DigitSum: line.",
+      "constraints": "0 <= n <= 2000000000",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int digit_sum(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print DigitSum: digit_sum(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1234",
+          "output": "DigitSum: 10",
+          "explanation": "One plus two plus three plus four."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1234",
+          "output": "DigitSum: 10",
+          "hidden": false
+        },
+        {
+          "input": "9",
+          "output": "DigitSum: 9",
+          "hidden": true
+        },
+        {
+          "input": "1000",
+          "output": "DigitSum: 1",
+          "hidden": true
+        },
+        {
+          "input": "9999",
+          "output": "DigitSum: 36",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: a single digit returns itself; zero returns 0.",
+        "Combine the last digit (n % 10) with digit_sum(n / 10).",
+        "The order of addition does not matter here."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint digit_sum(int n) {\n    if (n < 10) return n;\n    return (n % 10) + digit_sum(n / 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"DigitSum: %d\\n\", digit_sum(n));\n\n    return 0;\n}\n",
+        "explanationEn": "The combination step is ordinary arithmetic; recursion only breaks the number apart.",
+        "explanationHi": "recursion sirf number todta; jodna normal arithmetic."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-05-biggest-digit",
+      "title": "Biggest Digit",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Combine results with a maximum.",
+      "concept": "Compare the last digit with the biggest digit of the prefix at each level.",
+      "statement": "Read a non-negative integer n. Find its largest digit using recursion.\n\nOutput: Biggest: <digit>\n\nExample: 583 -> 8.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Biggest: line.",
+      "constraints": "0 <= n <= 2000000000",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int biggest_digit(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print Biggest: biggest_digit(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "583",
+          "output": "Biggest: 8",
+          "explanation": "Eight beats five and three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "583",
+          "output": "Biggest: 8",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Biggest: 7",
+          "hidden": true
+        },
+        {
+          "input": "909",
+          "output": "Biggest: 9",
+          "hidden": true
+        },
+        {
+          "input": "1234",
+          "output": "Biggest: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: a single digit is its own maximum.",
+        "Let rest = biggest_digit(n / 10).",
+        "Return the larger of n % 10 and rest."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint biggest_digit(int n) {\n    if (n < 10) return n;\n    int rest = biggest_digit(n / 10);\n    int last = n % 10;\n    return last > rest ? last : rest;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Biggest: %d\\n\", biggest_digit(n));\n\n    return 0;\n}\n",
+        "explanationEn": "A recursive maximum is a base value plus a combine rule.",
+        "explanationHi": "recursive maximum: base value plus combine rule."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-06-even-digit-count",
+      "title": "Even Digit Count",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Count matches recursively.",
+      "concept": "Each level contributes 1 when the last digit is even, plus the count from the remaining digits.",
+      "statement": "Read a non-negative integer n. Count its even digits using recursion (zero counts as even).\n\nOutput: EvenDigits: <count>\n\nExample: 1234 -> 2.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One EvenDigits: line.",
+      "constraints": "0 <= n <= 2000000000",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int even_digits(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print EvenDigits: even_digits(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1234",
+          "output": "EvenDigits: 2",
+          "explanation": "Two and four are even."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1234",
+          "output": "EvenDigits: 2",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "EvenDigits: 0",
+          "hidden": true
+        },
+        {
+          "input": "2468",
+          "output": "EvenDigits: 4",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "EvenDigits: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: n < 10 returns 1 when n is even, else 0.",
+        "Add (n % 10 % 2 == 0) to the recursive count.",
+        "Zero is a single even digit."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint even_digits(int n) {\n    if (n < 10) return n % 2 == 0;\n    return (n % 10 % 2 == 0) + even_digits(n / 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"EvenDigits: %d\\n\", even_digits(n));\n\n    return 0;\n}\n",
+        "explanationEn": "A boolean expression is an int in C, so the count accumulates directly.",
+        "explanationHi": "C me comparison ka result 0/1 hota; seedha jod sakte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "count"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-07-quotient-by-recursion",
+      "title": "Quotient By Recursion",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Model repeated subtraction recursively.",
+      "concept": "Integer division counts how many times b can be subtracted from a before the remainder is smaller than b.",
+      "statement": "Read two positive integers a and b. Compute the quotient of a divided by b using recursion (no division or multiplication operators).\n\nOutput: Quotient: <value>\n\nExample: 17 / 5 = 3 remainder 2.",
+      "inputFormat": "Two positive integers separated by a space.",
+      "outputFormat": "One Quotient: line.",
+      "constraints": "1 <= a <= 100000; 1 <= b <= 1000",
+      "complexity": "O(a / b)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int quotient(int a, int b) here */\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: print Quotient: quotient(a, b) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "17 5",
+          "output": "Quotient: 3",
+          "explanation": "Five fits three times before overshooting."
+        }
+      ],
+      "tests": [
+        {
+          "input": "17 5",
+          "output": "Quotient: 3",
+          "hidden": false
+        },
+        {
+          "input": "5 7",
+          "output": "Quotient: 0",
+          "hidden": true
+        },
+        {
+          "input": "20 4",
+          "output": "Quotient: 5",
+          "hidden": true
+        },
+        {
+          "input": "100 10",
+          "output": "Quotient: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: when a < b the quotient is 0.",
+        "Otherwise it is 1 + quotient(a - b, b).",
+        "This is exactly how repeated subtraction defines division."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint quotient(int a, int b) {\n    if (a < b) return 0;\n    return 1 + quotient(a - b, b);\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Quotient: %d\\n\", quotient(a, b));\n\n    return 0;\n}\n",
+        "explanationEn": "Each subtraction is one unit of quotient, so the recursion literally counts them.",
+        "explanationHi": "har ghatav ek quotient; recursion ginti karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "division"
+      ]
+    },
+    {
+      "id": "c-recursion-l1-08-even-countdown",
+      "title": "Even Countdown",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Recurse with a stride of two.",
+      "concept": "Print n, then recurse on n - 2 while n is non-negative; this handles both parities.",
+      "statement": "Read n (0-50). Print n, n-2, n-4, ... down to the smallest non-negative value, each on its own line, using recursion.\n\nExamples: 6 gives 6 4 2 0; 5 gives 5 3 1.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One number per line.",
+      "constraints": "0 <= n <= 50",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define void even_countdown(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: call even_countdown(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "6",
+          "output": "6\n4\n2\n0",
+          "explanation": "The last non-negative even value is zero."
+        }
+      ],
+      "tests": [
+        {
+          "input": "6",
+          "output": "6\n4\n2\n0",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "5\n3\n1",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: if n < 0, return without printing.",
+        "Print n first, then call even_countdown(n - 2).",
+        "Odd starting values end at 1; even ones end at 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid even_countdown(int n) {\n    if (n < 0) return;\n    printf(\"%d\\n\", n);\n    even_countdown(n - 2);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    even_countdown(n);\n\n    return 0;\n}\n",
+        "explanationEn": "The stride changes the sequence, but the base case and print order stay the same.",
+        "explanationHi": "stride do ka; base case aur print order wahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "output"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-01-string-length",
+      "title": "String Length Recursion",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Recurse along a pointer.",
+      "concept": "A C string is a pointer to characters ending in nul; advance the pointer one byte per call.",
+      "statement": "Read one word. Compute its length using a recursive function int slen(char *s) without calling strlen.\n\nOutput: Len: <value>",
+      "inputFormat": "One word.",
+      "outputFormat": "One Len: line.",
+      "constraints": "1-63 letters",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int slen(char *s) here */\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    /* TODO: print Len: slen(w) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "apple",
+          "output": "Len: 5",
+          "explanation": "One recursive call per character."
+        }
+      ],
+      "tests": [
+        {
+          "input": "apple",
+          "output": "Len: 5",
+          "hidden": false
+        },
+        {
+          "input": "a",
+          "output": "Len: 1",
+          "hidden": true
+        },
+        {
+          "input": "abcdef",
+          "output": "Len: 6",
+          "hidden": true
+        },
+        {
+          "input": "z",
+          "output": "Len: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: *s == 0 means the string ended, return 0.",
+        "Otherwise return 1 + slen(s + 1).",
+        "s + 1 moves the pointer to the next character."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint slen(char *s) {\n    if (*s == 0) return 0;\n    return 1 + slen(s + 1);\n}\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    printf(\"Len: %d\\n\", slen(w));\n\n    return 0;\n}\n",
+        "explanationEn": "Pointer arithmetic replaces the index variable in this recursive scan.",
+        "explanationHi": "pointer aage badhta; index ki zaroorat nahi."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-02-greater-than-first",
+      "title": "Greater Than First",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Recurse through an array with an index.",
+      "concept": "Pass the index forward and compare each a[i] with the fixed baseline a[0].",
+      "statement": "Read n (1-100) and n integers. Count how many values after the first are STRICTLY greater than the first value, using recursion.\n\nOutput: Greater: <count>\n\nExample: 5 3 8 1 9 4 -> 8, 9 and 4 beat 3, so Greater: 3.",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One Greater: line.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int count_greater(int a[], int n, int i) here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: print Greater: count_greater(a, n, 1) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 3 8 1 9 4",
+          "output": "Greater: 3",
+          "explanation": "Three values exceed the baseline three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 3 8 1 9 4",
+          "output": "Greater: 3",
+          "hidden": false
+        },
+        {
+          "input": "1 5",
+          "output": "Greater: 0",
+          "hidden": true
+        },
+        {
+          "input": "4 10 2 20 30",
+          "output": "Greater: 2",
+          "hidden": true
+        },
+        {
+          "input": "3 7 7 6",
+          "output": "Greater: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start the index at 1; a[0] is the baseline.",
+        "Base case: i >= n returns 0.",
+        "Add (a[i] > a[0]) plus the recursive result for i + 1."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_greater(int a[], int n, int i) {\n    if (i >= n) return 0;\n    return (a[i] > a[0]) + count_greater(a, n, i + 1);\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    printf(\"Greater: %d\\n\", count_greater(a, n, 1));\n\n    return 0;\n}\n",
+        "explanationEn": "The index is the recursion state; the array and baseline stay fixed.",
+        "explanationHi": "index recursion ki state; array aur baseline fixed."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-03-alternating-sum",
+      "title": "Alternating Sum",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Carry sign logic into a recursive formula.",
+      "concept": "Odd terms add, even terms subtract: alt(n) = +/-n + alt(n - 1).",
+      "statement": "Read n (1-1000). Compute the alternating sum 1 - 2 + 3 - 4 + ... up to n using recursion.\n\nOutput: Alt: <value>\n\nExample: n = 4 gives 1 - 2 + 3 - 4 = -2.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Alt: line.",
+      "constraints": "1 <= n <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int alt_sum(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print Alt: alt_sum(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4",
+          "output": "Alt: -2",
+          "explanation": "The even terms carry a minus sign."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4",
+          "output": "Alt: -2",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Alt: 3",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Alt: 1",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Alt: -5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: alt_sum(0) = 0.",
+        "If n is even, the term is -n; if odd, +n.",
+        "Add that term to alt_sum(n - 1)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint alt_sum(int n) {\n    if (n == 0) return 0;\n    if (n % 2 == 0) return -n + alt_sum(n - 1);\n    return n + alt_sum(n - 1);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Alt: %d\\n\", alt_sum(n));\n\n    return 0;\n}\n",
+        "explanationEn": "The parity of n decides the sign of the current term before delegating the rest.",
+        "explanationHi": "n ka even/odd sign tay karta; baaki recursion par."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "alternating"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-04-digit-occurrences",
+      "title": "Digit Occurrences",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Recurse with two changing states.",
+      "concept": "At each level compare the last digit with the target, then recurse on the remaining digits.",
+      "statement": "Read a non-negative integer n and a digit d (0-9). Count how many times d appears in n, using recursion.\n\nOutput: Count: <value>\n\nExample: 1223 with digit 2 -> Count: 2.",
+      "inputFormat": "n and d separated by a space.",
+      "outputFormat": "One Count: line.",
+      "constraints": "0 <= n <= 2000000000; 0 <= d <= 9",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int count_digit(int n, int d) here */\n\nint main(void) {\n    int n, d;\n    scanf(\"%d %d\", &n, &d);\n\n    /* TODO: print Count: count_digit(n, d) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1223 2",
+          "output": "Count: 2",
+          "explanation": "Two appears twice."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1223 2",
+          "output": "Count: 2",
+          "hidden": false
+        },
+        {
+          "input": "7 7",
+          "output": "Count: 1",
+          "hidden": true
+        },
+        {
+          "input": "1000 0",
+          "output": "Count: 3",
+          "hidden": true
+        },
+        {
+          "input": "5 9",
+          "output": "Count: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use n < 10 as the single-digit base case to avoid losing the number zero.",
+        "Compare n % 10 with d at every level.",
+        "Recurse on n / 10 for the remaining prefix."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_digit(int n, int d) {\n    if (n < 10) return n == d;\n    return (n % 10 == d) + count_digit(n / 10, d);\n}\n\nint main(void) {\n    int n, d;\n    scanf(\"%d %d\", &n, &d);\n\n    printf(\"Count: %d\\n\", count_digit(n, d));\n\n    return 0;\n}\n",
+        "explanationEn": "The single-digit base keeps zero itself countable while still peeling every digit.",
+        "explanationHi": "single-digit base se zero bhi gine; digits kat-te rahe."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-05-range-sum",
+      "title": "Range Sum Recursion",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Recurse over an index interval.",
+      "concept": "The sum of a[l..r] is a[l] plus the sum of a[l+1..r]; an empty interval sums to zero.",
+      "statement": "Read n (1-100), n integers, then two indexes l and r. Compute the sum of a[l] through a[r] inclusive using recursion.\n\nIf l > r, the range is empty and the sum is 0.\n\nOutput: RangeSum: <value>",
+      "inputFormat": "One line: n, n values, l, r.",
+      "outputFormat": "One RangeSum: line.",
+      "constraints": "0 <= l, r < n (l may exceed r); -1000 <= values <= 1000",
+      "complexity": "O(r - l + 1)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int range_sum(int a[], int l, int r) here */\n\nint main(void) {\n    int n, a[100], l, r;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n    scanf(\"%d %d\", &l, &r);\n\n    /* TODO: print RangeSum: range_sum(a, l, r) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 1 2 3 4 5 1 3",
+          "output": "RangeSum: 9",
+          "explanation": "Two plus three plus four."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1 2 3 4 5 1 3",
+          "output": "RangeSum: 9",
+          "hidden": false
+        },
+        {
+          "input": "5 1 2 3 4 5 0 4",
+          "output": "RangeSum: 15",
+          "hidden": true
+        },
+        {
+          "input": "5 1 2 3 4 5 2 2",
+          "output": "RangeSum: 3",
+          "hidden": true
+        },
+        {
+          "input": "5 1 2 3 4 5 3 1",
+          "output": "RangeSum: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: l > r returns 0.",
+        "Otherwise return a[l] + range_sum(a, l + 1, r).",
+        "Only the left boundary changes; r stays fixed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint range_sum(int a[], int l, int r) {\n    if (l > r) return 0;\n    return a[l] + range_sum(a, l + 1, r);\n}\n\nint main(void) {\n    int n, a[100], l, r;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n    scanf(\"%d %d\", &l, &r);\n\n    printf(\"RangeSum: %d\\n\", range_sum(a, l, r));\n\n    return 0;\n}\n",
+        "explanationEn": "The empty-interval base case also handles invalid l > r requests cleanly.",
+        "explanationHi": "empty range ka base l > r ko bhi sambhalta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-06-euclid-steps",
+      "title": "Euclid Steps",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Count recursion depth in a numeric algorithm.",
+      "concept": "Each Euclid step replaces (a, b) with (b, a % b) and stops when b becomes zero.",
+      "statement": "Read two positive integers a and b. Count how many modulo steps the Euclidean algorithm needs to reach a zero remainder, using recursion.\n\nOutput: Steps: <value>\n\nExample: 48 and 18: (48,18) -> (18,12) -> (12,6) -> (6,0), so Steps: 3.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Steps: line.",
+      "constraints": "1 <= a, b <= 100000",
+      "complexity": "O(log min(a,b))",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int euclid_steps(int a, int b) here */\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: print Steps: euclid_steps(a, b) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "48 18",
+          "output": "Steps: 3",
+          "explanation": "Three modulo operations reach zero."
+        }
+      ],
+      "tests": [
+        {
+          "input": "48 18",
+          "output": "Steps: 3",
+          "hidden": false
+        },
+        {
+          "input": "5 7",
+          "output": "Steps: 4",
+          "hidden": true
+        },
+        {
+          "input": "6 3",
+          "output": "Steps: 1",
+          "hidden": true
+        },
+        {
+          "input": "17 5",
+          "output": "Steps: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: b == 0 means no more steps, return 0.",
+        "Each level costs one step plus the steps of (b, a % b).",
+        "Order matters: the first argument of the recursive call is the old b."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint euclid_steps(int a, int b) {\n    if (b == 0) return 0;\n    return 1 + euclid_steps(b, a % b);\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    printf(\"Steps: %d\\n\", euclid_steps(a, b));\n\n    return 0;\n}\n",
+        "explanationEn": "Counting depth is a one-line change to the usual recursive gcd.",
+        "explanationHi": "usual recursive gcd me sirf depth ka +1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "gcd"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-07-zero-count",
+      "title": "Zero Count",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Handle the number zero carefully in digit recursion.",
+      "concept": "The single-digit base handles zero explicitly; the recursive case counts zero last digits.",
+      "statement": "Read a non-negative integer n. Count how many zero digits it contains, using recursion.\n\nOutput: Zeros: <value>\n\nExample: 1002 -> Zeros: 2; the number 0 itself has one zero digit.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Zeros: line.",
+      "constraints": "0 <= n <= 2000000000",
+      "complexity": "O(number of digits)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int count_zeros(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print Zeros: count_zeros(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1002",
+          "output": "Zeros: 2",
+          "explanation": "Two zero digits in the middle."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1002",
+          "output": "Zeros: 2",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Zeros: 1",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Zeros: 0",
+          "hidden": true
+        },
+        {
+          "input": "1000",
+          "output": "Zeros: 3",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use n < 10 as the base: return n == 0.",
+        "For larger n, add (n % 10 == 0) to the recursive result.",
+        "Do not use n == 0 as the base or all numbers would gain an extra zero."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_zeros(int n) {\n    if (n < 10) return n == 0;\n    return (n % 10 == 0) + count_zeros(n / 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Zeros: %d\\n\", count_zeros(n));\n\n    return 0;\n}\n",
+        "explanationEn": "The base case choice determines whether the terminal zero is counted once or repeatedly.",
+        "explanationHi": "base case se tay hota terminal zero ek baar gine."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits"
+      ]
+    },
+    {
+      "id": "c-recursion-l3-01-grid-paths",
+      "title": "Grid Paths",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Recurse over two dimensions.",
+      "concept": "The number of paths to (r, c) is the sum of paths to (r-1, c) and (r, c-1); a single row or column has one path.",
+      "statement": "Read rows r and columns c. Starting at the top-left corner, count the paths to the bottom-right corner when every move is either down or right. Use recursion.\n\nOutput: Paths: <value>\n\nExample: a 3 by 3 grid has 6 paths.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Paths: line.",
+      "constraints": "1 <= r, c <= 10",
+      "complexity": "O(2^(r+c))",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int paths(int r, int c) here */\n\nint main(void) {\n    int r, c;\n    scanf(\"%d %d\", &r, &c);\n\n    /* TODO: print Paths: paths(r, c) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 3",
+          "output": "Paths: 6",
+          "explanation": "Two rights and two downs in any order that never leaves the grid."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 2",
+          "output": "Paths: 2",
+          "hidden": false
+        },
+        {
+          "input": "3 3",
+          "output": "Paths: 6",
+          "hidden": true
+        },
+        {
+          "input": "1 5",
+          "output": "Paths: 1",
+          "hidden": true
+        },
+        {
+          "input": "4 3",
+          "output": "Paths: 10",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: r == 1 or c == 1 leaves exactly one path.",
+        "Otherwise the next move is down or right.",
+        "Return paths(r - 1, c) + paths(r, c - 1)."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint paths(int r, int c) {\n    if (r == 1 || c == 1) return 1;\n    return paths(r - 1, c) + paths(r, c - 1);\n}\n\nint main(void) {\n    int r, c;\n    scanf(\"%d %d\", &r, &c);\n\n    printf(\"Paths: %d\\n\", paths(r, c));\n\n    return 0;\n}\n",
+        "explanationEn": "Two recursive branches mirror the two possible first moves.",
+        "explanationHi": "do branches do possible pehle move."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "grid"
+      ]
+    },
+    {
+      "id": "c-recursion-l3-02-subset-count",
+      "title": "Subset Count",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Explore include/exclude recursion.",
+      "concept": "For each element, either include it (reducing the target) or exclude it; a zero target counts as one solution.",
+      "statement": "Read n (1-15), a target sum, and n positive integers. Count how many subsets of the values add up exactly to the target. Each element may be used at most once.\n\nOutput: Subsets: <value>\n\nExample: values 1 2 3 4 with target 5 gives {1,4} and {2,3}, so Subsets: 2.",
+      "inputFormat": "One line: n, target, then n values.",
+      "outputFormat": "One Subsets: line.",
+      "constraints": "1 <= n <= 15; 0 <= target <= 1000; 1 <= values <= 100",
+      "complexity": "O(2^n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int count_subsets(int a[], int n, int target) here */\n\nint main(void) {\n    int n, target, a[16];\n    scanf(\"%d %d\", &n, &target);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: print Subsets: count_subsets(a, n, target) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "4 5 1 2 3 4",
+          "output": "Subsets: 2",
+          "explanation": "Two different pairs hit five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4 5 1 2 3 4",
+          "output": "Subsets: 2",
+          "hidden": false
+        },
+        {
+          "input": "3 1 1 1 1",
+          "output": "Subsets: 3",
+          "hidden": true
+        },
+        {
+          "input": "1 5 5",
+          "output": "Subsets: 1",
+          "hidden": true
+        },
+        {
+          "input": "3 7 2 4 6",
+          "output": "Subsets: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base cases: target == 0 means one valid subset; n == 0 with a nonzero target means none.",
+        "Exclude the last element: count_subsets(a, n - 1, target).",
+        "Include it only when it fits: count_subsets(a, n - 1, target - a[n - 1])."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_subsets(int a[], int n, int target) {\n    if (target == 0) return 1;\n    if (n == 0) return 0;\n\n    int exclude = count_subsets(a, n - 1, target);\n    int include = 0;\n    if (a[n - 1] <= target) {\n        include = count_subsets(a, n - 1, target - a[n - 1]);\n    }\n    return exclude + include;\n}\n\nint main(void) {\n    int n, target, a[16];\n    scanf(\"%d %d\", &n, &target);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    printf(\"Subsets: %d\\n\", count_subsets(a, n, target));\n\n    return 0;\n}\n",
+        "explanationEn": "Every subset is uniquely described by its include/exclude decisions.",
+        "explanationHi": "har subset include/exclude ke faislon se banta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "subsets"
+      ]
+    },
+    {
+      "id": "c-recursion-l3-03-merge-sort",
+      "title": "Recursive Merge Sort",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Implement divide and conquer sorting.",
+      "concept": "Sort each half recursively, then merge the two sorted halves with a temporary array.",
+      "statement": "Read n (1-100) and n integers. Sort them in ascending order using recursive merge sort, then print the sorted values separated by single spaces.\n\nImplement void msort(int a[], int l, int r) and a merge helper.",
+      "inputFormat": "One line: n followed by n integers.",
+      "outputFormat": "One line of sorted values.",
+      "constraints": "1 <= n <= 100; -1000 <= values <= 1000",
+      "complexity": "O(n log n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define merge() and msort() here */\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    /* TODO: call msort(a, 0, n - 1), then print the sorted values */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "6 5 2 9 1 5 6",
+          "output": "1 2 5 5 6 9",
+          "explanation": "Duplicates are kept in sorted order."
+        }
+      ],
+      "tests": [
+        {
+          "input": "6 5 2 9 1 5 6",
+          "output": "1 2 5 5 6 9",
+          "hidden": false
+        },
+        {
+          "input": "1 7",
+          "output": "7",
+          "hidden": true
+        },
+        {
+          "input": "5 -3 0 -3 8 2",
+          "output": "-3 -3 0 2 8",
+          "hidden": true
+        },
+        {
+          "input": "4 4 3 2 1",
+          "output": "1 2 3 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A one-element range is already sorted: if l >= r, return.",
+        "Sort [l..m] and [m+1..r], then merge them.",
+        "Use a temporary array inside merge; copy it back into a[l..r]."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid merge(int a[], int l, int m, int r) {\n    int temp[100];\n    int i = l, j = m + 1, k = 0;\n\n    while (i <= m && j <= r) {\n        if (a[i] <= a[j]) {\n            temp[k] = a[i];\n            i++;\n        } else {\n            temp[k] = a[j];\n            j++;\n        }\n        k++;\n    }\n    while (i <= m) {\n        temp[k] = a[i];\n        i++;\n        k++;\n    }\n    while (j <= r) {\n        temp[k] = a[j];\n        j++;\n        k++;\n    }\n\n    for (int t = 0; t < k; t++) {\n        a[l + t] = temp[t];\n    }\n}\n\nvoid msort(int a[], int l, int r) {\n    if (l >= r) return;\n    int m = (l + r) / 2;\n    msort(a, l, m);\n    msort(a, m + 1, r);\n    merge(a, l, m, r);\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n    }\n\n    msort(a, 0, n - 1);\n\n    for (int i = 0; i < n; i++) {\n        if (i > 0) printf(\" \");\n        printf(\"%d\", a[i]);\n    }\n    printf(\"\\n\");\n\n    return 0;\n}\n",
+        "explanationEn": "Merge sort does no comparisons while splitting; all ordering happens during the merges on the way back up.",
+        "explanationHi": "split me comparison nahi; order merge ke waqt banta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "sorting"
+      ]
+    },
+    {
+      "id": "c-recursion-l3-04-parentheses-ways",
+      "title": "Parentheses Ways",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Derive a Catalan recurrence recursively.",
+      "concept": "Every valid sequence of n pairs splits at its first pair into left and right independent valid sequences.",
+      "statement": "Read n (1-10). Count how many well-formed parenthesis sequences can be made with exactly n pairs, using recursion.\n\nThere is one empty sequence. For n > 0, split it as (left)right with i pairs on the left and n-1-i on the right, summing over all i.\n\nOutput: Ways: <value>",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Ways: line.",
+      "constraints": "1 <= n <= 10",
+      "complexity": "O(3^n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int paren_ways(int n) here */\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: print Ways: paren_ways(n) */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Ways: 5",
+          "explanation": "The third Catalan number is five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Ways: 1",
+          "hidden": false
+        },
+        {
+          "input": "2",
+          "output": "Ways: 2",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "Ways: 5",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Ways: 16796",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: paren_ways(0) = 1 for the empty sequence.",
+        "Loop i from 0 to n - 1 and multiply paren_ways(i) by paren_ways(n - 1 - i).",
+        "Sum every split; that covers each valid sequence exactly once."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint paren_ways(int n) {\n    if (n == 0) return 1;\n\n    int total = 0;\n    for (int i = 0; i < n; i++) {\n        total += paren_ways(i) * paren_ways(n - 1 - i);\n    }\n    return total;\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    printf(\"Ways: %d\\n\", paren_ways(n));\n\n    return 0;\n}\n",
+        "explanationEn": "The split point makes the two subproblems independent, which is why their counts multiply.",
+        "explanationHi": "split ke baad dono side independent; isliye counts multiply."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "combinatorics"
+      ]
+    },
+    {
+      "id": "c-recursion-l3-05-josephus-survivor",
+      "title": "Josephus Survivor",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Implement a recurrence with a modulo shift.",
+      "concept": "After the first removal, the problem shrinks to n - 1 people with the starting point shifted by k.",
+      "statement": "Read n people (1-1000) in a circle and a step k (1-1000). Counting starts at person 1 and every k-th person is removed until one remains. Find the survivor using recursion.\n\nOutput: Survivor: <value>\n\nDefine int josephus(int n, int k) returning a 0-based index, then print index + 1.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Survivor: line.",
+      "constraints": "1 <= n <= 1000; 1 <= k <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <stdio.h>\n\n/* TODO: define int josephus(int n, int k) here (0-based result) */\n\nint main(void) {\n    int n, k;\n    scanf(\"%d %d\", &n, &k);\n\n    /* TODO: print Survivor: josephus(n, k) + 1 */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 2",
+          "output": "Survivor: 3",
+          "explanation": "Counting out every second person leaves person three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 2",
+          "output": "Survivor: 3",
+          "hidden": false
+        },
+        {
+          "input": "7 3",
+          "output": "Survivor: 4",
+          "hidden": true
+        },
+        {
+          "input": "1 5",
+          "output": "Survivor: 1",
+          "hidden": true
+        },
+        {
+          "input": "4 2",
+          "output": "Survivor: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Base case: one person left means 0-based index 0.",
+        "The smaller problem has n - 1 people.",
+        "Shift its answer by k and take the remainder modulo n."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint josephus(int n, int k) {\n    if (n == 1) return 0;\n    return (josephus(n - 1, k) + k) % n;\n}\n\nint main(void) {\n    int n, k;\n    scanf(\"%d %d\", &n, &k);\n\n    printf(\"Survivor: %d\\n\", josephus(n, k) + 1);\n\n    return 0;\n}\n",
+        "explanationEn": "The modulo folds the shifted survivor back into the current circle size.",
+        "explanationHi": "modulo se shifted survivor current circle me wapas aata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "josephus"
+      ]
+    },
+    {
+      "id": "c-recursion-l2-21-recursive-count-vowels",
+      "title": "Recursive Vowel Count",
+      "level": 2,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Replace a string loop with a shrinking recursive call.",
+      "concept": "A recursive scan handles one character and delegates the rest.",
+      "statement": "Read one lowercase word. Use recursion to count its vowels and print the count.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Vowels: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countVowels(word, index) and recurse on index + 1 */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "education",
+          "output": "Vowels: 5",
+          "explanation": "e, u, a, i and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": false
+        },
+        {
+          "input": "banana",
+          "output": "Vowels: 3",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Vowels: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case is index == word.length().",
+        "The current character contributes 1 or 0, and the rest comes from the recursive call."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n#include <string.h>\n\nint count_vowels(const char *word, int index) {\n    if (word[index] == '\\0') return 0;\n    char ch = word[index];\n    int current = (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') ? 1 : 0;\n    return current + count_vowels(word, index + 1);\n}\n\nint main(void) {\n    char word[1001];\n    scanf(\"%1000s\", word);\n    printf(\"Vowels: %d\\n\", count_vowels(word, 0));\n    return 0;\n}",
+        "explanationEn": "The recursion state is just the current index. Each call handles one character, so the total work is linear.",
+        "explanationHi": "Base case index == length; current char vowel ho to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "vowels"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l2-22-recursive-reverse-integer",
+      "title": "Recursive Integer Reversal",
+      "level": 2,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Build a reversed number through an accumulator parameter.",
+      "concept": "An accumulator carries the partial answer into the next recursive call.",
+      "statement": "Read a non-negative integer. Use recursion to reverse its digits and print the reversed value. Leading zeros disappear naturally.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Reversed: <value>",
+      "constraints": "0 <= n <= 1000000.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define reverse(n, acc) and move one digit into acc per call */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "12345",
+          "output": "Reversed: 54321",
+          "explanation": "The digits are emitted from right to left."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Reversed: 0",
+          "hidden": false
+        },
+        {
+          "input": "1000",
+          "output": "Reversed: 1",
+          "hidden": false
+        },
+        {
+          "input": "907",
+          "output": "Reversed: 709",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The accumulator starts at 0.",
+        "The next accumulator is acc * 10 + (n % 10), and the next n is n / 10."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint reverse_number(int n, int acc) {\n    if (n == 0) return acc;\n    return reverse_number(n / 10, acc * 10 + n % 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"Reversed: %d\\n\", reverse_number(n, 0));\n    return 0;\n}",
+        "explanationEn": "The accumulator removes the need to return and unwind a string. Each call shifts the previous digits left and appends the new last digit.",
+        "explanationHi": "Har call me acc = acc * 10 + n % 10, aur n = n / 10; n == 0 base case."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "accumulator"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l2-23-recursive-target-count",
+      "title": "Recursive Target Count",
+      "level": 2,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Recurse through an array and accumulate matches.",
+      "concept": "Array recursion advances an index until the array is exhausted.",
+      "statement": "Read n integers and a target. Use recursion to count how many array elements equal the target.",
+      "inputFormat": "Line 1: n. Line 2: n integers. Line 3: target.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countTarget(a, index, target) with index == n as the base case */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "6\n1 2 1 3 1 4\n1",
+          "output": "Count: 3",
+          "explanation": "The value 1 occurs at three positions."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5\n5 5 5 5 5\n5",
+          "output": "Count: 5",
+          "hidden": false
+        },
+        {
+          "input": "4\n1 2 3 4\n9",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "1\n7\n7",
+          "output": "Count: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The base case returns 0 when index reaches n.",
+        "The current match contributes 1, then add the recursive result for index + 1."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_target(const int *a, int n, int index, int target) {\n    if (index == n) return 0;\n    int current = a[index] == target ? 1 : 0;\n    return current + count_target(a, n, index + 1, target);\n}\n\nint main(void) {\n    int n, a[100], target;\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) scanf(\"%d\", &a[i]);\n    scanf(\"%d\", &target);\n    printf(\"Count: %d\\n\", count_target(a, n, 0, target));\n    return 0;\n}",
+        "explanationEn": "The array is not copied. The call chain carries only the index, so the extra space is the recursion stack.",
+        "explanationHi": "Index n par pahunchne par 0; match par 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l2-24-recursive-positive-sum",
+      "title": "Recursive Positive Sum",
+      "level": 2,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Filter values while unwinding an array recursion.",
+      "concept": "Each recursive frame decides whether its element contributes.",
+      "statement": "Read n integers. Use recursion to add only the positive values and print the sum.",
+      "inputFormat": "Line 1: n. Line 2: n integers.",
+      "outputFormat": "One line: Sum: <value>",
+      "constraints": "1 <= n <= 100; values between -1000 and 1000.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define positiveSum(a, index); add a[index] only when it is greater than zero */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "5\n-1 2 -3 4 0",
+          "output": "Sum: 6",
+          "explanation": "Only 2 and 4 are positive."
+        }
+      ],
+      "tests": [
+        {
+          "input": "4\n-1 -2 -3 -4",
+          "output": "Sum: 0",
+          "hidden": false
+        },
+        {
+          "input": "3\n1 2 3",
+          "output": "Sum: 6",
+          "hidden": false
+        },
+        {
+          "input": "6\n5 -5 5 -5 5 -5",
+          "output": "Sum: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is neither positive nor negative, so it contributes nothing.",
+        "The base case is index == n and returns 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint positive_sum(const int *a, int n, int index) {\n    if (index == n) return 0;\n    int current = a[index] > 0 ? a[index] : 0;\n    return current + positive_sum(a, n, index + 1);\n}\n\nint main(void) {\n    int n, a[100];\n    scanf(\"%d\", &n);\n    for (int i = 0; i < n; i++) scanf(\"%d\", &a[i]);\n    printf(\"Sum: %d\\n\", positive_sum(a, n, 0));\n    return 0;\n}",
+        "explanationEn": "The recursive frame adds either the current value or zero. This is a compact filter-and-sum pattern.",
+        "explanationHi": "Sirf value > 0 par add karo; zero aur negative skip."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "arrays",
+        "filtering",
+        "sum"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l2-25-recursive-consonant-count",
+      "title": "Recursive Consonant Count",
+      "level": 2,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Classify characters across recursive string frames.",
+      "concept": "A string recursion can count a category without creating substrings.",
+      "statement": "Read one lowercase word. Use recursion to count its consonants. Treat a, e, i, o and u as vowels; every other letter is a consonant.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line: Consonants: <count>",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countConsonants(word, index) and test one letter per call */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "banana",
+          "output": "Consonants: 3",
+          "explanation": "b and the two n letters are consonants."
+        }
+      ],
+      "tests": [
+        {
+          "input": "apple",
+          "output": "Consonants: 3",
+          "hidden": false
+        },
+        {
+          "input": "rhythm",
+          "output": "Consonants: 6",
+          "hidden": false
+        },
+        {
+          "input": "aeiou",
+          "output": "Consonants: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Consonants are the complement of the five vowels for this lowercase input.",
+        "The letter y is a consonant in this exercise."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_consonants(const char *word, int index) {\n    if (word[index] == '\\0') return 0;\n    char ch = word[index];\n    int current = (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') ? 0 : 1;\n    return current + count_consonants(word, index + 1);\n}\n\nint main(void) {\n    char word[1001];\n    scanf(\"%1000s\", word);\n    printf(\"Consonants: %d\\n\", count_consonants(word, 0));\n    return 0;\n}",
+        "explanationEn": "The index-based recursion avoids substring allocation. Each frame classifies exactly one character.",
+        "explanationHi": "Har frame ek character check kare; vowel nahi hai to 1 + recursive call."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "consonants"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l2-26-recursive-big-digit-count",
+      "title": "Digits Above Five",
+      "level": 2,
+      "seq": 26,
+      "type": "coding",
+      "objective": "Combine digit extraction with a recursive count.",
+      "concept": "Each call peels the last digit and delegates the remaining number.",
+      "statement": "Read a non-negative integer. Use recursion to count how many of its digits are greater than 5. Print the count.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One line: Count: <number>",
+      "constraints": "0 <= n <= 999999999.",
+      "complexity": "O(number of digits) time, O(number of digits) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countBigDigits(n); test n % 10 and recurse on n / 10 */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "123456789",
+          "output": "Count: 4",
+          "explanation": "The digits 6, 7, 8 and 9 are greater than five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "555",
+          "output": "Count: 0",
+          "hidden": false
+        },
+        {
+          "input": "98765",
+          "output": "Count: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Zero is the base case and contributes no digits.",
+        "The current digit is n % 10; the remaining number is n / 10."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint count_big_digits(int n) {\n    if (n == 0) return 0;\n    int current = n % 10 > 5 ? 1 : 0;\n    return current + count_big_digits(n / 10);\n}\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n    printf(\"Count: %d\\n\", count_big_digits(n));\n    return 0;\n}",
+        "explanationEn": "The recursion reduces the number by one digit each call. No string conversion is needed.",
+        "explanationHi": "n == 0 base case; n % 10 > 5 par 1 + recursive call on n / 10."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "digits",
+        "counting"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l3-27-recursive-lcm",
+      "title": "LCM Through Recursive GCD",
+      "level": 3,
+      "seq": 27,
+      "type": "coding",
+      "objective": "Build one recursive function on top of another.",
+      "concept": "LCM(a, b) = a / GCD(a, b) * b; GCD is naturally recursive.",
+      "statement": "Read two positive integers a and b. Use a recursive GCD function and compute their least common multiple. Print the LCM.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One line: LCM: <value>",
+      "constraints": "1 <= a, b <= 1000.",
+      "complexity": "O(log min(a, b)) time, O(log min(a, b)) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define recursive gcd(a, b), then lcm = a / gcd(a, b) * b */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "12 18",
+          "output": "LCM: 36",
+          "explanation": "GCD(12, 18) = 6, so LCM = 12 / 6 * 18 = 36."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 7",
+          "output": "LCM: 35",
+          "hidden": false
+        },
+        {
+          "input": "6 6",
+          "output": "LCM: 6",
+          "hidden": false
+        },
+        {
+          "input": "21 6",
+          "output": "LCM: 42",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Divide before multiplying to reduce the chance of overflow.",
+        "Euclid: gcd(a, b) = gcd(b, a % b), with gcd(a, 0) = a."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint gcd(int a, int b) {\n    if (b == 0) return a;\n    return gcd(b, a % b);\n}\n\nint lcm(int a, int b) {\n    return a / gcd(a, b) * b;\n}\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n    printf(\"LCM: %d\\n\", lcm(a, b));\n    return 0;\n}",
+        "explanationEn": "The recursive GCD supplies the shared factor, and the LCM formula combines the two numbers without enumerating multiples.",
+        "explanationHi": "Recursive gcd banao; lcm = a / gcd * b. Pehle divide karo overflow se bachne ke liye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "gcd",
+        "lcm",
+        "maths"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l3-28-recursive-binary-strings",
+      "title": "All Binary Strings Recursively",
+      "level": 3,
+      "seq": 28,
+      "type": "coding",
+      "objective": "Generate every combination with a recursive decision tree.",
+      "concept": "Each position branches into two choices: 0 or 1.",
+      "statement": "Read n. Use recursion to print every binary string of length n in lexicographic order, one string per line.",
+      "inputFormat": "One integer n.",
+      "outputFormat": "2^n lines, each containing one binary string.",
+      "constraints": "1 <= n <= 8.",
+      "complexity": "O(n * 2^n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define generate(prefix, n); append 0 then 1, printing at length n */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "2",
+          "output": "00\n01\n10\n11",
+          "explanation": "The first choice 0 is fully expanded before the first choice 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "0\n1",
+          "hidden": false
+        },
+        {
+          "input": "3",
+          "output": "000\n001\n010\n011\n100\n101\n110\n111",
+          "hidden": false
+        },
+        {
+          "input": "4",
+          "output": "0000\n0001\n0010\n0011\n0100\n0101\n0110\n0111\n1000\n1001\n1010\n1011\n1100\n1101\n1110\n1111",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Explore the 0 branch before the 1 branch to get lexicographic order.",
+        "The base case prints when the prefix length equals n."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid generate(int n, int position, char *buffer) {\n    if (position == n) {\n        buffer[n] = '\\0';\n        printf(\"%s\\n\", buffer);\n        return;\n    }\n    buffer[position] = '0';\n    generate(n, position + 1, buffer);\n    buffer[position] = '1';\n    generate(n, position + 1, buffer);\n}\n\nint main(void) {\n    int n;\n    char buffer[10];\n    scanf(\"%d\", &n);\n    generate(n, 0, buffer);\n    return 0;\n}",
+        "explanationEn": "The recursion builds a binary decision tree. The order of the two recursive calls determines the output order.",
+        "explanationHi": "Pehle 0 wali branch explore karo, phir 1 wali; length n par print karo."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "backtracking",
+        "binary",
+        "generation"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l3-29-recursive-remove-duplicates",
+      "title": "Recursive Consecutive Cleanup",
+      "level": 3,
+      "seq": 29,
+      "type": "coding",
+      "objective": "Skip repeated adjacent characters while unwinding recursion.",
+      "concept": "A recursive string builder can compare the current character with its predecessor.",
+      "statement": "Read one lowercase word. Use recursion to remove consecutive duplicate letters, keeping one copy of each run, and print the result. Compare each character only with the immediately previous character.",
+      "inputFormat": "One lowercase word without spaces.",
+      "outputFormat": "One line containing the cleaned word.",
+      "constraints": "1 <= word length <= 1000; lowercase English letters only.",
+      "complexity": "O(n) time, O(n) call-stack depth plus the output.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define removeDup(word, index); skip a character when it equals word[index-1] */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "aabbccdda",
+          "output": "abcda",
+          "explanation": "Each run contributes one letter: a, b, c, d, a."
+        }
+      ],
+      "tests": [
+        {
+          "input": "aaabbb",
+          "output": "ab",
+          "hidden": false
+        },
+        {
+          "input": "abc",
+          "output": "abc",
+          "hidden": false
+        },
+        {
+          "input": "aabbaa",
+          "output": "aba",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The first character has no previous character and is always kept.",
+        "Do not compare with the last kept character from a different run; compare with the immediate predecessor."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nvoid remove_dup(const char *word, int index, char *out, int *length) {\n    if (word[index] == '\\0') return;\n    if (index == 0 || word[index] != word[index - 1]) {\n        out[*length] = word[index];\n        (*length)++;\n    }\n    remove_dup(word, index + 1, out, length);\n}\n\nint main(void) {\n    char word[1001];\n    char out[1001];\n    int length = 0;\n    scanf(\"%1000s\", word);\n    remove_dup(word, 0, out, &length);\n    out[length] = '\\0';\n    printf(\"%s\\n\", out);\n    return 0;\n}",
+        "explanationEn": "The recursion processes one character per frame. Equal adjacent characters are skipped, which leaves one representative per run.",
+        "explanationHi": "Index 0 hamesha rakho; baad me agar current == previous to skip, warna keep."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "runs",
+        "dedup"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    },
+    {
+      "id": "c-recursion-l3-30-recursive-word-count",
+      "title": "Recursive Word Count",
+      "level": 3,
+      "seq": 30,
+      "type": "coding",
+      "objective": "Count words by recursing over characters and tracking word state.",
+      "concept": "A word starts when a non-space follows a space or the beginning.",
+      "statement": "Read one line of lowercase words separated by single spaces. Use recursion to count the words and print the count.",
+      "inputFormat": "One line of words separated by single spaces.",
+      "outputFormat": "One line: Words: <count>",
+      "constraints": "1 <= number of words <= 100; 1 <= word length <= 50.",
+      "complexity": "O(n) time, O(n) call-stack depth.",
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    /* TODO: define countWords(text, index, insideWord) and recurse character by character */\n    return 0;\n}",
+      "examples": [
+        {
+          "input": "the quick brown fox",
+          "output": "Words: 4",
+          "explanation": "Each new non-space run starts one word."
+        }
+      ],
+      "tests": [
+        {
+          "input": "one",
+          "output": "Words: 1",
+          "hidden": false
+        },
+        {
+          "input": "a b c d e",
+          "output": "Words: 5",
+          "hidden": false
+        },
+        {
+          "input": "hello world",
+          "output": "Words: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "A space ends the current word and sets insideWord to false.",
+        "A non-space while outside a word starts exactly one new word."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n#include <string.h>\n\nint count_words(const char *text, int index, int inside_word) {\n    if (text[index] == '\\0') return 0;\n    if (text[index] == ' ') return count_words(text, index + 1, 0);\n    if (!inside_word) return 1 + count_words(text, index + 1, 1);\n    return count_words(text, index + 1, 1);\n}\n\nint main(void) {\n    char line[6000];\n    fgets(line, sizeof(line), stdin);\n    line[strcspn(line, \"\\r\\n\")] = '\\0';\n    printf(\"Words: %d\\n\", count_words(line, 0, 0));\n    return 0;\n}",
+        "explanationEn": "The recursive state has two parts: the index and whether the previous character was inside a word. That state prevents counting every letter as a word.",
+        "explanationHi": "Space par insideWord false; non-space par agar pehle word ke andar nahi the to count++ aur insideWord true."
+      },
+      "edgeCases": [],
+      "tags": [
+        "recursion",
+        "strings",
+        "words",
+        "state"
+      ],
+      "source": {
+        "kind": "original",
+        "generator": "dsa-bridge-v1",
+        "inspiration": "Striver A2Z DSA Sheet - Recursion",
+        "url": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/",
+        "note": "Original practice question written for Programming Logic Trainer. Only the public topic sequence inspired this exercise; no problem statement, editorial or solution was copied. Programming Logic Trainer is not affiliated with Take U Forward."
+      }
+    }
+  ]
+}

@@ -1,0 +1,1201 @@
+{
+ "language": "cpp",
+ "topic": {
+  "id": "cpp-variables",
+  "name": "Variables & Types",
+  "description": "C++ variables and types: int, double, char, bool, auto, references, const/constexpr, block scope, enums, scoped enums, nullptr, static_cast, integer promotion, bitset output, floating-point comparison and string-to-int conversion.",
+  "sort_order": 1
+ },
+ "questions": [
+  {
+   "id": "cpp-variables-l1-01-boolalpha",
+   "title": "Boolalpha Flag",
+   "level": 1,
+   "seq": 1,
+   "type": "coding",
+   "objective": "Use the bool type and boolalpha.",
+   "concept": "Any nonzero integer converts to true; std::boolalpha makes cout print true/false instead of 1/0.",
+   "statement": "Read an integer n. Store whether it is nonzero in a bool, then print:\nFlag: true   when n is nonzero\nFlag: false  when n is zero\n\nUse std::boolalpha.",
+   "inputFormat": "One integer.",
+   "outputFormat": "One Flag: line with true or false.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: bool flag = n; print with boolalpha */\n",
+   "examples": [
+    {
+     "input": "1",
+     "output": "Flag: true",
+     "explanation": "One converts to true."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1",
+     "output": "Flag: true",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Flag: false",
+     "hidden": true
+    },
+    {
+     "input": "7",
+     "output": "Flag: true",
+     "hidden": true
+    },
+    {
+     "input": "-3",
+     "output": "Flag: true",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "#include <iostream> and using namespace std;.",
+    "Assigning an int to a bool keeps true for any nonzero value.",
+    "cout << boolalpha << flag; prints the words."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    bool flag = n;\n    cout << \"Flag: \" << boolalpha << flag << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "C++ has a real bool type, and boolalpha controls how it is formatted.",
+    "explanationHi": "C++ me sach me bool type hai; boolalpha format badalta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "bool"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: bool flag = n; print with boolalpha */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-02-auto-mixed",
+   "title": "Auto Mixed Sum",
+   "level": 1,
+   "seq": 2,
+   "type": "coding",
+   "objective": "Let auto deduce a promoted type.",
+   "concept": "int + double promotes to double, so auto stores a double; fixed and setprecision control the output.",
+   "statement": "Read an integer i and a double d. Store i + d with auto and print it with one decimal:\nTotal: <value>\n\nExample: 3 and 2.5 give Total: 5.5.",
+   "inputFormat": "An integer and a double separated by a space.",
+   "outputFormat": "One Total: line with one decimal.",
+   "constraints": "|i| <= 1000; |d| <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int i;\n    double d;\n    cin >> i >> d;\n\n    /* TODO: auto total = i + d; print fixed with 1 decimal */\n",
+   "examples": [
+    {
+     "input": "3 2.5",
+     "output": "Total: 5.5",
+     "explanation": "The integer promotes to double before adding."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3 2.5",
+     "output": "Total: 5.5",
+     "hidden": false
+    },
+    {
+     "input": "7 1.3",
+     "output": "Total: 8.3",
+     "hidden": true
+    },
+    {
+     "input": "-2 0.5",
+     "output": "Total: -1.5",
+     "hidden": true
+    },
+    {
+     "input": "10 2.3",
+     "output": "Total: 12.3",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "auto takes the type of the initializing expression.",
+    "int + double becomes double.",
+    "Include <iomanip> for fixed and setprecision."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    int i;\n    double d;\n    cin >> i >> d;\n\n    auto total = i + d;\n    cout << fixed << setprecision(1);\n    cout << \"Total: \" << total << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "auto is deduced at compile time from the expression, not a runtime variant.",
+    "explanationHi": "auto compile time par expression se type leta; runtime variant nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "auto"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int i;\n    double d;\n    cin >> i >> d;\n\n    /* TODO: auto total = i + d; print fixed with 1 decimal */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-03-reference-bump",
+   "title": "Reference Bump",
+   "level": 1,
+   "seq": 3,
+   "type": "coding",
+   "objective": "Use a reference as an alias.",
+   "concept": "int &ref = n does not copy; operations on ref act on n itself.",
+   "statement": "Read n. Create an int reference bound to n, add 5 through the reference, and print:\nValue: <updated n>",
+   "inputFormat": "One integer.",
+   "outputFormat": "One Value: line.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: int &ref = n; ref += 5; print n */\n",
+   "examples": [
+    {
+     "input": "10",
+     "output": "Value: 15",
+     "explanation": "The reference and n are the same object."
+    }
+   ],
+   "tests": [
+    {
+     "input": "10",
+     "output": "Value: 15",
+     "hidden": false
+    },
+    {
+     "input": "-5",
+     "output": "Value: 0",
+     "hidden": true
+    },
+    {
+     "input": "0",
+     "output": "Value: 5",
+     "hidden": true
+    },
+    {
+     "input": "7",
+     "output": "Value: 12",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "The ampersand in a declaration makes a reference.",
+    "A reference must be initialized when declared.",
+    "Changing ref changes n because they share storage."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    int &ref = n;\n    ref += 5;\n\n    cout << \"Value: \" << n << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "References are aliases, not pointers and not copies.",
+    "explanationHi": "reference alias hai; pointer nahi, copy bhi nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "references"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: int &ref = n; ref += 5; print n */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-04-block-shadow",
+   "title": "Block Shadow",
+   "level": 1,
+   "seq": 4,
+   "type": "coding",
+   "objective": "Observe block scope and shadowing.",
+   "concept": "An inner block can declare a variable with the same name; it hides the outer one only inside that block.",
+   "statement": "Read n. Declare an outer int value = n. Inside a nested block, declare another int value = n * 10 and print it. After the block, print the outer value.\n\nOutput:\nInner: <n * 10>\nOuter: <n>",
+   "inputFormat": "One integer.",
+   "outputFormat": "Two lines: Inner and Outer.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: outer value = n; inner block shadows it with n * 10 */\n",
+   "examples": [
+    {
+     "input": "4",
+     "output": "Inner: 40\nOuter: 4",
+     "explanation": "The inner declaration hides the outer name until the block ends."
+    }
+   ],
+   "tests": [
+    {
+     "input": "4",
+     "output": "Inner: 40\nOuter: 4",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Inner: 0\nOuter: 0",
+     "hidden": true
+    },
+    {
+     "input": "-3",
+     "output": "Inner: -30\nOuter: -3",
+     "hidden": true
+    },
+    {
+     "input": "9",
+     "output": "Inner: 90\nOuter: 9",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Use braces { } to create the nested block.",
+    "Declaring int value again inside the block is shadowing.",
+    "The outer value is untouched after the block closes."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    int value = n;\n    {\n        int value = n * 10;\n        cout << \"Inner: \" << value << \"\\n\";\n    }\n    cout << \"Outer: \" << value << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Scope is lexical: the inner name exists only between its braces.",
+    "explanationHi": "scope braces tak; bahar outer naam wapas."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "scope"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: outer value = n; inner block shadows it with n * 10 */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-05-uppercase-code",
+   "title": "Uppercase By Code",
+   "level": 1,
+   "seq": 5,
+   "type": "coding",
+   "objective": "Use char arithmetic and static_cast.",
+   "concept": "Lowercase and uppercase ASCII codes differ by 32; static_cast<char> makes the intent explicit.",
+   "statement": "Read one lowercase letter. Print its uppercase form using char arithmetic (subtract 32).\n\nExample: a becomes A.",
+   "inputFormat": "One lowercase letter a-z.",
+   "outputFormat": "One uppercase letter.",
+   "constraints": "a <= letter <= z",
+   "complexity": "O(1)",
+   "starterBody": "    char c;\n    cin >> c;\n\n    /* TODO: subtract 32 and cast back to char */\n",
+   "examples": [
+    {
+     "input": "a",
+     "output": "A",
+     "explanation": "The uppercase code is 32 less."
+    }
+   ],
+   "tests": [
+    {
+     "input": "a",
+     "output": "A",
+     "hidden": false
+    },
+    {
+     "input": "z",
+     "output": "Z",
+     "hidden": true
+    },
+    {
+     "input": "m",
+     "output": "M",
+     "hidden": true
+    },
+    {
+     "input": "q",
+     "output": "Q",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "c - 32 is an int expression, not a char.",
+    "static_cast<char>(c - 32) converts it back.",
+    "Print the resulting char directly."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    char upper = static_cast<char>(c - 32);\n    cout << upper << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Explicit casts document that the int result is intentionally narrowed back to char.",
+    "explanationHi": "explicit cast se saaf ki int ko char banana hai."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "char"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    /* TODO: subtract 32 and cast back to char */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-06-truthy-int",
+   "title": "Truthy Integer",
+   "level": 1,
+   "seq": 6,
+   "type": "coding",
+   "objective": "Rely on implicit int-to-bool conversion.",
+   "concept": "A bool initialized from an int becomes false only for zero.",
+   "statement": "Read n. Convert it to bool and print:\nTruthy: true/false\n\nAny nonzero value is true, including negatives.",
+   "inputFormat": "One integer.",
+   "outputFormat": "One Truthy: line.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: bool truthy = n; print with boolalpha */\n",
+   "examples": [
+    {
+     "input": "5",
+     "output": "Truthy: true",
+     "explanation": "Five is nonzero."
+    }
+   ],
+   "tests": [
+    {
+     "input": "5",
+     "output": "Truthy: true",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Truthy: false",
+     "hidden": true
+    },
+    {
+     "input": "-1",
+     "output": "Truthy: true",
+     "hidden": true
+    },
+    {
+     "input": "100",
+     "output": "Truthy: true",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "bool truthy = n; performs an implicit conversion.",
+    "Zero is the only false integer.",
+    "Negative values convert to true."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    bool truthy = n;\n    cout << \"Truthy: \" << boolalpha << truthy << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Implicit numeric-to-bool conversion is defined as n != 0.",
+    "explanationHi": "numeric se bool conversion n != 0 hai."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "bool"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: bool truthy = n; print with boolalpha */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-07-enum-color",
+   "title": "Enum Color",
+   "level": 1,
+   "seq": 7,
+   "type": "coding",
+   "objective": "Use an unscoped enum.",
+   "concept": "An enum defines named integer constants; casting an int back to the enum type is explicit.",
+   "statement": "Define enum Color { RED, GREEN, BLUE };. Read n (0-2), convert it to Color, and print the name:\nColor: RED/GREEN/BLUE",
+   "inputFormat": "One integer 0, 1 or 2.",
+   "outputFormat": "One Color: line.",
+   "constraints": "0 <= n <= 2",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: enum Color { RED, GREEN, BLUE }; Color c = static_cast<Color>(n); */\n",
+   "examples": [
+    {
+     "input": "1",
+     "output": "Color: GREEN",
+     "explanation": "GREEN is the second enumerator."
+    }
+   ],
+   "tests": [
+    {
+     "input": "0",
+     "output": "Color: RED",
+     "hidden": false
+    },
+    {
+     "input": "1",
+     "output": "Color: GREEN",
+     "hidden": true
+    },
+    {
+     "input": "2",
+     "output": "Color: BLUE",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Enumerators are named constants starting at zero by default.",
+    "static_cast<Color>(n) converts the input.",
+    "Use if / else if / else to map back to a word."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nenum Color { RED, GREEN, BLUE };\n\nint main() {\n    int n;\n    cin >> n;\n\n    Color c = static_cast<Color>(n);\n    if (c == RED) {\n        cout << \"Color: RED\\n\";\n    } else if (c == GREEN) {\n        cout << \"Color: GREEN\\n\";\n    } else {\n        cout << \"Color: BLUE\\n\";\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "Unscoped enums leak their names into the surrounding scope and convert to int easily.",
+    "explanationHi": "unscoped enum ke naam bahar dikhte; int se conversion aasan."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "enum"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: enum Color { RED, GREEN, BLUE }; Color c = static_cast<Color>(n); */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l1-08-null-pointer",
+   "title": "Null Pointer",
+   "level": 1,
+   "seq": 8,
+   "type": "coding",
+   "objective": "Use nullptr and pointer checks.",
+   "concept": "nullptr is the type-safe null pointer literal; compare with it before dereferencing.",
+   "statement": "Read n. Create int *p that points to n when n is nonzero, or is nullptr when n is zero.\n\nPrint:\nNull: true/false\nValue: <n>    (only when the pointer is not null)",
+   "inputFormat": "One integer.",
+   "outputFormat": "One or two lines.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: int *p = (n != 0) ? &n : nullptr; print Null; print Value if p */\n",
+   "examples": [
+    {
+     "input": "5",
+     "output": "Null: false\nValue: 5",
+     "explanation": "The pointer refers to n."
+    }
+   ],
+   "tests": [
+    {
+     "input": "5",
+     "output": "Null: false\nValue: 5",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Null: true",
+     "hidden": true
+    },
+    {
+     "input": "-3",
+     "output": "Null: false\nValue: -3",
+     "hidden": true
+    },
+    {
+     "input": "1",
+     "output": "Null: false\nValue: 1",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "nullptr is available in C++11 and later.",
+    "The conditional operator must produce int* on both branches.",
+    "Check p != nullptr before printing *p."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    int *p = (n != 0) ? &n : nullptr;\n    cout << \"Null: \" << boolalpha << (p == nullptr) << \"\\n\";\n    if (p != nullptr) {\n        cout << \"Value: \" << *p << \"\\n\";\n    }\n\n    return 0;\n}\n",
+    "explanationEn": "A null check is mandatory before dereferencing a pointer that may not point anywhere.",
+    "explanationHi": "pointer kahin point na kare to dereference se pehle null check."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "pointers"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: int *p = (n != 0) ? &n : nullptr; print Null; print Value if p */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-01-cast-truncation",
+   "title": "Cast Truncation",
+   "level": 2,
+   "seq": 9,
+   "type": "coding",
+   "objective": "Distinguish truncation from rounding.",
+   "concept": "static_cast<int> truncates toward zero; adding half a unit with the matching sign rounds to nearest.",
+   "statement": "Read a double d. Print two integers:\nTrunc: <d cast to int>\nRound: <d rounded to nearest integer, halves away from zero>\n\nExample: 3.7 gives Trunc: 3, Round: 4; -3.7 gives Trunc: -3, Round: -4.",
+   "inputFormat": "One double.",
+   "outputFormat": "Two lines: Trunc and Round.",
+   "constraints": "-1000 <= d <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    double d;\n    cin >> d;\n\n    /* TODO: trunc with static_cast<int>; round by adding +/- 0.5 first */\n",
+   "examples": [
+    {
+     "input": "3.7",
+     "output": "Trunc: 3\nRound: 4",
+     "explanation": "Casting drops the fraction; rounding moves up."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3.7",
+     "output": "Trunc: 3\nRound: 4",
+     "hidden": false
+    },
+    {
+     "input": "-3.7",
+     "output": "Trunc: -3\nRound: -4",
+     "hidden": true
+    },
+    {
+     "input": "5.0",
+     "output": "Trunc: 5\nRound: 5",
+     "hidden": true
+    },
+    {
+     "input": "2.49",
+     "output": "Trunc: 2\nRound: 2",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Casting removes the fractional part toward zero.",
+    "For rounding, add 0.5 for non-negative values and subtract 0.5 for negative values.",
+    "Then cast the adjusted double to int."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    double d;\n    cin >> d;\n\n    int truncated = static_cast<int>(d);\n    double adjusted = d >= 0 ? d + 0.5 : d - 0.5;\n    int rounded = static_cast<int>(adjusted);\n\n    cout << \"Trunc: \" << truncated << \"\\n\";\n    cout << \"Round: \" << rounded << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Truncation and rounding are different operations; both are explicit here.",
+    "explanationHi": "truncate aur round alag; dono explicit cast se."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "casts"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    double d;\n    cin >> d;\n\n    /* TODO: trunc with static_cast<int>; round by adding +/- 0.5 first */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-02-digit-from-char",
+   "title": "Digit From Char",
+   "level": 2,
+   "seq": 10,
+   "type": "coding",
+   "objective": "Convert a digit character to its numeric value.",
+   "concept": "The character zero has a code; subtracting it from a digit character yields the digit value.",
+   "statement": "Read one digit character (0-9). Convert it to an int and print:\nValue: <digit>\nDoubled: <2 * digit>",
+   "inputFormat": "One digit character.",
+   "outputFormat": "Two lines: Value and Doubled.",
+   "constraints": "0 <= digit <= 9",
+   "complexity": "O(1)",
+   "starterBody": "    char c;\n    cin >> c;\n\n    /* TODO: int value = c - '0'; print value and value * 2 */\n",
+   "examples": [
+    {
+     "input": "7",
+     "output": "Value: 7\nDoubled: 14",
+     "explanation": "Character codes are contiguous for digits."
+    }
+   ],
+   "tests": [
+    {
+     "input": "7",
+     "output": "Value: 7\nDoubled: 14",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Value: 0\nDoubled: 0",
+     "hidden": true
+    },
+    {
+     "input": "9",
+     "output": "Value: 9\nDoubled: 18",
+     "hidden": true
+    },
+    {
+     "input": "3",
+     "output": "Value: 3\nDoubled: 6",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Subtract the character literal zero, not the number zero.",
+    "c - 48 also works but is less readable.",
+    "The result is an int, ready for arithmetic."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    int value = c - '0';\n    cout << \"Value: \" << value << \"\\n\";\n    cout << \"Doubled: \" << value * 2 << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Digits occupy consecutive character codes, so subtraction maps a digit character to its value.",
+    "explanationHi": "digit codes lagataar hain; ghatane se value milti."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "char"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    /* TODO: int value = c - '0'; print value and value * 2 */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-03-reference-max",
+   "title": "Reference Max",
+   "level": 2,
+   "seq": 11,
+   "type": "coding",
+   "objective": "Bind a reference to a conditional lvalue.",
+   "concept": "In C++ the conditional operator can yield an lvalue when both branches are lvalues, so a reference can alias the larger variable.",
+   "statement": "Read a and b. Make an int reference m that refers to the larger variable (b when they are equal). Add 10 through m, then print:\nA: <a>\nB: <b>",
+   "inputFormat": "Two integers separated by a space.",
+   "outputFormat": "Two lines: A and B.",
+   "constraints": "-1000 <= a, b <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int a, b;\n    cin >> a >> b;\n\n    /* TODO: int &m = (a > b) ? a : b; m += 10; print both */\n",
+   "examples": [
+    {
+     "input": "3 7",
+     "output": "A: 3\nB: 17",
+     "explanation": "Only the larger variable is updated."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3 7",
+     "output": "A: 3\nB: 17",
+     "hidden": false
+    },
+    {
+     "input": "9 2",
+     "output": "A: 19\nB: 2",
+     "hidden": true
+    },
+    {
+     "input": "5 5",
+     "output": "A: 5\nB: 15",
+     "hidden": true
+    },
+    {
+     "input": "0 -1",
+     "output": "A: 10\nB: -1",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Declare the reference after computing which variable wins.",
+    "For the conditional to yield an lvalue, both branches must be lvalues.",
+    "Ties select b because the condition is a > b."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    int &m = (a > b) ? a : b;\n    m += 10;\n\n    cout << \"A: \" << a << \"\\n\";\n    cout << \"B: \" << b << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "A reference to a conditional lvalue lets one expression alias either variable.",
+    "explanationHi": "conditional lvalue ka reference dono me se ek ko alias karta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "references"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    /* TODO: int &m = (a > b) ? a : b; m += 10; print both */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-04-letter-flag",
+   "title": "Letter Flag",
+   "level": 2,
+   "seq": 12,
+   "type": "coding",
+   "objective": "Build a boolean expression from ranges.",
+   "concept": "A character is a letter when it lies in either the lowercase or uppercase code range.",
+   "statement": "Read one character (no spaces). Print whether it is an ASCII letter:\nLetter: true/false",
+   "inputFormat": "One character.",
+   "outputFormat": "One Letter: line.",
+   "constraints": "Any printable non-space character",
+   "complexity": "O(1)",
+   "starterBody": "    char c;\n    cin >> c;\n\n    /* TODO: bool letter = lowercase range OR uppercase range */\n",
+   "examples": [
+    {
+     "input": "a",
+     "output": "Letter: true",
+     "explanation": "Lowercase letters form a contiguous range."
+    }
+   ],
+   "tests": [
+    {
+     "input": "a",
+     "output": "Letter: true",
+     "hidden": false
+    },
+    {
+     "input": "Z",
+     "output": "Letter: true",
+     "hidden": true
+    },
+    {
+     "input": "5",
+     "output": "Letter: false",
+     "hidden": true
+    },
+    {
+     "input": "?",
+     "output": "Letter: false",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Use c >= 'a' && c <= 'z' for lowercase.",
+    "Use c >= 'A' && c <= 'Z' for uppercase.",
+    "Combine the two ranges with ||."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    bool letter = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z');\n    cout << \"Letter: \" << boolalpha << letter << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Range checks are portable and need no ctype function for plain ASCII.",
+    "explanationHi": "ASCII ranges se seedha check; ctype ki zaroorat nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "char"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    cin >> c;\n\n    /* TODO: bool letter = lowercase range OR uppercase range */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-05-season-enum",
+   "title": "Season Enum",
+   "level": 2,
+   "seq": 13,
+   "type": "coding",
+   "objective": "Store a category in an enum.",
+   "concept": "An enum gives a month-derived category a named type instead of a loose int.",
+   "statement": "Define enum Season { WINTER, SPRING, SUMMER, AUTUMN };. Read a month (1-12) and classify it:\nDec-Feb = WINTER, Mar-May = SPRING, Jun-Aug = SUMMER, Sep-Nov = AUTUMN.\n\nOutput: Season: WINTER/SPRING/SUMMER/AUTUMN",
+   "inputFormat": "One integer month.",
+   "outputFormat": "One Season: line.",
+   "constraints": "1 <= month <= 12",
+   "complexity": "O(1)",
+   "starterBody": "    int month;\n    cin >> month;\n\n    /* TODO: enum Season; classify month; print the name */\n",
+   "examples": [
+    {
+     "input": "1",
+     "output": "Season: WINTER",
+     "explanation": "January is winter."
+    }
+   ],
+   "tests": [
+    {
+     "input": "1",
+     "output": "Season: WINTER",
+     "hidden": false
+    },
+    {
+     "input": "4",
+     "output": "Season: SPRING",
+     "hidden": true
+    },
+    {
+     "input": "7",
+     "output": "Season: SUMMER",
+     "hidden": true
+    },
+    {
+     "input": "10",
+     "output": "Season: AUTUMN",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Classify month 12 and months 1-2 as WINTER.",
+    "Store the result in a Season variable.",
+    "Print by comparing the enum with each named value."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nenum Season { WINTER, SPRING, SUMMER, AUTUMN };\n\nint main() {\n    int month;\n    cin >> month;\n\n    Season season;\n    if (month == 12 || month <= 2) {\n        season = WINTER;\n    } else if (month <= 5) {\n        season = SPRING;\n    } else if (month <= 8) {\n        season = SUMMER;\n    } else {\n        season = AUTUMN;\n    }\n\n    string name;\n    if (season == WINTER) name = \"WINTER\";\n    else if (season == SPRING) name = \"SPRING\";\n    else if (season == SUMMER) name = \"SUMMER\";\n    else name = \"AUTUMN\";\n\n    cout << \"Season: \" << name << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "The enum restricts the category to four named states instead of arbitrary integers.",
+    "explanationHi": "enum category ko chaar naam tak seemit karta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "enum"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int month;\n    cin >> month;\n\n    /* TODO: enum Season; classify month; print the name */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-06-constexpr-limit",
+   "title": "Constexpr Limit",
+   "level": 2,
+   "seq": 14,
+   "type": "coding",
+   "objective": "Use a constexpr constant in expressions.",
+   "concept": "constexpr values are compile-time constants and can be used for bounds and arithmetic without magic numbers.",
+   "statement": "Define constexpr int LIMIT = 100;. Read n and print:\nWithin: true/false   (0 <= n <= LIMIT)\nRemaining: LIMIT - n",
+   "inputFormat": "One integer.",
+   "outputFormat": "Two lines: Within and Remaining.",
+   "constraints": "-1000 <= n <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: constexpr int LIMIT = 100; print Within and Remaining */\n",
+   "examples": [
+    {
+     "input": "40",
+     "output": "Within: true\nRemaining: 60",
+     "explanation": "Sixty places remain under the limit."
+    }
+   ],
+   "tests": [
+    {
+     "input": "40",
+     "output": "Within: true\nRemaining: 60",
+     "hidden": false
+    },
+    {
+     "input": "100",
+     "output": "Within: true\nRemaining: 0",
+     "hidden": true
+    },
+    {
+     "input": "150",
+     "output": "Within: false\nRemaining: -50",
+     "hidden": true
+    },
+    {
+     "input": "-5",
+     "output": "Within: false\nRemaining: 105",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Declare constexpr int LIMIT = 100; above main or at the top of main.",
+    "The range test needs both bounds.",
+    "Remaining can be negative when n exceeds the limit."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nconstexpr int LIMIT = 100;\n\nint main() {\n    int n;\n    cin >> n;\n\n    bool within = (n >= 0 && n <= LIMIT);\n    cout << \"Within: \" << boolalpha << within << \"\\n\";\n    cout << \"Remaining: \" << LIMIT - n << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "A named constexpr replaces a magic number and is guaranteed known at compile time.",
+    "explanationHi": "constexpr naam se magic number hat-ta; value compile time par fixed."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "constexpr"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: constexpr int LIMIT = 100; print Within and Remaining */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l2-07-comparison-bools",
+   "title": "Comparison Booleans",
+   "level": 2,
+   "seq": 15,
+   "type": "coding",
+   "objective": "Store comparison results in bools.",
+   "concept": "Comparison operators produce bool values that can be stored, combined and printed.",
+   "statement": "Read a and b. Print:\nEqual: true/false\nLess: true/false\n\nwhere Less means a < b.",
+   "inputFormat": "Two integers separated by a space.",
+   "outputFormat": "Two lines: Equal and Less.",
+   "constraints": "-1000 <= a, b <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    int a, b;\n    cin >> a >> b;\n\n    /* TODO: bool equal = a == b; bool less = a < b; print both */\n",
+   "examples": [
+    {
+     "input": "3 5",
+     "output": "Equal: false\nLess: true",
+     "explanation": "Three is smaller and not equal."
+    }
+   ],
+   "tests": [
+    {
+     "input": "3 5",
+     "output": "Equal: false\nLess: true",
+     "hidden": false
+    },
+    {
+     "input": "5 3",
+     "output": "Equal: false\nLess: false",
+     "hidden": true
+    },
+    {
+     "input": "4 4",
+     "output": "Equal: true\nLess: false",
+     "hidden": true
+    },
+    {
+     "input": "-1 0",
+     "output": "Equal: false\nLess: true",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Store each comparison before printing.",
+    "Use boolalpha once before both outputs.",
+    "Equality and ordering are independent checks."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    bool equal = a == b;\n    bool less = a < b;\n\n    cout << \"Equal: \" << boolalpha << equal << \"\\n\";\n    cout << \"Less: \" << less << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Comparisons are expressions with bool type, not special statements.",
+    "explanationHi": "comparison bool expression hai; alag statement nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "bool"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    /* TODO: bool equal = a == b; bool less = a < b; print both */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l3-01-bitset-byte",
+   "title": "Bitset Byte",
+   "level": 3,
+   "seq": 16,
+   "type": "coding",
+   "objective": "Format an integer as fixed-width bits.",
+   "concept": "std::bitset<8> prints exactly eight bits, including leading zeros.",
+   "statement": "Read n (0-255). Print its 8-bit binary representation:\nBinary: <eight bits>\n\nUse std::bitset<8>.",
+   "inputFormat": "One integer.",
+   "outputFormat": "One Binary: line.",
+   "constraints": "0 <= n <= 255",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: #include <bitset>; bitset<8> bits(n); print */\n",
+   "examples": [
+    {
+     "input": "5",
+     "output": "Binary: 00000101",
+     "explanation": "Leading zeros are part of the fixed width."
+    }
+   ],
+   "tests": [
+    {
+     "input": "5",
+     "output": "Binary: 00000101",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Binary: 00000000",
+     "hidden": true
+    },
+    {
+     "input": "255",
+     "output": "Binary: 11111111",
+     "hidden": true
+    },
+    {
+     "input": "128",
+     "output": "Binary: 10000000",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "#include <bitset>.",
+    "bitset<8> takes an integer and exposes exactly eight bits.",
+    "Streaming the bitset prints the bits without separators."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <bitset>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    bitset<8> bits(n);\n    cout << \"Binary: \" << bits << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "bitset is a fixed-size bit container with a stable textual format.",
+    "explanationHi": "bitset fixed-size bits ka container; output stable."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "bitset"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: #include <bitset>; bitset<8> bits(n); print */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l3-02-char-promotion",
+   "title": "Char Promotion",
+   "level": 3,
+   "seq": 17,
+   "type": "coding",
+   "objective": "Observe integer promotion from char arithmetic.",
+   "concept": "char + int promotes the char to int; the result is an int and must be cast back to print a character.",
+   "statement": "Read a letter c and an integer offset k. Compute c + k.\n\nPrint:\nCode: <integer result>\nNext: <result cast back to char>\n\nExample: a with 2 gives Code: 99, Next: c.",
+   "inputFormat": "A character and an integer separated by a space.",
+   "outputFormat": "Two lines: Code and Next.",
+   "constraints": "a-z letter range; -25 <= k <= 25; result stays a-z",
+   "complexity": "O(1)",
+   "starterBody": "    char c;\n    int k;\n    cin >> c >> k;\n\n    /* TODO: auto code = c + k; char next = static_cast<char>(code); */\n",
+   "examples": [
+    {
+     "input": "a 2",
+     "output": "Code: 99\nNext: c",
+     "explanation": "The promoted integer is printed, then narrowed back."
+    }
+   ],
+   "tests": [
+    {
+     "input": "a 2",
+     "output": "Code: 99\nNext: c",
+     "hidden": false
+    },
+    {
+     "input": "z -1",
+     "output": "Code: 121\nNext: y",
+     "hidden": true
+    },
+    {
+     "input": "m 0",
+     "output": "Code: 109\nNext: m",
+     "hidden": true
+    },
+    {
+     "input": "A 1",
+     "output": "Code: 66\nNext: B",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "The + operator promotes char to int automatically.",
+    "auto code = c + k; therefore stores an int.",
+    "static_cast<char>(code) narrows the value back for printing."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    int k;\n    cin >> c >> k;\n\n    auto code = c + k;\n    char next = static_cast<char>(code);\n\n    cout << \"Code: \" << code << \"\\n\";\n    cout << \"Next: \" << next << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Integer promotion widens char before arithmetic, which is why the intermediate is int.",
+    "explanationHi": "char arithmetic se pehle int ban jata; isliye code int hai."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "promotion"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c;\n    int k;\n    cin >> c >> k;\n\n    /* TODO: auto code = c + k; char next = static_cast<char>(code); */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l3-03-float-equality",
+   "title": "Floating Equality Trap",
+   "level": 3,
+   "seq": 18,
+   "type": "coding",
+   "objective": "Compare floating-point values safely.",
+   "concept": "Binary floating-point cannot represent most decimals exactly, so exact equality can fail; a tolerance is safer.",
+   "statement": "Read three doubles a, b and c. Print:\nExact: true/false    (a + b == c exactly)\nClose: true/false    (|a + b - c| < 1e-9)\n\nExample: 0.1 + 0.2 is not exactly 0.3, but it is close.",
+   "inputFormat": "Three doubles separated by spaces.",
+   "outputFormat": "Two lines: Exact and Close.",
+   "constraints": "|values| <= 1000",
+   "complexity": "O(1)",
+   "starterBody": "    double a, b, c;\n    cin >> a >> b >> c;\n\n    /* TODO: exact comparison and fabs tolerance from <cmath> */\n",
+   "examples": [
+    {
+     "input": "0.1 0.2 0.3",
+     "output": "Exact: false\nClose: true",
+     "explanation": "The sum differs by a tiny rounding error."
+    }
+   ],
+   "tests": [
+    {
+     "input": "0.1 0.2 0.3",
+     "output": "Exact: false\nClose: true",
+     "hidden": false
+    },
+    {
+     "input": "1 2 3",
+     "output": "Exact: true\nClose: true",
+     "hidden": true
+    },
+    {
+     "input": "0.5 0.5 1.1",
+     "output": "Exact: false\nClose: false",
+     "hidden": true
+    },
+    {
+     "input": "2 2 4",
+     "output": "Exact: true\nClose: true",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "#include <cmath> for fabs.",
+    "Store (a + b) == c in one bool.",
+    "Store fabs((a + b) - c) < 1e-9 in another."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <cmath>\nusing namespace std;\n\nint main() {\n    double a, b, c;\n    cin >> a >> b >> c;\n\n    bool exact = (a + b == c);\n    bool close = fabs((a + b) - c) < 1e-9;\n\n    cout << \"Exact: \" << boolalpha << exact << \"\\n\";\n    cout << \"Close: \" << close << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Tolerance-based comparison accepts representation error that exact equality rejects.",
+    "explanationHi": "tolerance se representation error chal jaata; exact equality nahi."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "floating"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    double a, b, c;\n    cin >> a >> b >> c;\n\n    /* TODO: exact comparison and fabs tolerance from <cmath> */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l3-04-scoped-enum",
+   "title": "Scoped Enum",
+   "level": 3,
+   "seq": 19,
+   "type": "coding",
+   "objective": "Use enum class with explicit underlying values.",
+   "concept": "A scoped enum keeps names inside the enum and does not implicitly convert to int.",
+   "statement": "Define enum class Level { LOW = 1, MID = 5, HIGH = 10 };. Read n (0-2), map 0 to LOW, 1 to MID and 2 to HIGH, then print the underlying integer:\nLevel: <value>\n\nUse static_cast<int>.",
+   "inputFormat": "One integer 0, 1 or 2.",
+   "outputFormat": "One Level: line.",
+   "constraints": "0 <= n <= 2",
+   "complexity": "O(1)",
+   "starterBody": "    int n;\n    cin >> n;\n\n    /* TODO: enum class Level; map n; static_cast<int> for output */\n",
+   "examples": [
+    {
+     "input": "1",
+     "output": "Level: 5",
+     "explanation": "MID explicitly stores five."
+    }
+   ],
+   "tests": [
+    {
+     "input": "0",
+     "output": "Level: 1",
+     "hidden": false
+    },
+    {
+     "input": "1",
+     "output": "Level: 5",
+     "hidden": true
+    },
+    {
+     "input": "2",
+     "output": "Level: 10",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "Use Level::LOW, Level::MID, Level::HIGH with the scope operator.",
+    "A scoped enum will not convert to int implicitly.",
+    "static_cast<int>(level) extracts the underlying value."
+   ],
+   "solution": {
+    "code": "#include <iostream>\nusing namespace std;\n\nenum class Level { LOW = 1, MID = 5, HIGH = 10 };\n\nint main() {\n    int n;\n    cin >> n;\n\n    Level level = (n == 0) ? Level::LOW : (n == 1 ? Level::MID : Level::HIGH);\n    cout << \"Level: \" << static_cast<int>(level) << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "Scoped enums prevent name collisions and accidental integer conversions.",
+    "explanationHi": "scoped enum naam collision aur accidental int conversion rokta."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "enum"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: enum class Level; map n; static_cast<int> for output */\n    return 0;\n}\n"
+  },
+  {
+   "id": "cpp-variables-l3-05-text-to-int",
+   "title": "Text To Int",
+   "level": 3,
+   "seq": 20,
+   "type": "coding",
+   "objective": "Convert a numeric string with std::stoi.",
+   "concept": "std::stoi parses a string into an int and is the standard C++ way to convert text input.",
+   "statement": "Read a string containing a valid integer. Convert it with std::stoi and print:\nDoubled: <2 * value>\n\nExample: 42 gives Doubled: 84; -7 gives Doubled: -14.",
+   "inputFormat": "One integer written as text (optional minus sign).",
+   "outputFormat": "One Doubled: line.",
+   "constraints": "-100000 <= value <= 100000",
+   "complexity": "O(length)",
+   "starterBody": "    string s;\n    cin >> s;\n\n    /* TODO: int value = stoi(s); print doubled */\n",
+   "examples": [
+    {
+     "input": "42",
+     "output": "Doubled: 84",
+     "explanation": "The text is parsed before arithmetic."
+    }
+   ],
+   "tests": [
+    {
+     "input": "42",
+     "output": "Doubled: 84",
+     "hidden": false
+    },
+    {
+     "input": "0",
+     "output": "Doubled: 0",
+     "hidden": true
+    },
+    {
+     "input": "-7",
+     "output": "Doubled: -14",
+     "hidden": true
+    },
+    {
+     "input": "123",
+     "output": "Doubled: 246",
+     "hidden": true
+    }
+   ],
+   "hints": [
+    "#include <string>.",
+    "stoi(s) returns an int.",
+    "The parsed value supports normal arithmetic."
+   ],
+   "solution": {
+    "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s;\n    cin >> s;\n\n    int value = stoi(s);\n    cout << \"Doubled: \" << value * 2 << \"\\n\";\n\n    return 0;\n}\n",
+    "explanationEn": "std::stoi is the standard library parser and throws on invalid text.",
+    "explanationHi": "std::stoi standard parser; galat text par exception."
+   },
+   "edgeCases": [],
+   "tags": [
+    "cpp",
+    "conversion"
+   ],
+   "starterCode": "#include <iostream>\nusing namespace std;\n\nint main() {\n    string s;\n    cin >> s;\n\n    /* TODO: int value = stoi(s); print doubled */\n    return 0;\n}\n"
+  }
+ ]
+}

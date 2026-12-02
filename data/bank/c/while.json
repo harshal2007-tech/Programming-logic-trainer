@@ -1,0 +1,1209 @@
+{
+  "language": "c",
+  "topic": {
+    "id": "c-while",
+    "name": "While & Do-While",
+    "description": "Loop-until semantics in C: do-while bodies that run at least once, reading integers until EOF with scanf, char-driven menus, postfix decrement inside a condition, multiplicative persistence, vowel scanning, digit products, greedy coin loops, digit rotation, trailing factorial zeros, manual string length, bit length, subtraction GCD, 3-digit Kaprekar steps, octal conversion and happy-number chains.",
+    "sort_order": 7
+  },
+  "questions": [
+    {
+      "id": "c-while-l1-01-do-once-trace",
+      "title": "Do Once Trace",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "See that do-while always runs once.",
+      "concept": "The do-while test is at the BOTTOM, so the body executes before the first check - even for n=0.",
+      "statement": "Read an integer n (0-20). Run exactly:\nint i = 1;\ndo {\n    printf(\"i=%d\\n\", i);\n    i++;\n} while (i <= n);\n\nExample: n=2 prints i=1 and i=2; n=0 still prints i=1 once.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One i= line per pass, at least one.",
+      "constraints": "0 <= n <= 20",
+      "complexity": "O(n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: do-while trace starting at i = 1 */\n",
+      "examples": [
+        {
+          "input": "2",
+          "output": "i=1\ni=2",
+          "explanation": "Two passes while i stays at or below n."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2",
+          "output": "i=1\ni=2",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "i=1",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "i=1",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "i=1\ni=2\ni=3\ni=4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The printf comes BEFORE the while condition.",
+        "With n=0 the condition i <= n is false immediately after the first pass.",
+        "i is still incremented before the check."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int i = 1;\n    do {\n        printf(\"i=%d\\n\", i);\n        i++;\n    } while (i <= n);\n\n    return 0;\n}\n",
+        "explanationEn": "do-while guarantees one execution; the condition only decides whether a second pass happens.",
+        "explanationHi": "do-while kam se kam ek baar chalta; phir condition se agla faisla."
+      },
+      "edgeCases": [],
+      "tags": [
+        "do-while"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: do-while trace starting at i = 1 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-02-alphabet-while",
+      "title": "Alphabet While",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Loop with a char counter.",
+      "concept": "A countdown counter and a char can advance together: count < n controls how many letters print.",
+      "statement": "Read n (0-26). Print the first n uppercase letters starting from A, one per line.\n\nExample: n=3 prints A, B, C; n=0 prints nothing.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines, or nothing.",
+      "constraints": "0 <= n <= 26",
+      "complexity": "O(n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: char c = A; count = 0; while (count < n) */\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "A\nB\nC",
+          "explanation": "Three letters from A."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "A\nB\nC",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "A",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "A\nB\nC\nD\nE",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use a separate count so the char stays free to increment.",
+        "Increment both c and count each pass.",
+        "When count starts at 0 and the test is count < n, zero passes produce nothing."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    char c = 'A';\n    int count = 0;\n    while (count < n) {\n        printf(\"%c\\n\", c);\n        c++;\n        count++;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Two counters move together: one selects how many, the other selects which letter.",
+        "explanationHi": "ek ginti, ek akshar; dono saath badho."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "chars"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: char c = A; count = 0; while (count < n) */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-03-fives-countdown",
+      "title": "Fives Countdown",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Filter values while counting down.",
+      "concept": "A while loop can decrement through ALL values while printing only those divisible by 5.",
+      "statement": "Read n (0-100). Count down from n to 0, printing only the numbers divisible by 5 (including 0), one per line.\n\nExample: n=12 prints 10, 5, 0; n=4 prints 0.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One number per line.",
+      "constraints": "0 <= n <= 100",
+      "complexity": "O(n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n >= 0): print if n % 5 == 0, then n-- */\n",
+      "examples": [
+        {
+          "input": "12",
+          "output": "10\n5\n0",
+          "explanation": "Multiples of five on the way down."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12",
+          "output": "10\n5\n0",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "5\n0",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The loop must reach 0, so use n >= 0.",
+        "The modulo check happens inside the loop; every value still decrements.",
+        "Zero is divisible by five and must be printed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    while (n >= 0) {\n        if (n % 5 == 0) {\n            printf(\"%d\\n\", n);\n        }\n        n--;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Filtering inside a countdown keeps one loop variable and no skipped update.",
+        "explanationHi": "ginti neeche, chhapna sirf paanch ke guna."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n >= 0): print if n % 5 == 0, then n-- */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-04-eof-sum",
+      "title": "EOF Sum",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Read until scanf reports end of input.",
+      "concept": "scanf(\"%d\") returns 1 on success and stops returning 1 at end of input, so while (scanf(...) == 1) is the EOF loop.",
+      "statement": "Read integers until the input ends (there is NO sentinel value). Print how many numbers were read and their sum:\nCount: <n> Sum: <total>\n\nExample: input 1 2 3 prints Count: 3 Sum: 6.",
+      "inputFormat": "One or more integers, whitespace separated.",
+      "outputFormat": "One Count: n Sum: total line.",
+      "constraints": "at least one integer; values -1000..1000",
+      "complexity": "O(number of values)",
+      "starterBody": "    int x;\n    int count = 0, sum = 0;\n\n    /* TODO: while (scanf(\"%d\", &x) == 1) accumulate */\n",
+      "examples": [
+        {
+          "input": "1 2 3",
+          "output": "Count: 3 Sum: 6",
+          "explanation": "Three values add to six."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2 3",
+          "output": "Count: 3 Sum: 6",
+          "hidden": false
+        },
+        {
+          "input": "5",
+          "output": "Count: 1 Sum: 5",
+          "hidden": true
+        },
+        {
+          "input": "10 20",
+          "output": "Count: 2 Sum: 30",
+          "hidden": true
+        },
+        {
+          "input": "-1 1",
+          "output": "Count: 2 Sum: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check the RETURN VALUE of scanf, not its arguments.",
+        "When the input is exhausted, scanf returns EOF instead of 1.",
+        "Print count first, then sum, on one line."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int x;\n    int count = 0, sum = 0;\n\n    while (scanf(\"%d\", &x) == 1) {\n        count++;\n        sum += x;\n    }\n\n    printf(\"Count: %d Sum: %d\\n\", count, sum);\n\n    return 0;\n}\n",
+        "explanationEn": "The return value of scanf is the loop guard: it reports how many conversions succeeded.",
+        "explanationHi": "scanf ka return hi guard; conversion mile to 1."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "scanf"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int x;\n    int count = 0, sum = 0;\n\n    /* TODO: while (scanf(\"%d\", &x) == 1) accumulate */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-05-valid-menu",
+      "title": "Valid Menu",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Drive a do-while with input characters.",
+      "concept": "Read commands one char at a time with do-while; count only a, b and c until q quits.",
+      "statement": "Read single characters until q appears. Count only the valid commands a, b and c.\n\nOutput: Valid: <count>\n\nExample: input a b x c q prints Valid: 3 (x is ignored, q stops).",
+      "inputFormat": "Characters separated by spaces, ending with q.",
+      "outputFormat": "One Valid: line.",
+      "constraints": "lowercase letters; the last one is q",
+      "complexity": "O(number of chars)",
+      "starterBody": "    char c;\n    int count = 0;\n\n    /* TODO: do-while reading chars until q, counting a/b/c */\n",
+      "examples": [
+        {
+          "input": "a b x c q",
+          "output": "Valid: 3",
+          "explanation": "Three valid commands before quitting."
+        }
+      ],
+      "tests": [
+        {
+          "input": "a b x c q",
+          "output": "Valid: 3",
+          "hidden": false
+        },
+        {
+          "input": "x y q",
+          "output": "Valid: 0",
+          "hidden": true
+        },
+        {
+          "input": "q",
+          "output": "Valid: 0",
+          "hidden": true
+        },
+        {
+          "input": "a x a q",
+          "output": "Valid: 2",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The body reads one char, checks it, and the while condition tests for q.",
+        "q itself must not be counted.",
+        "The leading space in scanf(\" %c\") skips whitespace between characters."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    int count = 0;\n\n    do {\n        scanf(\" %c\", &c);\n        if (c == 'a' || c == 'b' || c == 'c') {\n            count++;\n        }\n    } while (c != 'q');\n\n    printf(\"Valid: %d\\n\", count);\n\n    return 0;\n}\n",
+        "explanationEn": "A do-while is the natural shape for menus: process one command, then decide whether to continue.",
+        "explanationHi": "ek command padho, phir q? menn do-while."
+      },
+      "edgeCases": [],
+      "tags": [
+        "do-while",
+        "chars"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char c;\n    int count = 0;\n\n    /* TODO: do-while reading chars until q, counting a/b/c */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-06-factor-twos",
+      "title": "Factor Twos",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Count how many 2s divide n.",
+      "concept": "While n is even, divide by 2 and count; the count is the exponent of 2 in the factorization.",
+      "statement": "Read n (1-100000). Count how many times 2 divides it (its factor-of-two count).\n\nOutput: Twos: <count>\n\nExample: 40 = 2*2*2*5 prints Twos: 3; 12 prints Twos: 2; 7 prints 0.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Twos: line.",
+      "constraints": "1 <= n <= 100000",
+      "complexity": "O(log n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while n % 2 == 0: n /= 2; count++ */\n",
+      "examples": [
+        {
+          "input": "40",
+          "output": "Twos: 3",
+          "explanation": "40 is divisible by eight, not by sixteen."
+        }
+      ],
+      "tests": [
+        {
+          "input": "40",
+          "output": "Twos: 3",
+          "hidden": false
+        },
+        {
+          "input": "12",
+          "output": "Twos: 2",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Twos: 0",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Twos: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check n % 2 == 0 in the while condition.",
+        "Divide n inside the body so the loop eventually stops.",
+        "Odd numbers fail the condition immediately and count stays 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int count = 0;\n    while (n % 2 == 0) {\n        n /= 2;\n        count++;\n    }\n\n    printf(\"Twos: %d\\n\", count);\n\n    return 0;\n}\n",
+        "explanationEn": "Repeated division peels off one prime factor per pass - the same skeleton later factors whole numbers.",
+        "explanationHi": "har baar do se bhaag; ginti hi power hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "factorization"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while n % 2 == 0: n /= 2; count++ */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-07-first-divisor",
+      "title": "First Divisor",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Search upward for the smallest divisor.",
+      "concept": "Start d at 2 and increment while n % d != 0; the first hit is the smallest divisor above 1.",
+      "statement": "Read n (2-10000). Find its smallest divisor greater than 1 using a while loop.\n\nOutput: First: <d>\n\nExample: 9 prints First: 3; 12 prints First: 2; 7 prints First: 7 (a prime is its own smallest divisor).",
+      "inputFormat": "One integer.",
+      "outputFormat": "One First: line.",
+      "constraints": "2 <= n <= 10000",
+      "complexity": "O(sqrt(n)) average",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: d = 2; while (n % d != 0) d++; */\n",
+      "examples": [
+        {
+          "input": "9",
+          "output": "First: 3",
+          "explanation": "Two does not divide nine; three does."
+        }
+      ],
+      "tests": [
+        {
+          "input": "9",
+          "output": "First: 3",
+          "hidden": false
+        },
+        {
+          "input": "12",
+          "output": "First: 2",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "First: 7",
+          "hidden": true
+        },
+        {
+          "input": "25",
+          "output": "First: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The loop condition keeps d moving until a divisor is found.",
+        "Prime numbers run all the way up to n itself.",
+        "You never need to test beyond n because n % n is always 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int d = 2;\n    while (n % d != 0) {\n        d++;\n    }\n\n    printf(\"First: %d\\n\", d);\n\n    return 0;\n}\n",
+        "explanationEn": "A while loop without a separate counter uses the answer itself as its progress variable.",
+        "explanationHi": "d khud badhta; jo pehle divide kare wahi jawab."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "divisors"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: d = 2; while (n % d != 0) d++; */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l1-08-postfix-in-test",
+      "title": "Postfix In Test",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Track a decrement inside the condition.",
+      "concept": "while (n-- > 0) compares the OLD n, then decrements; the body sees the already-reduced value.",
+      "statement": "Read n (0-20). Run exactly:\nwhile (n-- > 0) {\n    printf(\"%d\\n\", n);\n}\n\nExample: n=3 prints 2, 1, 0; n=1 prints 0; n=0 prints nothing.",
+      "inputFormat": "One integer.",
+      "outputFormat": "n lines: n-1 down to 0.",
+      "constraints": "0 <= n <= 20",
+      "complexity": "O(n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n-- > 0) print n */\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "2\n1\n0",
+          "explanation": "The test uses 3, but the body prints the reduced value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "2\n1\n0",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "0",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "4\n3\n2\n1\n0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The postfix decrement happens as part of the comparison.",
+        "When the compared value is 1, the body still runs and n is already 0.",
+        "For n=0 the first comparison is 0 > 0, which is false - nothing prints."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    while (n-- > 0) {\n        printf(\"%d\\n\", n);\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Postfix in a condition is legal and common in C: compare first, mutate second.",
+        "explanationHi": "condition me postfix: pehle compare, phir ghatao."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "side-effects"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n-- > 0) print n */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-01-persistence-steps",
+      "title": "Persistence Steps",
+      "level": 2,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Nest a digit loop inside a growth loop.",
+      "concept": "Multiplicative persistence: multiply the digits repeatedly until one digit remains.",
+      "statement": "Read n (0-100000). Count the steps needed to reduce it to a single digit by repeatedly multiplying its digits.\n\nOutput: Steps: <count>\n\nExample: 39 -> 27 -> 14 -> 4 needs Steps: 3; 7 is already one digit, Steps: 0.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Steps: line.",
+      "constraints": "0 <= n <= 100000",
+      "complexity": "O(steps * digits)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n >= 10) multiply digits, count */\n",
+      "examples": [
+        {
+          "input": "39",
+          "output": "Steps: 3",
+          "explanation": "27, then 14, then 4."
+        }
+      ],
+      "tests": [
+        {
+          "input": "39",
+          "output": "Steps: 3",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Steps: 0",
+          "hidden": true
+        },
+        {
+          "input": "77",
+          "output": "Steps: 4",
+          "hidden": true
+        },
+        {
+          "input": "10",
+          "output": "Steps: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The outer loop runs while n has at least two digits.",
+        "Inside, start a product at 1 and peel digits with % 10 and / 10.",
+        "Ten collapses in one step because 1*0 = 0."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    while (n >= 10) {\n        int product = 1;\n        while (n > 0) {\n            product *= n % 10;\n            n /= 10;\n        }\n        n = product;\n        steps++;\n    }\n\n    printf(\"Steps: %d\\n\", steps);\n\n    return 0;\n}\n",
+        "explanationEn": "Two loops, two jobs: the inner peels digits, the outer repeats until the number is small.",
+        "explanationHi": "andar ke loop ankh nikaale; bahar wala tab tak dohraye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "digits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: while (n >= 10) multiply digits, count */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-02-vowel-scan",
+      "title": "Vowel Scan",
+      "level": 2,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Walk a C string until its terminator.",
+      "concept": "A C string ends at the null character; while (w[i] != '\u0000') visits each letter exactly once.",
+      "statement": "Read one lowercase word (no spaces). Count its vowels (a, e, i, o, u) using a while loop over the characters.\n\nOutput: Vowels: <count>\n\nExample: hello prints Vowels: 2; rhythm prints Vowels: 0; queue prints Vowels: 4.",
+      "inputFormat": "One word.",
+      "outputFormat": "One Vowels: line.",
+      "constraints": "1-63 lowercase letters",
+      "complexity": "O(n)",
+      "starterBody": "    char w[64];\n    scanf(\"%63s\", w);\n\n    /* TODO: index i = 0; while (w[i] != 0) check vowel, i++ */\n",
+      "examples": [
+        {
+          "input": "hello",
+          "output": "Vowels: 2",
+          "explanation": "e and o are vowels."
+        }
+      ],
+      "tests": [
+        {
+          "input": "hello",
+          "output": "Vowels: 2",
+          "hidden": false
+        },
+        {
+          "input": "rhythm",
+          "output": "Vowels: 0",
+          "hidden": true
+        },
+        {
+          "input": "apple",
+          "output": "Vowels: 2",
+          "hidden": true
+        },
+        {
+          "input": "queue",
+          "output": "Vowels: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The loop condition is w[i] != 0 (or != '\\0').",
+        "Check the five vowel letters with || before moving on.",
+        "queue has four vowels: u, e, u and e."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    int i = 0;\n    int count = 0;\n    while (w[i] != 0) {\n        char c = w[i];\n        if (c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u') {\n            count++;\n        }\n        i++;\n    }\n\n    printf(\"Vowels: %d\\n\", count);\n\n    return 0;\n}\n",
+        "explanationEn": "Arrays in C do not carry their length; the terminator is what ends the walk.",
+        "explanationHi": "C string ka ant zero par; wahi loop ki seema."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "strings"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    /* TODO: index i = 0; while (w[i] != 0) check vowel, i++ */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-03-digit-product",
+      "title": "Digit Product",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Multiply digits by peeling them off.",
+      "concept": "n % 10 gives the last digit, n / 10 removes it; the product accumulates until n is zero.",
+      "statement": "Read n (0-100000). Compute the product of its decimal digits.\n\nOutput: Product: <value>\n\nExample: 123 prints Product: 6; 505 contains a zero so the product is Product: 0; 99 prints 81.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Product: line.",
+      "constraints": "0 <= n <= 100000",
+      "complexity": "O(digits)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: product starts at 1 (0 returns 0); peel digits */\n",
+      "examples": [
+        {
+          "input": "123",
+          "output": "Product: 6",
+          "explanation": "One times two times three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "123",
+          "output": "Product: 6",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Product: 0",
+          "hidden": true
+        },
+        {
+          "input": "505",
+          "output": "Product: 0",
+          "hidden": true
+        },
+        {
+          "input": "99",
+          "output": "Product: 81",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start the product at 1, but handle n=0 as a special case.",
+        "Inside the loop: product *= n % 10; n /= 10.",
+        "Any digit 0 makes the whole product zero."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int product = (n == 0) ? 0 : 1;\n    while (n > 0) {\n        product *= n % 10;\n        n /= 10;\n    }\n\n    printf(\"Product: %d\\n\", product);\n\n    return 0;\n}\n",
+        "explanationEn": "A multiplicative identity needs a special case for zero digits; the ternary states it up front.",
+        "explanationHi": "product ka starting 1, par zero ka alag jawab."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "digits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: product starts at 1 (0 returns 0); peel digits */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-04-greedy-coins",
+      "title": "Greedy Coins",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Use four while loops for coin denominations.",
+      "concept": "Greedily take 25s, then 10s, then 5s, then 1s while the remaining amount allows.",
+      "statement": "Read an amount 1-99 rupees. Count the minimum number of coins using denominations 25, 10, 5 and 1.\n\nOutput: Coins: <count>\n\nExample: 99 prints Coins: 9 (three 25s, two 10s, four 1s).",
+      "inputFormat": "One integer amount.",
+      "outputFormat": "One Coins: line.",
+      "constraints": "1 <= amount <= 99",
+      "complexity": "O(amount)",
+      "starterBody": "    int amt;\n    scanf(\"%d\", &amt);\n\n    int coins = 0;\n    /* TODO: four while loops for 25, 10, 5, 1 */\n",
+      "examples": [
+        {
+          "input": "99",
+          "output": "Coins: 9",
+          "explanation": "Seventy-five plus twenty plus four singles."
+        }
+      ],
+      "tests": [
+        {
+          "input": "99",
+          "output": "Coins: 9",
+          "hidden": false
+        },
+        {
+          "input": "30",
+          "output": "Coins: 2",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Coins: 3",
+          "hidden": true
+        },
+        {
+          "input": "41",
+          "output": "Coins: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Each while loop consumes as many coins of one value as it can.",
+        "Subtract the denomination from amt and add one coin per pass.",
+        "After the 1-rupee loop the amount is guaranteed to reach zero."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int amt;\n    scanf(\"%d\", &amt);\n\n    int coins = 0;\n    while (amt >= 25) { amt -= 25; coins++; }\n    while (amt >= 10) { amt -= 10; coins++; }\n    while (amt >= 5) { amt -= 5; coins++; }\n    while (amt >= 1) { amt -= 1; coins++; }\n\n    printf(\"Coins: %d\\n\", coins);\n\n    return 0;\n}\n",
+        "explanationEn": "Greedy works here because each denomination divides the next-larger set cleanly; the loop order IS the strategy.",
+        "explanationHi": "bada pehle, chhota baad; chaar while ka kram hi greedy."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "greedy"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int amt;\n    scanf(\"%d\", &amt);\n\n    int coins = 0;\n    /* TODO: four while loops for 25, 10, 5, 1 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-05-rotate-right",
+      "title": "Rotate Right",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Find the highest place value, then rotate.",
+      "concept": "Track the highest power of ten while dividing; move the last digit to the front with last * pow10 + n / 10.",
+      "statement": "Read a non-negative integer n. Rotate its digits right by one position: the last digit moves to the front.\n\nOutput: Rot: <value>\n\nExample: 1234 prints Rot: 4123; 81 prints Rot: 18; 5 prints Rot: 5.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Rot: line.",
+      "constraints": "0 <= n <= 1000000",
+      "complexity": "O(digits)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: find pow10 (highest place), then last * pow10 + n / 10 */\n",
+      "examples": [
+        {
+          "input": "1234",
+          "output": "Rot: 4123",
+          "explanation": "Four moves to the thousands place."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1234",
+          "output": "Rot: 4123",
+          "hidden": false
+        },
+        {
+          "input": "81",
+          "output": "Rot: 18",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Rot: 5",
+          "hidden": true
+        },
+        {
+          "input": "902",
+          "output": "Rot: 290",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "pow10 should hold the highest power of ten at or below n: 1000 for 1234.",
+        "You can find it with: int t = n, pow10 = 1; while (t >= 10) { pow10 *= 10; t /= 10; }",
+        "For a single digit, pow10 stays 1 and the number is unchanged."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int t = n;\n    int pow10 = 1;\n    while (t >= 10) {\n        pow10 *= 10;\n        t /= 10;\n    }\n\n    int rot = (n % 10) * pow10 + n / 10;\n    printf(\"Rot: %d\\n\", rot);\n\n    return 0;\n}\n",
+        "explanationEn": "Rotation is place-value arithmetic: the last digit scales up to the top place, the rest shifts down.",
+        "explanationHi": "aakhri ank upar, baaki neeche; place value ka khel."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "digits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    /* TODO: find pow10 (highest place), then last * pow10 + n / 10 */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-06-factorial-zeros",
+      "title": "Factorial Zeros",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Count factors of five without computing the factorial.",
+      "concept": "Trailing zeros of n! come from factors of 5: add n/5, then n/25, and so on.",
+      "statement": "Read n (0-1000). Print how many trailing zeros n! (n factorial) has, WITHOUT computing the factorial.\n\nOutput: Zeros: <count>\n\nExample: 10! ends in Zeros: 2; 25! has Zeros: 6; 4! has Zeros: 0.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Zeros: line.",
+      "constraints": "0 <= n <= 1000",
+      "complexity": "O(log5 n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    int count = 0;\n    /* TODO: while (n >= 5) { n /= 5; count += n; } */\n",
+      "examples": [
+        {
+          "input": "10",
+          "output": "Zeros: 2",
+          "explanation": "Two factors of five hide inside 5 and 10."
+        }
+      ],
+      "tests": [
+        {
+          "input": "10",
+          "output": "Zeros: 2",
+          "hidden": false
+        },
+        {
+          "input": "25",
+          "output": "Zeros: 6",
+          "hidden": true
+        },
+        {
+          "input": "4",
+          "output": "Zeros: 0",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Zeros: 24",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Each multiple of 5 contributes one zero; each multiple of 25 contributes an extra one.",
+        "Dividing n by 5 repeatedly counts 5s, 25s, 125s in one loop.",
+        "100/5=20, 20/5=4, 4<5 stop; 20+4=24."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int count = 0;\n    while (n >= 5) {\n        n /= 5;\n        count += n;\n    }\n\n    printf(\"Zeros: %d\\n\", count);\n\n    return 0;\n}\n",
+        "explanationEn": "There are always more factors of two than five, so counting fives is enough to count zero pairs.",
+        "explanationHi": "do zyada, paanch kam; paanch gino to zero mil gaye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "math"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int count = 0;\n    /* TODO: while (n >= 5) { n /= 5; count += n; } */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l2-07-word-length",
+      "title": "Word Length",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Measure a string without strlen.",
+      "concept": "The length is the index where the terminator sits: while (w[len] != 0) len++;",
+      "statement": "Read one word (no spaces). Find its length with a while loop - do NOT use strlen.\n\nOutput: Len: <count>\n\nExample: cat prints Len: 3; a prints Len: 1; yes! prints Len: 4 (punctuation counts).",
+      "inputFormat": "One word.",
+      "outputFormat": "One Len: line.",
+      "constraints": "1-63 characters, no spaces",
+      "complexity": "O(n)",
+      "starterBody": "    char w[64];\n    scanf(\"%63s\", w);\n\n    int len = 0;\n    /* TODO: while (w[len] != 0) len++; */\n",
+      "examples": [
+        {
+          "input": "cat",
+          "output": "Len: 3",
+          "explanation": "The terminator is at index three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "cat",
+          "output": "Len: 3",
+          "hidden": false
+        },
+        {
+          "input": "a",
+          "output": "Len: 1",
+          "hidden": true
+        },
+        {
+          "input": "hello",
+          "output": "Len: 5",
+          "hidden": true
+        },
+        {
+          "input": "yes!",
+          "output": "Len: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Start len at 0 and stop when the character is zero (the null terminator).",
+        "Do not count the terminator itself.",
+        "Punctuation occupies a position just like a letter."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    int len = 0;\n    while (w[len] != 0) {\n        len++;\n    }\n\n    printf(\"Len: %d\\n\", len);\n\n    return 0;\n}\n",
+        "explanationEn": "Manual strlen shows what the library does: walk until the sentinel, count the steps.",
+        "explanationHi": "zero tak chalte jao; jitne kadam, utni lambai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "strings"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    char w[64];\n    scanf(\"%63s\", w);\n\n    int len = 0;\n    /* TODO: while (w[len] != 0) len++; */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l3-01-bit-length",
+      "title": "Bit Length",
+      "level": 3,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Count bits by shifting until zero.",
+      "concept": "Each right shift removes the lowest bit; the number of shifts until zero is the bit length.",
+      "statement": "Read n (0-1000000). Count how many binary digits it needs (its bit length) using a while loop and >>=.\n\nOutput: Bits: <count>\n\nExample: 5 is 101 and needs Bits: 3; 1 needs 1; 0 needs 0.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Bits: line.",
+      "constraints": "0 <= n <= 1000000",
+      "complexity": "O(log n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    int bits = 0;\n    /* TODO: while (n > 0) { bits++; n >>= 1; } */\n",
+      "examples": [
+        {
+          "input": "5",
+          "output": "Bits: 3",
+          "explanation": "Three bits are enough for 101."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5",
+          "output": "Bits: 3",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Bits: 1",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Bits: 0",
+          "hidden": true
+        },
+        {
+          "input": "255",
+          "output": "Bits: 8",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Shifting right by one discards a binary digit.",
+        "Zero starts and stays empty: the loop never runs.",
+        "255 is eight ones in binary, so eight shifts are needed."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int bits = 0;\n    while (n > 0) {\n        bits++;\n        n >>= 1;\n    }\n\n    printf(\"Bits: %d\\n\", bits);\n\n    return 0;\n}\n",
+        "explanationEn": "Bit length is the number of shifts needed to empty the value - the discrete log base two, rounded up.",
+        "explanationHi": "jitni baar right shift, utne bits."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "bits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int bits = 0;\n    /* TODO: while (n > 0) { bits++; n >>= 1; } */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l3-02-subtract-gcd",
+      "title": "Subtract GCD",
+      "level": 3,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Compute GCD by repeated subtraction.",
+      "concept": "While a and b differ, subtract the smaller from the larger; both converge to the GCD.",
+      "statement": "Read two positive integers a and b. Compute their GCD using repeated subtraction only (no % on both sides, no library):\n\nwhile (a != b) {\n    if (a > b) a -= b; else b -= a;\n}\n\nOutput: GCD: <value>\n\nExample: 48 18 prints GCD: 6; 9 9 prints GCD: 9.",
+      "inputFormat": "One line: two positive integers.",
+      "outputFormat": "One GCD: line.",
+      "constraints": "1 <= a, b <= 10000",
+      "complexity": "O(max(a,b))",
+      "starterBody": "    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: subtract smaller from larger until equal */\n",
+      "examples": [
+        {
+          "input": "48 18",
+          "output": "GCD: 6",
+          "explanation": "Both shrink to six."
+        }
+      ],
+      "tests": [
+        {
+          "input": "48 18",
+          "output": "GCD: 6",
+          "hidden": false
+        },
+        {
+          "input": "7 5",
+          "output": "GCD: 1",
+          "hidden": true
+        },
+        {
+          "input": "100 40",
+          "output": "GCD: 20",
+          "hidden": true
+        },
+        {
+          "input": "9 9",
+          "output": "GCD: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Subtraction-based Euclid needs no modulo.",
+        "The answer is the common value when the loop ends.",
+        "Equal inputs skip the loop entirely."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    while (a != b) {\n        if (a > b) {\n            a -= b;\n        } else {\n            b -= a;\n        }\n    }\n\n    printf(\"GCD: %d\\n\", a);\n\n    return 0;\n}\n",
+        "explanationEn": "Subtraction GCD is the ancestor of the modulo version: subtraction repeated is division.",
+        "explanationHi": "jodne wala Euclid: chhota bada se ghatate raho."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "gcd"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int a, b;\n    scanf(\"%d %d\", &a, &b);\n\n    /* TODO: subtract smaller from larger until equal */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l3-03-kaprekar-steps",
+      "title": "Kaprekar Steps",
+      "level": 3,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Iterate digit sorting and subtraction.",
+      "concept": "Sort the three digits descending and ascending, subtract, and repeat until 495 - the Kaprekar routine.",
+      "statement": "Read a 3-digit number (100-999, not a repdigit like 111). Repeatedly:\n1. sort its digits descending (big) and ascending (small),\n2. replace the number with big - small,\nuntil it becomes 495. Count the steps.\n\nOutput: Steps: <count>\n\nExample: 352 -> 532-235=297 -> 972-279=693 -> 963-369=594 -> 954-459=495, so Steps: 4.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Steps: line.",
+      "constraints": "100-999; not all digits equal",
+      "complexity": "O(steps)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    /* TODO: while (n != 495): sort 3 digits, subtract, count */\n",
+      "examples": [
+        {
+          "input": "352",
+          "output": "Steps: 4",
+          "explanation": "Four subtractions reach the constant."
+        }
+      ],
+      "tests": [
+        {
+          "input": "352",
+          "output": "Steps: 4",
+          "hidden": false
+        },
+        {
+          "input": "495",
+          "output": "Steps: 0",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Steps: 6",
+          "hidden": true
+        },
+        {
+          "input": "200",
+          "output": "Steps: 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Extract digits: a = n/100, b = (n/10)%10, c = n%10.",
+        "Sort x, y, z with three compare-and-swap steps.",
+        "big = z*100 + y*10 + x and small = x*100 + y*10 + z after sorting ascending."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    while (n != 495) {\n        int a = n / 100;\n        int b = (n / 10) % 10;\n        int c = n % 10;\n\n        int x = a, y = b, z = c, t;\n        if (x > y) { t = x; x = y; y = t; }\n        if (y > z) { t = y; y = z; z = t; }\n        if (x > y) { t = x; x = y; y = t; }\n\n        int small = x * 100 + y * 10 + z;\n        int big = z * 100 + y * 10 + x;\n        n = big - small;\n        steps++;\n    }\n\n    printf(\"Steps: %d\\n\", steps);\n\n    return 0;\n}\n",
+        "explanationEn": "The routine is a fixed point chaser: sorting normalizes the digits, subtraction moves toward 495.",
+        "explanationHi": "anksar sort, phir ghatav; 495 par ruk jaata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "digits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    /* TODO: while (n != 495): sort 3 digits, subtract, count */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l3-04-to-octal",
+      "title": "To Octal",
+      "level": 3,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Build an octal number from remainders.",
+      "concept": "n % 8 gives the next octal digit; place value grows by ten each pass, not eight, to build a decimal-looking octal number.",
+      "statement": "Read n (0-100000). Convert it to octal and print the octal digits as a number.\n\nOutput: Oct: <octal>\n\nExample: 64 prints Oct: 100; 65 prints Oct: 101; 8 prints Oct: 10.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Oct: line.",
+      "constraints": "0 <= n <= 100000",
+      "complexity": "O(log8 n)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    int oct = 0, place = 1;\n    /* TODO: while (n > 0) { oct += (n % 8) * place; place *= 10; n /= 8; } */\n",
+      "examples": [
+        {
+          "input": "65",
+          "output": "Oct: 101",
+          "explanation": "Sixty-five is one eight-squared, zero eights and one."
+        }
+      ],
+      "tests": [
+        {
+          "input": "65",
+          "output": "Oct: 101",
+          "hidden": false
+        },
+        {
+          "input": "64",
+          "output": "Oct: 100",
+          "hidden": true
+        },
+        {
+          "input": "8",
+          "output": "Oct: 10",
+          "hidden": true
+        },
+        {
+          "input": "7",
+          "output": "Oct: 7",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The remainder goes into the current place, then place grows by ten.",
+        "Zero never enters the loop and stays Oct: 0.",
+        "Reading remainders bottom-up is exactly what the place multiplier does."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int oct = 0;\n    int place = 1;\n    while (n > 0) {\n        oct += (n % 8) * place;\n        place *= 10;\n        n /= 8;\n    }\n\n    printf(\"Oct: %d\\n\", oct);\n\n    return 0;\n}\n",
+        "explanationEn": "Only the digit base changes; the place-value accumulator is the same pattern for any base.",
+        "explanationHi": "base badli, tareeka wahi: remainder ko place se guna."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "base"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int oct = 0, place = 1;\n    /* TODO: while (n > 0) { oct += (n % 8) * place; place *= 10; n /= 8; } */\n    return 0;\n}\n"
+    },
+    {
+      "id": "c-while-l3-05-happy-steps",
+      "title": "Happy Steps",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Iterate a digit-square map to one.",
+      "concept": "Replace n with the sum of the squares of its digits until n becomes 1; count the replacements.",
+      "statement": "Read a HAPPY seed n (1-1000). Repeatedly replace n with the sum of the squares of its digits until it reaches 1, counting the steps.\n\nOutput: Steps: <count>\n\nExample: 19 -> 82 -> 68 -> 100 -> 1 gives Steps: 4; 7 gives Steps: 5.",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Steps: line.",
+      "constraints": "1 <= n <= 1000; input guaranteed to reach 1",
+      "complexity": "O(steps * digits)",
+      "starterBody": "    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    /* TODO: while (n != 1) { sum digit squares; n = sum; steps++; } */\n",
+      "examples": [
+        {
+          "input": "19",
+          "output": "Steps: 4",
+          "explanation": "82, 68, 100, then 1."
+        }
+      ],
+      "tests": [
+        {
+          "input": "19",
+          "output": "Steps: 4",
+          "hidden": false
+        },
+        {
+          "input": "7",
+          "output": "Steps: 5",
+          "hidden": true
+        },
+        {
+          "input": "1",
+          "output": "Steps: 0",
+          "hidden": true
+        },
+        {
+          "input": "100",
+          "output": "Steps: 1",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Inner loop: sum += (n % 10) * (n % 10); n /= 10.",
+        "Keep the original sum in a separate variable before overwriting n.",
+        "One is already happy with zero steps."
+      ],
+      "solution": {
+        "code": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    while (n != 1) {\n        int sum = 0;\n        while (n > 0) {\n            int d = n % 10;\n            sum += d * d;\n            n /= 10;\n        }\n        n = sum;\n        steps++;\n    }\n\n    printf(\"Steps: %d\\n\", steps);\n\n    return 0;\n}\n",
+        "explanationEn": "The happy-number map is deterministic; the loop simply iterates it until the fixed point appears.",
+        "explanationHi": "anksar ke varg jodo; ek aane tak dohraye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "while",
+        "digits"
+      ],
+      "starterCode": "#include <stdio.h>\n\nint main(void) {\n    int n;\n    scanf(\"%d\", &n);\n\n    int steps = 0;\n    /* TODO: while (n != 1) { sum digit squares; n = sum; steps++; } */\n    return 0;\n}\n"
+    }
+  ]
+}

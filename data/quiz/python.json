@@ -1,0 +1,843 @@
+[
+  {
+    "id": "python-l1-01",
+    "language": "python",
+    "level": 1,
+    "topic": "variables",
+    "topicLabel": "Variables and dynamic typing",
+    "practiceTopicId": "py-variables",
+    "type": "mcq",
+    "prompt": "What is the type of x after these lines run?",
+    "code": "x = 5\nx = \"five\"",
+    "options": [
+      "NoneType",
+      "str",
+      "int",
+      "TypeError"
+    ],
+    "answer": 1,
+    "explanation": "Python names are bound to objects, not fixed to a declared type. The second assignment rebinds x to the string \"five\", so type(x) is str.",
+    "misconception": "Many beginners assume a variable keeps the type of its first value, as in Java or C. Python allows rebinding to a different type.",
+    "hint": "Look at the last value assigned to x.",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "NoneType is the type of None, and x was never set to None.",
+      "Correct. The final assignment stores a string.",
+      "int was the type of the first value, but it was replaced.",
+      "No error occurs: Python allows a name to be rebound to another type."
+    ]
+  },
+  {
+    "id": "python-l1-02",
+    "language": "python",
+    "level": 1,
+    "topic": "operators",
+    "topicLabel": "Operators and expressions",
+    "practiceTopicId": "py-operators",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "print(7 // 2, 7 % 2)",
+    "expectedOutput": "3 1",
+    "options": [
+      "3 3",
+      "3.5 1",
+      "3 1",
+      "2 1"
+    ],
+    "answer": 2,
+    "explanation": "// is floor division, so 7 // 2 is 3. % gives the remainder, so 7 % 2 is 1. print separates the two values with a space.",
+    "misconception": "The / operator produces 3.5 in Python 3, but // produces the whole-number quotient 3.",
+    "hint": "Which operator gives the quotient, and which gives the remainder?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "The remainder of 7 divided by 2 is 1, not 3.",
+      "3.5 is 7 / 2 with true division, not floor division.",
+      "Correct. The quotient is 3 and the remainder is 1.",
+      "2 would be the quotient if the values were 5 and 2."
+    ]
+  },
+  {
+    "id": "python-l1-03",
+    "language": "python",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Conditional statements",
+    "practiceTopicId": "py-conditionals",
+    "type": "find_bug",
+    "prompt": "This program does not run. What is the bug?",
+    "code": "score = 72\nif score = 70:\n    print(\"Pass\")",
+    "options": [
+      "score must be a float",
+      "The if line needs a semicolon",
+      "print must be outside the if",
+      "= assigns a value; use == to compare"
+    ],
+    "answer": 3,
+    "explanation": "A single = is the assignment operator and is not allowed in an if condition. Use score == 70 to compare the values.",
+    "misconception": "The symbols = and == look similar but do different jobs. Python raises a SyntaxError for assignment inside if.",
+    "hint": "Look carefully at the operator between score and 70.",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "An int is fine for a score. The type is not the problem.",
+      "Python does not use semicolons to end if statements.",
+      "The print indentation is valid; the condition itself is invalid.",
+      "Correct. == compares values; = assigns them."
+    ]
+  },
+  {
+    "id": "python-l1-04",
+    "language": "python",
+    "level": 1,
+    "topic": "strings",
+    "topicLabel": "Strings",
+    "practiceTopicId": "py-strings",
+    "type": "complete_code",
+    "prompt": "Choose the expression that prints 3, the number of characters in name.",
+    "code": "name = \"Ada\"\nprint(____)",
+    "options": [
+      "len(name)",
+      "name.size",
+      "length(name)",
+      "name.length()"
+    ],
+    "answer": 0,
+    "explanation": "len() is Python's built-in function for the number of items in a string, list or other container. len(\"Ada\") is 3.",
+    "misconception": "Java uses name.length(), but Python strings do not have a length() method.",
+    "hint": "Which built-in Python function counts items?",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "Correct. len(name) returns 3.",
+      "size is used by some other languages, not by Python strings.",
+      "Python's function is called len, not length.",
+      "Strings in Python do not have a length() method."
+    ]
+  },
+  {
+    "id": "python-l1-05",
+    "language": "python",
+    "level": 1,
+    "topic": "loops",
+    "topicLabel": "Loops and conditions",
+    "practiceTopicId": "py-for",
+    "type": "dry_run",
+    "prompt": "Trace the loop. What is printed?",
+    "code": "total = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        total += i\nprint(total)",
+    "expectedOutput": "30",
+    "options": [
+      "30",
+      "55",
+      "20",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "range(1, 11) produces 1 through 10. The if keeps only even values: 2, 4, 6, 8 and 10. Their sum is 30.",
+    "misconception": "The loop stops before 11, but 11 is odd anyway. Adding all values would give 55.",
+    "hint": "List the even values from 1 to 10 and add them.",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "Correct. 2 + 4 + 6 + 8 + 10 = 30.",
+      "55 is the sum of every number from 1 to 10, ignoring the if.",
+      "20 leaves out 10 or another even value.",
+      "25 is not the sum of the even numbers in this range."
+    ]
+  },
+  {
+    "id": "python-l1-06",
+    "language": "python",
+    "level": 1,
+    "topic": "lists",
+    "topicLabel": "Lists and empty input",
+    "practiceTopicId": "py-lists",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "nums = []\nprint(sum(nums))",
+    "expectedOutput": "0",
+    "options": [
+      "[]",
+      "0",
+      "None",
+      "An error"
+    ],
+    "answer": 1,
+    "explanation": "sum() of an empty sequence is 0. This is the identity value for addition: adding no numbers leaves the total at 0.",
+    "misconception": "Some beginners expect None or an error, but sum([]) is well defined and returns 0.",
+    "hint": "What total do you have before adding any numbers?",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "The result is a number, not the original list.",
+      "Correct. The sum of no values is 0.",
+      "None is not returned by sum() for an empty list.",
+      "sum([]) is valid and does not raise an error."
+    ]
+  },
+  {
+    "id": "python-l1-07",
+    "language": "python",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Truth values",
+    "practiceTopicId": "py-conditionals",
+    "type": "choose_logic",
+    "prompt": "A program must treat both an empty string \"\" and None as missing input. Which condition does that?",
+    "options": [
+      "if not text:",
+      "if text is None:",
+      "if len(text) == 0:",
+      "if text == \"\":"
+    ],
+    "answer": 0,
+    "explanation": "In Python, an empty string and None are both falsy, so if not text: handles both. The other checks cover only one case or fail on None.",
+    "misconception": "Checking only for \"\" misses None, and calling len(None) raises TypeError.",
+    "hint": "Which values are considered false in a Python condition?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. Both \"\" and None are falsy.",
+      "This catches None but not an empty string.",
+      "len(None) raises TypeError, so it does not handle both cases.",
+      "This catches an empty string but not None."
+    ]
+  },
+  {
+    "id": "python-l1-08",
+    "language": "python",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Input and output",
+    "practiceTopicId": "py-io",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to read two whole numbers from the user and print their sum.",
+    "options": [
+      "1 print the sum, 2 read the first input, 3 read the second input, 4 convert both with int()",
+      "1 convert input() with int(), 2 read the first input, 3 read the second input, 4 print the sum",
+      "1 read the first input, 2 convert it with int(), 3 read the second input, 4 convert it with int(), 5 print the sum",
+      "1 read both inputs, 2 print them, 3 convert both with int(), 4 add them"
+    ],
+    "answer": 2,
+    "explanation": "input() always returns a string. Each value must be converted to int before arithmetic, and both values must exist before the sum can be printed.",
+    "misconception": "Adding two strings joins them instead of adding numbers, so conversion must happen before the addition.",
+    "hint": "What type does input() return?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "The program cannot print the sum before reading the values.",
+      "You cannot convert an input before reading it.",
+      "Correct. Read, convert, read, convert, then add and print.",
+      "Printing before converting and adding does not produce the sum."
+    ]
+  },
+  {
+    "id": "python-l1-09",
+    "language": "python",
+    "level": 1,
+    "topic": "functions",
+    "topicLabel": "Functions and expressions",
+    "practiceTopicId": "py-functions",
+    "type": "spot_mistake",
+    "prompt": "The function runs but prints 20.0 instead of 15.0. Why?",
+    "code": "def average(a, b):\n    return a + b / 2\n\nprint(average(10, 20))",
+    "expectedOutput": "20.0",
+    "options": [
+      "print() rounds the result",
+      "b / 2 runs before the addition; use (a + b) / 2",
+      "Python cannot average two integers",
+      "The function should return a string"
+    ],
+    "answer": 1,
+    "explanation": "Division has higher precedence than addition, so the function computes 10 + (20 / 2) = 20.0. Parentheses around a + b fix the order.",
+    "misconception": "Expressions are not evaluated strictly left to right; operator precedence decides which part runs first.",
+    "hint": "Which operation runs first, / or +?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "print() displays the value it receives; it does not change 20.0 into 15.0.",
+      "Correct. Parentheses make the sum happen before the division.",
+      "Python can average integers; the expression order is wrong.",
+      "Returning a string would not produce the correct numeric average."
+    ]
+  },
+  {
+    "id": "python-l1-10",
+    "language": "python",
+    "level": 1,
+    "topic": "strings",
+    "topicLabel": "String algorithms",
+    "practiceTopicId": "py-strings",
+    "type": "algorithm_design",
+    "prompt": "Which expression correctly counts the words in a sentence, even when there are several spaces between words?",
+    "options": [
+      "len(sentence.split())",
+      "len(sentence)",
+      "sentence.count(\" \")",
+      "sentence.split().count()"
+    ],
+    "answer": 0,
+    "explanation": "split() without an argument splits on any run of whitespace and discards empty pieces, so len(sentence.split()) counts words correctly.",
+    "misconception": "Counting spaces is unreliable because two spaces in a row would add an extra count.",
+    "hint": "Which method separates a sentence into a list of words?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. split() handles repeated spaces and returns one item per word.",
+      "len(sentence) counts characters, not words.",
+      "This counts spaces, so repeated spaces inflate the result.",
+      "count() needs an argument and split() already returns the words."
+    ]
+  },
+  {
+    "id": "python-l2-01",
+    "language": "python",
+    "level": 2,
+    "topic": "patterns",
+    "topicLabel": "Nested loops and patterns",
+    "practiceTopicId": "py-patterns",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "for i in range(1, 4):\n    print(str(i) * i)",
+    "expectedOutput": "1\n22\n333",
+    "options": [
+      "1 then 2 then 3",
+      "111 then 22 then 3",
+      "1 then 12 then 123",
+      "1 then 22 then 333"
+    ],
+    "answer": 3,
+    "explanation": "In Python, a string multiplied by an integer repeats it. i is 1, 2 and 3, so the rows are \"1\", \"22\" and \"333\".",
+    "misconception": "The multiplication repeats the whole string; it does not multiply the digit numerically.",
+    "hint": "What does \"ab\" * 3 produce?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This would be print(i), without string repetition.",
+      "The repetition count grows with i, not shrinks.",
+      "The repeated character is i, not the sequence 1..i.",
+      "Correct. Each row repeats its digit i times."
+    ]
+  },
+  {
+    "id": "python-l2-02",
+    "language": "python",
+    "level": 2,
+    "topic": "lists",
+    "topicLabel": "List manipulation",
+    "practiceTopicId": "py-lists",
+    "type": "find_bug",
+    "prompt": "The code should remove every even number, but it prints [4, 8]. What is the bug?",
+    "code": "nums = [2, 4, 6, 8]\nfor n in nums:\n    if n % 2 == 0:\n        nums.remove(n)\nprint(nums)",
+    "options": [
+      "The loop should use while n > 0",
+      "print must come before the loop",
+      "The list is changed while it is being iterated, so some elements are skipped",
+      "remove() cannot delete even numbers"
+    ],
+    "answer": 2,
+    "explanation": "Removing an item shifts later items left. The iterator then moves forward, skipping the element that took the removed item's place. Build a new list or iterate over a copy instead.",
+    "misconception": "A for loop over a list does not take a fresh snapshot; it follows the list as it changes.",
+    "hint": "What happens to the positions of the remaining items after remove()?",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Changing the loop type would not fix the shifting-index issue.",
+      "Printing earlier would only show the wrong list sooner.",
+      "Correct. Mutating the list during iteration skips elements.",
+      "remove() deletes any matching value; the iteration is the problem."
+    ]
+  },
+  {
+    "id": "python-l2-03",
+    "language": "python",
+    "level": 2,
+    "topic": "numbers",
+    "topicLabel": "Number algorithms",
+    "practiceTopicId": "py-while",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "n = 1234\nrev = 0\nwhile n > 0:\n    rev = rev * 10 + n % 10\n    n //= 10\nprint(rev)",
+    "expectedOutput": "4321",
+    "options": [
+      "4321",
+      "10",
+      "123",
+      "1234"
+    ],
+    "answer": 0,
+    "explanation": "Each pass takes the last digit and appends it to rev. The digits are removed in the order 4, 3, 2, 1, so rev becomes 4321.",
+    "misconception": "n % 10 gives the last digit, not the first. That is why the number is built in reverse.",
+    "hint": "Track rev after each iteration.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Correct. The digits are appended from right to left.",
+      "10 is the digit sum, not the reversed number.",
+      "123 drops the final digit and does not reverse the value.",
+      "1234 is the original number; the loop reverses it."
+    ]
+  },
+  {
+    "id": "python-l2-04",
+    "language": "python",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String manipulation",
+    "practiceTopicId": "py-strings",
+    "type": "complete_code",
+    "prompt": "Choose the condition that counts the vowels in text.",
+    "code": "text = \"education\"\ncount = 0\nfor ch in text:\n    if ____:\n        count += 1\nprint(count)",
+    "options": [
+      "ch != \"aeiou\"",
+      "ch in \"aeiou\"",
+      "ch == \"aeiou\"",
+      "text in \"aeiou\""
+    ],
+    "answer": 1,
+    "explanation": "The in operator checks membership. ch in \"aeiou\" is true for a single vowel character. \"education\" has five vowels: e, u, a, i, o.",
+    "misconception": "ch == \"aeiou\" compares one character with a five-character string, so it is never true.",
+    "hint": "Which operator checks whether one value appears inside another?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "This counts consonants, not vowels.",
+      "Correct. in checks whether ch is one of the vowel characters.",
+      "A single character can never equal the whole string \"aeiou\".",
+      "This asks whether the whole word appears inside \"aeiou\"."
+    ]
+  },
+  {
+    "id": "python-l2-05",
+    "language": "python",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String slicing",
+    "practiceTopicId": "py-strings",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "s = \"python\"\nprint(s[1:4], s[::-1])",
+    "expectedOutput": "yth nohtyp",
+    "options": [
+      "ytho nohtyp",
+      "pyt nohtyp",
+      "yth python",
+      "yth nohtyp"
+    ],
+    "answer": 3,
+    "explanation": "s[1:4] includes indexes 1, 2 and 3, giving \"yth\". A step of -1 walks the string backwards, giving \"nohtyp\".",
+    "misconception": "A slice stops before the ending index, so s[1:4] does not include index 4.",
+    "hint": "Write the index of each character, then apply the slice boundaries.",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "s[1:4] stops before index 4, so the 'o' is excluded.",
+      "This starts at index 0 instead of index 1.",
+      "s[::-1] reverses the string; it does not leave it unchanged.",
+      "Correct. \"yth\" followed by the reversed word."
+    ]
+  },
+  {
+    "id": "python-l2-06",
+    "language": "python",
+    "level": 2,
+    "topic": "lists",
+    "topicLabel": "List manipulation",
+    "practiceTopicId": "py-lists",
+    "type": "choose_logic",
+    "prompt": "Which line reverses the list nums in place, without creating a new list?",
+    "options": [
+      "reversed(nums)",
+      "nums.reverse()",
+      "sorted(nums, reverse=True)",
+      "nums = nums[::-1]"
+    ],
+    "answer": 1,
+    "explanation": "list.reverse() changes the existing list. nums = nums[::-1] creates a new list, reversed() returns an iterator, and sorted() creates a new sorted list.",
+    "misconception": "A slice with [::-1] looks like a reversal, but it builds a separate list and rebinds the name.",
+    "hint": "Which option is a list method that changes the list itself?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "reversed() returns an iterator; it does not change nums.",
+      "Correct. nums.reverse() modifies the list in place.",
+      "sorted() returns a new list and sorts rather than reverses the original order.",
+      "This creates a new list and assigns it to nums."
+    ]
+  },
+  {
+    "id": "python-l2-07",
+    "language": "python",
+    "level": 2,
+    "topic": "lists",
+    "topicLabel": "Array algorithms",
+    "practiceTopicId": "py-lists",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to find the largest value in a non-empty list.",
+    "options": [
+      "1 set best = 0, 2 print best, 3 compare each n with best",
+      "1 set best = nums[0], 2 for each remaining n: if n > best, set best = n, 3 print best",
+      "1 print best, 2 set best = 0, 3 compare each n with best",
+      "1 sort nums, 2 print nums[0], 3 compare each n with best"
+    ],
+    "answer": 1,
+    "explanation": "Starting from the first element is safe for all-negative lists. Comparing each remaining value and updating best gives the maximum.",
+    "misconception": "Starting best at 0 fails when every value is negative, because no value is greater than 0.",
+    "hint": "Which value is guaranteed to be in the list before the loop starts?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "It prints before the comparisons and fails on all-negative lists.",
+      "Correct. Start with a real element, then compare the rest.",
+      "It prints before finding the maximum and uses an unsafe starting value.",
+      "Ascending sort puts the smallest value at index 0."
+    ]
+  },
+  {
+    "id": "python-l2-08",
+    "language": "python",
+    "level": 2,
+    "topic": "loops",
+    "topicLabel": "Range boundaries",
+    "practiceTopicId": "py-for",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "print(list(range(5, 0, -2)))",
+    "expectedOutput": "[5, 3, 1]",
+    "options": [
+      "[5, 3, 1]",
+      "[5, 4, 3, 2, 1]",
+      "[3, 1]",
+      "[]"
+    ],
+    "answer": 0,
+    "explanation": "range starts at 5, stops before 0, and steps by -2. The values are 5, 3 and 1. The stop value is excluded.",
+    "misconception": "A negative step counts down, but the stop value is still excluded.",
+    "hint": "Start at 5 and subtract 2 until the next value would pass 0.",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. 5, 3 and 1 are produced.",
+      "This ignores the step of -2.",
+      "This skips the starting value 5.",
+      "The range is not empty because 5 is already beyond the stop value in the counting direction."
+    ]
+  },
+  {
+    "id": "python-l2-09",
+    "language": "python",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "Logical mistakes",
+    "practiceTopicId": "py-strings",
+    "type": "spot_mistake",
+    "prompt": "The function prints True for \"abca\", but that word is not a palindrome. Why?",
+    "code": "def is_palindrome(s):\n    return s[0] == s[-1]\n\nprint(is_palindrome(\"abca\"))",
+    "expectedOutput": "True",
+    "options": [
+      "The function needs a loop counter starting at 1",
+      "It compares only the first and last characters, not every mirrored pair",
+      "Python cannot compare characters",
+      "The string should be converted to a list"
+    ],
+    "answer": 1,
+    "explanation": "A palindrome must match at every mirrored position. \"abca\" starts and ends with 'a', but the inner characters 'b' and 'c' differ. Compare all pairs or compare the string with its reverse.",
+    "misconception": "Matching the outer characters is only one step of a palindrome check.",
+    "hint": "Which pairs of positions must match for a full palindrome?",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "A counter alone is not the issue; the function never checks inner pairs.",
+      "Correct. All mirrored pairs must match.",
+      "Python compares single characters with == without a problem.",
+      "Converting to a list does not make the check complete."
+    ]
+  },
+  {
+    "id": "python-l2-10",
+    "language": "python",
+    "level": 2,
+    "topic": "sets",
+    "topicLabel": "Sets and duplicates",
+    "practiceTopicId": "py-lists",
+    "type": "algorithm_design",
+    "prompt": "Which expression is true exactly when the list nums contains at least one duplicate value?",
+    "options": [
+      "nums == set(nums)",
+      "set(nums) > len(nums)",
+      "len(set(nums)) != len(nums)",
+      "len(nums) != 0"
+    ],
+    "answer": 2,
+    "explanation": "A set keeps only unique values. If the set is shorter than the list, at least one value was repeated. An empty list has no duplicates and both lengths are 0.",
+    "misconception": "A list and a set are different types, so comparing them with == is not a duplicate test.",
+    "hint": "What happens to repeated values when a list is converted to a set?",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "A list is never equal to a set, even with the same values.",
+      "Comparing a set with an integer raises a TypeError in Python 3.",
+      "Correct. A shorter set means duplicates were removed.",
+      "This only checks that the list is non-empty, not that values repeat."
+    ]
+  },
+  {
+    "id": "python-l3-01",
+    "language": "python",
+    "level": 3,
+    "topic": "recursion",
+    "topicLabel": "Recursion",
+    "practiceTopicId": "py-recursion",
+    "type": "predict_output",
+    "prompt": "What does this recursive function print?",
+    "code": "def total(nums):\n    if not nums:\n        return 0\n    return nums[0] + total(nums[1:])\n\nprint(total([1, 2, 3, 4]))",
+    "expectedOutput": "10",
+    "options": [
+      "24",
+      "An error",
+      "4",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Each call adds the first element and recurses on the rest: 1 + (2 + (3 + (4 + 0))) = 10. The empty list is the base case.",
+    "misconception": "The function does not multiply the values; it adds them.",
+    "hint": "Expand the calls from [1, 2, 3, 4] down to the empty list.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "24 is 4 factorial, which would come from multiplication.",
+      "The base case handles the empty list, so no error occurs.",
+      "4 is only the last element, not the sum.",
+      "Correct. The four values add up to 10."
+    ]
+  },
+  {
+    "id": "python-l3-02",
+    "language": "python",
+    "level": 3,
+    "topic": "functions",
+    "topicLabel": "Default arguments",
+    "practiceTopicId": "py-functions",
+    "type": "find_bug",
+    "prompt": "A student expected [1] and [2], but the second call prints [1, 2]. Why?",
+    "code": "def add_item(item, items=[]):\n    items.append(item)\n    return items\n\nprint(add_item(1))\nprint(add_item(2))",
+    "options": [
+      "append() always copies the list",
+      "The function must return a tuple",
+      "print() remembers the previous result",
+      "The default list is created once and shared by every call"
+    ],
+    "answer": 3,
+    "explanation": "Default argument values are evaluated once, when the function is defined. Both calls use the same list object, so the second call sees the first item. Use None as the default and create a new list inside the function.",
+    "misconception": "A default value is not recreated for each call; mutable defaults keep their changes.",
+    "hint": "How many list objects are created for these two calls?",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "append() changes the existing list rather than copying it.",
+      "The return type is not the cause; the shared default is.",
+      "print() has no memory of earlier calls.",
+      "Correct. The same mutable default list persists between calls."
+    ]
+  },
+  {
+    "id": "python-l3-03",
+    "language": "python",
+    "level": 3,
+    "topic": "dictionaries",
+    "topicLabel": "Dictionaries and counting",
+    "practiceTopicId": "py-dicts",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "counts = {}\nfor ch in \"banana\":\n    counts[ch] = counts.get(ch, 0) + 1\nprint(counts[\"a\"], counts[\"n\"])",
+    "expectedOutput": "3 2",
+    "options": [
+      "6 2",
+      "2 3",
+      "3 2",
+      "3 3"
+    ],
+    "answer": 2,
+    "explanation": "\"banana\" has three a's and two n's. get(ch, 0) supplies 0 for a character seen for the first time, then the count is incremented.",
+    "misconception": "The order of the printed keys is a then n, so the values are 3 then 2, not 2 then 3.",
+    "hint": "Count the letters in b-a-n-a-n-a.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "The string has six characters, but the question asks for separate counts.",
+      "This swaps the counts for a and n.",
+      "Correct. There are three a's and two n's.",
+      "There are only two n's, not three."
+    ]
+  },
+  {
+    "id": "python-l3-04",
+    "language": "python",
+    "level": 3,
+    "topic": "dictionaries",
+    "topicLabel": "Dictionaries and counting",
+    "practiceTopicId": "py-dicts",
+    "type": "complete_code",
+    "prompt": "Choose the line that counts each word, starting missing words at 0.",
+    "code": "words = [\"apple\", \"banana\", \"apple\"]\ncounts = {}\nfor word in words:\n    counts[word] = ____\nprint(counts[\"apple\"])",
+    "options": [
+      "counts.get(word, 0) + 1",
+      "counts[word] + 1",
+      "1",
+      "counts.get(word) + 1"
+    ],
+    "answer": 0,
+    "explanation": "counts.get(word, 0) returns the current count, or 0 if the word is new. Adding 1 updates the count correctly. counts[\"apple\"] is then 2.",
+    "misconception": "counts[word] raises KeyError the first time a word is seen; get() supplies a safe default.",
+    "hint": "What should the count be before a word has been seen?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. get() supplies 0 for a new word and the existing count otherwise.",
+      "This raises KeyError on the first occurrence of a word.",
+      "This sets every count to 1, so \"apple\" would print 1.",
+      "get() without a default returns None, and None + 1 raises TypeError."
+    ]
+  },
+  {
+    "id": "python-l3-05",
+    "language": "python",
+    "level": 3,
+    "topic": "dictionaries",
+    "topicLabel": "Safe dictionary access",
+    "practiceTopicId": "py-dicts",
+    "type": "choose_logic",
+    "prompt": "A program must read counts[key] but use 0 when the key is missing. Which line does this safely?",
+    "options": [
+      "value = counts.get(key)",
+      "value = counts[key] or 0",
+      "value = counts[key]",
+      "value = counts.get(key, 0)"
+    ],
+    "answer": 3,
+    "explanation": "dict.get(key, default) returns the value when the key exists and the default otherwise. Direct indexing raises KeyError for a missing key.",
+    "misconception": "counts.get(key) returns None for a missing key, not 0, and counts[key] raises before any fallback can run.",
+    "hint": "Which method accepts a fallback value?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "This returns None, not 0, for a missing key.",
+      "The indexing happens first and raises KeyError, so the or 0 never helps.",
+      "This raises KeyError when the key is missing.",
+      "Correct. The second argument is returned when the key is absent."
+    ]
+  },
+  {
+    "id": "python-l3-06",
+    "language": "python",
+    "level": 3,
+    "topic": "oop",
+    "topicLabel": "Classes and objects",
+    "practiceTopicId": "py-oop-classes",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to define a Student class, create one student and print the student's name.",
+    "options": [
+      "1 create s = Student(\"Ada\"), 2 define class Student, 3 print(s.name)",
+      "1 print(s.name), 2 define class Student, 3 create s",
+      "1 define class Student, 2 print(s.name), 3 create s",
+      "1 define class Student with __init__(self, name), 2 create s = Student(\"Ada\"), 3 print(s.name)"
+    ],
+    "answer": 3,
+    "explanation": "The class and its __init__ method must exist before an object can be created. The object must exist before its name attribute can be printed.",
+    "misconception": "You cannot create an instance of a class that has not been defined yet.",
+    "hint": "A class is the blueprint; the object is built from it.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "The object is created before the class exists.",
+      "The attribute is used before the object or class exists.",
+      "The attribute is printed before the object is created.",
+      "Correct. Define the class, create the object, then use its attribute."
+    ]
+  },
+  {
+    "id": "python-l3-07",
+    "language": "python",
+    "level": 3,
+    "topic": "exceptions",
+    "topicLabel": "Runtime errors",
+    "practiceTopicId": "py-exceptions",
+    "type": "edge_case",
+    "prompt": "What happens when this code runs?",
+    "code": "print(10 / 0)",
+    "options": [
+      "It raises ZeroDivisionError",
+      "It prints 0",
+      "It prints inf",
+      "It returns None"
+    ],
+    "answer": 0,
+    "explanation": "Dividing an integer by zero raises ZeroDivisionError in Python. The program stops at that line unless the error is caught.",
+    "misconception": "Floating-point infinity is a NumPy behavior, not Python's built-in / operator for integers.",
+    "hint": "Python treats division by zero as an error, not a special value.",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "Correct. Python raises ZeroDivisionError.",
+      "0 is not returned for division by zero.",
+      "Built-in Python division does not produce inf here; it raises.",
+      "The expression never produces None; it raises an exception."
+    ]
+  },
+  {
+    "id": "python-l3-08",
+    "language": "python",
+    "level": 3,
+    "topic": "functions",
+    "topicLabel": "Mutable objects",
+    "practiceTopicId": "py-functions",
+    "type": "spot_mistake",
+    "prompt": "The program prints [1, 2], but the student expected [1, 2, 1]. Why?",
+    "code": "def add_one(nums):\n    nums = nums + [1]\n\nvalues = [1, 2]\nadd_one(values)\nprint(values)",
+    "options": [
+      "print() removes the last item",
+      "The function must return None",
+      "nums + [1] creates a new list and rebinds the local name",
+      "Lists cannot be passed to functions"
+    ],
+    "answer": 2,
+    "explanation": "The expression nums + [1] builds a new list. Assigning it to nums only changes the local name. Use nums.append(1) to modify the caller's list.",
+    "misconception": "Passing a list lets a function reach the same object, but rebinding the parameter does not modify that object.",
+    "hint": "Does + change the existing list or create another one?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "print() does not change the list.",
+      "The return value is irrelevant because the caller ignores it.",
+      "Correct. The local name points to a new list after the assignment.",
+      "Lists are passed normally; the rebinding is the issue."
+    ]
+  },
+  {
+    "id": "python-l3-09",
+    "language": "python",
+    "level": 3,
+    "topic": "strings",
+    "topicLabel": "Intermediate string algorithms",
+    "practiceTopicId": "py-strings",
+    "type": "algorithm_design",
+    "prompt": "Which approach finds the first character that appears exactly once in text?",
+    "options": [
+      "Call text.count(ch) once on the last character",
+      "Count every character in a dictionary, then scan text from the start and return the first character whose count is 1",
+      "Return text[0], because the first character is always unique",
+      "Sort the characters and return the last one"
+    ],
+    "answer": 1,
+    "explanation": "One pass builds frequency counts. A second pass in the original order finds the first count equal to 1, which preserves the meaning of \"first\".",
+    "misconception": "Sorting changes the order, so it cannot identify which unique character appeared first.",
+    "hint": "You need both frequencies and the original order.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Checking only the last character ignores every other character.",
+      "Correct. Count first, then scan in the original order.",
+      "The first character may repeat later in the string.",
+      "Sorting loses the original order and the last sorted character is not the answer."
+    ]
+  },
+  {
+    "id": "python-l3-10",
+    "language": "python",
+    "level": 3,
+    "topic": "python-core",
+    "topicLabel": "Python object model",
+    "practiceTopicId": "py-variables",
+    "type": "mcq",
+    "prompt": "In Python, what is the difference between a == b and a is b?",
+    "options": [
+      "They always produce the same result",
+      "is works only for numbers",
+      "== compares values; is checks whether both names refer to the same object",
+      "== checks identity; is compares values"
+    ],
+    "answer": 2,
+    "explanation": "== calls the objects' equality comparison. is tests object identity. Two equal lists can be different objects, so == is True while is is False.",
+    "misconception": "Small integers are often cached, so is may appear to work for them, but identity is not the same as equality.",
+    "hint": "Which operator asks whether two names point to the exact same object?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Equal values may still be separate objects, so the results can differ.",
+      "is works with any objects, not only numbers.",
+      "Correct. == is equality; is is identity.",
+      "This reverses the two meanings."
+    ]
+  }
+]

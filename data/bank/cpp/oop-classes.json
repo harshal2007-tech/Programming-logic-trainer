@@ -1,0 +1,1516 @@
+{
+  "language": "cpp",
+  "topic": {
+    "id": "cpp-oop-classes",
+    "name": "OOP: Classes",
+    "description": "C++ classes and objects: encapsulation, constructors, const methods, this, static members, composition, object arrays and pointers, destructors and operator overloading.",
+    "sort_order": 13
+  },
+  "questions": [
+    {
+      "id": "cpp-oop-classes-l1-01-thermostat",
+      "title": "Thermostat Class",
+      "level": 1,
+      "seq": 1,
+      "type": "coding",
+      "objective": "Create a class with a private field and public methods.",
+      "concept": "Private data is changed only through the class interface.",
+      "statement": "Define a class Thermostat with a private temperature field, a constructor that sets it, a warmer(delta) method and a const getTemp() method. Read a starting temperature and a delta, then print:\nTemp: <value>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Temp: line.",
+      "constraints": "-50 <= temperature <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Thermostat here */\n\nint main() {\n    int start, delta;\n    cin >> start >> delta;\n\n    /* TODO: construct a Thermostat, warm it and print Temp: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "20 3",
+          "output": "Temp: 23",
+          "explanation": "The warmer method adds the delta to the stored temperature."
+        }
+      ],
+      "tests": [
+        {
+          "input": "20 3",
+          "output": "Temp: 23",
+          "hidden": false
+        },
+        {
+          "input": "15 -5",
+          "output": "Temp: 10",
+          "hidden": true
+        },
+        {
+          "input": "0 0",
+          "output": "Temp: 0",
+          "hidden": true
+        },
+        {
+          "input": "30 12",
+          "output": "Temp: 42",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Put temp under private.",
+        "The constructor receives the starting value.",
+        "warmer adds delta; getTemp returns the field."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Thermostat {\nprivate:\n    int temp;\npublic:\n    Thermostat(int t) {\n        temp = t;\n    }\n    void warmer(int delta) {\n        temp += delta;\n    }\n    int getTemp() const {\n        return temp;\n    }\n};\n\nint main() {\n    int start, delta;\n    cin >> start >> delta;\n\n    Thermostat thermostat(start);\n    thermostat.warmer(delta);\n\n    cout << \"Temp: \" << thermostat.getTemp() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The private field cannot be edited accidentally from main; the method is the controlled interface.",
+        "explanationHi": "private field main se galti se edit nahi hota; method controlled interface hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-02-recipe-scale",
+      "title": "Recipe Scale",
+      "level": 1,
+      "seq": 2,
+      "type": "coding",
+      "objective": "Store a string and a number in one object.",
+      "concept": "A method can update one field while other fields stay unchanged.",
+      "statement": "Define a class Recipe with a name and servings. Add a parameterized constructor, a scale(factor) method and a const describe() method that returns:\nRecipe: <name> Servings: <servings>",
+      "inputFormat": "A name, servings and scale factor separated by spaces.",
+      "outputFormat": "One Recipe: line.",
+      "constraints": "1 <= servings <= 100; 1 <= factor <= 10",
+      "complexity": "O(length of name)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class Recipe here */\n\nint main() {\n    string name;\n    int servings, factor;\n    cin >> name >> servings >> factor;\n\n    /* TODO: build the recipe, scale it and print describe() */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "Pasta 2 3",
+          "output": "Recipe: Pasta Servings: 6",
+          "explanation": "Two servings tripled become six."
+        }
+      ],
+      "tests": [
+        {
+          "input": "Pasta 2 3",
+          "output": "Recipe: Pasta Servings: 6",
+          "hidden": false
+        },
+        {
+          "input": "Soup 4 1",
+          "output": "Recipe: Soup Servings: 4",
+          "hidden": true
+        },
+        {
+          "input": "Cake 1 5",
+          "output": "Recipe: Cake Servings: 5",
+          "hidden": true
+        },
+        {
+          "input": "Rice 3 2",
+          "output": "Recipe: Rice Servings: 6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "describe returns a string built with + and to_string.",
+        "scale multiplies servings by factor.",
+        "The method does not need to change name."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Recipe {\nprivate:\n    string name;\n    int servings;\npublic:\n    Recipe(const string& n, int s) {\n        name = n;\n        servings = s;\n    }\n    void scale(int factor) {\n        servings *= factor;\n    }\n    string describe() const {\n        return \"Recipe: \" + name + \" Servings: \" + to_string(servings);\n    }\n};\n\nint main() {\n    string name;\n    int servings, factor;\n    cin >> name >> servings >> factor;\n\n    Recipe recipe(name, servings);\n    recipe.scale(factor);\n\n    cout << recipe.describe() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "describe is const because reporting the recipe must not change it.",
+        "explanationHi": "describe const hai kyunki recipe report karna use badalna nahi chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-03-scoreboard",
+      "title": "Scoreboard Class",
+      "level": 1,
+      "seq": 3,
+      "type": "coding",
+      "objective": "Keep two counters inside one object.",
+      "concept": "Methods can own separate pieces of state, and const methods can read them together.",
+      "statement": "Define a class Scoreboard with private home and away scores. The default constructor starts at 0-0. Add homeGoal(), awayGoal() and a const print() method that emits:\nScore: <home>-<away>\n\nRead n and n commands H or A, then print the score.",
+      "inputFormat": "n followed by n characters H or A.",
+      "outputFormat": "One Score: line.",
+      "constraints": "0 <= n <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Scoreboard here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: create a scoreboard, process n commands, print it */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 H H A",
+          "output": "Score: 2-1",
+          "explanation": "Two home goals and one away goal."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 H H A",
+          "output": "Score: 2-1",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Score: 0-0",
+          "hidden": true
+        },
+        {
+          "input": "5 A A A H A",
+          "output": "Score: 1-4",
+          "hidden": true
+        },
+        {
+          "input": "2 H H",
+          "output": "Score: 2-0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Initialize both scores to zero in the constructor.",
+        "homeGoal increments home; awayGoal increments away.",
+        "Read each command into a char."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Scoreboard {\nprivate:\n    int home;\n    int away;\npublic:\n    Scoreboard() {\n        home = 0;\n        away = 0;\n    }\n    void homeGoal() {\n        ++home;\n    }\n    void awayGoal() {\n        ++away;\n    }\n    void print() const {\n        cout << \"Score: \" << home << \"-\" << away << endl;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Scoreboard board;\n    for (int i = 0; i < n; ++i) {\n        char command;\n        cin >> command;\n        if (command == 'H') {\n            board.homeGoal();\n        } else {\n            board.awayGoal();\n        }\n    }\n\n    board.print();\n\n    return 0;\n}\n",
+        "explanationEn": "The object keeps the match state; main only sends commands.",
+        "explanationHi": "object match state rakhta; main sirf commands bhejta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-04-coffee-order",
+      "title": "Coffee Order",
+      "level": 1,
+      "seq": 4,
+      "type": "coding",
+      "objective": "Use a constructor initializer list.",
+      "concept": "An initializer list constructs members directly instead of assigning after default construction.",
+      "statement": "Define a class Coffee with private size and shots. Use a constructor initializer list and a const label() method that returns:\nCoffee: <size> x<shots>\n\nRead the size and number of shots, then print the label.",
+      "inputFormat": "A size word and an integer separated by a space.",
+      "outputFormat": "One Coffee: line.",
+      "constraints": "1 <= shots <= 10",
+      "complexity": "O(length of size)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class Coffee here */\n\nint main() {\n    string size;\n    int shots;\n    cin >> size >> shots;\n\n    /* TODO: construct the coffee and print its label */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "small 1",
+          "output": "Coffee: small x1",
+          "explanation": "The label combines both stored fields."
+        }
+      ],
+      "tests": [
+        {
+          "input": "small 1",
+          "output": "Coffee: small x1",
+          "hidden": false
+        },
+        {
+          "input": "large 3",
+          "output": "Coffee: large x3",
+          "hidden": true
+        },
+        {
+          "input": "medium 2",
+          "output": "Coffee: medium x2",
+          "hidden": true
+        },
+        {
+          "input": "mega 4",
+          "output": "Coffee: mega x4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The constructor signature is Coffee(const string& s, int sh).",
+        "Write : size(s), shots(sh) after the parameter list.",
+        "label is const and returns a string."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Coffee {\nprivate:\n    string size;\n    int shots;\npublic:\n    Coffee(const string& s, int sh) : size(s), shots(sh) {\n    }\n    string label() const {\n        return \"Coffee: \" + size + \" x\" + to_string(shots);\n    }\n};\n\nint main() {\n    string size;\n    int shots;\n    cin >> size >> shots;\n\n    Coffee coffee(size, shots);\n\n    cout << coffee.label() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The initializer list initialises members in declaration order, before the constructor body runs.",
+        "explanationHi": "initializer list members ko declaration order me constructor body se pehle initialize karti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "constructors"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-05-odometer",
+      "title": "Odometer And this",
+      "level": 1,
+      "seq": 5,
+      "type": "coding",
+      "objective": "Disambiguate a parameter and a field with this.",
+      "concept": "this points to the current object, so this->km names the field when a parameter is also called km.",
+      "statement": "Define a class Odometer with a private km field. Use this->km in the constructor and in a drive(km) method. Read a starting distance and a distance to add, then print:\nOdometer: <value>",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Odometer: line.",
+      "constraints": "0 <= km <= 1000000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Odometer and use this->km */\n\nint main() {\n    int start, add;\n    cin >> start >> add;\n\n    /* TODO: drive and print Odometer: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "100 50",
+          "output": "Odometer: 150",
+          "explanation": "The method adds to the current object distance."
+        }
+      ],
+      "tests": [
+        {
+          "input": "100 50",
+          "output": "Odometer: 150",
+          "hidden": false
+        },
+        {
+          "input": "0 10",
+          "output": "Odometer: 10",
+          "hidden": true
+        },
+        {
+          "input": "999 1",
+          "output": "Odometer: 1000",
+          "hidden": true
+        },
+        {
+          "input": "12345 1",
+          "output": "Odometer: 12346",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The field and the parameter can share the name km.",
+        "this->km always means the member.",
+        "drive adds the parameter to this->km."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Odometer {\nprivate:\n    int km;\npublic:\n    Odometer(int km) {\n        this->km = km;\n    }\n    void drive(int km) {\n        this->km += km;\n    }\n    int getKm() const {\n        return km;\n    }\n};\n\nint main() {\n    int start, add;\n    cin >> start >> add;\n\n    Odometer odometer(start);\n    odometer.drive(add);\n\n    cout << \"Odometer: \" << odometer.getKm() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Without this->, the parameter would shadow the field and no member would be updated.",
+        "explanationHi": "this-> ke bina parameter field ko shadow karta aur member update nahi hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "this"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-06-gym-member",
+      "title": "Gym Member",
+      "level": 1,
+      "seq": 6,
+      "type": "coding",
+      "objective": "Write a default constructor.",
+      "concept": "A default constructor establishes a valid initial state with no arguments.",
+      "statement": "Define a class Member with a private visits count. The default constructor sets visits to zero, checkIn() increments it and getVisits() is const. Read n and call checkIn n times, then print:\nVisits: <count>",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Visits: line.",
+      "constraints": "0 <= n <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Member with a default constructor */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: create a member, check in n times, print Visits: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Visits: 1",
+          "explanation": "One check-in produces one visit."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Visits: 0",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Visits: 1",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Visits: 5",
+          "hidden": true
+        },
+        {
+          "input": "12",
+          "output": "Visits: 12",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The constructor takes no arguments.",
+        "Set visits to zero in the constructor body.",
+        "checkIn uses ++visits."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Member {\nprivate:\n    int visits;\npublic:\n    Member() {\n        visits = 0;\n    }\n    void checkIn() {\n        ++visits;\n    }\n    int getVisits() const {\n        return visits;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Member member;\n    for (int i = 0; i < n; ++i) {\n        member.checkIn();\n    }\n\n    cout << \"Visits: \" << member.getVisits() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A default constructor lets the object be created without any starting data.",
+        "explanationHi": "default constructor object ko bina starting data ke create karne deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "constructors"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-07-cash-register",
+      "title": "Cash Register",
+      "level": 1,
+      "seq": 7,
+      "type": "coding",
+      "objective": "Accumulate values through a method.",
+      "concept": "A private accumulator can only grow through the public add method.",
+      "statement": "Define a class Register with a private total that starts at zero. Add add(price) and a const getTotal() method. Read n prices, add each and print:\nTotal: <value>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Total: line.",
+      "constraints": "0 <= n <= 100; 0 <= price <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Register here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: add n prices and print the total */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 10 20 30",
+          "output": "Total: 60",
+          "explanation": "The three prices sum to sixty."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 10 20 30",
+          "output": "Total: 60",
+          "hidden": false
+        },
+        {
+          "input": "1 5",
+          "output": "Total: 5",
+          "hidden": true
+        },
+        {
+          "input": "4 0 0 0 0",
+          "output": "Total: 0",
+          "hidden": true
+        },
+        {
+          "input": "2 99 1",
+          "output": "Total: 100",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Initialise total in the constructor.",
+        "add does total += price.",
+        "Read each price into a temporary variable."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Register {\nprivate:\n    int total;\npublic:\n    Register() {\n        total = 0;\n    }\n    void add(int price) {\n        total += price;\n    }\n    int getTotal() const {\n        return total;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Register reg;\n    for (int i = 0; i < n; ++i) {\n        int price;\n        cin >> price;\n        reg.add(price);\n    }\n\n    cout << \"Total: \" << reg.getTotal() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The caller never touches total directly, which prevents accidental resets.",
+        "explanationHi": "caller total ko directly touch nahi karta; isliye accidental reset nahi hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-08-die-face",
+      "title": "Die Face",
+      "level": 1,
+      "seq": 8,
+      "type": "coding",
+      "objective": "Validate data in a constructor.",
+      "concept": "A constructor can reject invalid state and replace it with a safe default.",
+      "statement": "Define a class Die with a private face. The constructor keeps a face from 1 to 6 and substitutes 1 for anything else. Add const value() and opposite() methods, where opposite is 7 - face. Read a face and print:\nFace: <value> Opposite: <opposite>",
+      "inputFormat": "One integer.",
+      "outputFormat": "One Face/Opposite line.",
+      "constraints": "-100 <= face <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Die with validation in the constructor */\n\nint main() {\n    int face;\n    cin >> face;\n\n    /* TODO: construct the die and print face and opposite */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Face: 3 Opposite: 4",
+          "explanation": "Three and four are opposite faces."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Face: 1 Opposite: 6",
+          "hidden": false
+        },
+        {
+          "input": "6",
+          "output": "Face: 6 Opposite: 1",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "Face: 3 Opposite: 4",
+          "hidden": true
+        },
+        {
+          "input": "9",
+          "output": "Face: 1 Opposite: 6",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check face >= 1 && face <= 6 in the constructor.",
+        "Assign 1 when the value is outside that range.",
+        "opposite returns 7 - face."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Die {\nprivate:\n    int face;\npublic:\n    Die(int f) {\n        if (f >= 1 && f <= 6) {\n            face = f;\n        } else {\n            face = 1;\n        }\n    }\n    int value() const {\n        return face;\n    }\n    int opposite() const {\n        return 7 - face;\n    }\n};\n\nint main() {\n    int face;\n    cin >> face;\n\n    Die die(face);\n\n    cout << \"Face: \" << die.value() << \" Opposite: \" << die.opposite() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Validation at construction keeps every later method working with a valid face.",
+        "explanationHi": "construction par validation har later method ko valid face deta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "validation"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-09-playlist-duration",
+      "title": "Playlist Duration",
+      "level": 1,
+      "seq": 9,
+      "type": "coding",
+      "objective": "Maintain two related counters in one object.",
+      "concept": "Adding a song updates both the song count and the total duration.",
+      "statement": "Define a class Playlist with private songs and seconds, both starting at zero. addSong(length) increments songs and adds the length. Add a const duration() method returning MM:SS and const getSongs(). Read n song lengths, then print:\nSongs: <count> Time: <MM:SS>",
+      "inputFormat": "n followed by n lengths in seconds.",
+      "outputFormat": "One Songs/Time line.",
+      "constraints": "0 <= n <= 100; 0 <= length <= 3599",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <string>\n#include <sstream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define class Playlist here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: add n songs and print Songs: and Time: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "2 125 61",
+          "output": "Songs: 2 Time: 03:06",
+          "explanation": "The lengths total 186 seconds, which is 03:06."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 125 61",
+          "output": "Songs: 2 Time: 03:06",
+          "hidden": false
+        },
+        {
+          "input": "0",
+          "output": "Songs: 0 Time: 00:00",
+          "hidden": true
+        },
+        {
+          "input": "1 3599",
+          "output": "Songs: 1 Time: 59:59",
+          "hidden": true
+        },
+        {
+          "input": "3 60 60 60",
+          "output": "Songs: 3 Time: 03:00",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "duration computes minutes and seconds from the total.",
+        "Use ostringstream with setfill('0') and setw(2).",
+        "Both songs and seconds are updated by addSong."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\n#include <sstream>\n#include <iomanip>\nusing namespace std;\n\nclass Playlist {\nprivate:\n    int songs;\n    int seconds;\npublic:\n    Playlist() {\n        songs = 0;\n        seconds = 0;\n    }\n    void addSong(int length) {\n        ++songs;\n        seconds += length;\n    }\n    int getSongs() const {\n        return songs;\n    }\n    string duration() const {\n        ostringstream out;\n        out << setfill('0') << setw(2) << seconds / 60;\n        out << \":\" << setfill('0') << setw(2) << seconds % 60;\n        return out.str();\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Playlist playlist;\n    for (int i = 0; i < n; ++i) {\n        int length;\n        cin >> length;\n        playlist.addSong(length);\n    }\n\n    cout << \"Songs: \" << playlist.getSongs() << \" Time: \" << playlist.duration() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "A const method can format a string without changing either counter.",
+        "explanationHi": "const method dono counters badle bina string format kar sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l1-10-traffic-light",
+      "title": "Traffic Light",
+      "level": 1,
+      "seq": 10,
+      "type": "coding",
+      "objective": "Advance an object through states.",
+      "concept": "A small integer state can cycle with modulo arithmetic.",
+      "statement": "Define a class Light whose default state is Red. next() advances Red to Green, Green to Yellow and Yellow back to Red. Add a const color() method. Read n advances, then print:\nLight: <color>",
+      "inputFormat": "One integer n.",
+      "outputFormat": "One Light: line.",
+      "constraints": "0 <= n <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Light here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: advance n times and print the colour */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Light: Green",
+          "explanation": "One advance changes Red to Green."
+        }
+      ],
+      "tests": [
+        {
+          "input": "0",
+          "output": "Light: Red",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Light: Green",
+          "hidden": true
+        },
+        {
+          "input": "2",
+          "output": "Light: Yellow",
+          "hidden": true
+        },
+        {
+          "input": "3",
+          "output": "Light: Red",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Light: Yellow",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Store state as 0, 1 or 2.",
+        "next uses (state + 1) % 3.",
+        "colour maps the state to Red, Green or Yellow."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Light {\nprivate:\n    int state;\npublic:\n    Light() {\n        state = 0;\n    }\n    void next() {\n        state = (state + 1) % 3;\n    }\n    string color() const {\n        if (state == 0) {\n            return \"Red\";\n        }\n        if (state == 1) {\n            return \"Green\";\n        }\n        return \"Yellow\";\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Light light;\n    for (int i = 0; i < n; ++i) {\n        light.next();\n    }\n\n    cout << \"Light: \" << light.color() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Modulo keeps the state inside the three valid values.",
+        "explanationHi": "modulo state ko teen valid values ke andar rakhta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "classes"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-01-drone-battery",
+      "title": "Drone Battery",
+      "level": 2,
+      "seq": 11,
+      "type": "coding",
+      "objective": "Clamp an object field to a valid range.",
+      "concept": "Charge and drain keep the percentage between zero and one hundred.",
+      "statement": "Define a class Battery with a private percent. The constructor clamps the starting value to 0..100. drain(amount) reduces it without going below zero, and charge(amount) raises it without exceeding 100. Add a const level() method. Read start, drain and charge, then print:\nBattery: <percent>",
+      "inputFormat": "Three integers: start drain charge.",
+      "outputFormat": "One Battery: line.",
+      "constraints": "0 <= start <= 150; 0 <= amounts <= 150",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Battery with clamped operations */\n\nint main() {\n    int start, drainAmount, chargeAmount;\n    cin >> start >> drainAmount >> chargeAmount;\n\n    /* TODO: apply drain and charge and print Battery: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "80 30 10",
+          "output": "Battery: 60",
+          "explanation": "Eighty minus thirty is fifty, then plus ten is sixty."
+        }
+      ],
+      "tests": [
+        {
+          "input": "80 30 10",
+          "output": "Battery: 60",
+          "hidden": false
+        },
+        {
+          "input": "10 20 5",
+          "output": "Battery: 5",
+          "hidden": true
+        },
+        {
+          "input": "50 50 100",
+          "output": "Battery: 100",
+          "hidden": true
+        },
+        {
+          "input": "0 0 0",
+          "output": "Battery: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Clamp before storing start.",
+        "After draining, if percent < 0 set it to 0.",
+        "After charging, if percent > 100 set it to 100."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Battery {\nprivate:\n    int percent;\npublic:\n    Battery(int p) {\n        if (p < 0) {\n            percent = 0;\n        } else if (p > 100) {\n            percent = 100;\n        } else {\n            percent = p;\n        }\n    }\n    void drain(int amount) {\n        percent -= amount;\n        if (percent < 0) {\n            percent = 0;\n        }\n    }\n    void charge(int amount) {\n        percent += amount;\n        if (percent > 100) {\n            percent = 100;\n        }\n    }\n    int level() const {\n        return percent;\n    }\n};\n\nint main() {\n    int start, drainAmount, chargeAmount;\n    cin >> start >> drainAmount >> chargeAmount;\n\n    Battery battery(start);\n    battery.drain(drainAmount);\n    battery.charge(chargeAmount);\n\n    cout << \"Battery: \" << battery.level() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Clamping after every operation preserves the class invariant.",
+        "explanationHi": "har operation ke baad clamping class invariant preserve karti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "validation"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-02-elevator",
+      "title": "Elevator Limits",
+      "level": 2,
+      "seq": 12,
+      "type": "coding",
+      "objective": "Reject invalid state changes.",
+      "concept": "A move to a floor outside the building is ignored rather than clamped.",
+      "statement": "Define a class Elevator that starts at floor 0. moveTo(target) changes the floor only when target is between 0 and 10 inclusive; otherwise it ignores the request. Add const current(). Read n requests and print:\nFloor: <value>",
+      "inputFormat": "n followed by n target floors.",
+      "outputFormat": "One Floor: line.",
+      "constraints": "0 <= n <= 100; -100 <= target <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Elevator with a 0..10 range check */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: process n requests and print Floor: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 5 12 3",
+          "output": "Floor: 3",
+          "explanation": "The invalid twelfth floor is ignored, then the lift moves to three."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 5 12 3",
+          "output": "Floor: 3",
+          "hidden": false
+        },
+        {
+          "input": "2 -1 2",
+          "output": "Floor: 2",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Floor: 0",
+          "hidden": true
+        },
+        {
+          "input": "4 10 11 0 9",
+          "output": "Floor: 9",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Check target >= 0 && target <= 10.",
+        "Only assign the floor inside that condition.",
+        "Invalid requests leave the current floor unchanged."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Elevator {\nprivate:\n    int floor;\npublic:\n    Elevator() {\n        floor = 0;\n    }\n    void moveTo(int target) {\n        if (target >= 0 && target <= 10) {\n            floor = target;\n        }\n    }\n    int current() const {\n        return floor;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Elevator elevator;\n    for (int i = 0; i < n; ++i) {\n        int target;\n        cin >> target;\n        elevator.moveTo(target);\n    }\n\n    cout << \"Floor: \" << elevator.current() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Ignoring invalid input is safer than clamping it to a floor the user did not request.",
+        "explanationHi": "invalid input ignore karna us floor par clamp karne se safer hai jo user ne nahi maanga."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "validation"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-03-sale-revenue",
+      "title": "Shared Revenue",
+      "level": 2,
+      "seq": 13,
+      "type": "coding",
+      "objective": "Use a static data member across objects.",
+      "concept": "A static member belongs to the class, not to any one instance.",
+      "statement": "Define a class Sale with a private amount and a static int total. The constructor adds the amount to the shared total. Add a static getTotal(). Read n sale amounts, create one Sale per amount, then print:\nRevenue: <total>",
+      "inputFormat": "n followed by n integers.",
+      "outputFormat": "One Revenue: line.",
+      "constraints": "0 <= n <= 100; 0 <= amount <= 100000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Sale with static int total */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: create n Sale objects and print Revenue: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "2 250 750",
+          "output": "Revenue: 1000",
+          "explanation": "Both objects contribute to the same class total."
+        }
+      ],
+      "tests": [
+        {
+          "input": "2 250 750",
+          "output": "Revenue: 1000",
+          "hidden": false
+        },
+        {
+          "input": "1 5",
+          "output": "Revenue: 5",
+          "hidden": true
+        },
+        {
+          "input": "4 0 0 0 0",
+          "output": "Revenue: 0",
+          "hidden": true
+        },
+        {
+          "input": "3 5 5 5",
+          "output": "Revenue: 15",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Declare static int total; inside the class.",
+        "Define int Sale::total = 0; outside.",
+        "The constructor does total += amount."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Sale {\nprivate:\n    int amount;\n    static int total;\npublic:\n    Sale(int a) {\n        amount = a;\n        total += a;\n    }\n    int getAmount() const {\n        return amount;\n    }\n    static int getTotal() {\n        return total;\n    }\n};\n\nint Sale::total = 0;\n\nint main() {\n    int n;\n    cin >> n;\n\n    for (int i = 0; i < n; ++i) {\n        int amount;\n        cin >> amount;\n        Sale sale(amount);\n    }\n\n    cout << \"Revenue: \" << Sale::getTotal() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The shared total survives individual objects and is read through the class name.",
+        "explanationHi": "shared total individual objects ke baad bhi rehta aur class name se read hota."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "static"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-04-tallest-plant",
+      "title": "Tallest Plant",
+      "level": 2,
+      "seq": 14,
+      "type": "coding",
+      "objective": "Store objects in an array.",
+      "concept": "An array of class objects works like an array of structs, with access through methods.",
+      "statement": "Define a class Plant with name and height. Read n plants into an array and print the name of the tallest one:\nTallest: <name>\n\nFirst plant wins a tie.",
+      "inputFormat": "n followed by n name/height pairs.",
+      "outputFormat": "One Tallest: line.",
+      "constraints": "1 <= n <= 100; 1 <= height <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class Plant here */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read n plants, find the tallest, print Tallest: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 Rose 30 Tulip 45 Fern 20",
+          "output": "Tallest: Tulip",
+          "explanation": "Tulip has the greatest height."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 Rose 30 Tulip 45 Fern 20",
+          "output": "Tallest: Tulip",
+          "hidden": false
+        },
+        {
+          "input": "2 A 10 B 10",
+          "output": "Tallest: A",
+          "hidden": true
+        },
+        {
+          "input": "1 Solo 5",
+          "output": "Tallest: Solo",
+          "hidden": true
+        },
+        {
+          "input": "4 Oak 100 Pine 80 Elm 100 Birch 20",
+          "output": "Tallest: Oak",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Use Plant plants[105];",
+        "Start best at index 0.",
+        "Replace only when a later height is strictly greater."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Plant {\nprivate:\n    string name;\n    int height;\npublic:\n    Plant() {\n        height = 0;\n    }\n    Plant(const string& n, int h) {\n        name = n;\n        height = h;\n    }\n    string getName() const {\n        return name;\n    }\n    int getHeight() const {\n        return height;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Plant plants[105];\n    for (int i = 0; i < n; ++i) {\n        string name;\n        int height;\n        cin >> name >> height;\n        plants[i] = Plant(name, height);\n    }\n\n    int best = 0;\n    for (int i = 1; i < n; ++i) {\n        if (plants[i].getHeight() > plants[best].getHeight()) {\n            best = i;\n        }\n    }\n\n    cout << \"Tallest: \" << plants[best].getName() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Assignment copies the whole object, so the temporary Plant can initialise each slot.",
+        "explanationHi": "assignment poora object copy karti; temporary Plant har slot initialize kar sakta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "arrays"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-05-computer-cpu",
+      "title": "Computer With CPU",
+      "level": 2,
+      "seq": 15,
+      "type": "coding",
+      "objective": "Build a class from another class.",
+      "concept": "Composition stores a complete object as a member and delegates work to it.",
+      "statement": "Define a class CPU with model and cores, plus describe() returning \"<model> <cores>-core\". Define a class Computer containing a CPU and RAM. Its const describe() returns:\nComputer: <cpu description> RAM: <ram>\n\nRead model, cores and RAM, then print the description.",
+      "inputFormat": "A model word, cores and RAM separated by spaces.",
+      "outputFormat": "One Computer: line.",
+      "constraints": "1 <= cores <= 64; 1 <= ram <= 256",
+      "complexity": "O(length of model)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class CPU and class Computer (composition) */\n\nint main() {\n    string model;\n    int cores, ram;\n    cin >> model >> cores >> ram;\n\n    /* TODO: build CPU and Computer, print describe() */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "i5 4 16",
+          "output": "Computer: i5 4-core RAM: 16",
+          "explanation": "The computer description embeds the CPU description."
+        }
+      ],
+      "tests": [
+        {
+          "input": "i5 4 16",
+          "output": "Computer: i5 4-core RAM: 16",
+          "hidden": false
+        },
+        {
+          "input": "Ryzen 8 32",
+          "output": "Computer: Ryzen 8-core RAM: 32",
+          "hidden": true
+        },
+        {
+          "input": "M1 8 8",
+          "output": "Computer: M1 8-core RAM: 8",
+          "hidden": true
+        },
+        {
+          "input": "Atom 2 4",
+          "output": "Computer: Atom 2-core RAM: 4",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "CPU::describe returns the first half of the message.",
+        "Computer holds a CPU member.",
+        "Computer::describe concatenates cpu.describe() with the RAM part."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass CPU {\nprivate:\n    string model;\n    int cores;\npublic:\n    CPU(const string& m, int c) {\n        model = m;\n        cores = c;\n    }\n    string describe() const {\n        return model + \" \" + to_string(cores) + \"-core\";\n    }\n};\n\nclass Computer {\nprivate:\n    CPU cpu;\n    int ram;\npublic:\n    Computer(const CPU& c, int r) : cpu(c), ram(r) {\n    }\n    string describe() const {\n        return \"Computer: \" + cpu.describe() + \" RAM: \" + to_string(ram);\n    }\n};\n\nint main() {\n    string model;\n    int cores, ram;\n    cin >> model >> cores >> ram;\n\n    CPU cpu(model, cores);\n    Computer computer(cpu, ram);\n\n    cout << computer.describe() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The CPU constructor runs as part of constructing the Computer, before the Computer body.",
+        "explanationHi": "CPU constructor Computer banate waqt Computer body se pehle chalta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "composition"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-06-money-sum",
+      "title": "Money Sum",
+      "level": 2,
+      "seq": 16,
+      "type": "coding",
+      "objective": "Overload + and << for a class.",
+      "concept": "Operator overloading lets class values use the same syntax as built-in values.",
+      "statement": "Define a class Money with rupees and paise. The constructor normalises paise above 99. Overload + to add two amounts and << to print as rupees.paise with two paise digits. Read two amounts and print:\nSum: <amount>",
+      "inputFormat": "Four integers: rupees1 paise1 rupees2 paise2.",
+      "outputFormat": "One Sum: line.",
+      "constraints": "0 <= rupees <= 10000; 0 <= paise <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define class Money with operator+ and operator<< */\n\nint main() {\n    int r1, p1, r2, p2;\n    cin >> r1 >> p1 >> r2 >> p2;\n\n    /* TODO: add and print Sum: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 50 2 75",
+          "output": "Sum: 4.25",
+          "explanation": "One rupee fifty plus two rupees seventy-five is four rupees twenty-five."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 50 2 75",
+          "output": "Sum: 4.25",
+          "hidden": false
+        },
+        {
+          "input": "0 99 0 1",
+          "output": "Sum: 1.00",
+          "hidden": true
+        },
+        {
+          "input": "5 0 0 5",
+          "output": "Sum: 5.05",
+          "hidden": true
+        },
+        {
+          "input": "10 125 0 0",
+          "output": "Sum: 11.25",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "The constructor does rupees = r + p / 100 and paise = p % 100.",
+        "operator+ returns Money(rupees + other.rupees, paise + other.paise).",
+        "Use setw(2) and setfill('0') when printing paise."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nclass Money {\nprivate:\n    int rupees;\n    int paise;\npublic:\n    Money(int r, int p) {\n        rupees = r + p / 100;\n        paise = p % 100;\n    }\n    Money operator+(const Money& other) const {\n        return Money(rupees + other.rupees, paise + other.paise);\n    }\n    friend ostream& operator<<(ostream& out, const Money& money) {\n        out << money.rupees << \".\" << setfill('0') << setw(2) << money.paise;\n        return out;\n    }\n};\n\nint main() {\n    int r1, p1, r2, p2;\n    cin >> r1 >> p1 >> r2 >> p2;\n\n    Money a(r1, p1);\n    Money b(r2, p2);\n\n    cout << \"Sum: \" << a + b << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The constructor is reused by operator+ so normalisation happens automatically.",
+        "explanationHi": "operator+ constructor reuse karta; isliye normalisation automatically hoti."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-07-version-equality",
+      "title": "Version Equality",
+      "level": 2,
+      "seq": 17,
+      "type": "coding",
+      "objective": "Overload == for a small value class.",
+      "concept": "Two versions are equal only when all three components match.",
+      "statement": "Define a class Version with major, minor and patch. Overload == to compare all three fields. Read two versions and print:\nEqual\nor\nNot equal",
+      "inputFormat": "Six integers: major1 minor1 patch1 major2 minor2 patch2.",
+      "outputFormat": "One equality line.",
+      "constraints": "0 <= component <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Version with operator== */\n\nint main() {\n    int a, b, c, d, e, f;\n    cin >> a >> b >> c >> d >> e >> f;\n\n    /* TODO: compare and print Equal or Not equal */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 2 3 1 2 3",
+          "output": "Equal",
+          "explanation": "All three components match."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2 3 1 2 3",
+          "output": "Equal",
+          "hidden": false
+        },
+        {
+          "input": "1 2 3 1 2 4",
+          "output": "Not equal",
+          "hidden": true
+        },
+        {
+          "input": "2 0 0 2 0 0",
+          "output": "Equal",
+          "hidden": true
+        },
+        {
+          "input": "0 1 0 1 0 0",
+          "output": "Not equal",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "operator== takes a const Version& and returns bool.",
+        "Compare major, then minor, then patch.",
+        "All three comparisons must be true."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Version {\nprivate:\n    int major;\n    int minor;\n    int patch;\npublic:\n    Version(int a, int b, int c) {\n        major = a;\n        minor = b;\n        patch = c;\n    }\n    bool operator==(const Version& other) const {\n        return major == other.major && minor == other.minor && patch == other.patch;\n    }\n};\n\nint main() {\n    int a, b, c, d, e, f;\n    cin >> a >> b >> c >> d >> e >> f;\n\n    Version first(a, b, c);\n    Version second(d, e, f);\n\n    cout << (first == second ? \"Equal\" : \"Not equal\") << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The operator is const because comparing must not modify either operand.",
+        "explanationHi": "operator const hai kyunki comparison dono operands ko badalna nahi chahiye."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-08-cylinder-volume",
+      "title": "Cylinder Volume",
+      "level": 2,
+      "seq": 18,
+      "type": "coding",
+      "objective": "Call a const method through a const object.",
+      "concept": "Only const member functions may be called on a const object.",
+      "statement": "Define a class Cylinder with radius and height and a const volume() method. Use pi = 3.14159. Read radius and height, create a const Cylinder and print:\nVolume: <value>\n\nUse two decimals.",
+      "inputFormat": "Two integers separated by a space.",
+      "outputFormat": "One Volume: line.",
+      "constraints": "1 <= radius, height <= 100",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define class Cylinder with a const volume() method */\n\nint main() {\n    int radius, height;\n    cin >> radius >> height;\n\n    /* TODO: create a const Cylinder and print Volume: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 1",
+          "output": "Volume: 3.14",
+          "explanation": "Pi times one squared times one is about 3.14."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 1",
+          "output": "Volume: 3.14",
+          "hidden": false
+        },
+        {
+          "input": "2 5",
+          "output": "Volume: 62.83",
+          "hidden": true
+        },
+        {
+          "input": "3 3",
+          "output": "Volume: 84.82",
+          "hidden": true
+        },
+        {
+          "input": "10 10",
+          "output": "Volume: 3141.59",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "volume returns 3.14159 * radius * radius * height.",
+        "Mark volume const.",
+        "Use fixed and setprecision(2)."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nclass Cylinder {\nprivate:\n    int radius;\n    int height;\npublic:\n    Cylinder(int r, int h) : radius(r), height(h) {\n    }\n    double volume() const {\n        return 3.14159 * radius * radius * height;\n    }\n};\n\nint main() {\n    int radius, height;\n    cin >> radius >> height;\n\n    const Cylinder cylinder(radius, height);\n\n    cout << fixed << setprecision(2);\n    cout << \"Volume: \" << cylinder.volume() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The const object promises not to change, and the const method respects that promise.",
+        "explanationHi": "const object badalne ka promise nahi deta, aur const method us promise ko respect karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "const"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l2-09-locker-pointer",
+      "title": "Locker Pointer",
+      "level": 2,
+      "seq": 19,
+      "type": "coding",
+      "objective": "Create and destroy an object with new and delete.",
+      "concept": "A pointer to an object uses -> to call members and delete releases the object.",
+      "statement": "Define a class Locker with number and owner, plus a const label() method returning \"Locker <number>: <owner>\". Read the number and owner, create the locker with new, print its label, then delete it. Output:\n<label>",
+      "inputFormat": "A number and an owner word separated by a space.",
+      "outputFormat": "One Locker line.",
+      "constraints": "1 <= number <= 9999",
+      "complexity": "O(length of owner)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class Locker here */\n\nint main() {\n    int number;\n    string owner;\n    cin >> number >> owner;\n\n    /* TODO: create with new, print label through the pointer, delete */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "12 Ada",
+          "output": "Locker 12: Ada",
+          "explanation": "The pointer calls label through arrow syntax."
+        }
+      ],
+      "tests": [
+        {
+          "input": "12 Ada",
+          "output": "Locker 12: Ada",
+          "hidden": false
+        },
+        {
+          "input": "1 Bob",
+          "output": "Locker 1: Bob",
+          "hidden": true
+        },
+        {
+          "input": "999 Z",
+          "output": "Locker 999: Z",
+          "hidden": true
+        },
+        {
+          "input": "7 Ravi",
+          "output": "Locker 7: Ravi",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Locker* locker = new Locker(number, owner);",
+        "Call locker->label().",
+        "Finish with delete locker;"
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Locker {\nprivate:\n    int number;\n    string owner;\npublic:\n    Locker(int n, const string& o) {\n        number = n;\n        owner = o;\n    }\n    string label() const {\n        return \"Locker \" + to_string(number) + \": \" + owner;\n    }\n};\n\nint main() {\n    int number;\n    string owner;\n    cin >> number >> owner;\n\n    Locker* locker = new Locker(number, owner);\n    cout << locker->label() << endl;\n    delete locker;\n\n    return 0;\n}\n",
+        "explanationEn": "Every new needs a matching delete; the pointer is only a handle to the object.",
+        "explanationHi": "har new ke liye matching delete chahiye; pointer sirf object ka handle hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "pointers"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-01-tally-increment",
+      "title": "Tally Increment",
+      "level": 3,
+      "seq": 20,
+      "type": "coding",
+      "objective": "Overload prefix and postfix increment.",
+      "concept": "Prefix ++ changes the object and returns it; postfix returns the old value and then changes the object.",
+      "statement": "Define a class Tally with one int. Overload prefix ++ and postfix ++. Read a starting value and n. Apply one prefix increment, then n postfix increments. Print:\nPrefix: <prefix result> Postfix: <last postfix result> Final: <final value>",
+      "inputFormat": "A starting value and n separated by a space.",
+      "outputFormat": "One Prefix/Postfix/Final line.",
+      "constraints": "0 <= start <= 1000; 1 <= n <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Tally with prefix and postfix operator++ */\n\nint main() {\n    int start, n;\n    cin >> start >> n;\n\n    /* TODO: one prefix, then n postfix increments, print all three values */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "5 1",
+          "output": "Prefix: 6 Postfix: 6 Final: 7",
+          "explanation": "The prefix result is already incremented; the postfix result is the old value."
+        }
+      ],
+      "tests": [
+        {
+          "input": "5 1",
+          "output": "Prefix: 6 Postfix: 6 Final: 7",
+          "hidden": false
+        },
+        {
+          "input": "0 2",
+          "output": "Prefix: 1 Postfix: 2 Final: 3",
+          "hidden": true
+        },
+        {
+          "input": "10 2",
+          "output": "Prefix: 11 Postfix: 12 Final: 13",
+          "hidden": true
+        },
+        {
+          "input": "99 1",
+          "output": "Prefix: 100 Postfix: 100 Final: 101",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Prefix returns Tally&.",
+        "Postfix takes a dummy int parameter and returns Tally by value.",
+        "Save the old value before incrementing in postfix."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Tally {\nprivate:\n    int value;\npublic:\n    Tally(int v) {\n        value = v;\n    }\n    Tally& operator++() {\n        ++value;\n        return *this;\n    }\n    Tally operator++(int) {\n        Tally old(value);\n        ++value;\n        return old;\n    }\n    int get() const {\n        return value;\n    }\n};\n\nint main() {\n    int start, n;\n    cin >> start >> n;\n\n    Tally tally(start);\n    Tally prefix = ++tally;\n    Tally post(0);\n    for (int i = 0; i < n; ++i) {\n        post = tally++;\n    }\n\n    cout << \"Prefix: \" << prefix.get();\n    cout << \" Postfix: \" << post.get();\n    cout << \" Final: \" << tally.get() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "The dummy int parameter is the conventional marker that distinguishes postfix ++.",
+        "explanationHi": "dummy int parameter conventional marker hai jo postfix ++ ko alag karta."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-02-date-earliest",
+      "title": "Earliest Date",
+      "level": 3,
+      "seq": 21,
+      "type": "coding",
+      "objective": "Overload < and use it on an array of objects.",
+      "concept": "A comparison operator defines chronological ordering year first, then month, then day.",
+      "statement": "Define a class Date with day, month and year. Overload < so earlier dates compare smaller. Read n dates and print the earliest:\nEarliest: DD/MM/YYYY\n\nFirst date wins a tie.",
+      "inputFormat": "n followed by n day/month/year triples.",
+      "outputFormat": "One Earliest: line.",
+      "constraints": "1 <= n <= 100; valid calendar dates",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\n/* TODO: define class Date with operator< and a print method */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: read dates, find the earliest, print it */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 5 8 2026 1 1 2020 31 12 2019",
+          "output": "Earliest: 31/12/2019",
+          "explanation": "2019 comes before both later years."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 5 8 2026 1 1 2020 31 12 2019",
+          "output": "Earliest: 31/12/2019",
+          "hidden": false
+        },
+        {
+          "input": "2 1 1 2020 1 1 2020",
+          "output": "Earliest: 01/01/2020",
+          "hidden": true
+        },
+        {
+          "input": "1 29 2 2024",
+          "output": "Earliest: 29/02/2024",
+          "hidden": true
+        },
+        {
+          "input": "3 1 2 2000 1 3 2000 1 2 1999",
+          "output": "Earliest: 01/02/1999",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Compare year first.",
+        "If years are equal, compare month, then day.",
+        "Use strict less so ties keep the earlier array element."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nclass Date {\nprivate:\n    int day;\n    int month;\n    int year;\npublic:\n    Date() {\n        day = 1;\n        month = 1;\n        year = 2000;\n    }\n    Date(int d, int m, int y) {\n        day = d;\n        month = m;\n        year = y;\n    }\n    bool operator<(const Date& other) const {\n        if (year != other.year) {\n            return year < other.year;\n        }\n        if (month != other.month) {\n            return month < other.month;\n        }\n        return day < other.day;\n    }\n    void print() const {\n        cout << setfill('0') << setw(2) << day << \"/\";\n        cout << setfill('0') << setw(2) << month << \"/\";\n        cout << year;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Date dates[105];\n    for (int i = 0; i < n; ++i) {\n        int d, m, y;\n        cin >> d >> m >> y;\n        dates[i] = Date(d, m, y);\n    }\n\n    int best = 0;\n    for (int i = 1; i < n; ++i) {\n        if (dates[i] < dates[best]) {\n            best = i;\n        }\n    }\n\n    cout << \"Earliest: \";\n    dates[best].print();\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Defining < once lets every comparison in the loop stay readable.",
+        "explanationHi": "ek baar < define karne se loop ke saare comparisons readable rehte."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-03-score-index",
+      "title": "Indexed Scores",
+      "level": 3,
+      "seq": 22,
+      "type": "coding",
+      "objective": "Overload [] to return a mutable reference.",
+      "concept": "Returning int& from operator[] lets the caller assign through the index.",
+      "statement": "Define a class Scores holding up to 10 values. Add add(value) and overload [] to return a reference to a value. Read n values, an index and a new value. Replace that index and print:\nUpdated: <values separated by spaces>",
+      "inputFormat": "n, n values, index and new value.",
+      "outputFormat": "One Updated: line.",
+      "constraints": "1 <= n <= 10; 0 <= index < n; |values| <= 1000",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Scores with int& operator[](int) */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: fill scores, update scores[index], print Updated: */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3 10 20 30 1 99",
+          "output": "Updated: 10 99 30",
+          "explanation": "Index one is replaced by ninety-nine."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3 10 20 30 1 99",
+          "output": "Updated: 10 99 30",
+          "hidden": false
+        },
+        {
+          "input": "1 5 0 7",
+          "output": "Updated: 7",
+          "hidden": true
+        },
+        {
+          "input": "2 1 2 1 4",
+          "output": "Updated: 1 4",
+          "hidden": true
+        },
+        {
+          "input": "4 9 8 7 6 3 0",
+          "output": "Updated: 9 8 7 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Store count and an int array.",
+        "operator[] should return int&.",
+        "scores[index] = newValue then works directly."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Scores {\nprivate:\n    int values[10];\n    int count;\npublic:\n    Scores() {\n        count = 0;\n    }\n    void add(int value) {\n        values[count] = value;\n        ++count;\n    }\n    int& operator[](int index) {\n        return values[index];\n    }\n    int operator[](int index) const {\n        return values[index];\n    }\n    int size() const {\n        return count;\n    }\n};\n\nint main() {\n    int n;\n    cin >> n;\n\n    Scores scores;\n    for (int i = 0; i < n; ++i) {\n        int value;\n        cin >> value;\n        scores.add(value);\n    }\n\n    int index, value;\n    cin >> index >> value;\n    scores[index] = value;\n\n    cout << \"Updated: \";\n    for (int i = 0; i < scores.size(); ++i) {\n        if (i > 0) {\n            cout << \" \";\n        }\n        cout << scores[i];\n    }\n    cout << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "Returning int& is what makes the indexing expression assignable.",
+        "explanationHi": "int& return karna hi indexing expression ko assignable banata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-04-probe-lifetime",
+      "title": "Probe Lifetime",
+      "level": 3,
+      "seq": 23,
+      "type": "coding",
+      "objective": "Track live objects with a static counter and a destructor.",
+      "concept": "Constructors increment a shared counter; destructors decrement it when objects die.",
+      "statement": "Define a class Probe with a static alive counter. The constructor increments it and the destructor decrements it. Add static count(). Read n, create a dynamic array of n probes inside a block, and print the counter at three moments:\nStart: <value>\nInside: <value>\nEnd: <value>",
+      "inputFormat": "One integer n.",
+      "outputFormat": "Three lines: Start, Inside and End.",
+      "constraints": "0 <= n <= 100",
+      "complexity": "O(n)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Probe with static alive, constructor and destructor */\n\nint main() {\n    int n;\n    cin >> n;\n\n    /* TODO: print Start, create/delete n probes in a block, print Inside and End */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "3",
+          "output": "Start: 0\nInside: 3\nEnd: 0",
+          "explanation": "Three probes are alive inside the block, then the destructors run."
+        }
+      ],
+      "tests": [
+        {
+          "input": "3",
+          "output": "Start: 0\nInside: 3\nEnd: 0",
+          "hidden": false
+        },
+        {
+          "input": "1",
+          "output": "Start: 0\nInside: 1\nEnd: 0",
+          "hidden": true
+        },
+        {
+          "input": "0",
+          "output": "Start: 0\nInside: 0\nEnd: 0",
+          "hidden": true
+        },
+        {
+          "input": "5",
+          "output": "Start: 0\nInside: 5\nEnd: 0",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Declare static int alive; inside the class.",
+        "Define int Probe::alive = 0; outside.",
+        "Use new Probe[n] and delete[] probes; inside the block."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Probe {\nprivate:\n    static int alive;\npublic:\n    Probe() {\n        ++alive;\n    }\n    ~Probe() {\n        --alive;\n    }\n    static int count() {\n        return alive;\n    }\n};\n\nint Probe::alive = 0;\n\nint main() {\n    int n;\n    cin >> n;\n\n    cout << \"Start: \" << Probe::count() << endl;\n    {\n        Probe* probes = new Probe[n];\n        cout << \"Inside: \" << Probe::count() << endl;\n        delete[] probes;\n    }\n    cout << \"End: \" << Probe::count() << endl;\n\n    return 0;\n}\n",
+        "explanationEn": "delete[] runs the destructor for every element, so the alive count returns to zero.",
+        "explanationHi": "delete[] har element ka destructor chalata, isliye alive count zero par aata."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "static"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-05-booking-delegation",
+      "title": "Booking Delegation",
+      "level": 3,
+      "seq": 24,
+      "type": "coding",
+      "objective": "Use a delegating constructor and validation.",
+      "concept": "One constructor can delegate to another to keep default values in a single place.",
+      "statement": "Define a class Booking with guests and room. The default constructor delegates to Booking(1, \"standard\"). The two-argument constructor clamps guests below 1 to 1. describe() returns \"Booking: <room> <guests>\". Read mode 1 for a default booking, or mode 2 followed by guests and room. Print describe().",
+      "inputFormat": "Mode 1, or mode 2 followed by guests and room.",
+      "outputFormat": "One Booking: line.",
+      "constraints": "0 <= guests <= 20; room is one word",
+      "complexity": "O(length of room)",
+      "starterCode": "#include <iostream>\n#include <string>\nusing namespace std;\n\n/* TODO: define class Booking with a delegating default constructor */\n\nint main() {\n    int mode;\n    cin >> mode;\n\n    /* TODO: create the requested booking and print describe() */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1",
+          "output": "Booking: standard 1",
+          "explanation": "The default booking delegates to one guest in a standard room."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1",
+          "output": "Booking: standard 1",
+          "hidden": false
+        },
+        {
+          "input": "2 3 suite",
+          "output": "Booking: suite 3",
+          "hidden": true
+        },
+        {
+          "input": "2 0 single",
+          "output": "Booking: single 1",
+          "hidden": true
+        },
+        {
+          "input": "2 5 family",
+          "output": "Booking: family 5",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Write Booking() : Booking(1, \"standard\") {}.",
+        "In the two-argument constructor, clamp guests to at least 1.",
+        "Read mode first, then the extra fields only in mode 2."
+      ],
+      "solution": {
+        "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nclass Booking {\nprivate:\n    int guests;\n    string room;\npublic:\n    Booking() : Booking(1, \"standard\") {\n    }\n    Booking(int g, const string& r) {\n        guests = (g < 1) ? 1 : g;\n        room = r;\n    }\n    string describe() const {\n        return \"Booking: \" + room + \" \" + to_string(guests);\n    }\n};\n\nint main() {\n    int mode;\n    cin >> mode;\n\n    if (mode == 1) {\n        Booking booking;\n        cout << booking.describe() << endl;\n    } else {\n        int guests;\n        string room;\n        cin >> guests >> room;\n        Booking booking(guests, room);\n        cout << booking.describe() << endl;\n    }\n\n    return 0;\n}\n",
+        "explanationEn": "Delegation avoids repeating the default room and guest count in two places.",
+        "explanationHi": "delegation default room aur guest count ko do jagah repeat hone se bachati."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "constructors"
+      ]
+    },
+    {
+      "id": "cpp-oop-classes-l3-06-matrix-sum",
+      "title": "Matrix Sum",
+      "level": 3,
+      "seq": 25,
+      "type": "coding",
+      "objective": "Overload + for a class containing an array.",
+      "concept": "The result matrix is built field by field and returned by value.",
+      "statement": "Define a class Matrix for a 2x2 integer matrix. Add read(), print() and operator+ that adds matching cells. Read two matrices (eight integers), add them and print the result as two lines of two numbers.",
+      "inputFormat": "Eight integers: the first matrix row by row, then the second.",
+      "outputFormat": "Two lines with two numbers each.",
+      "constraints": "|values| <= 1000",
+      "complexity": "O(1)",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\n/* TODO: define class Matrix with read, print and operator+ */\n\nint main() {\n    /* TODO: read two matrices, add, print the sum */\n\n    return 0;\n}\n",
+      "examples": [
+        {
+          "input": "1 2 3 4 5 6 7 8",
+          "output": "6 8\n10 12",
+          "explanation": "Each cell is the sum of the matching cells."
+        }
+      ],
+      "tests": [
+        {
+          "input": "1 2 3 4 5 6 7 8",
+          "output": "6 8\n10 12",
+          "hidden": false
+        },
+        {
+          "input": "0 0 0 0 0 0 0 0",
+          "output": "0 0\n0 0",
+          "hidden": true
+        },
+        {
+          "input": "1 -1 2 -2 -1 1 -2 2",
+          "output": "0 0\n0 0",
+          "hidden": true
+        },
+        {
+          "input": "10 20 30 40 1 2 3 4",
+          "output": "11 22\n33 44",
+          "hidden": true
+        }
+      ],
+      "hints": [
+        "Store int cells[2][2].",
+        "operator+ creates a result Matrix and fills every cell.",
+        "print outputs a space between cells and a newline after each row."
+      ],
+      "solution": {
+        "code": "#include <iostream>\nusing namespace std;\n\nclass Matrix {\nprivate:\n    int cells[2][2];\npublic:\n    Matrix() {\n        for (int i = 0; i < 2; ++i) {\n            for (int j = 0; j < 2; ++j) {\n                cells[i][j] = 0;\n            }\n        }\n    }\n    void read() {\n        for (int i = 0; i < 2; ++i) {\n            for (int j = 0; j < 2; ++j) {\n                cin >> cells[i][j];\n            }\n        }\n    }\n    Matrix operator+(const Matrix& other) const {\n        Matrix result;\n        for (int i = 0; i < 2; ++i) {\n            for (int j = 0; j < 2; ++j) {\n                result.cells[i][j] = cells[i][j] + other.cells[i][j];\n            }\n        }\n        return result;\n    }\n    void print() const {\n        for (int i = 0; i < 2; ++i) {\n            cout << cells[i][0] << \" \" << cells[i][1] << endl;\n        }\n    }\n};\n\nint main() {\n    Matrix first;\n    Matrix second;\n    first.read();\n    second.read();\n\n    Matrix sum = first + second;\n    sum.print();\n\n    return 0;\n}\n",
+        "explanationEn": "Because operator+ is a member, the left operand is the current object.",
+        "explanationHi": "operator+ member hai, isliye left operand current object hai."
+      },
+      "edgeCases": [],
+      "tags": [
+        "cpp",
+        "oop",
+        "operators"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T05:06:17.981Z",
+ "files": {
+  "cpp/structs.json": {
+   "topic": "cpp-structs",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-structs-l1-01-time-printer",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-02-date-printer",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-03-vector-dot",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-04-return-vector",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-05-contact-card",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-06-color-invert",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-07-fraction-value",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l1-08-track-duration",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-01-complex-add",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-02-nested-address",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-03-point-in-rectangle",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-structs-l2-04-inventory-total",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-05-pointer-raise",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-06-student-topper",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l2-07-time-difference",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l3-01-sort-products",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l3-02-rectangle-overlap",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l3-03-simplify-fraction",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-structs-l3-04-complex-multiply",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-structs-l3-05-polynomial-evaluate",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}

@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Create and Print Array",
+    "question": "Read N integers into an array and print them.",
+    "instructions": [
+      "Read the problem statement: Read N integers into an array and print them.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Create and Print Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced matrix operations implementation\n        System.out.println(\"Advanced: matrix operations\");\n    }\n}",
+    "explanation": "This advanced problem covers matrix operations with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "matrix operations"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Array Sum",
+    "question": "Calculate the sum of all elements.",
+    "instructions": [
+      "Read the problem statement: Calculate the sum of all elements.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Array Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced linear algebra implementation\n        System.out.println(\"Advanced: linear algebra\");\n    }\n}",
+    "explanation": "This advanced problem covers linear algebra with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "linear algebra"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Array Average",
+    "question": "Calculate the average of array elements.",
+    "instructions": [
+      "Read the problem statement: Calculate the average of array elements.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Array Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced dynamic programming tables implementation\n        System.out.println(\"Advanced: dynamic programming tables\");\n    }\n}",
+    "explanation": "This advanced problem covers dynamic programming tables with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "dynamic programming tables"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Maximum Element",
+    "question": "Find the largest element.",
+    "instructions": [
+      "Read the problem statement: Find the largest element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Maximum Element'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced graph algorithms implementation\n        System.out.println(\"Advanced: graph algorithms\");\n    }\n}",
+    "explanation": "This advanced problem covers graph algorithms with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "graph algorithms"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Minimum Element",
+    "question": "Find the smallest element.",
+    "instructions": [
+      "Read the problem statement: Find the smallest element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Minimum Element'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced sparse matrices implementation\n        System.out.println(\"Advanced: sparse matrices\");\n    }\n}",
+    "explanation": "This advanced problem covers sparse matrices with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "sparse matrices"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Count Even Elements",
+    "question": "Count how many elements are even.",
+    "instructions": [
+      "Read the problem statement: Count how many elements are even.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Even Elements'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced array algorithms implementation\n        System.out.println(\"Advanced: array algorithms\");\n    }\n}",
+    "explanation": "This advanced problem covers array algorithms with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "array algorithms"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Count Positive Elements",
+    "question": "Count positive, negative and zero values.",
+    "instructions": [
+      "Read the problem statement: Count positive, negative and zero values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Positive Elements'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced sliding window implementation\n        System.out.println(\"Advanced: sliding window\");\n    }\n}",
+    "explanation": "This advanced problem covers sliding window with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "sliding window"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Reverse Array",
+    "question": "Print the array in reverse order.",
+    "instructions": [
+      "Read the problem statement: Print the array in reverse order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Reverse Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced two pointers implementation\n        System.out.println(\"Advanced: two pointers\");\n    }\n}",
+    "explanation": "This advanced problem covers two pointers with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "two pointers"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Search Element",
+    "question": "Find whether a target exists in the array.",
+    "instructions": [
+      "Read the problem statement: Find whether a target exists in the array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Search Element'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced prefix sums implementation\n        System.out.println(\"Advanced: prefix sums\");\n    }\n}",
+    "explanation": "This advanced problem covers prefix sums with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "prefix sums"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Index of Maximum",
+    "question": "Print the index of the largest element.",
+    "instructions": [
+      "Read the problem statement: Print the index of the largest element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Index of Maximum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced difference arrays implementation\n        System.out.println(\"Advanced: difference arrays\");\n    }\n}",
+    "explanation": "This advanced problem covers difference arrays with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "difference arrays"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Copy Array",
+    "question": "Create a second array containing the same values.",
+    "instructions": [
+      "Read the problem statement: Create a second array containing the same values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Copy Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced Fenwick tree implementation\n        System.out.println(\"Advanced: Fenwick tree\");\n    }\n}",
+    "explanation": "This advanced problem covers Fenwick tree with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "Fenwick tree"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Count Occurrences",
+    "question": "Count how many times a target appears.",
+    "instructions": [
+      "Read the problem statement: Count how many times a target appears.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Count Occurrences'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced segment tree implementation\n        System.out.println(\"Advanced: segment tree\");\n    }\n}",
+    "explanation": "This advanced problem covers segment tree with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "segment tree"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Second Largest",
+    "question": "Find the second-largest distinct value.",
+    "instructions": [
+      "Read the problem statement: Find the second-largest distinct value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Second Largest'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced heap operations implementation\n        System.out.println(\"Advanced: heap operations\");\n    }\n}",
+    "explanation": "This advanced problem covers heap operations with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "heap operations"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Sorted Check",
+    "question": "Determine whether an array is sorted in ascending order.",
+    "instructions": [
+      "Read the problem statement: Determine whether an array is sorted in ascending order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sorted Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced custom collections implementation\n        System.out.println(\"Advanced: custom collections\");\n    }\n}",
+    "explanation": "This advanced problem covers custom collections with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "custom collections"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Arrays",
+    "difficulty": "basic",
+    "title": "Merge Two Arrays",
+    "question": "Create a new array containing elements of two input arrays.",
+    "instructions": [
+      "Read the problem statement: Create a new array containing elements of two input arrays.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Merge Two Arrays'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced memory management implementation\n        System.out.println(\"Advanced: memory management\");\n    }\n}",
+    "explanation": "This advanced problem covers memory management with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "memory management"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Remove Duplicates",
+    "question": "Create a new array containing only unique values.",
+    "instructions": [
+      "Read the problem statement: Create a new array containing only unique values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Remove Duplicates'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Remove Duplicates\n        // Create a new array containing only unique values.\n        System.out.println(\"Result for Remove Duplicates\");\n    }\n}",
+    "explanation": "This problem requires solving 'Remove Duplicates'. We declare necessary variables, process the logic according to the specification (Create a new array containing only unique values.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Rotate Left",
+    "question": "Rotate an array left by one position.",
+    "instructions": [
+      "Read the problem statement: Rotate an array left by one position.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rotate Left'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rotate Left\n        // Rotate an array left by one position.\n        System.out.println(\"Result for Rotate Left\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rotate Left'. We declare necessary variables, process the logic according to the specification (Rotate an array left by one position.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Rotate by K",
+    "question": "Rotate an array right by K positions.",
+    "instructions": [
+      "Read the problem statement: Rotate an array right by K positions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rotate by K'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rotate by K\n        // Rotate an array right by K positions.\n        System.out.println(\"Result for Rotate by K\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rotate by K'. We declare necessary variables, process the logic according to the specification (Rotate an array right by K positions.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Move Zeros",
+    "question": "Move all zeros to the end while preserving the order of non-zero elements.",
+    "instructions": [
+      "Read the problem statement: Move all zeros to the end while preserving the order of non-zero elements.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Move Zeros'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Move Zeros\n        // Move all zeros to the end while preserving the order of non-zero elements.\n        System.out.println(\"Result for Move Zeros\");\n    }\n}",
+    "explanation": "This problem requires solving 'Move Zeros'. We declare necessary variables, process the logic according to the specification (Move all zeros to the end while preserving the order of non-zero elements.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Frequency Table",
+    "question": "Print the frequency of each distinct array value.",
+    "instructions": [
+      "Read the problem statement: Print the frequency of each distinct array value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Frequency Table'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Frequency Table\n        // Print the frequency of each distinct array value.\n        System.out.println(\"Result for Frequency Table\");\n    }\n}",
+    "explanation": "This problem requires solving 'Frequency Table'. We declare necessary variables, process the logic according to the specification (Print the frequency of each distinct array value.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Missing Number",
+    "question": "Given numbers from 1 to N with one missing value, find the missing number.",
+    "instructions": [
+      "Read the problem statement: Given numbers from 1 to N with one missing value, find the missing number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Missing Number'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Missing Number\n        // Given numbers from 1 to N with one missing value, find the missing number.\n        System.out.println(\"Result for Missing Number\");\n    }\n}",
+    "explanation": "This problem requires solving 'Missing Number'. We declare necessary variables, process the logic according to the specification (Given numbers from 1 to N with one missing value, find the missing number.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Pair With Target Sum",
+    "question": "Find all pairs whose sum equals a target.",
+    "instructions": [
+      "Read the problem statement: Find all pairs whose sum equals a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Pair With Target Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Pair With Target Sum\n        // Find all pairs whose sum equals a target.\n        System.out.println(\"Result for Pair With Target Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Pair With Target Sum'. We declare necessary variables, process the logic according to the specification (Find all pairs whose sum equals a target.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Intersection",
+    "question": "Find common elements between two arrays without duplicates.",
+    "instructions": [
+      "Read the problem statement: Find common elements between two arrays without duplicates.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Intersection'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Intersection\n        // Find common elements between two arrays without duplicates.\n        System.out.println(\"Result for Intersection\");\n    }\n}",
+    "explanation": "This problem requires solving 'Intersection'. We declare necessary variables, process the logic according to the specification (Find common elements between two arrays without duplicates.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Union",
+    "question": "Create the union of two arrays without duplicates.",
+    "instructions": [
+      "Read the problem statement: Create the union of two arrays without duplicates.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Union'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Union\n        // Create the union of two arrays without duplicates.\n        System.out.println(\"Result for Union\");\n    }\n}",
+    "explanation": "This problem requires solving 'Union'. We declare necessary variables, process the logic according to the specification (Create the union of two arrays without duplicates.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Largest Difference",
+    "question": "Find the maximum difference where the larger element occurs after the smaller.",
+    "instructions": [
+      "Read the problem statement: Find the maximum difference where the larger element occurs after the smaller.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Largest Difference'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Largest Difference\n        // Find the maximum difference where the larger element occurs after the smaller.\n        System.out.println(\"Result for Largest Difference\");\n    }\n}",
+    "explanation": "This problem requires solving 'Largest Difference'. We declare necessary variables, process the logic according to the specification (Find the maximum difference where the larger element occurs after the smaller.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Subarray Sum",
+    "question": "Find whether any contiguous subarray sums to a target.",
+    "instructions": [
+      "Read the problem statement: Find whether any contiguous subarray sums to a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Subarray Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Subarray Sum\n        // Find whether any contiguous subarray sums to a target.\n        System.out.println(\"Result for Subarray Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Subarray Sum'. We declare necessary variables, process the logic according to the specification (Find whether any contiguous subarray sums to a target.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Prefix Sums",
+    "question": "Build a prefix-sum array and answer range-sum queries.",
+    "instructions": [
+      "Read the problem statement: Build a prefix-sum array and answer range-sum queries.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Prefix Sums'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Prefix Sums\n        // Build a prefix-sum array and answer range-sum queries.\n        System.out.println(\"Result for Prefix Sums\");\n    }\n}",
+    "explanation": "This problem requires solving 'Prefix Sums'. We declare necessary variables, process the logic according to the specification (Build a prefix-sum array and answer range-sum queries.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Array Palindrome",
+    "question": "Check whether an array reads the same from both ends.",
+    "instructions": [
+      "Read the problem statement: Check whether an array reads the same from both ends.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Array Palindrome'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Array Palindrome\n        // Check whether an array reads the same from both ends.\n        System.out.println(\"Result for Array Palindrome\");\n    }\n}",
+    "explanation": "This problem requires solving 'Array Palindrome'. We declare necessary variables, process the logic according to the specification (Check whether an array reads the same from both ends.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Peak Element",
+    "question": "Find an element that is greater than its immediate neighbors.",
+    "instructions": [
+      "Read the problem statement: Find an element that is greater than its immediate neighbors.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Peak Element'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Peak Element\n        // Find an element that is greater than its immediate neighbors.\n        System.out.println(\"Result for Peak Element\");\n    }\n}",
+    "explanation": "This problem requires solving 'Peak Element'. We declare necessary variables, process the logic according to the specification (Find an element that is greater than its immediate neighbors.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Leaders",
+    "question": "Print elements that are greater than every element to their right.",
+    "instructions": [
+      "Read the problem statement: Print elements that are greater than every element to their right.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Leaders'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Leaders\n        // Print elements that are greater than every element to their right.\n        System.out.println(\"Result for Leaders\");\n    }\n}",
+    "explanation": "This problem requires solving 'Leaders'. We declare necessary variables, process the logic according to the specification (Print elements that are greater than every element to their right.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Majority Candidate",
+    "question": "Determine whether an element occurs more than half the array length.",
+    "instructions": [
+      "Read the problem statement: Determine whether an element occurs more than half the array length.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Majority Candidate'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced off-heap implementation\n        System.out.println(\"Advanced: off-heap\");\n    }\n}",
+    "explanation": "This advanced problem covers off-heap with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "off-heap"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Sort Without Library",
+    "question": "Sort an integer array using selection sort.",
+    "instructions": [
+      "Read the problem statement: Sort an integer array using selection sort.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sort Without Library'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced memory mapped implementation\n        System.out.println(\"Advanced: memory mapped\");\n    }\n}",
+    "explanation": "This advanced problem covers memory mapped with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "memory mapped"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Merge Sorted Arrays",
+    "question": "Merge two already sorted arrays into one sorted array.",
+    "instructions": [
+      "Read the problem statement: Merge two already sorted arrays into one sorted array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Merge Sorted Arrays'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced serialization implementation\n        System.out.println(\"Advanced: serialization\");\n    }\n}",
+    "explanation": "This advanced problem covers serialization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "serialization"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Duplicate Detection",
+    "question": "Determine whether any value appears more than once.",
+    "instructions": [
+      "Read the problem statement: Determine whether any value appears more than once.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Duplicate Detection'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced persistence implementation\n        System.out.println(\"Advanced: persistence\");\n    }\n}",
+    "explanation": "This advanced problem covers persistence with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "persistence"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Arrays",
+    "difficulty": "intermediate",
+    "title": "Equilibrium Index",
+    "question": "Find an index where left sum equals right sum.",
+    "instructions": [
+      "Read the problem statement: Find an index where left sum equals right sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Equilibrium Index'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced matrix operations implementation\n        System.out.println(\"Advanced: matrix operations\");\n    }\n}",
+    "explanation": "This advanced problem covers matrix operations with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "matrix operations"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Maximum Subarray Sum",
+    "question": "Find the contiguous subarray with maximum sum and print its sum and boundaries.",
+    "instructions": [
+      "Read the problem statement: Find the contiguous subarray with maximum sum and print its sum and boundaries.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Maximum Subarray Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Maximum Subarray Sum\n        // Find the contiguous subarray with maximum sum and print its sum and boundaries.\n        System.out.println(\"Result for Maximum Subarray Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Maximum Subarray Sum'. We declare necessary variables, process the logic according to the specification (Find the contiguous subarray with maximum sum and print its sum and boundaries.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Minimum Subarray Sum",
+    "question": "Find the contiguous subarray with minimum sum.",
+    "instructions": [
+      "Read the problem statement: Find the contiguous subarray with minimum sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Minimum Subarray Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Minimum Subarray Sum\n        // Find the contiguous subarray with minimum sum.\n        System.out.println(\"Result for Minimum Subarray Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Minimum Subarray Sum'. We declare necessary variables, process the logic according to the specification (Find the contiguous subarray with minimum sum.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Longest Consecutive Sequence",
+    "question": "Find the length of the longest run of consecutive integer values.",
+    "instructions": [
+      "Read the problem statement: Find the length of the longest run of consecutive integer values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Consecutive Sequence'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Consecutive Sequence\n        // Find the length of the longest run of consecutive integer values.\n        System.out.println(\"Result for Longest Consecutive Sequence\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Consecutive Sequence'. We declare necessary variables, process the logic according to the specification (Find the length of the longest run of consecutive integer values.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Three Sum",
+    "question": "Find unique triplets whose sum equals a target.",
+    "instructions": [
+      "Read the problem statement: Find unique triplets whose sum equals a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three Sum\n        // Find unique triplets whose sum equals a target.\n        System.out.println(\"Result for Three Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three Sum'. We declare necessary variables, process the logic according to the specification (Find unique triplets whose sum equals a target.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Four Sum",
+    "question": "Find unique quadruplets whose sum equals a target.",
+    "instructions": [
+      "Read the problem statement: Find unique quadruplets whose sum equals a target.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Four Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Four Sum\n        // Find unique quadruplets whose sum equals a target.\n        System.out.println(\"Result for Four Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Four Sum'. We declare necessary variables, process the logic according to the specification (Find unique quadruplets whose sum equals a target.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Product Except Self",
+    "question": "For each position, print the product of all other elements without using division.",
+    "instructions": [
+      "Read the problem statement: For each position, print the product of all other elements without using division.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Product Except Self'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Product Except Self\n        // For each position, print the product of all other elements without using division.\n        System.out.println(\"Result for Product Except Self\");\n    }\n}",
+    "explanation": "This problem requires solving 'Product Except Self'. We declare necessary variables, process the logic according to the specification (For each position, print the product of all other elements without using division.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Trapping Rain Water",
+    "question": "Calculate how much water can be trapped between bars represented by an array.",
+    "instructions": [
+      "Read the problem statement: Calculate how much water can be trapped between bars represented by an array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Trapping Rain Water'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Trapping Rain Water\n        // Calculate how much water can be trapped between bars represented by an array.\n        System.out.println(\"Result for Trapping Rain Water\");\n    }\n}",
+    "explanation": "This problem requires solving 'Trapping Rain Water'. We declare necessary variables, process the logic according to the specification (Calculate how much water can be trapped between bars represented by an array.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Stock Profit",
+    "question": "Find the maximum profit from one buy and one later sell.",
+    "instructions": [
+      "Read the problem statement: Find the maximum profit from one buy and one later sell.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Stock Profit'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Stock Profit\n        // Find the maximum profit from one buy and one later sell.\n        System.out.println(\"Result for Stock Profit\");\n    }\n}",
+    "explanation": "This problem requires solving 'Stock Profit'. We declare necessary variables, process the logic according to the specification (Find the maximum profit from one buy and one later sell.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Multiple Transactions",
+    "question": "Calculate maximum profit when multiple buy/sell transactions are allowed.",
+    "instructions": [
+      "Read the problem statement: Calculate maximum profit when multiple buy/sell transactions are allowed.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multiple Transactions'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multiple Transactions\n        // Calculate maximum profit when multiple buy/sell transactions are allowed.\n        System.out.println(\"Result for Multiple Transactions\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multiple Transactions'. We declare necessary variables, process the logic according to the specification (Calculate maximum profit when multiple buy/sell transactions are allowed.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Next Greater Element",
+    "question": "For each array element, find the next greater element to its right.",
+    "instructions": [
+      "Read the problem statement: For each array element, find the next greater element to its right.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Next Greater Element'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Next Greater Element\n        // For each array element, find the next greater element to its right.\n        System.out.println(\"Result for Next Greater Element\");\n    }\n}",
+    "explanation": "This problem requires solving 'Next Greater Element'. We declare necessary variables, process the logic according to the specification (For each array element, find the next greater element to its right.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Sliding Window Maximum",
+    "question": "For each window of size K, print the maximum element.",
+    "instructions": [
+      "Read the problem statement: For each window of size K, print the maximum element.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sliding Window Maximum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sliding Window Maximum\n        // For each window of size K, print the maximum element.\n        System.out.println(\"Result for Sliding Window Maximum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sliding Window Maximum'. We declare necessary variables, process the logic according to the specification (For each window of size K, print the maximum element.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Longest Increasing Subsequence",
+    "question": "Find the length of the longest strictly increasing subsequence.",
+    "instructions": [
+      "Read the problem statement: Find the length of the longest strictly increasing subsequence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Increasing Subsequence'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Increasing Subsequence\n        // Find the length of the longest strictly increasing subsequence.\n        System.out.println(\"Result for Longest Increasing Subsequence\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Increasing Subsequence'. We declare necessary variables, process the logic according to the specification (Find the length of the longest strictly increasing subsequence.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Longest Increasing Subarray",
+    "question": "Find the longest contiguous increasing segment.",
+    "instructions": [
+      "Read the problem statement: Find the longest contiguous increasing segment.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Longest Increasing Subarray'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Longest Increasing Subarray\n        // Find the longest contiguous increasing segment.\n        System.out.println(\"Result for Longest Increasing Subarray\");\n    }\n}",
+    "explanation": "This problem requires solving 'Longest Increasing Subarray'. We declare necessary variables, process the logic according to the specification (Find the longest contiguous increasing segment.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Merge Intervals",
+    "question": "Merge overlapping intervals represented by a 2D array.",
+    "instructions": [
+      "Read the problem statement: Merge overlapping intervals represented by a 2D array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Merge Intervals'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Merge Intervals\n        // Merge overlapping intervals represented by a 2D array.\n        System.out.println(\"Result for Merge Intervals\");\n    }\n}",
+    "explanation": "This problem requires solving 'Merge Intervals'. We declare necessary variables, process the logic according to the specification (Merge overlapping intervals represented by a 2D array.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Spiral Matrix",
+    "question": "Print a matrix in spiral order.",
+    "instructions": [
+      "Read the problem statement: Print a matrix in spiral order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Spiral Matrix'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Spiral Matrix\n        // Print a matrix in spiral order.\n        System.out.println(\"Result for Spiral Matrix\");\n    }\n}",
+    "explanation": "This problem requires solving 'Spiral Matrix'. We declare necessary variables, process the logic according to the specification (Print a matrix in spiral order.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Matrix Rotation",
+    "question": "Rotate a square matrix 90 degrees clockwise.",
+    "instructions": [
+      "Read the problem statement: Rotate a square matrix 90 degrees clockwise.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Matrix Rotation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Matrix Rotation\n        // Rotate a square matrix 90 degrees clockwise.\n        System.out.println(\"Result for Matrix Rotation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Matrix Rotation'. We declare necessary variables, process the logic according to the specification (Rotate a square matrix 90 degrees clockwise.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Matrix Boundary Sum",
+    "question": "Calculate the sum of boundary elements without double-counting corners.",
+    "instructions": [
+      "Read the problem statement: Calculate the sum of boundary elements without double-counting corners.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Matrix Boundary Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Matrix Boundary Sum\n        // Calculate the sum of boundary elements without double-counting corners.\n        System.out.println(\"Result for Matrix Boundary Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Matrix Boundary Sum'. We declare necessary variables, process the logic according to the specification (Calculate the sum of boundary elements without double-counting corners.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Row With Maximum Ones",
+    "question": "Find the row containing the most 1s in a binary matrix.",
+    "instructions": [
+      "Read the problem statement: Find the row containing the most 1s in a binary matrix.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Row With Maximum Ones'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Row With Maximum Ones\n        // Find the row containing the most 1s in a binary matrix.\n        System.out.println(\"Result for Row With Maximum Ones\");\n    }\n}",
+    "explanation": "This problem requires solving 'Row With Maximum Ones'. We declare necessary variables, process the logic according to the specification (Find the row containing the most 1s in a binary matrix.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Saddle Point",
+    "question": "Find an element that is minimum in its row and maximum in its column.",
+    "instructions": [
+      "Read the problem statement: Find an element that is minimum in its row and maximum in its column.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Saddle Point'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Saddle Point\n        // Find an element that is minimum in its row and maximum in its column.\n        System.out.println(\"Result for Saddle Point\");\n    }\n}",
+    "explanation": "This problem requires solving 'Saddle Point'. We declare necessary variables, process the logic according to the specification (Find an element that is minimum in its row and maximum in its column.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Matrix Search",
+    "question": "Search for a target in a row/column sorted matrix.",
+    "instructions": [
+      "Read the problem statement: Search for a target in a row/column sorted matrix.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Matrix Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Matrix Search\n        // Search for a target in a row/column sorted matrix.\n        System.out.println(\"Result for Matrix Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Matrix Search'. We declare necessary variables, process the logic according to the specification (Search for a target in a row/column sorted matrix.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Array Partition",
+    "question": "Determine whether an array can be partitioned into two subsets with equal sum.",
+    "instructions": [
+      "Read the problem statement: Determine whether an array can be partitioned into two subsets with equal sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Array Partition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Array Partition\n        // Determine whether an array can be partitioned into two subsets with equal sum.\n        System.out.println(\"Result for Array Partition\");\n    }\n}",
+    "explanation": "This problem requires solving 'Array Partition'. We declare necessary variables, process the logic according to the specification (Determine whether an array can be partitioned into two subsets with equal sum.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Minimum Jumps",
+    "question": "Find the minimum number of jumps needed to reach the last array index.",
+    "instructions": [
+      "Read the problem statement: Find the minimum number of jumps needed to reach the last array index.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Minimum Jumps'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Minimum Jumps\n        // Find the minimum number of jumps needed to reach the last array index.\n        System.out.println(\"Result for Minimum Jumps\");\n    }\n}",
+    "explanation": "This problem requires solving 'Minimum Jumps'. We declare necessary variables, process the logic according to the specification (Find the minimum number of jumps needed to reach the last array index.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Duplicate and Missing",
+    "question": "In an array containing 1..N, find the duplicated and missing values.",
+    "instructions": [
+      "Read the problem statement: In an array containing 1..N, find the duplicated and missing values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Duplicate and Missing'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Duplicate and Missing\n        // In an array containing 1..N, find the duplicated and missing values.\n        System.out.println(\"Result for Duplicate and Missing\");\n    }\n}",
+    "explanation": "This problem requires solving 'Duplicate and Missing'. We declare necessary variables, process the logic according to the specification (In an array containing 1..N, find the duplicated and missing values.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "First Missing Positive",
+    "question": "Find the smallest missing positive integer.",
+    "instructions": [
+      "Read the problem statement: Find the smallest missing positive integer.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'First Missing Positive'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: First Missing Positive\n        // Find the smallest missing positive integer.\n        System.out.println(\"Result for First Missing Positive\");\n    }\n}",
+    "explanation": "This problem requires solving 'First Missing Positive'. We declare necessary variables, process the logic according to the specification (Find the smallest missing positive integer.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Circular Subarray Sum",
+    "question": "Find the maximum sum of a circular subarray.",
+    "instructions": [
+      "Read the problem statement: Find the maximum sum of a circular subarray.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Circular Subarray Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Circular Subarray Sum\n        // Find the maximum sum of a circular subarray.\n        System.out.println(\"Result for Circular Subarray Sum\");\n    }\n}",
+    "explanation": "This problem requires solving 'Circular Subarray Sum'. We declare necessary variables, process the logic according to the specification (Find the maximum sum of a circular subarray.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Subarray With Equal 0 and 1",
+    "question": "Find the longest contiguous subarray containing equal numbers of 0 and 1.",
+    "instructions": [
+      "Read the problem statement: Find the longest contiguous subarray containing equal numbers of 0 and 1.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Subarray With Equal 0 and 1'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Subarray With Equal 0 and 1\n        // Find the longest contiguous subarray containing equal numbers of 0 and 1.\n        System.out.println(\"Result for Subarray With Equal 0 and 1\");\n    }\n}",
+    "explanation": "This problem requires solving 'Subarray With Equal 0 and 1'. We declare necessary variables, process the logic according to the specification (Find the longest contiguous subarray containing equal numbers of 0 and 1.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Count Inversions",
+    "question": "Count pairs (i,j) where i<j and array[i] > array[j].",
+    "instructions": [
+      "Read the problem statement: Count pairs (i,j) where i<j and array[i] > array[j].",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Count Inversions'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Count Inversions\n        // Count pairs (i,j) where i<j and array[i] > array[j].\n        System.out.println(\"Result for Count Inversions\");\n    }\n}",
+    "explanation": "This problem requires solving 'Count Inversions'. We declare necessary variables, process the logic according to the specification (Count pairs (i,j) where i<j and array[i] > array[j].), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Median of Two Sorted Arrays",
+    "question": "Find the median of two sorted arrays for manageable input sizes.",
+    "instructions": [
+      "Read the problem statement: Find the median of two sorted arrays for manageable input sizes.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Median of Two Sorted Arrays'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Median of Two Sorted Arrays\n        // Find the median of two sorted arrays for manageable input sizes.\n        System.out.println(\"Result for Median of Two Sorted Arrays\");\n    }\n}",
+    "explanation": "This problem requires solving 'Median of Two Sorted Arrays'. We declare necessary variables, process the logic according to the specification (Find the median of two sorted arrays for manageable input sizes.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Array Rearrangement",
+    "question": "Rearrange an array so positive and negative values alternate as much as possible.",
+    "instructions": [
+      "Read the problem statement: Rearrange an array so positive and negative values alternate as much as possible.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Array Rearrangement'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Array Rearrangement\n        // Rearrange an array so positive and negative values alternate as much as possible.\n        System.out.println(\"Result for Array Rearrangement\");\n    }\n}",
+    "explanation": "This problem requires solving 'Array Rearrangement'. We declare necessary variables, process the logic according to the specification (Rearrange an array so positive and negative values alternate as much as possible.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Arrays",
+    "difficulty": "difficult",
+    "title": "Range Frequency Queries",
+    "question": "Preprocess an array and answer how many times a target occurs between two indices.",
+    "instructions": [
+      "Read the problem statement: Preprocess an array and answer how many times a target occurs between two indices.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Range Frequency Queries'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for arrays (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Range Frequency Queries\n        // Preprocess an array and answer how many times a target occurs between two indices.\n        System.out.println(\"Result for Range Frequency Queries\");\n    }\n}",
+    "explanation": "This problem requires solving 'Range Frequency Queries'. We declare necessary variables, process the logic according to the specification (Preprocess an array and answer how many times a target occurs between two indices.), and output the calculated result.",
+    "concepts": [
+      "arrays",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

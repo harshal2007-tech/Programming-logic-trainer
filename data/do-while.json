@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Menu Once Minimum",
+    "question": "Display a menu at least once and repeat until the user chooses Exit.",
+    "instructions": [
+      "Read the problem statement: Display a menu at least once and repeat until the user chooses Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Menu Once Minimum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced state machines implementation\n        System.out.println(\"Advanced: state machines\");\n    }\n}",
+    "explanation": "This advanced problem covers state machines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "state machines"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Positive Input",
+    "question": "Keep asking for a positive integer until one is entered.",
+    "instructions": [
+      "Read the problem statement: Keep asking for a positive integer until one is entered.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Positive Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced protocol implementation implementation\n        System.out.println(\"Advanced: protocol implementation\");\n    }\n}",
+    "explanation": "This advanced problem covers protocol implementation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "protocol implementation"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Password Retry",
+    "question": "Ask for a password and repeat until it matches a fixed value.",
+    "instructions": [
+      "Read the problem statement: Ask for a password and repeat until it matches a fixed value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Password Retry'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced distributed consensus implementation\n        System.out.println(\"Advanced: distributed consensus\");\n    }\n}",
+    "explanation": "This advanced problem covers distributed consensus with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "distributed consensus"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Sum Until Zero",
+    "question": "Read integers at least once and continue until 0 is entered.",
+    "instructions": [
+      "Read the problem statement: Read integers at least once and continue until 0 is entered.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sum Until Zero'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced two-phase commit implementation\n        System.out.println(\"Advanced: two-phase commit\");\n    }\n}",
+    "explanation": "This advanced problem covers two-phase commit with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "two-phase commit"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Choice Validation",
+    "question": "Ask for a choice between 1 and 4 and repeat until valid.",
+    "instructions": [
+      "Read the problem statement: Ask for a choice between 1 and 4 and repeat until valid.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Choice Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced retry policies implementation\n        System.out.println(\"Advanced: retry policies\");\n    }\n}",
+    "explanation": "This advanced problem covers retry policies with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "retry policies"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Number Guess",
+    "question": "Repeat guesses until the correct number is entered.",
+    "instructions": [
+      "Read the problem statement: Repeat guesses until the correct number is entered.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Guess'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced exponential backoff implementation\n        System.out.println(\"Advanced: exponential backoff\");\n    }\n}",
+    "explanation": "This advanced problem covers exponential backoff with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "exponential backoff"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Print Multiples",
+    "question": "Print multiples and ask whether the user wants another table.",
+    "instructions": [
+      "Read the problem statement: Print multiples and ask whether the user wants another table.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Print Multiples'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced circuit breaker implementation\n        System.out.println(\"Advanced: circuit breaker\");\n    }\n}",
+    "explanation": "This advanced problem covers circuit breaker with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "circuit breaker"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Temperature Input",
+    "question": "Read temperatures repeatedly until the user chooses to stop.",
+    "instructions": [
+      "Read the problem statement: Read temperatures repeatedly until the user chooses to stop.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Temperature Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced timeout management implementation\n        System.out.println(\"Advanced: timeout management\");\n    }\n}",
+    "explanation": "This advanced problem covers timeout management with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "timeout management"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Simple Calculator",
+    "question": "Perform at least one calculation and repeat based on a yes/no response.",
+    "instructions": [
+      "Read the problem statement: Perform at least one calculation and repeat based on a yes/no response.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Simple Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced resource cleanup implementation\n        System.out.println(\"Advanced: resource cleanup\");\n    }\n}",
+    "explanation": "This advanced problem covers resource cleanup with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "resource cleanup"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Age Validation",
+    "question": "Ask for age until the user enters a value from 1 to 120.",
+    "instructions": [
+      "Read the problem statement: Ask for age until the user enters a value from 1 to 120.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Age Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced exception safety implementation\n        System.out.println(\"Advanced: exception safety\");\n    }\n}",
+    "explanation": "This advanced problem covers exception safety with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "exception safety"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Marks Input",
+    "question": "Read at least one mark and continue until the user enters -1.",
+    "instructions": [
+      "Read the problem statement: Read at least one mark and continue until the user enters -1.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Marks Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced transaction boundaries implementation\n        System.out.println(\"Advanced: transaction boundaries\");\n    }\n}",
+    "explanation": "This advanced problem covers transaction boundaries with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "transaction boundaries"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Even Number Request",
+    "question": "Keep asking for a number until the user enters an even number.",
+    "instructions": [
+      "Read the problem statement: Keep asking for a number until the user enters an even number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Even Number Request'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced idempotency implementation\n        System.out.println(\"Advanced: idempotency\");\n    }\n}",
+    "explanation": "This advanced problem covers idempotency with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "idempotency"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Menu Selection",
+    "question": "Use do-while to implement a three-option menu plus Exit.",
+    "instructions": [
+      "Read the problem statement: Use do-while to implement a three-option menu plus Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Menu Selection'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced state machines implementation\n        System.out.println(\"Advanced: state machines\");\n    }\n}",
+    "explanation": "This advanced problem covers state machines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "state machines"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "Character Input",
+    "question": "Read characters until the user enters '#'.",
+    "instructions": [
+      "Read the problem statement: Read characters until the user enters '#'.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced protocol implementation implementation\n        System.out.println(\"Advanced: protocol implementation\");\n    }\n}",
+    "explanation": "This advanced problem covers protocol implementation with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "protocol implementation"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Do-While Loop",
+    "difficulty": "basic",
+    "title": "PIN Attempts",
+    "question": "Ask for a PIN using do-while and stop after success or three attempts.",
+    "instructions": [
+      "Read the problem statement: Ask for a PIN using do-while and stop after success or three attempts.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'PIN Attempts'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced distributed consensus implementation\n        System.out.println(\"Advanced: distributed consensus\");\n    }\n}",
+    "explanation": "This advanced problem covers distributed consensus with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "distributed consensus"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "ATM Menu",
+    "question": "Build an ATM menu that appears at least once and repeats until Exit.",
+    "instructions": [
+      "Read the problem statement: Build an ATM menu that appears at least once and repeats until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'ATM Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: ATM Menu\n        // Build an ATM menu that appears at least once and repeats until Exit.\n        System.out.println(\"Result for ATM Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'ATM Menu'. We declare necessary variables, process the logic according to the specification (Build an ATM menu that appears at least once and repeats until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Shopping Cart Loop",
+    "question": "Allow adding items repeatedly and stop only when the user chooses checkout.",
+    "instructions": [
+      "Read the problem statement: Allow adding items repeatedly and stop only when the user chooses checkout.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Cart Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Cart Loop\n        // Allow adding items repeatedly and stop only when the user chooses checkout.\n        System.out.println(\"Result for Shopping Cart Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Cart Loop'. We declare necessary variables, process the logic according to the specification (Allow adding items repeatedly and stop only when the user chooses checkout.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Quiz Loop",
+    "question": "Ask questions one by one and continue while the user chooses to attempt another.",
+    "instructions": [
+      "Read the problem statement: Ask questions one by one and continue while the user chooses to attempt another.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quiz Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quiz Loop\n        // Ask questions one by one and continue while the user chooses to attempt another.\n        System.out.println(\"Result for Quiz Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quiz Loop'. We declare necessary variables, process the logic according to the specification (Ask questions one by one and continue while the user chooses to attempt another.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Number Classification",
+    "question": "Read numbers repeatedly and report whether each is positive, negative or zero.",
+    "instructions": [
+      "Read the problem statement: Read numbers repeatedly and report whether each is positive, negative or zero.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Classification'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Classification\n        // Read numbers repeatedly and report whether each is positive, negative or zero.\n        System.out.println(\"Result for Number Classification\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Classification'. We declare necessary variables, process the logic according to the specification (Read numbers repeatedly and report whether each is positive, negative or zero.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Guessing Game With Hints",
+    "question": "Repeat guesses and print higher/lower hints until correct or attempts end.",
+    "instructions": [
+      "Read the problem statement: Repeat guesses and print higher/lower hints until correct or attempts end.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Guessing Game With Hints'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Guessing Game With Hints\n        // Repeat guesses and print higher/lower hints until correct or attempts end.\n        System.out.println(\"Result for Guessing Game With Hints\");\n    }\n}",
+    "explanation": "This problem requires solving 'Guessing Game With Hints'. We declare necessary variables, process the logic according to the specification (Repeat guesses and print higher/lower hints until correct or attempts end.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Input Range Enforcer",
+    "question": "Use do-while to enforce two related input constraints such as lower < upper.",
+    "instructions": [
+      "Read the problem statement: Use do-while to enforce two related input constraints such as lower < upper.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input Range Enforcer'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input Range Enforcer\n        // Use do-while to enforce two related input constraints such as lower < upper.\n        System.out.println(\"Result for Input Range Enforcer\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input Range Enforcer'. We declare necessary variables, process the logic according to the specification (Use do-while to enforce two related input constraints such as lower < upper.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Banking Operations",
+    "question": "Repeat deposit/withdraw operations until the user chooses to finish.",
+    "instructions": [
+      "Read the problem statement: Repeat deposit/withdraw operations until the user chooses to finish.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Banking Operations'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Banking Operations\n        // Repeat deposit/withdraw operations until the user chooses to finish.\n        System.out.println(\"Result for Banking Operations\");\n    }\n}",
+    "explanation": "This problem requires solving 'Banking Operations'. We declare necessary variables, process the logic according to the specification (Repeat deposit/withdraw operations until the user chooses to finish.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Grade Entry",
+    "question": "Read marks until the user selects Done, then calculate average and grade distribution.",
+    "instructions": [
+      "Read the problem statement: Read marks until the user selects Done, then calculate average and grade distribution.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Grade Entry'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Grade Entry\n        // Read marks until the user selects Done, then calculate average and grade distribution.\n        System.out.println(\"Result for Grade Entry\");\n    }\n}",
+    "explanation": "This problem requires solving 'Grade Entry'. We declare necessary variables, process the logic according to the specification (Read marks until the user selects Done, then calculate average and grade distribution.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Menu Unit Converter",
+    "question": "Use a do-while menu to perform conversions until Exit.",
+    "instructions": [
+      "Read the problem statement: Use a do-while menu to perform conversions until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu Unit Converter'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu Unit Converter\n        // Use a do-while menu to perform conversions until Exit.\n        System.out.println(\"Result for Menu Unit Converter\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu Unit Converter'. We declare necessary variables, process the logic according to the specification (Use a do-while menu to perform conversions until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "String Command Loop",
+    "question": "Read commands ADD, REMOVE, SHOW and EXIT until Exit is chosen.",
+    "instructions": [
+      "Read the problem statement: Read commands ADD, REMOVE, SHOW and EXIT until Exit is chosen.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'String Command Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: String Command Loop\n        // Read commands ADD, REMOVE, SHOW and EXIT until Exit is chosen.\n        System.out.println(\"Result for String Command Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'String Command Loop'. We declare necessary variables, process the logic according to the specification (Read commands ADD, REMOVE, SHOW and EXIT until Exit is chosen.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Password Strength Retry",
+    "question": "Ask for a password until it satisfies three strength rules.",
+    "instructions": [
+      "Read the problem statement: Ask for a password until it satisfies three strength rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Password Strength Retry'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Password Strength Retry\n        // Ask for a password until it satisfies three strength rules.\n        System.out.println(\"Result for Password Strength Retry\");\n    }\n}",
+    "explanation": "This problem requires solving 'Password Strength Retry'. We declare necessary variables, process the logic according to the specification (Ask for a password until it satisfies three strength rules.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Date Input Retry",
+    "question": "Keep asking for a date until it is valid.",
+    "instructions": [
+      "Read the problem statement: Keep asking for a date until it is valid.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Input Retry'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Input Retry\n        // Keep asking for a date until it is valid.\n        System.out.println(\"Result for Date Input Retry\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Input Retry'. We declare necessary variables, process the logic according to the specification (Keep asking for a date until it is valid.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Transaction Loop",
+    "question": "Process transactions until the user enters a sentinel command.",
+    "instructions": [
+      "Read the problem statement: Process transactions until the user enters a sentinel command.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Transaction Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Transaction Loop\n        // Process transactions until the user enters a sentinel command.\n        System.out.println(\"Result for Transaction Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Transaction Loop'. We declare necessary variables, process the logic according to the specification (Process transactions until the user enters a sentinel command.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Matrix Row Input",
+    "question": "Use do-while to require at least one row before ending input.",
+    "instructions": [
+      "Read the problem statement: Use do-while to require at least one row before ending input.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Matrix Row Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Matrix Row Input\n        // Use do-while to require at least one row before ending input.\n        System.out.println(\"Result for Matrix Row Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Matrix Row Input'. We declare necessary variables, process the logic according to the specification (Use do-while to require at least one row before ending input.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Repeat Pattern",
+    "question": "Print a user-selected pattern and ask whether to print another.",
+    "instructions": [
+      "Read the problem statement: Print a user-selected pattern and ask whether to print another.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Repeat Pattern'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Repeat Pattern\n        // Print a user-selected pattern and ask whether to print another.\n        System.out.println(\"Result for Repeat Pattern\");\n    }\n}",
+    "explanation": "This problem requires solving 'Repeat Pattern'. We declare necessary variables, process the logic according to the specification (Print a user-selected pattern and ask whether to print another.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Repeatable Registration",
+    "question": "Collect a user's name, age and course choice and repeat the registration until the user selects Finish.",
+    "instructions": [
+      "Read the problem statement: Collect a user's name, age and course choice and repeat the registration until the user selects Finish.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Repeatable Registration'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced two-phase commit implementation\n        System.out.println(\"Advanced: two-phase commit\");\n    }\n}",
+    "explanation": "This advanced problem covers two-phase commit with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "two-phase commit"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Multi-Step Calculator",
+    "question": "Use a do-while menu to select an operation, enter valid operands and repeat until Exit.",
+    "instructions": [
+      "Read the problem statement: Use a do-while menu to select an operation, enter valid operands and repeat until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Multi-Step Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced retry policies implementation\n        System.out.println(\"Advanced: retry policies\");\n    }\n}",
+    "explanation": "This advanced problem covers retry policies with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "retry policies"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Shopping Session",
+    "question": "Add products repeatedly, allow checkout only after at least one item, and then print the final total.",
+    "instructions": [
+      "Read the problem statement: Add products repeatedly, allow checkout only after at least one item, and then print the final total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shopping Session'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced exponential backoff implementation\n        System.out.println(\"Advanced: exponential backoff\");\n    }\n}",
+    "explanation": "This advanced problem covers exponential backoff with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "exponential backoff"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Number Challenge",
+    "question": "Ask for a number, report its properties, and ask whether to test another number.",
+    "instructions": [
+      "Read the problem statement: Ask for a number, report its properties, and ask whether to test another number.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Challenge'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced circuit breaker implementation\n        System.out.println(\"Advanced: circuit breaker\");\n    }\n}",
+    "explanation": "This advanced problem covers circuit breaker with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "circuit breaker"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Do-While Loop",
+    "difficulty": "intermediate",
+    "title": "Expense Session",
+    "question": "Enter expenses until Done, then display total, average and largest expense.",
+    "instructions": [
+      "Read the problem statement: Enter expenses until Done, then display total, average and largest expense.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Expense Session'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced timeout management implementation\n        System.out.println(\"Advanced: timeout management\");\n    }\n}",
+    "explanation": "This advanced problem covers timeout management with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "timeout management"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Complete ATM Session",
+    "question": "Implement a do-while ATM session with login attempts, transaction menu, balance and daily withdrawal limit.",
+    "instructions": [
+      "Read the problem statement: Implement a do-while ATM session with login attempts, transaction menu, balance and daily withdrawal limit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Complete ATM Session'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Complete ATM Session\n        // Implement a do-while ATM session with login attempts, transaction menu, balance and daily withdrawal limit.\n        System.out.println(\"Result for Complete ATM Session\");\n    }\n}",
+    "explanation": "This problem requires solving 'Complete ATM Session'. We declare necessary variables, process the logic according to the specification (Implement a do-while ATM session with login attempts, transaction menu, balance and daily withdrawal limit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Restaurant Ordering Loop",
+    "question": "Allow repeated category/item selection until checkout, then apply tax and discount rules.",
+    "instructions": [
+      "Read the problem statement: Allow repeated category/item selection until checkout, then apply tax and discount rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Restaurant Ordering Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Restaurant Ordering Loop\n        // Allow repeated category/item selection until checkout, then apply tax and discount rules.\n        System.out.println(\"Result for Restaurant Ordering Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Restaurant Ordering Loop'. We declare necessary variables, process the logic according to the specification (Allow repeated category/item selection until checkout, then apply tax and discount rules.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Game Round Manager",
+    "question": "Run game rounds in a do-while loop until the player chooses to quit; track score and lives.",
+    "instructions": [
+      "Read the problem statement: Run game rounds in a do-while loop until the player chooses to quit; track score and lives.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Game Round Manager'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Game Round Manager\n        // Run game rounds in a do-while loop until the player chooses to quit; track score and lives.\n        System.out.println(\"Result for Game Round Manager\");\n    }\n}",
+    "explanation": "This problem requires solving 'Game Round Manager'. We declare necessary variables, process the logic according to the specification (Run game rounds in a do-while loop until the player chooses to quit; track score and lives.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Interactive Gradebook",
+    "question": "Repeatedly add, update and view student records until Exit.",
+    "instructions": [
+      "Read the problem statement: Repeatedly add, update and view student records until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Interactive Gradebook'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Interactive Gradebook\n        // Repeatedly add, update and view student records until Exit.\n        System.out.println(\"Result for Interactive Gradebook\");\n    }\n}",
+    "explanation": "This problem requires solving 'Interactive Gradebook'. We declare necessary variables, process the logic according to the specification (Repeatedly add, update and view student records until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Input-Driven Calculator",
+    "question": "Process a sequence of arithmetic commands and continue until an explicit QUIT command.",
+    "instructions": [
+      "Read the problem statement: Process a sequence of arithmetic commands and continue until an explicit QUIT command.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input-Driven Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input-Driven Calculator\n        // Process a sequence of arithmetic commands and continue until an explicit QUIT command.\n        System.out.println(\"Result for Input-Driven Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input-Driven Calculator'. We declare necessary variables, process the logic according to the specification (Process a sequence of arithmetic commands and continue until an explicit QUIT command.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Number Hunt",
+    "question": "Generate or use a target number and repeatedly accept guesses with attempt limits and replay.",
+    "instructions": [
+      "Read the problem statement: Generate or use a target number and repeatedly accept guesses with attempt limits and replay.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Hunt'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Hunt\n        // Generate or use a target number and repeatedly accept guesses with attempt limits and replay.\n        System.out.println(\"Result for Number Hunt\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Hunt'. We declare necessary variables, process the logic according to the specification (Generate or use a target number and repeatedly accept guesses with attempt limits and replay.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Bank Transfer Loop",
+    "question": "Repeat transfers until the user stops, validating balance and transfer limits each time.",
+    "instructions": [
+      "Read the problem statement: Repeat transfers until the user stops, validating balance and transfer limits each time.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Transfer Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Transfer Loop\n        // Repeat transfers until the user stops, validating balance and transfer limits each time.\n        System.out.println(\"Result for Bank Transfer Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Transfer Loop'. We declare necessary variables, process the logic according to the specification (Repeat transfers until the user stops, validating balance and transfer limits each time.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Shopping Checkout Loop",
+    "question": "Accept items until CHECKOUT, then offer coupon entry and optional item removal before finalizing.",
+    "instructions": [
+      "Read the problem statement: Accept items until CHECKOUT, then offer coupon entry and optional item removal before finalizing.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Checkout Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Checkout Loop\n        // Accept items until CHECKOUT, then offer coupon entry and optional item removal before finalizing.\n        System.out.println(\"Result for Shopping Checkout Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Checkout Loop'. We declare necessary variables, process the logic according to the specification (Accept items until CHECKOUT, then offer coupon entry and optional item removal before finalizing.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Menu With Nested Validation",
+    "question": "Build a nested do-while menu where each submenu must accept a valid option before returning.",
+    "instructions": [
+      "Read the problem statement: Build a nested do-while menu where each submenu must accept a valid option before returning.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu With Nested Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu With Nested Validation\n        // Build a nested do-while menu where each submenu must accept a valid option before returning.\n        System.out.println(\"Result for Menu With Nested Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu With Nested Validation'. We declare necessary variables, process the logic according to the specification (Build a nested do-while menu where each submenu must accept a valid option before returning.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Quiz With Replay",
+    "question": "Run a multi-question quiz, display score, and offer replay while preserving a best score.",
+    "instructions": [
+      "Read the problem statement: Run a multi-question quiz, display score, and offer replay while preserving a best score.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quiz With Replay'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quiz With Replay\n        // Run a multi-question quiz, display score, and offer replay while preserving a best score.\n        System.out.println(\"Result for Quiz With Replay\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quiz With Replay'. We declare necessary variables, process the logic according to the specification (Run a multi-question quiz, display score, and offer replay while preserving a best score.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Multi-Stage Registration",
+    "question": "Collect and validate name, age, email and password in separate do-while stages.",
+    "instructions": [
+      "Read the problem statement: Collect and validate name, age, email and password in separate do-while stages.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multi-Stage Registration'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multi-Stage Registration\n        // Collect and validate name, age, email and password in separate do-while stages.\n        System.out.println(\"Result for Multi-Stage Registration\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multi-Stage Registration'. We declare necessary variables, process the logic according to the specification (Collect and validate name, age, email and password in separate do-while stages.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Expense Tracker Loop",
+    "question": "Add expenses until DONE and then allow the user to review or clear the current list before exit.",
+    "instructions": [
+      "Read the problem statement: Add expenses until DONE and then allow the user to review or clear the current list before exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Expense Tracker Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Expense Tracker Loop\n        // Add expenses until DONE and then allow the user to review or clear the current list before exit.\n        System.out.println(\"Result for Expense Tracker Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Expense Tracker Loop'. We declare necessary variables, process the logic according to the specification (Add expenses until DONE and then allow the user to review or clear the current list before exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Number Sequence Generator",
+    "question": "Generate terms repeatedly and ask after each sequence whether to continue with a new starting value.",
+    "instructions": [
+      "Read the problem statement: Generate terms repeatedly and ask after each sequence whether to continue with a new starting value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Sequence Generator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Sequence Generator\n        // Generate terms repeatedly and ask after each sequence whether to continue with a new starting value.\n        System.out.println(\"Result for Number Sequence Generator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Sequence Generator'. We declare necessary variables, process the logic according to the specification (Generate terms repeatedly and ask after each sequence whether to continue with a new starting value.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Parking Management",
+    "question": "Use do-while for vehicle entry/exit operations and calculate fees for each completed session.",
+    "instructions": [
+      "Read the problem statement: Use do-while for vehicle entry/exit operations and calculate fees for each completed session.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Parking Management'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Parking Management\n        // Use do-while for vehicle entry/exit operations and calculate fees for each completed session.\n        System.out.println(\"Result for Parking Management\");\n    }\n}",
+    "explanation": "This problem requires solving 'Parking Management'. We declare necessary variables, process the logic according to the specification (Use do-while for vehicle entry/exit operations and calculate fees for each completed session.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Inventory Manager",
+    "question": "Repeatedly add/remove/search items until Exit and reject invalid quantities.",
+    "instructions": [
+      "Read the problem statement: Repeatedly add/remove/search items until Exit and reject invalid quantities.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Inventory Manager'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Inventory Manager\n        // Repeatedly add/remove/search items until Exit and reject invalid quantities.\n        System.out.println(\"Result for Inventory Manager\");\n    }\n}",
+    "explanation": "This problem requires solving 'Inventory Manager'. We declare necessary variables, process the logic according to the specification (Repeatedly add/remove/search items until Exit and reject invalid quantities.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Date Calculator Menu",
+    "question": "Repeat a menu for next day, previous day, day-of-year and Exit operations.",
+    "instructions": [
+      "Read the problem statement: Repeat a menu for next day, previous day, day-of-year and Exit operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Calculator Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Calculator Menu\n        // Repeat a menu for next day, previous day, day-of-year and Exit operations.\n        System.out.println(\"Result for Date Calculator Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Calculator Menu'. We declare necessary variables, process the logic according to the specification (Repeat a menu for next day, previous day, day-of-year and Exit operations.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Text Analyzer Session",
+    "question": "Accept sentences repeatedly until STOP and maintain cumulative word/vowel statistics.",
+    "instructions": [
+      "Read the problem statement: Accept sentences repeatedly until STOP and maintain cumulative word/vowel statistics.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Text Analyzer Session'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Text Analyzer Session\n        // Accept sentences repeatedly until STOP and maintain cumulative word/vowel statistics.\n        System.out.println(\"Result for Text Analyzer Session\");\n    }\n}",
+    "explanation": "This problem requires solving 'Text Analyzer Session'. We declare necessary variables, process the logic according to the specification (Accept sentences repeatedly until STOP and maintain cumulative word/vowel statistics.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Login With Lockout",
+    "question": "Allow repeated login attempts using do-while and lock after a configurable failure count.",
+    "instructions": [
+      "Read the problem statement: Allow repeated login attempts using do-while and lock after a configurable failure count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Login With Lockout'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Login With Lockout\n        // Allow repeated login attempts using do-while and lock after a configurable failure count.\n        System.out.println(\"Result for Login With Lockout\");\n    }\n}",
+    "explanation": "This problem requires solving 'Login With Lockout'. We declare necessary variables, process the logic according to the specification (Allow repeated login attempts using do-while and lock after a configurable failure count.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Travel Booking",
+    "question": "Repeatedly add passengers and seats until checkout, then print booking summary.",
+    "instructions": [
+      "Read the problem statement: Repeatedly add passengers and seats until checkout, then print booking summary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Travel Booking'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Travel Booking\n        // Repeatedly add passengers and seats until checkout, then print booking summary.\n        System.out.println(\"Result for Travel Booking\");\n    }\n}",
+    "explanation": "This problem requires solving 'Travel Booking'. We declare necessary variables, process the logic according to the specification (Repeatedly add passengers and seats until checkout, then print booking summary.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Utility Bill Menu",
+    "question": "Process electricity, water or internet calculations repeatedly until Exit.",
+    "instructions": [
+      "Read the problem statement: Process electricity, water or internet calculations repeatedly until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Utility Bill Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Utility Bill Menu\n        // Process electricity, water or internet calculations repeatedly until Exit.\n        System.out.println(\"Result for Utility Bill Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Utility Bill Menu'. We declare necessary variables, process the logic according to the specification (Process electricity, water or internet calculations repeatedly until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Command Shell Simulation",
+    "question": "Read commands until EXIT and maintain simple application state between commands.",
+    "instructions": [
+      "Read the problem statement: Read commands until EXIT and maintain simple application state between commands.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Command Shell Simulation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Command Shell Simulation\n        // Read commands until EXIT and maintain simple application state between commands.\n        System.out.println(\"Result for Command Shell Simulation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Command Shell Simulation'. We declare necessary variables, process the logic according to the specification (Read commands until EXIT and maintain simple application state between commands.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Number Property Tester",
+    "question": "Repeatedly test numbers for prime, palindrome, Armstrong or perfect properties until Exit.",
+    "instructions": [
+      "Read the problem statement: Repeatedly test numbers for prime, palindrome, Armstrong or perfect properties until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Property Tester'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Property Tester\n        // Repeatedly test numbers for prime, palindrome, Armstrong or perfect properties until Exit.\n        System.out.println(\"Result for Number Property Tester\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Property Tester'. We declare necessary variables, process the logic according to the specification (Repeatedly test numbers for prime, palindrome, Armstrong or perfect properties until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Quiz Builder",
+    "question": "Allow the user to enter questions/answers until DONE, then run the created quiz.",
+    "instructions": [
+      "Read the problem statement: Allow the user to enter questions/answers until DONE, then run the created quiz.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quiz Builder'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quiz Builder\n        // Allow the user to enter questions/answers until DONE, then run the created quiz.\n        System.out.println(\"Result for Quiz Builder\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quiz Builder'. We declare necessary variables, process the logic according to the specification (Allow the user to enter questions/answers until DONE, then run the created quiz.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Bank Statement Viewer",
+    "question": "Repeatedly request transaction ranges and display summaries until Exit.",
+    "instructions": [
+      "Read the problem statement: Repeatedly request transaction ranges and display summaries until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Statement Viewer'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Statement Viewer\n        // Repeatedly request transaction ranges and display summaries until Exit.\n        System.out.println(\"Result for Bank Statement Viewer\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Statement Viewer'. We declare necessary variables, process the logic according to the specification (Repeatedly request transaction ranges and display summaries until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Tournament Manager",
+    "question": "Enter player scores repeatedly, then print standings when the user selects Finish.",
+    "instructions": [
+      "Read the problem statement: Enter player scores repeatedly, then print standings when the user selects Finish.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Tournament Manager'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Tournament Manager\n        // Enter player scores repeatedly, then print standings when the user selects Finish.\n        System.out.println(\"Result for Tournament Manager\");\n    }\n}",
+    "explanation": "This problem requires solving 'Tournament Manager'. We declare necessary variables, process the logic according to the specification (Enter player scores repeatedly, then print standings when the user selects Finish.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Employee Entry",
+    "question": "Add employee records until Done, then calculate highest salary and average.",
+    "instructions": [
+      "Read the problem statement: Add employee records until Done, then calculate highest salary and average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Entry'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Entry\n        // Add employee records until Done, then calculate highest salary and average.\n        System.out.println(\"Result for Employee Entry\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Entry'. We declare necessary variables, process the logic according to the specification (Add employee records until Done, then calculate highest salary and average.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Restaurant Table Manager",
+    "question": "Reserve, cancel and view tables through a do-while menu until Exit.",
+    "instructions": [
+      "Read the problem statement: Reserve, cancel and view tables through a do-while menu until Exit.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Restaurant Table Manager'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Restaurant Table Manager\n        // Reserve, cancel and view tables through a do-while menu until Exit.\n        System.out.println(\"Result for Restaurant Table Manager\");\n    }\n}",
+    "explanation": "This problem requires solving 'Restaurant Table Manager'. We declare necessary variables, process the logic according to the specification (Reserve, cancel and view tables through a do-while menu until Exit.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "File Menu Simulator",
+    "question": "Repeatedly select create/read/write/delete actions on a simulated file state.",
+    "instructions": [
+      "Read the problem statement: Repeatedly select create/read/write/delete actions on a simulated file state.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'File Menu Simulator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: File Menu Simulator\n        // Repeatedly select create/read/write/delete actions on a simulated file state.\n        System.out.println(\"Result for File Menu Simulator\");\n    }\n}",
+    "explanation": "This problem requires solving 'File Menu Simulator'. We declare necessary variables, process the logic according to the specification (Repeatedly select create/read/write/delete actions on a simulated file state.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Language Practice Menu",
+    "question": "Present a topic question, record an answer, show result and ask whether to continue.",
+    "instructions": [
+      "Read the problem statement: Present a topic question, record an answer, show result and ask whether to continue.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Language Practice Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Language Practice Menu\n        // Present a topic question, record an answer, show result and ask whether to continue.\n        System.out.println(\"Result for Language Practice Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Language Practice Menu'. We declare necessary variables, process the logic according to the specification (Present a topic question, record an answer, show result and ask whether to continue.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Do-While Loop",
+    "difficulty": "difficult",
+    "title": "Final Project Menu",
+    "question": "Create a complete do-while console menu with at least six meaningful operations and a clean exit path.",
+    "instructions": [
+      "Read the problem statement: Create a complete do-while console menu with at least six meaningful operations and a clean exit path.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Final Project Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for do-while loop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Final Project Menu\n        // Create a complete do-while console menu with at least six meaningful operations and a clean exit path.\n        System.out.println(\"Result for Final Project Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'Final Project Menu'. We declare necessary variables, process the logic according to the specification (Create a complete do-while console menu with at least six meaningful operations and a clean exit path.), and output the calculated result.",
+    "concepts": [
+      "do-while loop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

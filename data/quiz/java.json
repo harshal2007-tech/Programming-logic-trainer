@@ -1,0 +1,843 @@
+[
+  {
+    "id": "java-l1-01",
+    "language": "java",
+    "level": 1,
+    "topic": "variables",
+    "topicLabel": "Variables and data types",
+    "practiceTopicId": "java-variables",
+    "type": "mcq",
+    "prompt": "Which line correctly stores a decimal value in a Java variable?",
+    "options": [
+      "double price = 19.99;",
+      "int price = 19.99;",
+      "String price = 19.99;",
+      "boolean price = 19.99;"
+    ],
+    "answer": 0,
+    "explanation": "double is Java's floating-point type for values with a fractional part. The other types cannot store 19.99 as written.",
+    "misconception": "A common mistake is assuming int can hold any number, including decimals.",
+    "hint": "Which Java type is designed for numbers with a decimal point?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Correct. double stores floating-point values such as 19.99.",
+      "int stores whole numbers only, so 19.99 is not allowed.",
+      "A String must be written in quotes and stores text, not a numeric value.",
+      "boolean stores only true or false."
+    ]
+  },
+  {
+    "id": "java-l1-02",
+    "language": "java",
+    "level": 1,
+    "topic": "operators",
+    "topicLabel": "Operators and expressions",
+    "practiceTopicId": "java-operators",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int x = 5;\n    System.out.println(x++ + ++x);\n  }\n}",
+    "expectedOutput": "12",
+    "options": [
+      "12",
+      "13",
+      "10",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "x++ uses 5 and then makes x 6. ++x makes x 7 and uses 7. The sum is 5 + 7 = 12.",
+    "misconception": "Many students think both increments happen after the whole expression; the post-increment happens immediately after its value is used.",
+    "hint": "Evaluate left to right. Write down x after each increment.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Correct. The expression evaluates to 5 + 7 = 12.",
+      "13 would come from 6 + 7, but x++ uses the old value 5.",
+      "10 would come from using 5 + 5, ignoring the pre-increment.",
+      "11 would come from using 5 + 6, but ++x makes x 7 before it is read."
+    ]
+  },
+  {
+    "id": "java-l1-03",
+    "language": "java",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Conditional statements",
+    "practiceTopicId": "java-conditionals",
+    "type": "find_bug",
+    "prompt": "This program does not compile. What is the bug?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int score = 72;\n    if (score = 70) {\n      System.out.println(\"Pass\");\n    }\n  }\n}",
+    "options": [
+      "Use == instead of = in the if condition",
+      "score must be a double",
+      "The if statement needs a semicolon",
+      "println must be replaced with printf"
+    ],
+    "answer": 0,
+    "explanation": "A single = assigns a value. Java requires a boolean expression in if, so score = 70 is invalid. Use score == 70 to compare.",
+    "misconception": "The assignment operator and the equality operator look similar, but only == compares values.",
+    "hint": "Look closely at the operator inside the parentheses.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. == compares; = assigns and produces an int, not a boolean.",
+      "An int is fine for a score. The type is not the problem.",
+      "Adding a semicolon would not make the condition a boolean comparison.",
+      "printf could print text, but the compile error is in the condition."
+    ]
+  },
+  {
+    "id": "java-l1-04",
+    "language": "java",
+    "level": 1,
+    "topic": "strings",
+    "topicLabel": "Strings",
+    "practiceTopicId": "java-strings",
+    "type": "complete_code",
+    "prompt": "Choose the expression that prints the number of characters in name.",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    String name = \"Ada\";\n    System.out.println(____);\n  }\n}",
+    "options": [
+      "length(name)",
+      "name.count()",
+      "name.length()",
+      "name.size()"
+    ],
+    "answer": 2,
+    "explanation": "Java String objects use the length() method. size() belongs to collections such as ArrayList.",
+    "misconception": "Python's len() and Java's length() are easy to mix up; Java strings call length() with parentheses.",
+    "hint": "Which method belongs to java.lang.String?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Java does not have a global length() function for strings.",
+      "String has no count() method.",
+      "Correct. name.length() returns 3 for \"Ada\".",
+      "size() is used by collections, not String."
+    ]
+  },
+  {
+    "id": "java-l1-05",
+    "language": "java",
+    "level": 1,
+    "topic": "loops",
+    "topicLabel": "Loops",
+    "practiceTopicId": "java-for",
+    "type": "dry_run",
+    "prompt": "Trace the loop. What is printed?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int total = 0;\n    for (int i = 1; i <= 5; i++) {\n      if (i % 2 == 1) total += i;\n    }\n    System.out.println(total);\n  }\n}",
+    "expectedOutput": "9",
+    "options": [
+      "6",
+      "9",
+      "15",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "The condition keeps only odd values: 1, 3 and 5. Their sum is 9.",
+    "misconception": "Adding every loop value gives 15, but the if skips even values.",
+    "hint": "List the values of i and mark which ones satisfy i % 2 == 1.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "6 is the sum of 1 + 5, missing 3.",
+      "Correct. 1 + 3 + 5 = 9.",
+      "15 is the sum of all numbers from 1 to 5, ignoring the if.",
+      "5 is only the last value of i."
+    ]
+  },
+  {
+    "id": "java-l1-06",
+    "language": "java",
+    "level": 1,
+    "topic": "arrays",
+    "topicLabel": "Arrays",
+    "practiceTopicId": "java-arrays",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int[] values = new int[3];\n    System.out.println(values[0]);\n  }\n}",
+    "expectedOutput": "0",
+    "options": [
+      "null",
+      "A compile error",
+      "0",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "A new int array is filled with the default value 0. The array has three slots, but index 0 contains 0.",
+    "misconception": "Only object arrays default to null; primitive int arrays default to 0.",
+    "hint": "What default value does Java give to an int field or array element?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "null is the default for object references, not primitive ints.",
+      "The code is valid; the array is created with new int[3].",
+      "Correct. Primitive int elements start at 0.",
+      "3 is the length of the array, not the value at index 0."
+    ]
+  },
+  {
+    "id": "java-l1-07",
+    "language": "java",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Conditional statements",
+    "practiceTopicId": "java-conditionals",
+    "type": "choose_logic",
+    "prompt": "A program should print Even when an integer n is divisible by 2, and Odd otherwise. Which condition is correct?",
+    "options": [
+      "if (n % 2 == 0)",
+      "if (n / 2 == 0)",
+      "if (n % 2 == 1)",
+      "if (n = 2)"
+    ],
+    "answer": 0,
+    "explanation": "The remainder operator % gives 0 when n divides evenly by 2. n / 2 == 0 is true only for 0 and 1, and = is assignment.",
+    "misconception": "Division / gives a quotient, not the remainder. Use % to test divisibility.",
+    "hint": "Which operator tells you what is left over after division?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Correct. n % 2 == 0 is true for every even number.",
+      "n / 2 is the quotient. It is not a reliable evenness test.",
+      "n % 2 == 1 is true for odd numbers, the opposite of what is needed.",
+      "= assigns 2 to n; it does not compare values."
+    ]
+  },
+  {
+    "id": "java-l1-08",
+    "language": "java",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Basic input and output",
+    "practiceTopicId": "java-io",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to read two integers and print their sum.",
+    "options": [
+      "1 read a, 2 create a Scanner, 3 print a + b, 4 read b",
+      "1 print a + b, 2 read a, 3 read b, 4 create a Scanner",
+      "1 create a Scanner, 2 print a + b, 3 read a, 4 read b",
+      "1 Create a Scanner, 2 read a, 3 read b, 4 print a + b"
+    ],
+    "answer": 3,
+    "explanation": "The Scanner must exist before it can read, and both values must be read before they can be added and printed.",
+    "misconception": "Printing before reading would use variables that have not received the user's values yet.",
+    "hint": "You cannot read input before creating the input object.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "The Scanner is created after the first read, which cannot work.",
+      "The program prints before it has read either value.",
+      "It prints before reading a and b.",
+      "Correct. Create the Scanner, read both values, then print the sum."
+    ]
+  },
+  {
+    "id": "java-l1-09",
+    "language": "java",
+    "level": 1,
+    "topic": "methods",
+    "topicLabel": "Methods",
+    "practiceTopicId": "java-methods",
+    "type": "spot_mistake",
+    "prompt": "The program runs, but average(10, 20) prints 20 instead of 15. Why?",
+    "code": "public class Main {\n  static int average(int a, int b) {\n    return a + b / 2;\n  }\n  public static void main(String[] args) {\n    System.out.println(average(10, 20));\n  }\n}",
+    "expectedOutput": "20",
+    "options": [
+      "The method should return void",
+      "The method needs a Scanner",
+      "It computes a + (b / 2) instead of (a + b) / 2",
+      "Java cannot average two integers"
+    ],
+    "answer": 2,
+    "explanation": "Division has higher precedence than addition, so b / 2 runs first. The method returns 10 + 10 = 20. Parentheses around a + b fix it.",
+    "misconception": "Reading left to right is not the same as following operator precedence.",
+    "hint": "Which operation runs first: + or /?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "A void method could not return the average.",
+      "No input is needed because the values are passed as arguments.",
+      "Correct. Parentheses are needed: (a + b) / 2.",
+      "Java can average integers; the expression order is the problem."
+    ]
+  },
+  {
+    "id": "java-l1-10",
+    "language": "java",
+    "level": 1,
+    "topic": "loops",
+    "topicLabel": "Loops",
+    "practiceTopicId": "java-for",
+    "type": "algorithm_design",
+    "prompt": "You need to print the numbers 1 to 20, but skip every multiple of 3. Which loop is the clearest correct approach?",
+    "options": [
+      "for (int i = 1; i <= 20; i++) { if (i % 3 == 0) continue; System.out.println(i); }",
+      "for (int i = 1; i <= 20; i += 3) System.out.println(i);",
+      "for (int i = 1; i <= 20; i++) { if (i % 3 == 0) break; System.out.println(i); }",
+      "for (int i = 3; i <= 20; i++) System.out.println(i);"
+    ],
+    "answer": 0,
+    "explanation": "The loop visits every number. continue skips only the multiples of 3, so all other numbers print.",
+    "misconception": "break exits the whole loop; continue skips only the current iteration.",
+    "hint": "You want to skip some iterations, not stop the loop.",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "Correct. continue skips multiples of 3 and keeps looping.",
+      "This prints 1, 4, 7, ... and also skips numbers that are not multiples of 3.",
+      "break stops at the first multiple of 3, so only 1 and 2 print.",
+      "This prints every number starting at 3, including multiples of 3."
+    ]
+  },
+  {
+    "id": "java-l2-01",
+    "language": "java",
+    "level": 2,
+    "topic": "patterns",
+    "topicLabel": "Nested loops and patterns",
+    "practiceTopicId": "java-patterns",
+    "type": "predict_output",
+    "prompt": "What pattern does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    for (int i = 1; i <= 3; i++) {\n      for (int j = 1; j <= i; j++) System.out.print(j);\n      System.out.println();\n    }\n  }\n}",
+    "expectedOutput": "1\n12\n123",
+    "options": [
+      "123 then 12 then 1",
+      "1 then 22 then 333",
+      "123 repeated three times",
+      "1 then 12 then 123"
+    ],
+    "answer": 3,
+    "explanation": "The outer loop controls the row length. Row 1 prints 1, row 2 prints 1 and 2, and row 3 prints 1, 2 and 3.",
+    "misconception": "The inner loop's limit changes with i, so each row is longer than the previous one.",
+    "hint": "Write the value of i and the range of j for each row.",
+    "estimatedSeconds": 70,
+    "optionFeedback": [
+      "This is the reverse order; i grows from 1 to 3.",
+      "The inner loop prints j, not i, so the digits are not repeated.",
+      "The inner loop stops at i, so later rows are longer.",
+      "Correct. The rows are 1, 12 and 123."
+    ]
+  },
+  {
+    "id": "java-l2-02",
+    "language": "java",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Array manipulation",
+    "practiceTopicId": "java-arrays",
+    "type": "find_bug",
+    "prompt": "This program compiles but prints 0 for an array of negative numbers. What is the bug?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int[] a = {-5, -2, -9};\n    int max = 0;\n    for (int x : a) if (x > max) max = x;\n    System.out.println(max);\n  }\n}",
+    "expectedOutput": "0",
+    "options": [
+      "The array must be sorted first",
+      "max must be a double",
+      "max should start at a[0] or Integer.MIN_VALUE",
+      "The enhanced for loop cannot read negative numbers"
+    ],
+    "answer": 2,
+    "explanation": "Starting max at 0 assumes every value is at most 0. No negative value is greater than 0, so max never changes. Start with a[0] or the smallest possible int.",
+    "misconception": "Zero is not a safe starting point when the input can contain negative numbers.",
+    "hint": "What happens if every value is less than the initial max?",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "Sorting is unnecessary for finding a maximum.",
+      "The type is fine; the starting value is wrong.",
+      "Correct. Starting at a[0] handles all-negative arrays.",
+      "The loop reads negative values correctly; the initial max is the problem."
+    ]
+  },
+  {
+    "id": "java-l2-03",
+    "language": "java",
+    "level": 2,
+    "topic": "loops",
+    "topicLabel": "Dry-running loops",
+    "practiceTopicId": "java-while",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int n = 1234, sum = 0;\n    while (n > 0) {\n      sum += n % 10;\n      n /= 10;\n    }\n    System.out.println(sum);\n  }\n}",
+    "expectedOutput": "10",
+    "options": [
+      "6",
+      "4",
+      "10",
+      "1234"
+    ],
+    "answer": 2,
+    "explanation": "The loop removes the last digit each time: 4, then 3, then 2, then 1. Their sum is 10.",
+    "misconception": "n % 10 gives the last digit, not the first digit.",
+    "hint": "Track n and sum after each iteration.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "6 is not the sum of 1, 2, 3 and 4.",
+      "4 is only the first digit removed.",
+      "Correct. 4 + 3 + 2 + 1 = 10.",
+      "1234 is the original number, not the sum of its digits."
+    ]
+  },
+  {
+    "id": "java-l2-04",
+    "language": "java",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String manipulation",
+    "practiceTopicId": "java-strings",
+    "type": "complete_code",
+    "prompt": "Choose the condition that counts the lowercase or uppercase vowels in s.",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    String s = \"education\";\n    int count = 0;\n    for (int i = 0; i < s.length(); i++) {\n      char ch = Character.toLowerCase(s.charAt(i));\n      if (____) count++;\n    }\n    System.out.println(count);\n  }\n}",
+    "options": [
+      "ch >= 'a' && ch <= 'z'",
+      "\"aeiou\".indexOf(ch) >= 0",
+      "ch == \"aeiou\"",
+      "s.contains(ch)"
+    ],
+    "answer": 1,
+    "explanation": "indexOf returns the position of ch in the vowel string, or -1 when it is absent. Checking >= 0 identifies a vowel.",
+    "misconception": "A char is not a String, so ch == \"aeiou\" compares different types.",
+    "hint": "You need to ask whether a character appears inside a small set of letters.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "This is true for every lowercase letter, not only vowels.",
+      "Correct. indexOf returns -1 when ch is not a vowel.",
+      "ch is a char and \"aeiou\" is a String; this comparison is invalid.",
+      "contains checks whether the whole String contains a CharSequence, not a single char."
+    ]
+  },
+  {
+    "id": "java-l2-05",
+    "language": "java",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String manipulation",
+    "practiceTopicId": "java-strings",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    String s = \"java\";\n    System.out.println(s.substring(1, 3));\n  }\n}",
+    "expectedOutput": "av",
+    "options": [
+      "jav",
+      "va",
+      "ava",
+      "av"
+    ],
+    "answer": 3,
+    "explanation": "substring(start, end) includes start but excludes end. Indexes 1 and 2 are 'a' and 'v', so the result is \"av\".",
+    "misconception": "The second index is exclusive, so substring(1, 3) does not include index 3.",
+    "hint": "Write the characters at indexes 0, 1, 2 and 3.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This starts at index 0 and includes 'j'.",
+      "This would be substring(2, 4).",
+      "This would be substring(1, 4).",
+      "Correct. Indexes 1 and 2 give 'a' and 'v'."
+    ]
+  },
+  {
+    "id": "java-l2-06",
+    "language": "java",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Array manipulation",
+    "practiceTopicId": "java-arrays",
+    "type": "choose_logic",
+    "prompt": "Which approach reverses an int array in place without using a second array?",
+    "options": [
+      "Copy each element to a new array in reverse order",
+      "Sort the array in ascending order",
+      "Print the array from the last index to the first",
+      "Swap a[i] with a[a.length - 1 - i] for i from 0 to a.length / 2 - 1"
+    ],
+    "answer": 3,
+    "explanation": "Swapping the two ends moves inward until the middle is reached. This changes the array itself and needs no extra array.",
+    "misconception": "Printing in reverse order only changes the output, not the array contents.",
+    "hint": "You need to exchange pairs of elements, not just display them differently.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "This uses a second array, which the question excludes.",
+      "Sorting changes the order but does not necessarily reverse it.",
+      "Printing backwards does not modify the array.",
+      "Correct. The two-pointer swap reverses the array in place."
+    ]
+  },
+  {
+    "id": "java-l2-07",
+    "language": "java",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Array algorithms",
+    "practiceTopicId": "java-arrays",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to find the largest value in a non-empty array.",
+    "options": [
+      "1 Set max = a[0], 2 loop through the remaining elements, 3 if a[i] > max set max = a[i], 4 print max",
+      "1 Print max, 2 set max = 0, 3 loop through the array, 4 compare each value",
+      "1 Sort the array, 2 print a[0], 3 loop through the array, 4 stop",
+      "1 Loop through all elements, 2 print a[0], 3 set max = a[0], 4 compare each value"
+    ],
+    "answer": 0,
+    "explanation": "Starting with the first element makes the algorithm correct for negative values too. Each later element is compared with the current maximum.",
+    "misconception": "Starting max at 0 fails when every array value is negative.",
+    "hint": "The first element is a safe starting maximum for a non-empty array.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Correct. This handles positive and negative arrays.",
+      "It prints before finding the maximum and starts from an unsafe value.",
+      "Sorting is unnecessary, and a[0] is the smallest after ascending sort.",
+      "The print happens before the maximum is computed."
+    ]
+  },
+  {
+    "id": "java-l2-08",
+    "language": "java",
+    "level": 2,
+    "topic": "loops",
+    "topicLabel": "Loop boundaries",
+    "practiceTopicId": "java-for",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int count = 0;\n    for (int i = 0; i < 0; i++) count++;\n    System.out.println(count);\n  }\n}",
+    "expectedOutput": "0",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "It loops forever"
+    ],
+    "answer": 0,
+    "explanation": "The condition 0 < 0 is false before the first iteration, so the body never runs and count stays 0.",
+    "misconception": "A for loop does not always execute at least once; a do-while does.",
+    "hint": "Check the condition before the first iteration.",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Correct. The loop body never runs.",
+      "1 would require the condition to be true initially.",
+      "count starts at 0 and is never changed.",
+      "i increases, but the loop never enters because the condition is false."
+    ]
+  },
+  {
+    "id": "java-l2-09",
+    "language": "java",
+    "level": 2,
+    "topic": "conditionals",
+    "topicLabel": "Logical errors",
+    "practiceTopicId": "java-conditionals",
+    "type": "spot_mistake",
+    "prompt": "This program prints Leap for 1900, but 1900 was not a leap year. Why?",
+    "code": "public class Main {\n  public static void main(String[] args) {\n    int year = 1900;\n    if (year % 4 == 0) System.out.println(\"Leap\");\n    else System.out.println(\"Not leap\");\n  }\n}",
+    "expectedOutput": "Leap",
+    "options": [
+      "Java cannot test leap years",
+      "It ignores the century rule: divisible by 100 but not 400",
+      "1900 is divisible by 4, so it really is a leap year",
+      "The program should test year % 2 instead"
+    ],
+    "answer": 1,
+    "explanation": "A year is a leap year if it is divisible by 4, except centuries that are not divisible by 400. 1900 is divisible by 100 but not 400, so it is not a leap year.",
+    "misconception": "The simple divisible-by-4 rule is incomplete for century years.",
+    "hint": "What special rule applies to years ending in 00?",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "Java can express the full leap-year rule with && and ||.",
+      "Correct. The full rule also checks divisibility by 100 and 400.",
+      "Divisible by 4 is necessary but not sufficient for century years.",
+      "Testing divisibility by 2 would be even less accurate."
+    ]
+  },
+  {
+    "id": "java-l2-10",
+    "language": "java",
+    "level": 2,
+    "topic": "numbers",
+    "topicLabel": "Number algorithms",
+    "practiceTopicId": "java-while",
+    "type": "algorithm_design",
+    "prompt": "Which loop correctly computes the sum of the digits of a positive integer n?",
+    "options": [
+      "while (n > 0) { sum += n / 10; n %= 10; }",
+      "for (int i = 0; i < n; i++) sum += i;",
+      "sum = n / 10 + n % 10;",
+      "while (n > 0) { sum += n % 10; n /= 10; }"
+    ],
+    "answer": 3,
+    "explanation": "n % 10 extracts the last digit, and n /= 10 removes it. Repeating until n is 0 visits every digit once.",
+    "misconception": "n / 10 removes the last digit; it does not add the digit to the sum.",
+    "hint": "Which operation gives the last digit, and which removes it?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "This adds the quotient and then changes n incorrectly.",
+      "This sums 0 through n-1, not the digits of n.",
+      "This only handles a two-digit number.",
+      "Correct. This visits every digit and adds it to sum."
+    ]
+  },
+  {
+    "id": "java-l3-01",
+    "language": "java",
+    "level": 3,
+    "topic": "recursion",
+    "topicLabel": "Recursion",
+    "practiceTopicId": "java-recursion",
+    "type": "predict_output",
+    "prompt": "What does this recursive method print?",
+    "code": "public class Main {\n  static int fact(int n) {\n    if (n <= 1) return 1;\n    return n * fact(n - 1);\n  }\n  public static void main(String[] args) {\n    System.out.println(fact(4));\n  }\n}",
+    "expectedOutput": "24",
+    "options": [
+      "12",
+      "24",
+      "120",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "fact(4) = 4 * fact(3) = 4 * 3 * 2 * 1 = 24. The base case stops at 1.",
+    "misconception": "fact(4) is not 4 * 4; the argument decreases on each call.",
+    "hint": "Expand the calls from fact(4) down to fact(1).",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "12 is 4 * 3, stopping before multiplying by 2 and 1.",
+      "Correct. 4 * 3 * 2 * 1 = 24.",
+      "120 is 5 factorial, one step too far.",
+      "4 is the argument, not the factorial."
+    ]
+  },
+  {
+    "id": "java-l3-02",
+    "language": "java",
+    "level": 3,
+    "topic": "recursion",
+    "topicLabel": "Recursion",
+    "practiceTopicId": "java-recursion",
+    "type": "find_bug",
+    "prompt": "What is wrong with this recursive method?",
+    "code": "public class Main {\n  static int countDown(int n) {\n    return countDown(n - 1);\n  }\n  public static void main(String[] args) {\n    System.out.println(countDown(3));\n  }\n}",
+    "options": [
+      "Recursion cannot return an int",
+      "n must be a String",
+      "The method must be called twice",
+      "There is no base case to stop the recursion"
+    ],
+    "answer": 3,
+    "explanation": "Every call makes another call with no stopping condition. The call stack eventually overflows with StackOverflowError.",
+    "misconception": "Recursion does not stop automatically; every recursive method needs a reachable base case.",
+    "hint": "What input would make the method return without calling itself?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Recursive methods can return int normally.",
+      "The parameter type is not the cause of the infinite recursion.",
+      "Calling it twice would only create two infinite chains.",
+      "Correct. Without a base case, the calls never stop."
+    ]
+  },
+  {
+    "id": "java-l3-03",
+    "language": "java",
+    "level": 3,
+    "topic": "sorting",
+    "topicLabel": "Sorting",
+    "practiceTopicId": "java-arrays",
+    "type": "dry_run",
+    "prompt": "This is one pass of a bubble sort. What is the array after the pass?",
+    "code": "int[] a = {5, 1, 4, 2, 8};\nfor (int i = 0; i < a.length - 1; i++) {\n  if (a[i] > a[i + 1]) {\n    int t = a[i];\n    a[i] = a[i + 1];\n    a[i + 1] = t;\n  }\n}",
+    "options": [
+      "[1, 4, 5, 2, 8]",
+      "[1, 4, 2, 5, 8]",
+      "[1, 2, 4, 5, 8]",
+      "[5, 4, 2, 1, 8]"
+    ],
+    "answer": 1,
+    "explanation": "The pass swaps 5 with 1, then 5 with 4, then 5 with 2. The 8 is already in place, so the result is [1, 4, 2, 5, 8].",
+    "misconception": "One bubble-sort pass moves the largest value to the end but does not fully sort the array.",
+    "hint": "Follow the value 5 as it moves right one swap at a time.",
+    "estimatedSeconds": 80,
+    "optionFeedback": [
+      "The 5 moves past 2 as well, so 5 ends after 2.",
+      "Correct. The pass moves 5 to index 3 and leaves 8 at the end.",
+      "This is fully sorted, which needs more than one pass.",
+      "This is the reverse of the original, not the result of adjacent swaps."
+    ]
+  },
+  {
+    "id": "java-l3-04",
+    "language": "java",
+    "level": 3,
+    "topic": "searching",
+    "topicLabel": "Searching",
+    "practiceTopicId": "java-arrays",
+    "type": "complete_code",
+    "prompt": "Choose the statement that keeps this binary search moving right correctly.",
+    "code": "static int binarySearch(int[] a, int target) {\n  int low = 0, high = a.length - 1;\n  while (low <= high) {\n    int mid = low + (high - low) / 2;\n    if (a[mid] == target) return mid;\n    if (a[mid] < target) ____;\n    else high = mid - 1;\n  }\n  return -1;\n}",
+    "options": [
+      "low = high + 1",
+      "low = mid + 1",
+      "low = mid",
+      "high = mid + 1"
+    ],
+    "answer": 1,
+    "explanation": "If the middle value is too small, the target can only be to the right. Move low past mid so the search range shrinks.",
+    "misconception": "Setting low = mid can leave the range unchanged and cause an infinite loop.",
+    "hint": "The middle element has already been checked, so the new range starts after it.",
+    "estimatedSeconds": 70,
+    "optionFeedback": [
+      "low = high + 1 would empty the range immediately.",
+      "Correct. low = mid + 1 excludes the checked middle element.",
+      "low = mid can repeat the same range forever.",
+      "high = mid + 1 moves in the wrong direction for a larger target."
+    ]
+  },
+  {
+    "id": "java-l3-05",
+    "language": "java",
+    "level": 3,
+    "topic": "oop",
+    "topicLabel": "Object-oriented design",
+    "practiceTopicId": "java-oop-classes",
+    "type": "choose_logic",
+    "prompt": "A BankAccount class should hide its balance and allow controlled access. Which design best follows encapsulation?",
+    "options": [
+      "public double balance; no methods",
+      "static double balance; print it from main",
+      "private double balance; no getter or deposit method",
+      "private double balance; public double getBalance(); public void deposit(double amount) with validation"
+    ],
+    "answer": 3,
+    "explanation": "A private field prevents direct outside changes. Public methods provide controlled reads and validated updates.",
+    "misconception": "Making a field private is not enough if there is no safe way to use it.",
+    "hint": "Encapsulation means protecting state and exposing only controlled operations.",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "A public field lets any code change the balance without checks.",
+      "A static field is shared by all accounts, which is not the intended model.",
+      "A private field with no access methods is unusable from outside the class.",
+      "Correct. The field is private and changes go through validated methods."
+    ]
+  },
+  {
+    "id": "java-l3-06",
+    "language": "java",
+    "level": 3,
+    "topic": "oop",
+    "topicLabel": "Classes and objects",
+    "practiceTopicId": "java-oop-classes",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to create a Student object that stores a name and prints it.",
+    "options": [
+      "1 Define class Student with a name field, 2 add a constructor, 3 create Student s = new Student(\"Ada\"), 4 call s.printName()",
+      "1 call s.printName(), 2 define class Student, 3 create the object, 4 add a constructor",
+      "1 define class Student, 2 create the object, 3 print the name, 4 add a constructor",
+      "1 create the object, 2 define class Student, 3 add a constructor, 4 call the method"
+    ],
+    "answer": 0,
+    "explanation": "The class and its constructor must exist before an object can be created. The object must exist before its method can be called.",
+    "misconception": "You cannot create an object of a class that has not been defined.",
+    "hint": "A class is the blueprint; the object is created from it.",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "Correct. Define, construct, create, then use the object.",
+      "The method call and object creation happen before the class exists.",
+      "The constructor is added after the object is created.",
+      "The object is created before the class is defined."
+    ]
+  },
+  {
+    "id": "java-l3-07",
+    "language": "java",
+    "level": 3,
+    "topic": "strings",
+    "topicLabel": "String edge cases",
+    "practiceTopicId": "java-strings",
+    "type": "edge_case",
+    "prompt": "What happens when this code runs?",
+    "code": "String s = \"\";\nSystem.out.println(s.charAt(0));",
+    "options": [
+      "It prints null",
+      "It does not compile",
+      "It throws StringIndexOutOfBoundsException",
+      "It prints an empty line"
+    ],
+    "answer": 2,
+    "explanation": "An empty String has length 0, so index 0 is outside its valid range. Java throws StringIndexOutOfBoundsException.",
+    "misconception": "charAt(0) does not return an empty character; there is no character to return.",
+    "hint": "What is the length of \"\"?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "charAt returns a char, not a null reference.",
+      "The code compiles; the failure happens at runtime.",
+      "Correct. The only valid indexes would be 0 to length - 1, and length is 0.",
+      "There is no character to print, so the method throws instead."
+    ]
+  },
+  {
+    "id": "java-l3-08",
+    "language": "java",
+    "level": 3,
+    "topic": "methods",
+    "topicLabel": "Parameter passing",
+    "practiceTopicId": "java-methods",
+    "type": "spot_mistake",
+    "prompt": "The program runs but prints 1 2 instead of swapping the values. Why?",
+    "code": "public class Main {\n  static void swap(int a, int b) {\n    int t = a; a = b; b = t;\n  }\n  public static void main(String[] args) {\n    int x = 1, y = 2;\n    swap(x, y);\n    System.out.println(x + \" \" + y);\n  }\n}",
+    "expectedOutput": "1 2",
+    "options": [
+      "The temporary variable is missing",
+      "Java passes primitives by value, so swap changes only copies",
+      "int variables cannot be swapped",
+      "swap must return void"
+    ],
+    "answer": 1,
+    "explanation": "The method receives copies of x and y. Changing a and b does not change the caller's variables. Return the values or use an object/array to share state.",
+    "misconception": "Java is not pass-by-reference for primitive arguments.",
+    "hint": "Are a and b the same variables as x and y?",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "The temporary variable exists, but it only helps swap the local copies.",
+      "Correct. The method swaps its local copies only.",
+      "Primitive values can be swapped inside the method, but that does not affect the caller.",
+      "void is correct here; the issue is pass-by-value."
+    ]
+  },
+  {
+    "id": "java-l3-09",
+    "language": "java",
+    "level": 3,
+    "topic": "data-structures",
+    "topicLabel": "Introductory data structures",
+    "practiceTopicId": "java-arrays",
+    "type": "algorithm_design",
+    "prompt": "You need to count how many times each word appears in a list. Which approach is the most direct?",
+    "options": [
+      "Compare every word with every other word and print matches",
+      "Use a HashMap<String, Integer> and increment each word's count",
+      "Sort the list and print it",
+      "Use a single int counter for all words"
+    ],
+    "answer": 1,
+    "explanation": "A HashMap associates each word with its count. One pass updates the map in average O(1) time per word.",
+    "misconception": "A single counter can only count all words together, not each distinct word.",
+    "hint": "You need one count per distinct word.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Pairwise comparison works but is slower and still needs per-word storage.",
+      "Correct. The map stores a separate count for each word.",
+      "Sorting groups equal words but does not directly produce counts.",
+      "One counter cannot distinguish different words."
+    ]
+  },
+  {
+    "id": "java-l3-10",
+    "language": "java",
+    "level": 3,
+    "topic": "oop-inheritance",
+    "topicLabel": "Inheritance",
+    "practiceTopicId": "java-oop-inheritance",
+    "type": "mcq",
+    "prompt": "In Java, what does super(...) do inside a subclass constructor?",
+    "options": [
+      "Calls the subclass's own constructor recursively",
+      "Makes the superclass private",
+      "Calls a constructor of the superclass",
+      "Creates a second subclass object"
+    ],
+    "answer": 2,
+    "explanation": "super(...) invokes a matching constructor in the parent class. It is often used to initialize inherited state.",
+    "misconception": "super() does not call the current class's constructor; it calls the parent constructor.",
+    "hint": "Which class is the superclass?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Calling the same constructor recursively would not initialize the parent.",
+      "Constructors cannot make a class private.",
+      "Correct. It runs a superclass constructor.",
+      "It does not create another object of the subclass."
+    ]
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "cpp-l1-01",
+    "language": "cpp",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Input, output and headers",
+    "practiceTopicId": "cpp-io",
+    "type": "mcq",
+    "prompt": "Which header is required for std::cout and std::cin?",
+    "options": [
+      "<vector>",
+      "<iostream>",
+      "<stdio.h>",
+      "<string>"
+    ],
+    "answer": 1,
+    "explanation": "The iostream header declares the standard input/output stream objects, including std::cout and std::cin.",
+    "misconception": "<stdio.h> provides C-style printf and scanf, not the C++ stream objects.",
+    "hint": "Which header name contains the word stream?",
+    "estimatedSeconds": 25,
+    "optionFeedback": [
+      "<vector> declares std::vector.",
+      "Correct. <iostream> declares std::cout and std::cin.",
+      "<stdio.h> is the C input/output header.",
+      "<string> declares std::string, not the stream objects."
+    ]
+  },
+  {
+    "id": "cpp-l1-02",
+    "language": "cpp",
+    "level": 1,
+    "topic": "operators",
+    "topicLabel": "Increment operators",
+    "practiceTopicId": "cpp-operators",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\nint main() {\n    int x = 5;\n    int a = x++;\n    int b = ++x;\n    std::cout << a << \" \" << b;\n    return 0;\n}",
+    "expectedOutput": "5 7",
+    "options": [
+      "5 6",
+      "5 7",
+      "6 7",
+      "6 6"
+    ],
+    "answer": 1,
+    "explanation": "x++ stores the old value 5 in a, then x becomes 6. ++x first makes x 7 and stores 7 in b. The output is 5 7.",
+    "misconception": "Both increments add one, but post-increment returns the old value while pre-increment returns the new value.",
+    "hint": "Which increment returns the value before it changes x?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This treats ++x as if it returned 6, but x is already 6 before ++x.",
+      "Correct. a is 5 and b is 7.",
+      "This treats x++ as if it returned 6.",
+      "Both values cannot be 6 because a keeps the old value."
+    ]
+  },
+  {
+    "id": "cpp-l1-03",
+    "language": "cpp",
+    "level": 1,
+    "topic": "classes",
+    "topicLabel": "Classes and syntax",
+    "practiceTopicId": "cpp-oop-classes",
+    "type": "find_bug",
+    "prompt": "This program does not compile. What is missing?",
+    "code": "class Box {\npublic:\n    int side;\n}\n\nint main() {\n    Box b;\n    b.side = 3;\n    return 0;\n}",
+    "options": [
+      "The side field must be static",
+      "Box needs a constructor",
+      "side must be private",
+      "A semicolon after the class closing brace"
+    ],
+    "answer": 3,
+    "explanation": "A class definition must end with a semicolon: };. Without it, the compiler does not know where the class definition ends.",
+    "misconception": "Functions do not need a semicolon after their closing brace, but class and struct definitions do.",
+    "hint": "Look at the line containing the class's closing brace.",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "A non-static int field is fine here.",
+      "A class without a written constructor gets a default constructor.",
+      "Public access is legal and needed for b.side in main.",
+      "Correct. The class definition needs };."
+    ]
+  },
+  {
+    "id": "cpp-l1-04",
+    "language": "cpp",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Stream input",
+    "practiceTopicId": "cpp-io",
+    "type": "complete_code",
+    "prompt": "Choose the line that reads both numbers into a and b.",
+    "code": "int a, b;\nstd::cout << \"Enter two numbers: \";\n____;\nstd::cout << a + b;",
+    "options": [
+      "scanf(\"%d %d\", a, b)",
+      "std::cin >> a >> b",
+      "std::cin << a << b",
+      "std::cout >> a >> b"
+    ],
+    "answer": 1,
+    "explanation": "std::cin uses the extraction operator >>. Chaining >> reads a first, then b.",
+    "misconception": "The stream direction matters: >> extracts from cin, while << inserts into cout.",
+    "hint": "Which operator points toward the variable being filled?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "scanf would also need &a and &b, so this version is incorrect.",
+      "Correct. >> extracts each value from std::cin.",
+      "cin does not use <<; that operator writes to output streams.",
+      "cout is for output, not input."
+    ]
+  },
+  {
+    "id": "cpp-l1-05",
+    "language": "cpp",
+    "level": 1,
+    "topic": "vectors",
+    "topicLabel": "Range-based loops",
+    "practiceTopicId": "cpp-variables",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{2, 4, 6};\n    int sum = 0;\n    for (int x : v) sum += x;\n    std::cout << sum;\n    return 0;\n}",
+    "expectedOutput": "12",
+    "options": [
+      "12",
+      "14",
+      "6",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "The range-based loop visits 2, 4 and 6. Their sum is 12.",
+    "misconception": "The loop does not stop after the first element; it repeats once for every element in the vector.",
+    "hint": "Add all three values in the vector.",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Correct. 2 + 4 + 6 = 12.",
+      "14 adds values that are not in the vector.",
+      "6 is only the last element.",
+      "10 leaves out one of the values."
+    ]
+  },
+  {
+    "id": "cpp-l1-06",
+    "language": "cpp",
+    "level": 1,
+    "topic": "vectors",
+    "topicLabel": "Empty containers",
+    "practiceTopicId": "cpp-variables",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v;\n    std::cout << v.size();\n    return 0;\n}",
+    "expectedOutput": "0",
+    "options": [
+      "1",
+      "An error",
+      "Undefined behavior",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "A default-constructed vector is empty. size() returns 0, which is a valid size_t value.",
+    "misconception": "An empty vector is valid. Calling front() or indexing it would be unsafe, but size() is always safe.",
+    "hint": "How many elements were added to v?",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "Nothing was added to make the size 1.",
+      "Calling size() on an empty vector is valid.",
+      "size() is well defined for an empty vector.",
+      "Correct. No elements were added, so the size is 0."
+    ]
+  },
+  {
+    "id": "cpp-l1-07",
+    "language": "cpp",
+    "level": 1,
+    "topic": "strings",
+    "topicLabel": "std::string",
+    "practiceTopicId": "cpp-strings",
+    "type": "choose_logic",
+    "prompt": "Which expression correctly checks whether the std::string name is empty?",
+    "options": [
+      "name.length",
+      "name == null",
+      "name.empty()",
+      "name.isEmpty()"
+    ],
+    "answer": 2,
+    "explanation": "std::string provides the empty() member function, which returns true when the string has no characters.",
+    "misconception": "Java uses isEmpty(), but C++ std::string uses empty(). Also, length is a function and needs parentheses.",
+    "hint": "Which member function name does std::string actually provide?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "length is a function; the call needs parentheses.",
+      "null is not a value of std::string, so this does not compile.",
+      "Correct. empty() returns true for a string of length 0.",
+      "std::string has no isEmpty() method."
+    ]
+  },
+  {
+    "id": "cpp-l1-08",
+    "language": "cpp",
+    "level": 1,
+    "topic": "vectors",
+    "topicLabel": "Building a vector",
+    "practiceTopicId": "cpp-variables",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to create a vector, add 1, 2 and 3, then print them.",
+    "options": [
+      "1 push the values, 2 declare v, 3 print v",
+      "1 declare v, 2 print v, 3 push the three values",
+      "1 declare std::vector<int> v, 2 push_back(1), 3 push_back(2), 4 push_back(3), 5 loop and print each element",
+      "1 print v, 2 declare v, 3 push the three values"
+    ],
+    "answer": 2,
+    "explanation": "The vector must exist before values can be added, and the values must be added before they can be printed.",
+    "misconception": "push_back cannot be called before the vector object exists.",
+    "hint": "What must exist before push_back can be called?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "The vector is used before it is declared.",
+      "The vector is printed while it is still empty.",
+      "Correct. Create, fill, then print.",
+      "The vector is printed before it is created or filled."
+    ]
+  },
+  {
+    "id": "cpp-l1-09",
+    "language": "cpp",
+    "level": 1,
+    "topic": "vectors",
+    "topicLabel": "Unsigned sizes",
+    "practiceTopicId": "cpp-variables",
+    "type": "spot_mistake",
+    "prompt": "A student expected no output for an empty vector, but this loop enters and crashes. Why?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v;\n    for (int i = 0; i <= v.size() - 1; i++) {\n        std::cout << v[i];\n    }\n    return 0;\n}",
+    "options": [
+      "The loop should start at index 1",
+      "size() is unsigned, so size() - 1 wraps to a very large number",
+      "int i cannot reach the end of a vector",
+      "v.size() returns 1 for an empty vector"
+    ],
+    "answer": 1,
+    "explanation": "v.size() has an unsigned type. For an empty vector, size() - 1 wraps around to the largest value of that type. The comparison stays true and v[0] is accessed out of bounds.",
+    "misconception": "Subtracting 1 from an unsigned zero does not produce -1; it wraps to a huge positive value.",
+    "hint": "What type does vector::size() return?",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Starting at 1 would skip the first element and still not fix the empty case.",
+      "Correct. The unsigned subtraction underflows for an empty vector.",
+      "The loop variable type is not the main problem; the size arithmetic is.",
+      "An empty vector has size 0, not 1."
+    ]
+  },
+  {
+    "id": "cpp-l1-10",
+    "language": "cpp",
+    "level": 1,
+    "topic": "vectors",
+    "topicLabel": "Choosing the correct logic",
+    "practiceTopicId": "cpp-variables",
+    "type": "algorithm_design",
+    "prompt": "Which approach correctly counts how many values in std::vector<int> v are positive?",
+    "options": [
+      "int count = v.size();",
+      "for (int x : v) if (x < 0) count++;",
+      "int count = v[0];",
+      "int count = 0; for (int x : v) if (x > 0) count++;"
+    ],
+    "answer": 3,
+    "explanation": "Start the count at 0 and add one only when an element is greater than 0. This counts positives and ignores zero and negative values.",
+    "misconception": "v.size() counts every element, not only the positive ones.",
+    "hint": "Which comparison identifies a positive number?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "This counts all elements, including zero and negatives.",
+      "This counts negative values, not positive ones.",
+      "v[0] is one value, not a count of positives.",
+      "Correct. The count increases only for values above 0."
+    ]
+  },
+  {
+    "id": "cpp-l2-01",
+    "language": "cpp",
+    "level": 2,
+    "topic": "patterns",
+    "topicLabel": "String patterns",
+    "practiceTopicId": "cpp-patterns",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <string>\nint main() {\n    for (int i = 1; i <= 3; i++) {\n        std::cout << std::string(i, '*') << '\\n';\n    }\n    return 0;\n}",
+    "expectedOutput": "*\n**\n***",
+    "options": [
+      "*, ** and *** on separate lines",
+      "***, ** and * on separate lines",
+      "*, *, * on separate lines",
+      "*** repeated three times"
+    ],
+    "answer": 0,
+    "explanation": "std::string(i, '*') creates a string with i copies of '*'. As i grows from 1 to 3, the rows are *, ** and ***.",
+    "misconception": "The count argument changes each iteration; the string is not always three stars.",
+    "hint": "What does std::string(3, '*') contain?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. The rows grow by one star each time.",
+      "This would happen if i counted down from 3.",
+      "The repetition count is i, so the rows are not all the same.",
+      "Only the last row has three stars."
+    ]
+  },
+  {
+    "id": "cpp-l2-02",
+    "language": "cpp",
+    "level": 2,
+    "topic": "functions",
+    "topicLabel": "Pass by value and reference",
+    "practiceTopicId": "cpp-functions",
+    "type": "find_bug",
+    "prompt": "The program prints 1 instead of 2. Why?",
+    "code": "#include <iostream>\n#include <vector>\nvoid addOne(std::vector<int> v) {\n    for (int &x : v) x++;\n}\nint main() {\n    std::vector<int> v{1, 2};\n    addOne(v);\n    std::cout << v[0];\n    return 0;\n}",
+    "options": [
+      "The vector is passed by value, so addOne changes a copy",
+      "A range-based loop cannot change vector elements",
+      "int& x is invalid inside a range-based loop",
+      "push_back is missing from addOne"
+    ],
+    "answer": 0,
+    "explanation": "The parameter std::vector<int> v is a copy. The loop correctly modifies the copy, but main still has the original vector. Change the parameter to std::vector<int>& v.",
+    "misconception": "Using int& in the loop modifies elements of the function's vector, but that vector is only a copy of the caller's.",
+    "hint": "Does the function receive the original vector or a copy?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Correct. Passing by value copies the whole vector.",
+      "The reference loop can modify the function's copy.",
+      "int& is valid and does modify each element of the copy.",
+      "No push_back is needed to increment existing elements."
+    ]
+  },
+  {
+    "id": "cpp-l2-03",
+    "language": "cpp",
+    "level": 2,
+    "topic": "vectors",
+    "topicLabel": "Vector operations",
+    "practiceTopicId": "cpp-variables",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{10, 20, 30, 40, 50};\n    v.erase(v.begin() + 1);\n    std::cout << v.size() << \" \" << v[1];\n    return 0;\n}",
+    "expectedOutput": "4 30",
+    "options": [
+      "4 20",
+      "3 30",
+      "5 20",
+      "4 30"
+    ],
+    "answer": 3,
+    "explanation": "erase removes the element at index 1 (20). The remaining elements shift left, so the size is 4 and v[1] is now 30.",
+    "misconception": "After erasing an element, later elements move down by one index.",
+    "hint": "Write the vector after removing 20.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "20 was erased, so it is no longer at index 1.",
+      "Only one element was erased, so the size is 4, not 3.",
+      "The erase removes one element, so the size cannot stay 5.",
+      "Correct. The vector becomes {10, 30, 40, 50}."
+    ]
+  },
+  {
+    "id": "cpp-l2-04",
+    "language": "cpp",
+    "level": 2,
+    "topic": "vectors",
+    "topicLabel": "References in loops",
+    "practiceTopicId": "cpp-functions",
+    "type": "complete_code",
+    "prompt": "Choose the loop header that doubles every element of v in place.",
+    "code": "std::vector<int> v{1, 2, 3};\nfor (____) {\n    x *= 2;\n}",
+    "options": [
+      "auto x : v",
+      "const int &x : v",
+      "int &x : v",
+      "int x : v"
+    ],
+    "answer": 2,
+    "explanation": "A non-const reference int& binds directly to each element, so x *= 2 changes the vector. A plain int or auto copies the element, and a const reference cannot be modified.",
+    "misconception": "Range-based loops copy by default unless the loop variable is declared as a reference.",
+    "hint": "Which loop variable is an alias for the element rather than a copy?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "auto x is also a copy of each element.",
+      "A const reference cannot be modified with *=.",
+      "Correct. int& x refers to each actual element.",
+      "This copies each element, so the vector stays unchanged."
+    ]
+  },
+  {
+    "id": "cpp-l2-05",
+    "language": "cpp",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String searching",
+    "practiceTopicId": "cpp-strings",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <string>\nint main() {\n    std::string s = \"program\";\n    std::cout << s.find(\"gram\") << \" \" << s.substr(0, 3);\n    return 0;\n}",
+    "expectedOutput": "3 pro",
+    "options": [
+      "4 pro",
+      "3 progr",
+      "4 gram",
+      "3 pro"
+    ],
+    "answer": 3,
+    "explanation": "In \"program\", the substring \"gram\" starts at index 3. substr(0, 3) takes three characters starting at index 0: \"pro\".",
+    "misconception": "find returns the starting index of the match, not the length or ending index. substr's second argument is a count.",
+    "hint": "Index the letters p-r-o-g-r-a-m from 0.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Index 4 is the second r, not the start of \"gram\".",
+      "substr(0, 3) returns only three characters.",
+      "The match starts at 3, and substr takes a count of 3.",
+      "Correct. \"gram\" begins at index 3, and substr(0, 3) is \"pro\"."
+    ]
+  },
+  {
+    "id": "cpp-l2-06",
+    "language": "cpp",
+    "level": 2,
+    "topic": "algorithms",
+    "topicLabel": "STL algorithms",
+    "practiceTopicId": "cpp-variables",
+    "type": "choose_logic",
+    "prompt": "Which line reverses std::vector<int> v in place?",
+    "options": [
+      "std::reverse(v);",
+      "for (int x : v) std::cout << x;",
+      "std::reverse(v.begin(), v.end());",
+      "std::sort(v.rbegin(), v.rend());"
+    ],
+    "answer": 2,
+    "explanation": "std::reverse takes a begin and end iterator and reverses the elements in that range. Sorting in reverse order is not the same as reversing the current order.",
+    "misconception": "Sorting with reverse iterators produces descending order, which can differ from simply reversing the vector.",
+    "hint": "Which algorithm is designed specifically to reverse a range?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "std::reverse needs two iterators, not just the vector.",
+      "This only prints the values; it does not modify the vector.",
+      "Correct. std::reverse swaps the ends of the range.",
+      "This sorts the values in descending order instead of reversing their current order."
+    ]
+  },
+  {
+    "id": "cpp-l2-07",
+    "language": "cpp",
+    "level": 2,
+    "topic": "vectors",
+    "topicLabel": "Sorting a vector",
+    "practiceTopicId": "cpp-variables",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to read n integers into a vector, sort them and print them.",
+    "options": [
+      "1 read n, 2 create std::vector<int> v(n), 3 read each v[i], 4 std::sort(v.begin(), v.end()), 5 print each element",
+      "1 sort v, 2 read n, 3 create v, 4 read the values, 5 print",
+      "1 print the values, 2 read n, 3 create v, 4 sort",
+      "1 create v, 2 sort v, 3 read n, 4 read the values"
+    ],
+    "answer": 0,
+    "explanation": "n determines the vector size, the values must be read before sorting, and the sort must finish before printing.",
+    "misconception": "Sorting an empty or unfilled vector does not sort the values that are read later.",
+    "hint": "What has to be true before std::sort can sort the real data?",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "Correct. Read the size, fill, sort, then print.",
+      "The vector is sorted before it exists or contains data.",
+      "The values are printed before they are read or sorted.",
+      "The vector is sorted before n is read or values are entered."
+    ]
+  },
+  {
+    "id": "cpp-l2-08",
+    "language": "cpp",
+    "level": 2,
+    "topic": "vectors",
+    "topicLabel": "Bounds checking",
+    "practiceTopicId": "cpp-variables",
+    "type": "edge_case",
+    "prompt": "What happens when this program runs?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{1, 2, 3};\n    std::cout << v.at(3);\n    return 0;\n}",
+    "expectedOutput": "std::out_of_range",
+    "options": [
+      "It returns the last element",
+      "It throws std::out_of_range",
+      "It prints 0",
+      "It prints 3"
+    ],
+    "answer": 1,
+    "explanation": "Valid indexes are 0, 1 and 2. at(3) performs bounds checking and throws std::out_of_range instead of reading invalid memory.",
+    "misconception": "operator[] does not check bounds, but at() does. That is the main difference between them.",
+    "hint": "Which vector access method checks the index?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "at() does not clamp to the last element.",
+      "Correct. at() throws when the index is outside the vector.",
+      "No value is returned for an invalid index.",
+      "3 is the size, not an element in the vector."
+    ]
+  },
+  {
+    "id": "cpp-l2-09",
+    "language": "cpp",
+    "level": 2,
+    "topic": "algorithms",
+    "topicLabel": "Comparators",
+    "practiceTopicId": "cpp-variables",
+    "type": "spot_mistake",
+    "prompt": "A student wanted ascending order, but this program prints 321. Why?",
+    "code": "#include <algorithm>\n#include <functional>\n#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{3, 1, 2};\n    std::sort(v.begin(), v.end(), std::greater<int>());\n    for (int x : v) std::cout << x;\n    return 0;\n}",
+    "expectedOutput": "321",
+    "options": [
+      "std::greater<int>() sorts from largest to smallest",
+      "std::sort cannot sort a vector",
+      "The vector is const and cannot be changed",
+      "std::greater<int> compares strings, not ints"
+    ],
+    "answer": 0,
+    "explanation": "The comparator decides the order. std::greater<int>() returns true when the first value is greater, which places larger values first. Use std::less<int>() or omit the comparator for ascending order.",
+    "misconception": "A comparator that means \"greater\" produces descending order, not ascending order.",
+    "hint": "What does the comparator say should come first?",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "Correct. greater places larger values first.",
+      "std::sort works with vectors through iterators.",
+      "The vector is not const; the sort changes it.",
+      "std::greater<int> compares integers with >."
+    ]
+  },
+  {
+    "id": "cpp-l2-10",
+    "language": "cpp",
+    "level": 2,
+    "topic": "maps",
+    "topicLabel": "Counting with maps",
+    "practiceTopicId": "cpp-variables",
+    "type": "algorithm_design",
+    "prompt": "Which approach counts how many times each character appears in std::string text?",
+    "options": [
+      "Use std::map<char, int> counts and increment counts[ch] for each character",
+      "Use text.size() as the count for every character",
+      "Sort text and print it",
+      "Use text.find(ch) once"
+    ],
+    "answer": 0,
+    "explanation": "A map associates each character with its count. Incrementing counts[ch] for every character builds the full frequency table.",
+    "misconception": "find only reports whether a character exists and where; it does not count occurrences.",
+    "hint": "Which container stores a separate value for each key?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. Each character maps to its own running count.",
+      "The string length counts all characters, not each distinct one.",
+      "Sorting groups equal characters but does not produce counts.",
+      "find returns one position and does not count every occurrence."
+    ]
+  },
+  {
+    "id": "cpp-l3-01",
+    "language": "cpp",
+    "level": 3,
+    "topic": "recursion",
+    "topicLabel": "Recursion",
+    "practiceTopicId": "cpp-recursion",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\nint fib(int n) {\n    return n < 2 ? n : fib(n - 1) + fib(n - 2);\n}\nint main() {\n    std::cout << fib(6);\n    return 0;\n}",
+    "expectedOutput": "8",
+    "options": [
+      "5",
+      "8",
+      "13",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "The sequence is fib(0)=0, fib(1)=1, fib(2)=1, fib(3)=2, fib(4)=3, fib(5)=5, fib(6)=8.",
+    "misconception": "fib(6) is not 6; each value is the sum of the previous two.",
+    "hint": "Write the sequence from fib(0) upward.",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "5 is fib(5), one step too early.",
+      "Correct. fib(6) = 8.",
+      "13 is fib(7), one step too far.",
+      "6 is the argument, not the result."
+    ]
+  },
+  {
+    "id": "cpp-l3-02",
+    "language": "cpp",
+    "level": 3,
+    "topic": "references",
+    "topicLabel": "References and lifetime",
+    "practiceTopicId": "cpp-functions",
+    "type": "find_bug",
+    "prompt": "What is wrong with this function?",
+    "code": "#include <iostream>\nint& getValue() {\n    int x = 5;\n    return x;\n}\nint main() {\n    int &r = getValue();\n    std::cout << r;\n    return 0;\n}",
+    "options": [
+      "x must be declared static const",
+      "It returns a reference to a local variable that no longer exists",
+      "A reference cannot refer to an int",
+      "main must return void"
+    ],
+    "answer": 1,
+    "explanation": "The local variable x is destroyed when getValue returns, so the returned reference dangles. Using r afterwards is undefined behavior. Return by value or return a reference to an object that outlives the function.",
+    "misconception": "Returning a reference does not extend the lifetime of a local variable.",
+    "hint": "When does the local variable x stop existing?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Making x static would extend its lifetime, but the current code does not do that.",
+      "Correct. The reference points to destroyed storage.",
+      "References can refer to int values without a problem.",
+      "main returning int is standard."
+    ]
+  },
+  {
+    "id": "cpp-l3-03",
+    "language": "cpp",
+    "level": 3,
+    "topic": "data-structures",
+    "topicLabel": "Stacks",
+    "practiceTopicId": "cpp-variables",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "#include <iostream>\n#include <stack>\nint main() {\n    std::stack<int> st;\n    for (int x : {1, 2, 3}) st.push(x);\n    st.pop();\n    std::cout << st.top();\n    return 0;\n}",
+    "expectedOutput": "2",
+    "options": [
+      "2",
+      "3",
+      "An error",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "A stack is last in, first out. The pushes leave 3 on top. pop() removes 3, so top() is 2.",
+    "misconception": "pop() removes the most recently pushed item, not the oldest one.",
+    "hint": "Which value was pushed last?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. Removing 3 exposes 2.",
+      "3 was removed by pop().",
+      "The stack still has elements, so top() is valid.",
+      "1 is at the bottom of the stack."
+    ]
+  },
+  {
+    "id": "cpp-l3-04",
+    "language": "cpp",
+    "level": 3,
+    "topic": "algorithms",
+    "topicLabel": "Searching with STL",
+    "practiceTopicId": "cpp-variables",
+    "type": "complete_code",
+    "prompt": "Choose the call that searches the vector for target.",
+    "code": "#include <algorithm>\n#include <vector>\nstd::vector<int> v{3, 5, 7};\nint target = 5;\nauto it = ____;\nif (it != v.end()) std::cout << \"found\";",
+    "options": [
+      "std::find(v, target)",
+      "v.find(target)",
+      "std::search(target, v.begin(), v.end())",
+      "std::find(v.begin(), v.end(), target)"
+    ],
+    "answer": 3,
+    "explanation": "std::find takes a beginning iterator, an ending iterator and the value to find. It returns an iterator to the match, or v.end() when the value is absent.",
+    "misconception": "std::vector has no find() member function; searching is done with the std::find algorithm.",
+    "hint": "Which three arguments does std::find expect?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "std::find needs two iterators, not the whole vector.",
+      "std::vector does not provide a find() member.",
+      "The argument order for std::search is different and does not match this use.",
+      "Correct. The range is [begin, end) and target is the value."
+    ]
+  },
+  {
+    "id": "cpp-l3-05",
+    "language": "cpp",
+    "level": 3,
+    "topic": "functions",
+    "topicLabel": "References and copying",
+    "practiceTopicId": "cpp-functions",
+    "type": "choose_logic",
+    "prompt": "Which function signature lets a function modify a vector<int> owned by the caller without copying it?",
+    "options": [
+      "void change(const std::vector<int>& v)",
+      "std::vector<int> change(std::vector<int> v)",
+      "void change(std::vector<int>& v)",
+      "void change(std::vector<int> v)"
+    ],
+    "answer": 2,
+    "explanation": "A non-const reference parameter binds to the caller's vector and allows modification. Passing by value copies, and a const reference cannot be modified.",
+    "misconception": "A const reference avoids a copy but also prevents changes. You need a non-const reference for both goals.",
+    "hint": "Which parameter is both an alias and writable?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This avoids a copy but forbids modification.",
+      "This takes a copy and returns another vector, not an in-place change.",
+      "Correct. The reference avoids a copy and permits changes.",
+      "This copies the vector, so the caller's vector is unchanged."
+    ]
+  },
+  {
+    "id": "cpp-l3-06",
+    "language": "cpp",
+    "level": 3,
+    "topic": "oop",
+    "topicLabel": "Classes and collections",
+    "practiceTopicId": "cpp-oop-classes",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to define a struct Student, store two students in a vector and print the first student's name.",
+    "options": [
+      "1 print v[0].name, 2 define struct Student, 3 create v, 4 push the students",
+      "1 create v, 2 print v[0].name, 3 define struct Student, 4 push the students",
+      "1 define struct Student, 2 print v[0].name, 3 create v, 4 push the students",
+      "1 define struct Student with a string name, 2 create std::vector<Student> v, 3 push_back two students, 4 print v[0].name"
+    ],
+    "answer": 3,
+    "explanation": "The type must exist before a vector of that type can be declared. The students must be added before v[0] can be printed.",
+    "misconception": "A vector<Student> cannot be declared before Student is defined.",
+    "hint": "What must exist before you can write std::vector<Student>?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "The element is used before the type or vector exists.",
+      "The element is used before the struct is defined or the vector is filled.",
+      "The element is printed before the vector is created or filled.",
+      "Correct. Define the type, create the container, fill it, then print."
+    ]
+  },
+  {
+    "id": "cpp-l3-07",
+    "language": "cpp",
+    "level": 3,
+    "topic": "vectors",
+    "topicLabel": "Empty-container edge cases",
+    "practiceTopicId": "cpp-variables",
+    "type": "edge_case",
+    "prompt": "What happens when this program runs?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v;\n    std::cout << v.front();\n    return 0;\n}",
+    "expectedOutput": "undefined behavior",
+    "options": [
+      "It throws std::out_of_range",
+      "It prints -1",
+      "Undefined behavior because the vector is empty",
+      "It prints 0"
+    ],
+    "answer": 2,
+    "explanation": "front() returns a reference to the first element but does not check whether one exists. On an empty vector, the call is undefined behavior. at(0) would throw instead.",
+    "misconception": "front() does not perform bounds checking, so it does not throw for an empty vector.",
+    "hint": "Does front() check whether the vector has any elements?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "front() does not throw; at() is the checked accessor.",
+      "-1 is not a default value for vector elements.",
+      "Correct. There is no first element, so the behavior is undefined.",
+      "Nothing guarantees a zero value."
+    ]
+  },
+  {
+    "id": "cpp-l3-08",
+    "language": "cpp",
+    "level": 3,
+    "topic": "vectors",
+    "topicLabel": "Range-for references",
+    "practiceTopicId": "cpp-functions",
+    "type": "spot_mistake",
+    "prompt": "The program compiles and prints 1, but the student expected 2. Why?",
+    "code": "#include <iostream>\n#include <vector>\nint main() {\n    std::vector<int> v{1, 2, 3};\n    for (int x : v) {\n        x *= 2;\n    }\n    std::cout << v[0];\n    return 0;\n}",
+    "options": [
+      "The loop runs zero times",
+      "x is a copy of each element; use int& x to modify the vector",
+      "A range-based loop cannot read a vector",
+      "v[0] is read-only"
+    ],
+    "answer": 1,
+    "explanation": "Declaring the loop variable as int copies each element. Changing the copy does not touch the vector. Use for (int& x : v) to modify elements in place.",
+    "misconception": "Range-for looks like it should modify the container, but the loop variable's type decides whether it is a copy or a reference.",
+    "hint": "Is x the element itself or a copy of it?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "The loop runs three times, once per element.",
+      "Correct. A reference is required to change the stored elements.",
+      "The loop reads the vector correctly; it just modifies copies.",
+      "v[0] can be changed through a non-const vector."
+    ]
+  },
+  {
+    "id": "cpp-l3-09",
+    "language": "cpp",
+    "level": 3,
+    "topic": "algorithms",
+    "topicLabel": "Merging sorted data",
+    "practiceTopicId": "cpp-variables",
+    "type": "algorithm_design",
+    "prompt": "Which approach merges two already sorted vectors a and b into one sorted vector?",
+    "options": [
+      "Reverse both vectors and concatenate them",
+      "Compare only the first elements and stop",
+      "Use two indexes i and j; repeatedly append the smaller current element, then append the rest",
+      "Append all of b to a and print without sorting"
+    ],
+    "answer": 2,
+    "explanation": "Two indexes walk the sorted inputs. Choosing the smaller front element each time produces a sorted result, and any remaining tail is already sorted.",
+    "misconception": "Concatenating two sorted vectors does not keep the result sorted unless the merge order is controlled.",
+    "hint": "Which element must come next in the merged result?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Reversing changes the order and does not merge the values.",
+      "Merging must process every element, not only the first pair.",
+      "Correct. This is the standard two-pointer merge.",
+      "Concatenation alone can put a large value before a smaller one."
+    ]
+  },
+  {
+    "id": "cpp-l3-10",
+    "language": "cpp",
+    "level": 3,
+    "topic": "oop-inheritance",
+    "topicLabel": "Inheritance and lifetime",
+    "practiceTopicId": "cpp-oop-inheritance",
+    "type": "mcq",
+    "prompt": "Why should a base class destructor usually be virtual when objects are deleted through a base-class pointer?",
+    "options": [
+      "So the derived class destructor also runs and its resources are released",
+      "To make the base class abstract",
+      "To prevent other classes from inheriting",
+      "To make deletion run faster"
+    ],
+    "answer": 0,
+    "explanation": "Deleting through a base pointer without a virtual destructor is undefined behavior when the object is actually derived. A virtual destructor lets the derived destructor run first, then the base destructor.",
+    "misconception": "A virtual destructor does not make a class abstract; a pure virtual function does. Its purpose is correct destruction.",
+    "hint": "Which destructor runs when a derived object is deleted through a base pointer?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "Correct. Both destructors run in the right order.",
+      "A pure virtual function makes a class abstract, not a virtual destructor.",
+      "Inheritance is controlled by access specifiers and final, not by the destructor.",
+      "Virtual dispatch is not primarily a speed optimization."
+    ]
+  }
+]

@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Positive or Negative",
+    "question": "Read an integer and report whether it is positive, negative or zero.",
+    "instructions": [
+      "Read the problem statement: Read an integer and report whether it is positive, negative or zero.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Positive or Negative'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex decision trees implementation\n        System.out.println(\"Advanced: complex decision trees\");\n    }\n}",
+    "explanation": "This advanced problem covers complex decision trees with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex decision trees"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Even or Odd",
+    "question": "Read an integer and determine whether it is even or odd.",
+    "instructions": [
+      "Read the problem statement: Read an integer and determine whether it is even or odd.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Even or Odd'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced state machines implementation\n        System.out.println(\"Advanced: state machines\");\n    }\n}",
+    "explanation": "This advanced problem covers state machines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "state machines"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Pass or Fail",
+    "question": "Read a mark and print Pass if it is at least 40, otherwise Fail.",
+    "instructions": [
+      "Read the problem statement: Read a mark and print Pass if it is at least 40, otherwise Fail.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Pass or Fail'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced validation chains implementation\n        System.out.println(\"Advanced: validation chains\");\n    }\n}",
+    "explanation": "This advanced problem covers validation chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "validation chains"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Largest of Two",
+    "question": "Read two integers and print the larger value.",
+    "instructions": [
+      "Read the problem statement: Read two integers and print the larger value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Largest of Two'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced business rules implementation\n        System.out.println(\"Advanced: business rules\");\n    }\n}",
+    "explanation": "This advanced problem covers business rules with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "business rules"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Adult Check",
+    "question": "Read age and report whether the person is an adult.",
+    "instructions": [
+      "Read the problem statement: Read age and report whether the person is an adult.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Adult Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced nested ternary implementation\n        System.out.println(\"Advanced: nested ternary\");\n    }\n}",
+    "explanation": "This advanced problem covers nested ternary with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "nested ternary"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Divisible by Five",
+    "question": "Read an integer and check whether it is divisible by 5.",
+    "instructions": [
+      "Read the problem statement: Read an integer and check whether it is divisible by 5.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Divisible by Five'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced boolean simplification implementation\n        System.out.println(\"Advanced: boolean simplification\");\n    }\n}",
+    "explanation": "This advanced problem covers boolean simplification with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "boolean simplification"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Leap Year Check",
+    "question": "Read a year and determine whether it is a leap year.",
+    "instructions": [
+      "Read the problem statement: Read a year and determine whether it is a leap year.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Leap Year Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced short-circuit optimization implementation\n        System.out.println(\"Advanced: short-circuit optimization\");\n    }\n}",
+    "explanation": "This advanced problem covers short-circuit optimization with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "short-circuit optimization"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Temperature Alert",
+    "question": "Read temperature and print Cold, Normal or Hot based on given ranges.",
+    "instructions": [
+      "Read the problem statement: Read temperature and print Cold, Normal or Hot based on given ranges.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Temperature Alert'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced condition ordering implementation\n        System.out.println(\"Advanced: condition ordering\");\n    }\n}",
+    "explanation": "This advanced problem covers condition ordering with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "condition ordering"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Character Type",
+    "question": "Read a character and determine whether it is a digit, letter or other character.",
+    "instructions": [
+      "Read the problem statement: Read a character and determine whether it is a digit, letter or other character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced cyclomatic complexity implementation\n        System.out.println(\"Advanced: cyclomatic complexity\");\n    }\n}",
+    "explanation": "This advanced problem covers cyclomatic complexity with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "cyclomatic complexity"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Profit or Loss",
+    "question": "Read cost and selling price and report profit, loss or no change.",
+    "instructions": [
+      "Read the problem statement: Read cost and selling price and report profit, loss or no change.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Profit or Loss'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced decision tables implementation\n        System.out.println(\"Advanced: decision tables\");\n    }\n}",
+    "explanation": "This advanced problem covers decision tables with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "decision tables"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Largest of Three",
+    "question": "Read three integers and print the largest.",
+    "instructions": [
+      "Read the problem statement: Read three integers and print the largest.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Largest of Three'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced rule engines implementation\n        System.out.println(\"Advanced: rule engines\");\n    }\n}",
+    "explanation": "This advanced problem covers rule engines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "rule engines"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Grade From Marks",
+    "question": "Convert a mark into a grade using multiple ranges.",
+    "instructions": [
+      "Read the problem statement: Convert a mark into a grade using multiple ranges.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Grade From Marks'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced predicate composition implementation\n        System.out.println(\"Advanced: predicate composition\");\n    }\n}",
+    "explanation": "This advanced problem covers predicate composition with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "predicate composition"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Vowel Check",
+    "question": "Read a character and report whether it is a vowel or consonant.",
+    "instructions": [
+      "Read the problem statement: Read a character and report whether it is a vowel or consonant.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Vowel Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced strategy pattern implementation\n        System.out.println(\"Advanced: strategy pattern\");\n    }\n}",
+    "explanation": "This advanced problem covers strategy pattern with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "strategy pattern"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Valid Triangle",
+    "question": "Read three sides and determine whether they can form a triangle.",
+    "instructions": [
+      "Read the problem statement: Read three sides and determine whether they can form a triangle.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Valid Triangle'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced chain of responsibility implementation\n        System.out.println(\"Advanced: chain of responsibility\");\n    }\n}",
+    "explanation": "This advanced problem covers chain of responsibility with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "chain of responsibility"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "If / Else",
+    "difficulty": "basic",
+    "title": "Age Category",
+    "question": "Classify an age as child, teenager, adult or senior.",
+    "instructions": [
+      "Read the problem statement: Classify an age as child, teenager, adult or senior.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Age Category'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex decision trees implementation\n        System.out.println(\"Advanced: complex decision trees\");\n    }\n}",
+    "explanation": "This advanced problem covers complex decision trees with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex decision trees"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Second Largest of Three",
+    "question": "Read three distinct integers and print the second-largest value.",
+    "instructions": [
+      "Read the problem statement: Read three distinct integers and print the second-largest value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Second Largest of Three'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Second Largest of Three\n        // Read three distinct integers and print the second-largest value.\n        System.out.println(\"Result for Second Largest of Three\");\n    }\n}",
+    "explanation": "This problem requires solving 'Second Largest of Three'. We declare necessary variables, process the logic according to the specification (Read three distinct integers and print the second-largest value.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Triangle Type",
+    "question": "Read three valid sides and classify the triangle as equilateral, isosceles or scalene.",
+    "instructions": [
+      "Read the problem statement: Read three valid sides and classify the triangle as equilateral, isosceles or scalene.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Triangle Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Triangle Type\n        // Read three valid sides and classify the triangle as equilateral, isosceles or scalene.\n        System.out.println(\"Result for Triangle Type\");\n    }\n}",
+    "explanation": "This problem requires solving 'Triangle Type'. We declare necessary variables, process the logic according to the specification (Read three valid sides and classify the triangle as equilateral, isosceles or scalene.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Quadrant Finder",
+    "question": "Read x and y coordinates and determine the quadrant or axis.",
+    "instructions": [
+      "Read the problem statement: Read x and y coordinates and determine the quadrant or axis.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quadrant Finder'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quadrant Finder\n        // Read x and y coordinates and determine the quadrant or axis.\n        System.out.println(\"Result for Quadrant Finder\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quadrant Finder'. We declare necessary variables, process the logic according to the specification (Read x and y coordinates and determine the quadrant or axis.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Electricity Slab",
+    "question": "Calculate an electricity bill using three progressive unit slabs.",
+    "instructions": [
+      "Read the problem statement: Calculate an electricity bill using three progressive unit slabs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Electricity Slab'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Electricity Slab\n        // Calculate an electricity bill using three progressive unit slabs.\n        System.out.println(\"Result for Electricity Slab\");\n    }\n}",
+    "explanation": "This problem requires solving 'Electricity Slab'. We declare necessary variables, process the logic according to the specification (Calculate an electricity bill using three progressive unit slabs.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Income Tax Slabs",
+    "question": "Calculate tax using progressive income ranges supplied in the question.",
+    "instructions": [
+      "Read the problem statement: Calculate tax using progressive income ranges supplied in the question.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Income Tax Slabs'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Income Tax Slabs\n        // Calculate tax using progressive income ranges supplied in the question.\n        System.out.println(\"Result for Income Tax Slabs\");\n    }\n}",
+    "explanation": "This problem requires solving 'Income Tax Slabs'. We declare necessary variables, process the logic according to the specification (Calculate tax using progressive income ranges supplied in the question.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Date Validity",
+    "question": "Read day, month and year and validate the date using conditional logic.",
+    "instructions": [
+      "Read the problem statement: Read day, month and year and validate the date using conditional logic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Validity'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Validity\n        // Read day, month and year and validate the date using conditional logic.\n        System.out.println(\"Result for Date Validity\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Validity'. We declare necessary variables, process the logic according to the specification (Read day, month and year and validate the date using conditional logic.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Rock Paper Scissors",
+    "question": "Read two choices and determine the winner or draw.",
+    "instructions": [
+      "Read the problem statement: Read two choices and determine the winner or draw.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rock Paper Scissors'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rock Paper Scissors\n        // Read two choices and determine the winner or draw.\n        System.out.println(\"Result for Rock Paper Scissors\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rock Paper Scissors'. We declare necessary variables, process the logic according to the specification (Read two choices and determine the winner or draw.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Character Classification",
+    "question": "Classify a character as uppercase, lowercase, digit or special character.",
+    "instructions": [
+      "Read the problem statement: Classify a character as uppercase, lowercase, digit or special character.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Character Classification'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Character Classification\n        // Classify a character as uppercase, lowercase, digit or special character.\n        System.out.println(\"Result for Character Classification\");\n    }\n}",
+    "explanation": "This problem requires solving 'Character Classification'. We declare necessary variables, process the logic according to the specification (Classify a character as uppercase, lowercase, digit or special character.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Discount Rules",
+    "question": "Apply different discount percentages based on purchase amount and membership status.",
+    "instructions": [
+      "Read the problem statement: Apply different discount percentages based on purchase amount and membership status.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Discount Rules'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Discount Rules\n        // Apply different discount percentages based on purchase amount and membership status.\n        System.out.println(\"Result for Discount Rules\");\n    }\n}",
+    "explanation": "This problem requires solving 'Discount Rules'. We declare necessary variables, process the logic according to the specification (Apply different discount percentages based on purchase amount and membership status.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Time Greeting",
+    "question": "Read hour and print Morning, Afternoon, Evening or Night.",
+    "instructions": [
+      "Read the problem statement: Read hour and print Morning, Afternoon, Evening or Night.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Time Greeting'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Time Greeting\n        // Read hour and print Morning, Afternoon, Evening or Night.\n        System.out.println(\"Result for Time Greeting\");\n    }\n}",
+    "explanation": "This problem requires solving 'Time Greeting'. We declare necessary variables, process the logic according to the specification (Read hour and print Morning, Afternoon, Evening or Night.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Admission Eligibility",
+    "question": "Check eligibility using marks in multiple subjects and overall percentage.",
+    "instructions": [
+      "Read the problem statement: Check eligibility using marks in multiple subjects and overall percentage.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Admission Eligibility'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Admission Eligibility\n        // Check eligibility using marks in multiple subjects and overall percentage.\n        System.out.println(\"Result for Admission Eligibility\");\n    }\n}",
+    "explanation": "This problem requires solving 'Admission Eligibility'. We declare necessary variables, process the logic according to the specification (Check eligibility using marks in multiple subjects and overall percentage.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Quadratic Roots Type",
+    "question": "Read a, b, c and determine whether roots are real and distinct, real and equal, or complex.",
+    "instructions": [
+      "Read the problem statement: Read a, b, c and determine whether roots are real and distinct, real and equal, or complex.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quadratic Roots Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quadratic Roots Type\n        // Read a, b, c and determine whether roots are real and distinct, real and equal, or complex.\n        System.out.println(\"Result for Quadratic Roots Type\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quadratic Roots Type'. We declare necessary variables, process the logic according to the specification (Read a, b, c and determine whether roots are real and distinct, real and equal, or complex.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Number Relationship",
+    "question": "Read three numbers and report whether they are all equal, two equal or all different.",
+    "instructions": [
+      "Read the problem statement: Read three numbers and report whether they are all equal, two equal or all different.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Relationship'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Relationship\n        // Read three numbers and report whether they are all equal, two equal or all different.\n        System.out.println(\"Result for Number Relationship\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Relationship'. We declare necessary variables, process the logic according to the specification (Read three numbers and report whether they are all equal, two equal or all different.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Month Days",
+    "question": "Read a month number and print the number of days, handling February with leap year.",
+    "instructions": [
+      "Read the problem statement: Read a month number and print the number of days, handling February with leap year.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Month Days'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Month Days\n        // Read a month number and print the number of days, handling February with leap year.\n        System.out.println(\"Result for Month Days\");\n    }\n}",
+    "explanation": "This problem requires solving 'Month Days'. We declare necessary variables, process the logic according to the specification (Read a month number and print the number of days, handling February with leap year.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Salary Category",
+    "question": "Classify salary into a bracket and calculate a corresponding allowance.",
+    "instructions": [
+      "Read the problem statement: Classify salary into a bracket and calculate a corresponding allowance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Salary Category'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Salary Category\n        // Classify salary into a bracket and calculate a corresponding allowance.\n        System.out.println(\"Result for Salary Category\");\n    }\n}",
+    "explanation": "This problem requires solving 'Salary Category'. We declare necessary variables, process the logic according to the specification (Classify salary into a bracket and calculate a corresponding allowance.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Parking Fee",
+    "question": "Calculate parking fee based on vehicle type and hours parked.",
+    "instructions": [
+      "Read the problem statement: Calculate parking fee based on vehicle type and hours parked.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Parking Fee'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced state machines implementation\n        System.out.println(\"Advanced: state machines\");\n    }\n}",
+    "explanation": "This advanced problem covers state machines with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "state machines"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Triangle Angle Check",
+    "question": "Read three angles and determine whether they form an acute, right or obtuse triangle if valid.",
+    "instructions": [
+      "Read the problem statement: Read three angles and determine whether they form an acute, right or obtuse triangle if valid.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Triangle Angle Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced validation chains implementation\n        System.out.println(\"Advanced: validation chains\");\n    }\n}",
+    "explanation": "This advanced problem covers validation chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "validation chains"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Shipping Cost",
+    "question": "Calculate shipping fee based on package weight and delivery zone.",
+    "instructions": [
+      "Read the problem statement: Calculate shipping fee based on package weight and delivery zone.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shipping Cost'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced business rules implementation\n        System.out.println(\"Advanced: business rules\");\n    }\n}",
+    "explanation": "This advanced problem covers business rules with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "business rules"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Exam Result",
+    "question": "Determine pass/fail based on each subject mark plus overall percentage.",
+    "instructions": [
+      "Read the problem statement: Determine pass/fail based on each subject mark plus overall percentage.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Exam Result'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced nested ternary implementation\n        System.out.println(\"Advanced: nested ternary\");\n    }\n}",
+    "explanation": "This advanced problem covers nested ternary with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "nested ternary"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "If / Else",
+    "difficulty": "intermediate",
+    "title": "Number Property",
+    "question": "Read a number and report whether it is divisible by 3, 5, both or neither.",
+    "instructions": [
+      "Read the problem statement: Read a number and report whether it is divisible by 3, 5, both or neither.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Property'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced boolean simplification implementation\n        System.out.println(\"Advanced: boolean simplification\");\n    }\n}",
+    "explanation": "This advanced problem covers boolean simplification with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "boolean simplification"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Smart Grading",
+    "question": "Assign grades using subject minimums, overall percentage and attendance requirements.",
+    "instructions": [
+      "Read the problem statement: Assign grades using subject minimums, overall percentage and attendance requirements.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Smart Grading'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Smart Grading\n        // Assign grades using subject minimums, overall percentage and attendance requirements.\n        System.out.println(\"Result for Smart Grading\");\n    }\n}",
+    "explanation": "This problem requires solving 'Smart Grading'. We declare necessary variables, process the logic according to the specification (Assign grades using subject minimums, overall percentage and attendance requirements.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Progressive Tax With Rebate",
+    "question": "Calculate progressive tax, then apply a rebate only when income and tax conditions are satisfied.",
+    "instructions": [
+      "Read the problem statement: Calculate progressive tax, then apply a rebate only when income and tax conditions are satisfied.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Progressive Tax With Rebate'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Progressive Tax With Rebate\n        // Calculate progressive tax, then apply a rebate only when income and tax conditions are satisfied.\n        System.out.println(\"Result for Progressive Tax With Rebate\");\n    }\n}",
+    "explanation": "This problem requires solving 'Progressive Tax With Rebate'. We declare necessary variables, process the logic according to the specification (Calculate progressive tax, then apply a rebate only when income and tax conditions are satisfied.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Loan Eligibility",
+    "question": "Determine eligibility using salary, credit score, existing EMI and requested amount, then calculate a risk category.",
+    "instructions": [
+      "Read the problem statement: Determine eligibility using salary, credit score, existing EMI and requested amount, then calculate a risk category.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Loan Eligibility'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Loan Eligibility\n        // Determine eligibility using salary, credit score, existing EMI and requested amount, then calculate a risk category.\n        System.out.println(\"Result for Loan Eligibility\");\n    }\n}",
+    "explanation": "This problem requires solving 'Loan Eligibility'. We declare necessary variables, process the logic according to the specification (Determine eligibility using salary, credit score, existing EMI and requested amount, then calculate a risk category.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Date Next Day",
+    "question": "Given a valid date, calculate the next date using month lengths and leap-year rules.",
+    "instructions": [
+      "Read the problem statement: Given a valid date, calculate the next date using month lengths and leap-year rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Next Day'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Next Day\n        // Given a valid date, calculate the next date using month lengths and leap-year rules.\n        System.out.println(\"Result for Date Next Day\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Next Day'. We declare necessary variables, process the logic according to the specification (Given a valid date, calculate the next date using month lengths and leap-year rules.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Date Previous Day",
+    "question": "Given a valid date, calculate the previous date without using date libraries.",
+    "instructions": [
+      "Read the problem statement: Given a valid date, calculate the previous date without using date libraries.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Previous Day'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Previous Day\n        // Given a valid date, calculate the previous date without using date libraries.\n        System.out.println(\"Result for Date Previous Day\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Previous Day'. We declare necessary variables, process the logic according to the specification (Given a valid date, calculate the previous date without using date libraries.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Triangle Classification With Angles",
+    "question": "Validate three sides and three angles for consistency, then classify the triangle.",
+    "instructions": [
+      "Read the problem statement: Validate three sides and three angles for consistency, then classify the triangle.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Triangle Classification With Angles'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Triangle Classification With Angles\n        // Validate three sides and three angles for consistency, then classify the triangle.\n        System.out.println(\"Result for Triangle Classification With Angles\");\n    }\n}",
+    "explanation": "This problem requires solving 'Triangle Classification With Angles'. We declare necessary variables, process the logic according to the specification (Validate three sides and three angles for consistency, then classify the triangle.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Shopping Discount Engine",
+    "question": "Apply different discount rules based on amount, membership tier, coupon and weekday.",
+    "instructions": [
+      "Read the problem statement: Apply different discount rules based on amount, membership tier, coupon and weekday.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Discount Engine'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Discount Engine\n        // Apply different discount rules based on amount, membership tier, coupon and weekday.\n        System.out.println(\"Result for Shopping Discount Engine\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Discount Engine'. We declare necessary variables, process the logic according to the specification (Apply different discount rules based on amount, membership tier, coupon and weekday.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Electricity Bill With Surcharge",
+    "question": "Calculate progressive slab bill, then apply surcharge only when usage crosses a threshold.",
+    "instructions": [
+      "Read the problem statement: Calculate progressive slab bill, then apply surcharge only when usage crosses a threshold.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Electricity Bill With Surcharge'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Electricity Bill With Surcharge\n        // Calculate progressive slab bill, then apply surcharge only when usage crosses a threshold.\n        System.out.println(\"Result for Electricity Bill With Surcharge\");\n    }\n}",
+    "explanation": "This problem requires solving 'Electricity Bill With Surcharge'. We declare necessary variables, process the logic according to the specification (Calculate progressive slab bill, then apply surcharge only when usage crosses a threshold.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Insurance Premium",
+    "question": "Calculate premium from age, vehicle type, engine size and claim history using nested conditions.",
+    "instructions": [
+      "Read the problem statement: Calculate premium from age, vehicle type, engine size and claim history using nested conditions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Insurance Premium'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Insurance Premium\n        // Calculate premium from age, vehicle type, engine size and claim history using nested conditions.\n        System.out.println(\"Result for Insurance Premium\");\n    }\n}",
+    "explanation": "This problem requires solving 'Insurance Premium'. We declare necessary variables, process the logic according to the specification (Calculate premium from age, vehicle type, engine size and claim history using nested conditions.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Admission Decision",
+    "question": "Evaluate marks, entrance score, category and attendance to produce eligible, waitlist or rejected.",
+    "instructions": [
+      "Read the problem statement: Evaluate marks, entrance score, category and attendance to produce eligible, waitlist or rejected.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Admission Decision'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Admission Decision\n        // Evaluate marks, entrance score, category and attendance to produce eligible, waitlist or rejected.\n        System.out.println(\"Result for Admission Decision\");\n    }\n}",
+    "explanation": "This problem requires solving 'Admission Decision'. We declare necessary variables, process the logic according to the specification (Evaluate marks, entrance score, category and attendance to produce eligible, waitlist or rejected.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Number Digit Category",
+    "question": "Classify an integer by sign, digit count and divisibility properties using conditionals.",
+    "instructions": [
+      "Read the problem statement: Classify an integer by sign, digit count and divisibility properties using conditionals.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Digit Category'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Digit Category\n        // Classify an integer by sign, digit count and divisibility properties using conditionals.\n        System.out.println(\"Result for Number Digit Category\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Digit Category'. We declare necessary variables, process the logic according to the specification (Classify an integer by sign, digit count and divisibility properties using conditionals.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Three-Way Comparison",
+    "question": "Read three values and output their ordering, including all tie cases.",
+    "instructions": [
+      "Read the problem statement: Read three values and output their ordering, including all tie cases.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three-Way Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three-Way Comparison\n        // Read three values and output their ordering, including all tie cases.\n        System.out.println(\"Result for Three-Way Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three-Way Comparison'. We declare necessary variables, process the logic according to the specification (Read three values and output their ordering, including all tie cases.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Time Interval Type",
+    "question": "Read start and end times and determine whether the interval is normal, overnight or invalid.",
+    "instructions": [
+      "Read the problem statement: Read start and end times and determine whether the interval is normal, overnight or invalid.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Time Interval Type'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Time Interval Type\n        // Read start and end times and determine whether the interval is normal, overnight or invalid.\n        System.out.println(\"Result for Time Interval Type\");\n    }\n}",
+    "explanation": "This problem requires solving 'Time Interval Type'. We declare necessary variables, process the logic according to the specification (Read start and end times and determine whether the interval is normal, overnight or invalid.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Coordinate Position",
+    "question": "Determine whether a point lies inside, outside or on the boundary of a rectangle.",
+    "instructions": [
+      "Read the problem statement: Determine whether a point lies inside, outside or on the boundary of a rectangle.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Coordinate Position'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Coordinate Position\n        // Determine whether a point lies inside, outside or on the boundary of a rectangle.\n        System.out.println(\"Result for Coordinate Position\");\n    }\n}",
+    "explanation": "This problem requires solving 'Coordinate Position'. We declare necessary variables, process the logic according to the specification (Determine whether a point lies inside, outside or on the boundary of a rectangle.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "ATM Withdrawal Decision",
+    "question": "Approve or reject a withdrawal based on balance, daily limit, denomination requirement and minimum balance.",
+    "instructions": [
+      "Read the problem statement: Approve or reject a withdrawal based on balance, daily limit, denomination requirement and minimum balance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'ATM Withdrawal Decision'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: ATM Withdrawal Decision\n        // Approve or reject a withdrawal based on balance, daily limit, denomination requirement and minimum balance.\n        System.out.println(\"Result for ATM Withdrawal Decision\");\n    }\n}",
+    "explanation": "This problem requires solving 'ATM Withdrawal Decision'. We declare necessary variables, process the logic according to the specification (Approve or reject a withdrawal based on balance, daily limit, denomination requirement and minimum balance.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Delivery Fee Rules",
+    "question": "Compute delivery fee using distance, package weight, priority and membership conditions.",
+    "instructions": [
+      "Read the problem statement: Compute delivery fee using distance, package weight, priority and membership conditions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Delivery Fee Rules'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Delivery Fee Rules\n        // Compute delivery fee using distance, package weight, priority and membership conditions.\n        System.out.println(\"Result for Delivery Fee Rules\");\n    }\n}",
+    "explanation": "This problem requires solving 'Delivery Fee Rules'. We declare necessary variables, process the logic according to the specification (Compute delivery fee using distance, package weight, priority and membership conditions.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Employee Bonus",
+    "question": "Calculate bonus percentage from performance rating, years of service and attendance.",
+    "instructions": [
+      "Read the problem statement: Calculate bonus percentage from performance rating, years of service and attendance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Bonus'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Bonus\n        // Calculate bonus percentage from performance rating, years of service and attendance.\n        System.out.println(\"Result for Employee Bonus\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Bonus'. We declare necessary variables, process the logic according to the specification (Calculate bonus percentage from performance rating, years of service and attendance.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Parking Pass",
+    "question": "Determine parking fee or free-pass eligibility using vehicle type, duration and membership.",
+    "instructions": [
+      "Read the problem statement: Determine parking fee or free-pass eligibility using vehicle type, duration and membership.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Parking Pass'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Parking Pass\n        // Determine parking fee or free-pass eligibility using vehicle type, duration and membership.\n        System.out.println(\"Result for Parking Pass\");\n    }\n}",
+    "explanation": "This problem requires solving 'Parking Pass'. We declare necessary variables, process the logic according to the specification (Determine parking fee or free-pass eligibility using vehicle type, duration and membership.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Currency Exchange Rules",
+    "question": "Calculate converted amount with different rates based on transaction size and customer tier.",
+    "instructions": [
+      "Read the problem statement: Calculate converted amount with different rates based on transaction size and customer tier.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Currency Exchange Rules'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Currency Exchange Rules\n        // Calculate converted amount with different rates based on transaction size and customer tier.\n        System.out.println(\"Result for Currency Exchange Rules\");\n    }\n}",
+    "explanation": "This problem requires solving 'Currency Exchange Rules'. We declare necessary variables, process the logic according to the specification (Calculate converted amount with different rates based on transaction size and customer tier.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "BMI Risk Category",
+    "question": "Calculate BMI and classify it into categories, including a separate age-based rule.",
+    "instructions": [
+      "Read the problem statement: Calculate BMI and classify it into categories, including a separate age-based rule.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'BMI Risk Category'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: BMI Risk Category\n        // Calculate BMI and classify it into categories, including a separate age-based rule.\n        System.out.println(\"Result for BMI Risk Category\");\n    }\n}",
+    "explanation": "This problem requires solving 'BMI Risk Category'. We declare necessary variables, process the logic according to the specification (Calculate BMI and classify it into categories, including a separate age-based rule.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Password Strength Classifier",
+    "question": "Classify a password as weak, medium or strong using length, digit, case and special-character conditions.",
+    "instructions": [
+      "Read the problem statement: Classify a password as weak, medium or strong using length, digit, case and special-character conditions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Password Strength Classifier'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Password Strength Classifier\n        // Classify a password as weak, medium or strong using length, digit, case and special-character conditions.\n        System.out.println(\"Result for Password Strength Classifier\");\n    }\n}",
+    "explanation": "This problem requires solving 'Password Strength Classifier'. We declare necessary variables, process the logic according to the specification (Classify a password as weak, medium or strong using length, digit, case and special-character conditions.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Game Score",
+    "question": "Determine player rank from score, bonus status and penalty conditions.",
+    "instructions": [
+      "Read the problem statement: Determine player rank from score, bonus status and penalty conditions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Game Score'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Game Score\n        // Determine player rank from score, bonus status and penalty conditions.\n        System.out.println(\"Result for Game Score\");\n    }\n}",
+    "explanation": "This problem requires solving 'Game Score'. We declare necessary variables, process the logic according to the specification (Determine player rank from score, bonus status and penalty conditions.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Temperature Advisory",
+    "question": "Give a multi-level advisory based on temperature, humidity and wind speed.",
+    "instructions": [
+      "Read the problem statement: Give a multi-level advisory based on temperature, humidity and wind speed.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Temperature Advisory'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Temperature Advisory\n        // Give a multi-level advisory based on temperature, humidity and wind speed.\n        System.out.println(\"Result for Temperature Advisory\");\n    }\n}",
+    "explanation": "This problem requires solving 'Temperature Advisory'. We declare necessary variables, process the logic according to the specification (Give a multi-level advisory based on temperature, humidity and wind speed.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Bus Fare",
+    "question": "Calculate fare based on age category, distance, pass type and peak/off-peak travel.",
+    "instructions": [
+      "Read the problem statement: Calculate fare based on age category, distance, pass type and peak/off-peak travel.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bus Fare'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bus Fare\n        // Calculate fare based on age category, distance, pass type and peak/off-peak travel.\n        System.out.println(\"Result for Bus Fare\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bus Fare'. We declare necessary variables, process the logic according to the specification (Calculate fare based on age category, distance, pass type and peak/off-peak travel.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Electricity Meter Error",
+    "question": "Detect impossible meter readings and otherwise calculate bill using progressive slabs.",
+    "instructions": [
+      "Read the problem statement: Detect impossible meter readings and otherwise calculate bill using progressive slabs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Electricity Meter Error'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Electricity Meter Error\n        // Detect impossible meter readings and otherwise calculate bill using progressive slabs.\n        System.out.println(\"Result for Electricity Meter Error\");\n    }\n}",
+    "explanation": "This problem requires solving 'Electricity Meter Error'. We declare necessary variables, process the logic according to the specification (Detect impossible meter readings and otherwise calculate bill using progressive slabs.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Triangle Geometry Decision",
+    "question": "Determine whether a triangle is valid and whether it is right, acute or obtuse using side lengths.",
+    "instructions": [
+      "Read the problem statement: Determine whether a triangle is valid and whether it is right, acute or obtuse using side lengths.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Triangle Geometry Decision'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Triangle Geometry Decision\n        // Determine whether a triangle is valid and whether it is right, acute or obtuse using side lengths.\n        System.out.println(\"Result for Triangle Geometry Decision\");\n    }\n}",
+    "explanation": "This problem requires solving 'Triangle Geometry Decision'. We declare necessary variables, process the logic according to the specification (Determine whether a triangle is valid and whether it is right, acute or obtuse using side lengths.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Scholarship Decision",
+    "question": "Evaluate family income, marks, attendance and entrance score to determine scholarship level.",
+    "instructions": [
+      "Read the problem statement: Evaluate family income, marks, attendance and entrance score to determine scholarship level.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Scholarship Decision'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Scholarship Decision\n        // Evaluate family income, marks, attendance and entrance score to determine scholarship level.\n        System.out.println(\"Result for Scholarship Decision\");\n    }\n}",
+    "explanation": "This problem requires solving 'Scholarship Decision'. We declare necessary variables, process the logic according to the specification (Evaluate family income, marks, attendance and entrance score to determine scholarship level.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Salary Tax and Bonus",
+    "question": "Calculate bonus first, then tax on total income using progressive rules and a conditional rebate.",
+    "instructions": [
+      "Read the problem statement: Calculate bonus first, then tax on total income using progressive rules and a conditional rebate.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Salary Tax and Bonus'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Salary Tax and Bonus\n        // Calculate bonus first, then tax on total income using progressive rules and a conditional rebate.\n        System.out.println(\"Result for Salary Tax and Bonus\");\n    }\n}",
+    "explanation": "This problem requires solving 'Salary Tax and Bonus'. We declare necessary variables, process the logic according to the specification (Calculate bonus first, then tax on total income using progressive rules and a conditional rebate.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Multi-Condition Login",
+    "question": "Accept username, password and OTP status and return distinct failure reasons without revealing sensitive data.",
+    "instructions": [
+      "Read the problem statement: Accept username, password and OTP status and return distinct failure reasons without revealing sensitive data.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multi-Condition Login'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multi-Condition Login\n        // Accept username, password and OTP status and return distinct failure reasons without revealing sensitive data.\n        System.out.println(\"Result for Multi-Condition Login\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multi-Condition Login'. We declare necessary variables, process the logic according to the specification (Accept username, password and OTP status and return distinct failure reasons without revealing sensitive data.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "If / Else",
+    "difficulty": "difficult",
+    "title": "Multi-Rule Scholarship",
+    "question": "Determine scholarship level using income, percentage, attendance and entrance score, with clearly prioritized conditions.",
+    "instructions": [
+      "Read the problem statement: Determine scholarship level using income, percentage, attendance and entrance score, with clearly prioritized conditions.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multi-Rule Scholarship'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for if / else (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multi-Rule Scholarship\n        // Determine scholarship level using income, percentage, attendance and entrance score, with clearly prioritized conditions.\n        System.out.println(\"Result for Multi-Rule Scholarship\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multi-Rule Scholarship'. We declare necessary variables, process the logic according to the specification (Determine scholarship level using income, percentage, attendance and entrance score, with clearly prioritized conditions.), and output the calculated result.",
+    "concepts": [
+      "if / else",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

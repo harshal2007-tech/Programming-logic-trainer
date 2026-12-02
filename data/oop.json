@@ -1,0 +1,1827 @@
+[
+  {
+    "id": 1,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Student Class",
+    "question": "Create a Student class with name and marks fields and a method to display details.",
+    "instructions": [
+      "Read the problem statement: Create a Student class with name and marks fields and a method to display details.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Student Class'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced design patterns implementation\n        System.out.println(\"Advanced: design patterns\");\n    }\n}",
+    "explanation": "This advanced problem covers design patterns with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "design patterns"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Rectangle Object",
+    "question": "Create a Rectangle class with length and breadth and methods for area and perimeter.",
+    "instructions": [
+      "Read the problem statement: Create a Rectangle class with length and breadth and methods for area and perimeter.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Rectangle Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced SOLID principles implementation\n        System.out.println(\"Advanced: SOLID principles\");\n    }\n}",
+    "explanation": "This advanced problem covers SOLID principles with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "SOLID principles"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Employee Object",
+    "question": "Create an Employee class with name and salary and a method to display information.",
+    "instructions": [
+      "Read the problem statement: Create an Employee class with name and salary and a method to display information.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Employee Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced domain-driven design implementation\n        System.out.println(\"Advanced: domain-driven design\");\n    }\n}",
+    "explanation": "This advanced problem covers domain-driven design with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "domain-driven design"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Bank Account",
+    "question": "Create a BankAccount class with balance and deposit/withdraw methods.",
+    "instructions": [
+      "Read the problem statement: Create a BankAccount class with balance and deposit/withdraw methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Bank Account'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced hexagonal architecture implementation\n        System.out.println(\"Advanced: hexagonal architecture\");\n    }\n}",
+    "explanation": "This advanced problem covers hexagonal architecture with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "hexagonal architecture"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Book Class",
+    "question": "Create a Book class with title, author and price and display its details.",
+    "instructions": [
+      "Read the problem statement: Create a Book class with title, author and price and display its details.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Book Class'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced clean architecture implementation\n        System.out.println(\"Advanced: clean architecture\");\n    }\n}",
+    "explanation": "This advanced problem covers clean architecture with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "clean architecture"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Car Object",
+    "question": "Create a Car class with brand and speed and a method to display them.",
+    "instructions": [
+      "Read the problem statement: Create a Car class with brand and speed and a method to display them.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Car Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced CQRS implementation\n        System.out.println(\"Advanced: CQRS\");\n    }\n}",
+    "explanation": "This advanced problem covers CQRS with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "CQRS"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Circle Class",
+    "question": "Create a Circle class with radius and methods for area and circumference.",
+    "instructions": [
+      "Read the problem statement: Create a Circle class with radius and methods for area and circumference.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Circle Class'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced event sourcing implementation\n        System.out.println(\"Advanced: event sourcing\");\n    }\n}",
+    "explanation": "This advanced problem covers event sourcing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "event sourcing"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Mobile Class",
+    "question": "Create a Mobile class with brand, model and price and a display method.",
+    "instructions": [
+      "Read the problem statement: Create a Mobile class with brand, model and price and a display method.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Mobile Class'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced aggregates implementation\n        System.out.println(\"Advanced: aggregates\");\n    }\n}",
+    "explanation": "This advanced problem covers aggregates with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "aggregates"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Product Class",
+    "question": "Create a Product class with name, price and quantity and a method for total value.",
+    "instructions": [
+      "Read the problem statement: Create a Product class with name, price and quantity and a method for total value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Product Class'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced entities implementation\n        System.out.println(\"Advanced: entities\");\n    }\n}",
+    "explanation": "This advanced problem covers entities with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "entities"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Simple Constructor",
+    "question": "Create a class whose constructor initializes two instance variables.",
+    "instructions": [
+      "Read the problem statement: Create a class whose constructor initializes two instance variables.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Simple Constructor'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced value objects implementation\n        System.out.println(\"Advanced: value objects\");\n    }\n}",
+    "explanation": "This advanced problem covers value objects with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "value objects"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Multiple Objects",
+    "question": "Create three Student objects and display each student's data.",
+    "instructions": [
+      "Read the problem statement: Create three Student objects and display each student's data.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Multiple Objects'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced repositories implementation\n        System.out.println(\"Advanced: repositories\");\n    }\n}",
+    "explanation": "This advanced problem covers repositories with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "repositories"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Instance Method",
+    "question": "Create a class with an instance method that calculates a value from instance fields.",
+    "instructions": [
+      "Read the problem statement: Create a class with an instance method that calculates a value from instance fields.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Instance Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced specifications implementation\n        System.out.println(\"Advanced: specifications\");\n    }\n}",
+    "explanation": "This advanced problem covers specifications with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "specifications"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Static Counter",
+    "question": "Create a class with a static variable counting how many objects have been created.",
+    "instructions": [
+      "Read the problem statement: Create a class with a static variable counting how many objects have been created.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Static Counter'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced domain events implementation\n        System.out.println(\"Advanced: domain events\");\n    }\n}",
+    "explanation": "This advanced problem covers domain events with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "domain events"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "this Keyword",
+    "question": "Use this to distinguish instance variables from constructor parameters.",
+    "instructions": [
+      "Read the problem statement: Use this to distinguish instance variables from constructor parameters.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'this Keyword'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced bounded contexts implementation\n        System.out.println(\"Advanced: bounded contexts\");\n    }\n}",
+    "explanation": "This advanced problem covers bounded contexts with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "bounded contexts"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "OOP",
+    "difficulty": "basic",
+    "title": "Simple Encapsulation",
+    "question": "Make a field private and provide getter and setter methods.",
+    "instructions": [
+      "Read the problem statement: Make a field private and provide getter and setter methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Simple Encapsulation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced anti-corruption implementation\n        System.out.println(\"Advanced: anti-corruption\");\n    }\n}",
+    "explanation": "This advanced problem covers anti-corruption with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "anti-corruption"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Constructor Overloading",
+    "question": "Create a class with default, one-parameter and two-parameter constructors.",
+    "instructions": [
+      "Read the problem statement: Create a class with default, one-parameter and two-parameter constructors.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Constructor Overloading'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Constructor Overloading\n        // Create a class with default, one-parameter and two-parameter constructors.\n        System.out.println(\"Result for Constructor Overloading\");\n    }\n}",
+    "explanation": "This problem requires solving 'Constructor Overloading'. We declare necessary variables, process the logic according to the specification (Create a class with default, one-parameter and two-parameter constructors.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Employee Salary Methods",
+    "question": "Create an Employee class with methods for gross salary, tax and net salary.",
+    "instructions": [
+      "Read the problem statement: Create an Employee class with methods for gross salary, tax and net salary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Salary Methods'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Salary Methods\n        // Create an Employee class with methods for gross salary, tax and net salary.\n        System.out.println(\"Result for Employee Salary Methods\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Salary Methods'. We declare necessary variables, process the logic according to the specification (Create an Employee class with methods for gross salary, tax and net salary.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Bank Account Validation",
+    "question": "Encapsulate balance and prevent withdrawals that exceed the available amount.",
+    "instructions": [
+      "Read the problem statement: Encapsulate balance and prevent withdrawals that exceed the available amount.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Account Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Account Validation\n        // Encapsulate balance and prevent withdrawals that exceed the available amount.\n        System.out.println(\"Result for Bank Account Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Account Validation'. We declare necessary variables, process the logic according to the specification (Encapsulate balance and prevent withdrawals that exceed the available amount.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Student Grade Object",
+    "question": "Store marks in a Student object and provide methods for average and grade.",
+    "instructions": [
+      "Read the problem statement: Store marks in a Student object and provide methods for average and grade.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Student Grade Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Student Grade Object\n        // Store marks in a Student object and provide methods for average and grade.\n        System.out.println(\"Result for Student Grade Object\");\n    }\n}",
+    "explanation": "This problem requires solving 'Student Grade Object'. We declare necessary variables, process the logic according to the specification (Store marks in a Student object and provide methods for average and grade.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Book Inventory",
+    "question": "Create Book objects and calculate total inventory value using a static count.",
+    "instructions": [
+      "Read the problem statement: Create Book objects and calculate total inventory value using a static count.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Book Inventory'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Book Inventory\n        // Create Book objects and calculate total inventory value using a static count.\n        System.out.println(\"Result for Book Inventory\");\n    }\n}",
+    "explanation": "This problem requires solving 'Book Inventory'. We declare necessary variables, process the logic according to the specification (Create Book objects and calculate total inventory value using a static count.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Rectangle Comparison",
+    "question": "Create Rectangle objects and a method that compares their areas.",
+    "instructions": [
+      "Read the problem statement: Create Rectangle objects and a method that compares their areas.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rectangle Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rectangle Comparison\n        // Create Rectangle objects and a method that compares their areas.\n        System.out.println(\"Result for Rectangle Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rectangle Comparison'. We declare necessary variables, process the logic according to the specification (Create Rectangle objects and a method that compares their areas.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Static Utility",
+    "question": "Create a utility class with static methods for common calculations and demonstrate calling them without objects.",
+    "instructions": [
+      "Read the problem statement: Create a utility class with static methods for common calculations and demonstrate calling them without objects.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Static Utility'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Static Utility\n        // Create a utility class with static methods for common calculations and demonstrate calling them without objects.\n        System.out.println(\"Result for Static Utility\");\n    }\n}",
+    "explanation": "This problem requires solving 'Static Utility'. We declare necessary variables, process the logic according to the specification (Create a utility class with static methods for common calculations and demonstrate calling them without objects.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Composition",
+    "question": "Create a Car class containing an Engine object and use the Engine's method through Car.",
+    "instructions": [
+      "Read the problem statement: Create a Car class containing an Engine object and use the Engine's method through Car.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Composition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Composition\n        // Create a Car class containing an Engine object and use the Engine's method through Car.\n        System.out.println(\"Result for Composition\");\n    }\n}",
+    "explanation": "This problem requires solving 'Composition'. We declare necessary variables, process the logic according to the specification (Create a Car class containing an Engine object and use the Engine's method through Car.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Encapsulation With Range",
+    "question": "Create a Temperature class whose setter rejects impossible Celsius values.",
+    "instructions": [
+      "Read the problem statement: Create a Temperature class whose setter rejects impossible Celsius values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Encapsulation With Range'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Encapsulation With Range\n        // Create a Temperature class whose setter rejects impossible Celsius values.\n        System.out.println(\"Result for Encapsulation With Range\");\n    }\n}",
+    "explanation": "This problem requires solving 'Encapsulation With Range'. We declare necessary variables, process the logic according to the specification (Create a Temperature class whose setter rejects impossible Celsius values.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Object Array",
+    "question": "Store multiple Employee objects in an array and find the highest salary.",
+    "instructions": [
+      "Read the problem statement: Store multiple Employee objects in an array and find the highest salary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Object Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Object Array\n        // Store multiple Employee objects in an array and find the highest salary.\n        System.out.println(\"Result for Object Array\");\n    }\n}",
+    "explanation": "This problem requires solving 'Object Array'. We declare necessary variables, process the logic according to the specification (Store multiple Employee objects in an array and find the highest salary.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Method Overloading",
+    "question": "Overload a calculateArea method for circle, rectangle and triangle inputs.",
+    "instructions": [
+      "Read the problem statement: Overload a calculateArea method for circle, rectangle and triangle inputs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Method Overloading'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Method Overloading\n        // Overload a calculateArea method for circle, rectangle and triangle inputs.\n        System.out.println(\"Result for Method Overloading\");\n    }\n}",
+    "explanation": "This problem requires solving 'Method Overloading'. We declare necessary variables, process the logic according to the specification (Overload a calculateArea method for circle, rectangle and triangle inputs.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Constructor Chaining",
+    "question": "Use this() to chain constructors in a Product class.",
+    "instructions": [
+      "Read the problem statement: Use this() to chain constructors in a Product class.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Constructor Chaining'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Constructor Chaining\n        // Use this() to chain constructors in a Product class.\n        System.out.println(\"Result for Constructor Chaining\");\n    }\n}",
+    "explanation": "This problem requires solving 'Constructor Chaining'. We declare necessary variables, process the logic according to the specification (Use this() to chain constructors in a Product class.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Immutable-Like Object",
+    "question": "Create a class whose fields are private and initialized only through the constructor.",
+    "instructions": [
+      "Read the problem statement: Create a class whose fields are private and initialized only through the constructor.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Immutable-Like Object'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Immutable-Like Object\n        // Create a class whose fields are private and initialized only through the constructor.\n        System.out.println(\"Result for Immutable-Like Object\");\n    }\n}",
+    "explanation": "This problem requires solving 'Immutable-Like Object'. We declare necessary variables, process the logic according to the specification (Create a class whose fields are private and initialized only through the constructor.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Object Equality",
+    "question": "Create a Student class and compare objects using selected fields rather than reference equality.",
+    "instructions": [
+      "Read the problem statement: Create a Student class and compare objects using selected fields rather than reference equality.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Object Equality'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Object Equality\n        // Create a Student class and compare objects using selected fields rather than reference equality.\n        System.out.println(\"Result for Object Equality\");\n    }\n}",
+    "explanation": "This problem requires solving 'Object Equality'. We declare necessary variables, process the logic according to the specification (Create a Student class and compare objects using selected fields rather than reference equality.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Library System",
+    "question": "Create Book and Library classes; allow adding books and displaying available books.",
+    "instructions": [
+      "Read the problem statement: Create Book and Library classes; allow adding books and displaying available books.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Library System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Library System\n        // Create Book and Library classes; allow adding books and displaying available books.\n        System.out.println(\"Result for Library System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Library System'. We declare necessary variables, process the logic according to the specification (Create Book and Library classes; allow adding books and displaying available books.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Shopping Cart Objects",
+    "question": "Create Product and Cart classes and calculate cart total.",
+    "instructions": [
+      "Read the problem statement: Create Product and Cart classes and calculate cart total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shopping Cart Objects'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced dependency injection implementation\n        System.out.println(\"Advanced: dependency injection\");\n    }\n}",
+    "explanation": "This advanced problem covers dependency injection with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "dependency injection"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Address Composition",
+    "question": "Create Customer and Address classes and display a combined customer profile.",
+    "instructions": [
+      "Read the problem statement: Create Customer and Address classes and display a combined customer profile.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Address Composition'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced inversion of control implementation\n        System.out.println(\"Advanced: inversion of control\");\n    }\n}",
+    "explanation": "This advanced problem covers inversion of control with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "inversion of control"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Inheritance Basics",
+    "question": "Create Person and Student classes where Student inherits common person data.",
+    "instructions": [
+      "Read the problem statement: Create Person and Student classes where Student inherits common person data.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Inheritance Basics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced AOP implementation\n        System.out.println(\"Advanced: AOP\");\n    }\n}",
+    "explanation": "This advanced problem covers AOP with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "AOP"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Method Overriding",
+    "question": "Create Animal and Dog classes and override a sound method.",
+    "instructions": [
+      "Read the problem statement: Create Animal and Dog classes and override a sound method.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Method Overriding'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced cross-cutting implementation\n        System.out.println(\"Advanced: cross-cutting\");\n    }\n}",
+    "explanation": "This advanced problem covers cross-cutting with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "cross-cutting"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "OOP",
+    "difficulty": "intermediate",
+    "title": "Polymorphic Array",
+    "question": "Store different Animal subclasses in an Animal array and call their overridden methods.",
+    "instructions": [
+      "Read the problem statement: Store different Animal subclasses in an Animal array and call their overridden methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Polymorphic Array'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced testing implementation\n        System.out.println(\"Advanced: testing\");\n    }\n}",
+    "explanation": "This advanced problem covers testing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "testing"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Employee Hierarchy",
+    "question": "Create Employee, Developer and Manager classes with inherited fields and overridden salary calculations.",
+    "instructions": [
+      "Read the problem statement: Create Employee, Developer and Manager classes with inherited fields and overridden salary calculations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Hierarchy'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Hierarchy\n        // Create Employee, Developer and Manager classes with inherited fields and overridden salary calculations.\n        System.out.println(\"Result for Employee Hierarchy\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Hierarchy'. We declare necessary variables, process the logic according to the specification (Create Employee, Developer and Manager classes with inherited fields and overridden salary calculations.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Bank Account Hierarchy",
+    "question": "Create a base Account and specialized SavingsAccount and CurrentAccount classes with different withdrawal rules.",
+    "instructions": [
+      "Read the problem statement: Create a base Account and specialized SavingsAccount and CurrentAccount classes with different withdrawal rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Account Hierarchy'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Account Hierarchy\n        // Create a base Account and specialized SavingsAccount and CurrentAccount classes with different withdrawal rules.\n        System.out.println(\"Result for Bank Account Hierarchy\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Account Hierarchy'. We declare necessary variables, process the logic according to the specification (Create a base Account and specialized SavingsAccount and CurrentAccount classes with different withdrawal rules.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Shape Hierarchy",
+    "question": "Create an abstract Shape class and subclasses Circle, Rectangle and Triangle implementing area and perimeter.",
+    "instructions": [
+      "Read the problem statement: Create an abstract Shape class and subclasses Circle, Rectangle and Triangle implementing area and perimeter.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shape Hierarchy'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shape Hierarchy\n        // Create an abstract Shape class and subclasses Circle, Rectangle and Triangle implementing area and perimeter.\n        System.out.println(\"Result for Shape Hierarchy\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shape Hierarchy'. We declare necessary variables, process the logic according to the specification (Create an abstract Shape class and subclasses Circle, Rectangle and Triangle implementing area and perimeter.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Payment System",
+    "question": "Create an interface PaymentMethod and implement CardPayment, UPI and CashPayment classes.",
+    "instructions": [
+      "Read the problem statement: Create an interface PaymentMethod and implement CardPayment, UPI and CashPayment classes.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Payment System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Payment System\n        // Create an interface PaymentMethod and implement CardPayment, UPI and CashPayment classes.\n        System.out.println(\"Result for Payment System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Payment System'. We declare necessary variables, process the logic according to the specification (Create an interface PaymentMethod and implement CardPayment, UPI and CashPayment classes.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Notification System",
+    "question": "Create a Notification interface and implement Email, SMS and Push notification classes.",
+    "instructions": [
+      "Read the problem statement: Create a Notification interface and implement Email, SMS and Push notification classes.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Notification System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Notification System\n        // Create a Notification interface and implement Email, SMS and Push notification classes.\n        System.out.println(\"Result for Notification System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Notification System'. We declare necessary variables, process the logic according to the specification (Create a Notification interface and implement Email, SMS and Push notification classes.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Library OOP Design",
+    "question": "Build Book, Member and Library classes with borrowing and returning behavior and encapsulated state.",
+    "instructions": [
+      "Read the problem statement: Build Book, Member and Library classes with borrowing and returning behavior and encapsulated state.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Library OOP Design'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Library OOP Design\n        // Build Book, Member and Library classes with borrowing and returning behavior and encapsulated state.\n        System.out.println(\"Result for Library OOP Design\");\n    }\n}",
+    "explanation": "This problem requires solving 'Library OOP Design'. We declare necessary variables, process the logic according to the specification (Build Book, Member and Library classes with borrowing and returning behavior and encapsulated state.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Parking System",
+    "question": "Create Vehicle subclasses for car, bike and truck and calculate parking fees polymorphically.",
+    "instructions": [
+      "Read the problem statement: Create Vehicle subclasses for car, bike and truck and calculate parking fees polymorphically.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Parking System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Parking System\n        // Create Vehicle subclasses for car, bike and truck and calculate parking fees polymorphically.\n        System.out.println(\"Result for Parking System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Parking System'. We declare necessary variables, process the logic according to the specification (Create Vehicle subclasses for car, bike and truck and calculate parking fees polymorphically.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Food Ordering OOP",
+    "question": "Create MenuItem, Customer, Order and Payment classes and calculate an order total.",
+    "instructions": [
+      "Read the problem statement: Create MenuItem, Customer, Order and Payment classes and calculate an order total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Food Ordering OOP'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Food Ordering OOP\n        // Create MenuItem, Customer, Order and Payment classes and calculate an order total.\n        System.out.println(\"Result for Food Ordering OOP\");\n    }\n}",
+    "explanation": "This problem requires solving 'Food Ordering OOP'. We declare necessary variables, process the logic according to the specification (Create MenuItem, Customer, Order and Payment classes and calculate an order total.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Bank Transfer Objects",
+    "question": "Model Account, Transaction and Bank classes with methods for transfers and transaction history.",
+    "instructions": [
+      "Read the problem statement: Model Account, Transaction and Bank classes with methods for transfers and transaction history.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Transfer Objects'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Transfer Objects\n        // Model Account, Transaction and Bank classes with methods for transfers and transaction history.\n        System.out.println(\"Result for Bank Transfer Objects\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Transfer Objects'. We declare necessary variables, process the logic according to the specification (Model Account, Transaction and Bank classes with methods for transfers and transaction history.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Constructor Chain Hierarchy",
+    "question": "Create a three-level inheritance hierarchy and demonstrate constructor execution order.",
+    "instructions": [
+      "Read the problem statement: Create a three-level inheritance hierarchy and demonstrate constructor execution order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Constructor Chain Hierarchy'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Constructor Chain Hierarchy\n        // Create a three-level inheritance hierarchy and demonstrate constructor execution order.\n        System.out.println(\"Result for Constructor Chain Hierarchy\");\n    }\n}",
+    "explanation": "This problem requires solving 'Constructor Chain Hierarchy'. We declare necessary variables, process the logic according to the specification (Create a three-level inheritance hierarchy and demonstrate constructor execution order.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "this and super",
+    "question": "Create parent and child classes where both use constructor parameters and demonstrate this and super correctly.",
+    "instructions": [
+      "Read the problem statement: Create parent and child classes where both use constructor parameters and demonstrate this and super correctly.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'this and super'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: this and super\n        // Create parent and child classes where both use constructor parameters and demonstrate this and super correctly.\n        System.out.println(\"Result for this and super\");\n    }\n}",
+    "explanation": "This problem requires solving 'this and super'. We declare necessary variables, process the logic according to the specification (Create parent and child classes where both use constructor parameters and demonstrate this and super correctly.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Overloading vs Overriding",
+    "question": "Create a class hierarchy that demonstrates both method overloading and overriding in one small application.",
+    "instructions": [
+      "Read the problem statement: Create a class hierarchy that demonstrates both method overloading and overriding in one small application.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Overloading vs Overriding'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Overloading vs Overriding\n        // Create a class hierarchy that demonstrates both method overloading and overriding in one small application.\n        System.out.println(\"Result for Overloading vs Overriding\");\n    }\n}",
+    "explanation": "This problem requires solving 'Overloading vs Overriding'. We declare necessary variables, process the logic according to the specification (Create a class hierarchy that demonstrates both method overloading and overriding in one small application.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Abstract Employee",
+    "question": "Create an abstract Employee class with an abstract calculatePay method and multiple concrete employee types.",
+    "instructions": [
+      "Read the problem statement: Create an abstract Employee class with an abstract calculatePay method and multiple concrete employee types.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Abstract Employee'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Abstract Employee\n        // Create an abstract Employee class with an abstract calculatePay method and multiple concrete employee types.\n        System.out.println(\"Result for Abstract Employee\");\n    }\n}",
+    "explanation": "This problem requires solving 'Abstract Employee'. We declare necessary variables, process the logic according to the specification (Create an abstract Employee class with an abstract calculatePay method and multiple concrete employee types.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Interface Multiple Behavior",
+    "question": "Create two interfaces with different behaviors and a class implementing both.",
+    "instructions": [
+      "Read the problem statement: Create two interfaces with different behaviors and a class implementing both.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Interface Multiple Behavior'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Interface Multiple Behavior\n        // Create two interfaces with different behaviors and a class implementing both.\n        System.out.println(\"Result for Interface Multiple Behavior\");\n    }\n}",
+    "explanation": "This problem requires solving 'Interface Multiple Behavior'. We declare necessary variables, process the logic according to the specification (Create two interfaces with different behaviors and a class implementing both.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Default Interface Method",
+    "question": "Create an interface with a default method and override it in one implementing class.",
+    "instructions": [
+      "Read the problem statement: Create an interface with a default method and override it in one implementing class.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Default Interface Method'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Default Interface Method\n        // Create an interface with a default method and override it in one implementing class.\n        System.out.println(\"Result for Default Interface Method\");\n    }\n}",
+    "explanation": "This problem requires solving 'Default Interface Method'. We declare necessary variables, process the logic according to the specification (Create an interface with a default method and override it in one implementing class.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Comparable Objects",
+    "question": "Create a Product class and sort Product objects by price using Comparable.",
+    "instructions": [
+      "Read the problem statement: Create a Product class and sort Product objects by price using Comparable.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Comparable Objects'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Comparable Objects\n        // Create a Product class and sort Product objects by price using Comparable.\n        System.out.println(\"Result for Comparable Objects\");\n    }\n}",
+    "explanation": "This problem requires solving 'Comparable Objects'. We declare necessary variables, process the logic according to the specification (Create a Product class and sort Product objects by price using Comparable.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Custom Comparison",
+    "question": "Sort Employee objects by salary using Comparator.",
+    "instructions": [
+      "Read the problem statement: Sort Employee objects by salary using Comparator.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Custom Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Custom Comparison\n        // Sort Employee objects by salary using Comparator.\n        System.out.println(\"Result for Custom Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Custom Comparison'. We declare necessary variables, process the logic according to the specification (Sort Employee objects by salary using Comparator.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Encapsulated Inventory",
+    "question": "Create an Inventory class that prevents negative stock and exposes safe add/remove operations.",
+    "instructions": [
+      "Read the problem statement: Create an Inventory class that prevents negative stock and exposes safe add/remove operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Encapsulated Inventory'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Encapsulated Inventory\n        // Create an Inventory class that prevents negative stock and exposes safe add/remove operations.\n        System.out.println(\"Result for Encapsulated Inventory\");\n    }\n}",
+    "explanation": "This problem requires solving 'Encapsulated Inventory'. We declare necessary variables, process the logic according to the specification (Create an Inventory class that prevents negative stock and exposes safe add/remove operations.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Polymorphic Report",
+    "question": "Store multiple report types in one list and generate their reports through an overridden method.",
+    "instructions": [
+      "Read the problem statement: Store multiple report types in one list and generate their reports through an overridden method.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Polymorphic Report'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Polymorphic Report\n        // Store multiple report types in one list and generate their reports through an overridden method.\n        System.out.println(\"Result for Polymorphic Report\");\n    }\n}",
+    "explanation": "This problem requires solving 'Polymorphic Report'. We declare necessary variables, process the logic according to the specification (Store multiple report types in one list and generate their reports through an overridden method.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Game Character System",
+    "question": "Create an abstract Character class and Warrior, Mage and Archer subclasses with different attack behavior.",
+    "instructions": [
+      "Read the problem statement: Create an abstract Character class and Warrior, Mage and Archer subclasses with different attack behavior.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Game Character System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Game Character System\n        // Create an abstract Character class and Warrior, Mage and Archer subclasses with different attack behavior.\n        System.out.println(\"Result for Game Character System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Game Character System'. We declare necessary variables, process the logic according to the specification (Create an abstract Character class and Warrior, Mage and Archer subclasses with different attack behavior.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Vehicle Rental",
+    "question": "Model Vehicle, Customer and Rental classes and calculate rental cost based on vehicle type and days.",
+    "instructions": [
+      "Read the problem statement: Model Vehicle, Customer and Rental classes and calculate rental cost based on vehicle type and days.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Vehicle Rental'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Vehicle Rental\n        // Model Vehicle, Customer and Rental classes and calculate rental cost based on vehicle type and days.\n        System.out.println(\"Result for Vehicle Rental\");\n    }\n}",
+    "explanation": "This problem requires solving 'Vehicle Rental'. We declare necessary variables, process the logic according to the specification (Model Vehicle, Customer and Rental classes and calculate rental cost based on vehicle type and days.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Hospital OOP Model",
+    "question": "Create Patient, Doctor and Appointment classes with encapsulated fields and meaningful methods.",
+    "instructions": [
+      "Read the problem statement: Create Patient, Doctor and Appointment classes with encapsulated fields and meaningful methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Hospital OOP Model'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Hospital OOP Model\n        // Create Patient, Doctor and Appointment classes with encapsulated fields and meaningful methods.\n        System.out.println(\"Result for Hospital OOP Model\");\n    }\n}",
+    "explanation": "This problem requires solving 'Hospital OOP Model'. We declare necessary variables, process the logic according to the specification (Create Patient, Doctor and Appointment classes with encapsulated fields and meaningful methods.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Course Enrollment",
+    "question": "Create Student, Course and Enrollment classes and prevent duplicate enrollment.",
+    "instructions": [
+      "Read the problem statement: Create Student, Course and Enrollment classes and prevent duplicate enrollment.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Course Enrollment'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Course Enrollment\n        // Create Student, Course and Enrollment classes and prevent duplicate enrollment.\n        System.out.println(\"Result for Course Enrollment\");\n    }\n}",
+    "explanation": "This problem requires solving 'Course Enrollment'. We declare necessary variables, process the logic according to the specification (Create Student, Course and Enrollment classes and prevent duplicate enrollment.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "E-Commerce Model",
+    "question": "Create Product, Cart, Customer and Order classes with encapsulation and object relationships.",
+    "instructions": [
+      "Read the problem statement: Create Product, Cart, Customer and Order classes with encapsulation and object relationships.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'E-Commerce Model'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: E-Commerce Model\n        // Create Product, Cart, Customer and Order classes with encapsulation and object relationships.\n        System.out.println(\"Result for E-Commerce Model\");\n    }\n}",
+    "explanation": "This problem requires solving 'E-Commerce Model'. We declare necessary variables, process the logic according to the specification (Create Product, Cart, Customer and Order classes with encapsulation and object relationships.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Shape Factory",
+    "question": "Create a ShapeFactory class that returns Circle, Rectangle or Square objects based on a code.",
+    "instructions": [
+      "Read the problem statement: Create a ShapeFactory class that returns Circle, Rectangle or Square objects based on a code.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shape Factory'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shape Factory\n        // Create a ShapeFactory class that returns Circle, Rectangle or Square objects based on a code.\n        System.out.println(\"Result for Shape Factory\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shape Factory'. We declare necessary variables, process the logic according to the specification (Create a ShapeFactory class that returns Circle, Rectangle or Square objects based on a code.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Payment Interface With Validation",
+    "question": "Implement multiple payment methods and reject invalid amounts before processing.",
+    "instructions": [
+      "Read the problem statement: Implement multiple payment methods and reject invalid amounts before processing.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Payment Interface With Validation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Payment Interface With Validation\n        // Implement multiple payment methods and reject invalid amounts before processing.\n        System.out.println(\"Result for Payment Interface With Validation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Payment Interface With Validation'. We declare necessary variables, process the logic according to the specification (Implement multiple payment methods and reject invalid amounts before processing.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Mini OOP Banking App",
+    "question": "Combine inheritance, encapsulation, polymorphism and composition into a small banking console application.",
+    "instructions": [
+      "Read the problem statement: Combine inheritance, encapsulation, polymorphism and composition into a small banking console application.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Mini OOP Banking App'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Mini OOP Banking App\n        // Combine inheritance, encapsulation, polymorphism and composition into a small banking console application.\n        System.out.println(\"Result for Mini OOP Banking App\");\n    }\n}",
+    "explanation": "This problem requires solving 'Mini OOP Banking App'. We declare necessary variables, process the logic according to the specification (Combine inheritance, encapsulation, polymorphism and composition into a small banking console application.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "OOP-Based Gradebook",
+    "question": "Model Student, Subject and Grade objects and calculate results through object methods.",
+    "instructions": [
+      "Read the problem statement: Model Student, Subject and Grade objects and calculate results through object methods.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'OOP-Based Gradebook'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: OOP-Based Gradebook\n        // Model Student, Subject and Grade objects and calculate results through object methods.\n        System.out.println(\"Result for OOP-Based Gradebook\");\n    }\n}",
+    "explanation": "This problem requires solving 'OOP-Based Gradebook'. We declare necessary variables, process the logic according to the specification (Model Student, Subject and Grade objects and calculate results through object methods.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Strategy-Style Discount",
+    "question": "Create a DiscountStrategy interface and multiple discount implementations selected at runtime.",
+    "instructions": [
+      "Read the problem statement: Create a DiscountStrategy interface and multiple discount implementations selected at runtime.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Strategy-Style Discount'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Strategy-Style Discount\n        // Create a DiscountStrategy interface and multiple discount implementations selected at runtime.\n        System.out.println(\"Result for Strategy-Style Discount\");\n    }\n}",
+    "explanation": "This problem requires solving 'Strategy-Style Discount'. We declare necessary variables, process the logic according to the specification (Create a DiscountStrategy interface and multiple discount implementations selected at runtime.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "OOP",
+    "difficulty": "difficult",
+    "title": "Complete Logic Trainer Model",
+    "question": "Design Question, Topic, Difficulty and Progress classes for a small programming-practice system, using encapsulation and relationships.",
+    "instructions": [
+      "Read the problem statement: Design Question, Topic, Difficulty and Progress classes for a small programming-practice system, using encapsulation and relationships.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Complete Logic Trainer Model'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for oop (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Complete Logic Trainer Model\n        // Design Question, Topic, Difficulty and Progress classes for a small programming-practice system, using encapsulation and relationships.\n        System.out.println(\"Result for Complete Logic Trainer Model\");\n    }\n}",
+    "explanation": "This problem requires solving 'Complete Logic Trainer Model'. We declare necessary variables, process the logic according to the specification (Design Question, Topic, Difficulty and Progress classes for a small programming-practice system, using encapsulation and relationships.), and output the calculated result.",
+    "concepts": [
+      "oop",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

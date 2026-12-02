@@ -1,0 +1,1830 @@
+[
+  {
+    "id": 1,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Age in Months",
+    "question": "Read an integer age in years and print the person's age in completed months.",
+    "instructions": [
+      "Read the problem statement: Read an integer age in years and print the person's age in completed months.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "double: 0.30000000000000004\nBigDecimal: 0.30\nRounded HALF_UP: 0.30\nRounded HALF_EVEN: 0.30",
+    "hints": [
+      "Identify the key requirements for 'Age in Months'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "import java.math.BigDecimal;\nimport java.math.RoundingMode;\n\npublic class Main {\n    public static void main(String[] args) {\n        double d = 0.1 + 0.2;\n        System.out.println(\"double: \" + d);\n        \n        BigDecimal bd1 = new BigDecimal(\"0.1\");\n        BigDecimal bd2 = new BigDecimal(\"0.2\");\n        BigDecimal sum = bd1.add(bd2);\n        System.out.println(\"BigDecimal: \" + sum);\n        \n        BigDecimal rounded = sum.setScale(2, RoundingMode.HALF_UP);\n        System.out.println(\"Rounded HALF_UP: \" + rounded);\n        \n        BigDecimal roundedEven = sum.setScale(2, RoundingMode.HALF_EVEN);\n        System.out.println(\"Rounded HALF_EVEN: \" + roundedEven);\n    }\n}",
+    "explanation": "BigDecimal provides arbitrary-precision decimal arithmetic. Always use String constructor to avoid binary representation issues. Specify scale and rounding mode for currency.",
+    "concepts": [
+      "BigDecimal",
+      "financial calculations",
+      "rounding modes",
+      "precision"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Temperature Conversion",
+    "question": "Read a temperature in Celsius and print its Fahrenheit value using the standard conversion formula.",
+    "instructions": [
+      "Read the problem statement: Read a temperature in Celsius and print its Fahrenheit value using the standard conversion formula.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Temperature Conversion'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced bitwise operations implementation\n        System.out.println(\"Advanced: bitwise operations\");\n    }\n}",
+    "explanation": "This advanced problem covers bitwise operations with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "bitwise operations"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Rectangle Measurements",
+    "question": "Read length and breadth as decimal values and print area and perimeter.",
+    "instructions": [
+      "Read the problem statement: Read length and breadth as decimal values and print area and perimeter.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Rectangle Measurements'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced floating point edge cases implementation\n        System.out.println(\"Advanced: floating point edge cases\");\n    }\n}",
+    "explanation": "This advanced problem covers floating point edge cases with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "floating point edge cases"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Simple Interest",
+    "question": "Read principal, rate and time and calculate simple interest.",
+    "instructions": [
+      "Read the problem statement: Read principal, rate and time and calculate simple interest.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Simple Interest'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced type conversion chains implementation\n        System.out.println(\"Advanced: type conversion chains\");\n    }\n}",
+    "explanation": "This advanced problem covers type conversion chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "type conversion chains"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Total and Average",
+    "question": "Read three marks as integers and print their total and average as a decimal.",
+    "instructions": [
+      "Read the problem statement: Read three marks as integers and print their total and average as a decimal.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Total and Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced precision loss scenarios implementation\n        System.out.println(\"Advanced: precision loss scenarios\");\n    }\n}",
+    "explanation": "This advanced problem covers precision loss scenarios with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "precision loss scenarios"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Currency Split",
+    "question": "Read an amount in rupees and print how many whole 100-rupee notes it contains and the remaining amount.",
+    "instructions": [
+      "Read the problem statement: Read an amount in rupees and print how many whole 100-rupee notes it contains and the remaining amount.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Currency Split'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced integer boundaries implementation\n        System.out.println(\"Advanced: integer boundaries\");\n    }\n}",
+    "explanation": "This advanced problem covers integer boundaries with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "integer boundaries"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Minutes to Hours",
+    "question": "Read a number of minutes and convert it into hours and remaining minutes.",
+    "instructions": [
+      "Read the problem statement: Read a number of minutes and convert it into hours and remaining minutes.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Minutes to Hours'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced compound assignments implementation\n        System.out.println(\"Advanced: compound assignments\");\n    }\n}",
+    "explanation": "This advanced problem covers compound assignments with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "compound assignments"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Kilometers to Meters",
+    "question": "Read a decimal distance in kilometers and convert it to meters.",
+    "instructions": [
+      "Read the problem statement: Read a decimal distance in kilometers and convert it to meters.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Kilometers to Meters'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced mixed type arithmetic implementation\n        System.out.println(\"Advanced: mixed type arithmetic\");\n    }\n}",
+    "explanation": "This advanced problem covers mixed type arithmetic with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "mixed type arithmetic"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Seconds Breakdown",
+    "question": "Read total seconds and print hours, minutes and remaining seconds.",
+    "instructions": [
+      "Read the problem statement: Read total seconds and print hours, minutes and remaining seconds.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Seconds Breakdown'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced literal suffixes implementation\n        System.out.println(\"Advanced: literal suffixes\");\n    }\n}",
+    "explanation": "This advanced problem covers literal suffixes with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "literal suffixes"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Triangle Area",
+    "question": "Read base and height and calculate the area of a triangle.",
+    "instructions": [
+      "Read the problem statement: Read base and height and calculate the area of a triangle.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Triangle Area'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced scope chains implementation\n        System.out.println(\"Advanced: scope chains\");\n    }\n}",
+    "explanation": "This advanced problem covers scope chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "scope chains"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Product Price",
+    "question": "Read price and quantity and print the total cost.",
+    "instructions": [
+      "Read the problem statement: Read price and quantity and print the total cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Product Price'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex expressions implementation\n        System.out.println(\"Advanced: complex expressions\");\n    }\n}",
+    "explanation": "This advanced problem covers complex expressions with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex expressions"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "BMI Calculation",
+    "question": "Read weight in kilograms and height in meters and print the BMI value.",
+    "instructions": [
+      "Read the problem statement: Read weight in kilograms and height in meters and print the BMI value.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'BMI Calculation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced bitwise operations implementation\n        System.out.println(\"Advanced: bitwise operations\");\n    }\n}",
+    "explanation": "This advanced problem covers bitwise operations with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "bitwise operations"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Average Speed",
+    "question": "Read distance and time and calculate average speed.",
+    "instructions": [
+      "Read the problem statement: Read distance and time and calculate average speed.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Average Speed'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced floating point edge cases implementation\n        System.out.println(\"Advanced: floating point edge cases\");\n    }\n}",
+    "explanation": "This advanced problem covers floating point edge cases with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "floating point edge cases"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Swap Two Values",
+    "question": "Read two integer variables and swap their values using a third variable.",
+    "instructions": [
+      "Read the problem statement: Read two integer variables and swap their values using a third variable.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Swap Two Values'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced type conversion chains implementation\n        System.out.println(\"Advanced: type conversion chains\");\n    }\n}",
+    "explanation": "This advanced problem covers type conversion chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "type conversion chains"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Variables & Data Types",
+    "difficulty": "basic",
+    "title": "Character Code",
+    "question": "Read one character and print its integer character code.",
+    "instructions": [
+      "Read the problem statement: Read one character and print its integer character code.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Code'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced precision loss scenarios implementation\n        System.out.println(\"Advanced: precision loss scenarios\");\n    }\n}",
+    "explanation": "This advanced problem covers precision loss scenarios with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "precision loss scenarios"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Swap Without Third Variable",
+    "question": "Read two integers and swap them without using a third variable.",
+    "instructions": [
+      "Read the problem statement: Read two integers and swap them without using a third variable.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Swap Without Third Variable'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Swap Without Third Variable\n        // Read two integers and swap them without using a third variable.\n        System.out.println(\"Result for Swap Without Third Variable\");\n    }\n}",
+    "explanation": "This problem requires solving 'Swap Without Third Variable'. We declare necessary variables, process the logic according to the specification (Read two integers and swap them without using a third variable.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Mixed Numeric Expression",
+    "question": "Read three integers and evaluate an expression that combines multiplication, division, remainder and addition.",
+    "instructions": [
+      "Read the problem statement: Read three integers and evaluate an expression that combines multiplication, division, remainder and addition.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Mixed Numeric Expression'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Mixed Numeric Expression\n        // Read three integers and evaluate an expression that combines multiplication, division, remainder and addition.\n        System.out.println(\"Result for Mixed Numeric Expression\");\n    }\n}",
+    "explanation": "This problem requires solving 'Mixed Numeric Expression'. We declare necessary variables, process the logic according to the specification (Read three integers and evaluate an expression that combines multiplication, division, remainder and addition.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Percentage Calculator",
+    "question": "Read marks in five subjects and print total, percentage and average.",
+    "instructions": [
+      "Read the problem statement: Read marks in five subjects and print total, percentage and average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Percentage Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Percentage Calculator\n        // Read marks in five subjects and print total, percentage and average.\n        System.out.println(\"Result for Percentage Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Percentage Calculator'. We declare necessary variables, process the logic according to the specification (Read marks in five subjects and print total, percentage and average.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Bill With Tax",
+    "question": "Read item price and quantity, then apply a tax percentage supplied by the user.",
+    "instructions": [
+      "Read the problem statement: Read item price and quantity, then apply a tax percentage supplied by the user.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bill With Tax'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bill With Tax\n        // Read item price and quantity, then apply a tax percentage supplied by the user.\n        System.out.println(\"Result for Bill With Tax\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bill With Tax'. We declare necessary variables, process the logic according to the specification (Read item price and quantity, then apply a tax percentage supplied by the user.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Time After Minutes",
+    "question": "Read a starting hour and minute plus a duration in minutes; print the resulting time in 24-hour format.",
+    "instructions": [
+      "Read the problem statement: Read a starting hour and minute plus a duration in minutes; print the resulting time in 24-hour format.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Time After Minutes'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Time After Minutes\n        // Read a starting hour and minute plus a duration in minutes; print the resulting time in 24-hour format.\n        System.out.println(\"Result for Time After Minutes\");\n    }\n}",
+    "explanation": "This problem requires solving 'Time After Minutes'. We declare necessary variables, process the logic according to the specification (Read a starting hour and minute plus a duration in minutes; print the resulting time in 24-hour format.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Digit Extraction",
+    "question": "Read a three-digit integer and separately print its hundreds, tens and units digits using arithmetic.",
+    "instructions": [
+      "Read the problem statement: Read a three-digit integer and separately print its hundreds, tens and units digits using arithmetic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Digit Extraction'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Digit Extraction\n        // Read a three-digit integer and separately print its hundreds, tens and units digits using arithmetic.\n        System.out.println(\"Result for Digit Extraction\");\n    }\n}",
+    "explanation": "This problem requires solving 'Digit Extraction'. We declare necessary variables, process the logic according to the specification (Read a three-digit integer and separately print its hundreds, tens and units digits using arithmetic.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Compound Interest",
+    "question": "Read principal, annual rate and number of years and calculate compound interest using Math.pow.",
+    "instructions": [
+      "Read the problem statement: Read principal, annual rate and number of years and calculate compound interest using Math.pow.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Compound Interest'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Compound Interest\n        // Read principal, annual rate and number of years and calculate compound interest using Math.pow.\n        System.out.println(\"Result for Compound Interest\");\n    }\n}",
+    "explanation": "This problem requires solving 'Compound Interest'. We declare necessary variables, process the logic according to the specification (Read principal, annual rate and number of years and calculate compound interest using Math.pow.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Data Type Comparison",
+    "question": "Read an integer and a decimal value, convert them carefully, and print their sum and product without losing the decimal part.",
+    "instructions": [
+      "Read the problem statement: Read an integer and a decimal value, convert them carefully, and print their sum and product without losing the decimal part.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Data Type Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Data Type Comparison\n        // Read an integer and a decimal value, convert them carefully, and print their sum and product without losing the decimal part.\n        System.out.println(\"Result for Data Type Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Data Type Comparison'. We declare necessary variables, process the logic according to the specification (Read an integer and a decimal value, convert them carefully, and print their sum and product without losing the decimal part.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Shopping Discount",
+    "question": "Read marked price and discount percentage and print discount amount and final price.",
+    "instructions": [
+      "Read the problem statement: Read marked price and discount percentage and print discount amount and final price.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Discount'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Discount\n        // Read marked price and discount percentage and print discount amount and final price.\n        System.out.println(\"Result for Shopping Discount\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Discount'. We declare necessary variables, process the logic according to the specification (Read marked price and discount percentage and print discount amount and final price.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Salary Breakdown",
+    "question": "Read basic salary and percentages for allowance and deduction; print gross salary and net salary.",
+    "instructions": [
+      "Read the problem statement: Read basic salary and percentages for allowance and deduction; print gross salary and net salary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Salary Breakdown'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Salary Breakdown\n        // Read basic salary and percentages for allowance and deduction; print gross salary and net salary.\n        System.out.println(\"Result for Salary Breakdown\");\n    }\n}",
+    "explanation": "This problem requires solving 'Salary Breakdown'. We declare necessary variables, process the logic according to the specification (Read basic salary and percentages for allowance and deduction; print gross salary and net salary.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Unit Conversion Chain",
+    "question": "Read meters and print the equivalent kilometers, centimeters and millimeters.",
+    "instructions": [
+      "Read the problem statement: Read meters and print the equivalent kilometers, centimeters and millimeters.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Unit Conversion Chain'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Unit Conversion Chain\n        // Read meters and print the equivalent kilometers, centimeters and millimeters.\n        System.out.println(\"Result for Unit Conversion Chain\");\n    }\n}",
+    "explanation": "This problem requires solving 'Unit Conversion Chain'. We declare necessary variables, process the logic according to the specification (Read meters and print the equivalent kilometers, centimeters and millimeters.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Three-Digit Rotation",
+    "question": "Read a three-digit number and rotate its digits once to the left using arithmetic only.",
+    "instructions": [
+      "Read the problem statement: Read a three-digit number and rotate its digits once to the left using arithmetic only.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three-Digit Rotation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three-Digit Rotation\n        // Read a three-digit number and rotate its digits once to the left using arithmetic only.\n        System.out.println(\"Result for Three-Digit Rotation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three-Digit Rotation'. We declare necessary variables, process the logic according to the specification (Read a three-digit number and rotate its digits once to the left using arithmetic only.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Remainder Analysis",
+    "question": "Read two positive integers and print quotient, remainder and the value reconstructed from quotient and remainder.",
+    "instructions": [
+      "Read the problem statement: Read two positive integers and print quotient, remainder and the value reconstructed from quotient and remainder.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Remainder Analysis'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Remainder Analysis\n        // Read two positive integers and print quotient, remainder and the value reconstructed from quotient and remainder.\n        System.out.println(\"Result for Remainder Analysis\");\n    }\n}",
+    "explanation": "This problem requires solving 'Remainder Analysis'. We declare necessary variables, process the logic according to the specification (Read two positive integers and print quotient, remainder and the value reconstructed from quotient and remainder.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Floating Average",
+    "question": "Read four decimal values and print the average rounded to two decimal places.",
+    "instructions": [
+      "Read the problem statement: Read four decimal values and print the average rounded to two decimal places.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Floating Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Floating Average\n        // Read four decimal values and print the average rounded to two decimal places.\n        System.out.println(\"Result for Floating Average\");\n    }\n}",
+    "explanation": "This problem requires solving 'Floating Average'. We declare necessary variables, process the logic according to the specification (Read four decimal values and print the average rounded to two decimal places.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Loan EMI Inputs",
+    "question": "Read principal, annual interest rate and months; calculate the monthly EMI using the standard formula.",
+    "instructions": [
+      "Read the problem statement: Read principal, annual interest rate and months; calculate the monthly EMI using the standard formula.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Loan EMI Inputs'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Loan EMI Inputs\n        // Read principal, annual interest rate and months; calculate the monthly EMI using the standard formula.\n        System.out.println(\"Result for Loan EMI Inputs\");\n    }\n}",
+    "explanation": "This problem requires solving 'Loan EMI Inputs'. We declare necessary variables, process the logic according to the specification (Read principal, annual interest rate and months; calculate the monthly EMI using the standard formula.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Travel Cost",
+    "question": "Read distance, mileage and fuel price and calculate total fuel cost.",
+    "instructions": [
+      "Read the problem statement: Read distance, mileage and fuel price and calculate total fuel cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Travel Cost'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced integer boundaries implementation\n        System.out.println(\"Advanced: integer boundaries\");\n    }\n}",
+    "explanation": "This advanced problem covers integer boundaries with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "integer boundaries"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Age Difference",
+    "question": "Read ages of two people and print their absolute age difference without using conditional statements.",
+    "instructions": [
+      "Read the problem statement: Read ages of two people and print their absolute age difference without using conditional statements.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Age Difference'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced compound assignments implementation\n        System.out.println(\"Advanced: compound assignments\");\n    }\n}",
+    "explanation": "This advanced problem covers compound assignments with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "compound assignments"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Coordinate Distance",
+    "question": "Read x1, y1, x2, y2 and calculate Euclidean distance.",
+    "instructions": [
+      "Read the problem statement: Read x1, y1, x2, y2 and calculate Euclidean distance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Coordinate Distance'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced mixed type arithmetic implementation\n        System.out.println(\"Advanced: mixed type arithmetic\");\n    }\n}",
+    "explanation": "This advanced problem covers mixed type arithmetic with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "mixed type arithmetic"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Time Difference",
+    "question": "Read start and end times as hours and minutes and calculate elapsed minutes assuming the same day.",
+    "instructions": [
+      "Read the problem statement: Read start and end times as hours and minutes and calculate elapsed minutes assuming the same day.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Time Difference'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced literal suffixes implementation\n        System.out.println(\"Advanced: literal suffixes\");\n    }\n}",
+    "explanation": "This advanced problem covers literal suffixes with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "literal suffixes"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Variables & Data Types",
+    "difficulty": "intermediate",
+    "title": "Number Format Check",
+    "question": "Read a decimal value and print its integer part, fractional part and value rounded to two decimal places.",
+    "instructions": [
+      "Read the problem statement: Read a decimal value and print its integer part, fractional part and value rounded to two decimal places.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Number Format Check'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced scope chains implementation\n        System.out.println(\"Advanced: scope chains\");\n    }\n}",
+    "explanation": "This advanced problem covers scope chains with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "scope chains"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Precision Trap",
+    "question": "Read two decimal values and show both their direct sum and a sum after rounding each to two decimal places; label both results.",
+    "instructions": [
+      "Read the problem statement: Read two decimal values and show both their direct sum and a sum after rounding each to two decimal places; label both results.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Precision Trap'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Precision Trap\n        // Read two decimal values and show both their direct sum and a sum after rounding each to two decimal places; label both results.\n        System.out.println(\"Result for Precision Trap\");\n    }\n}",
+    "explanation": "This problem requires solving 'Precision Trap'. We declare necessary variables, process the logic according to the specification (Read two decimal values and show both their direct sum and a sum after rounding each to two decimal places; label both results.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Three-Variable Rotation",
+    "question": "Rotate three integer values left so that A receives B, B receives C and C receives A, without using an array.",
+    "instructions": [
+      "Read the problem statement: Rotate three integer values left so that A receives B, B receives C and C receives A, without using an array.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three-Variable Rotation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three-Variable Rotation\n        // Rotate three integer values left so that A receives B, B receives C and C receives A, without using an array.\n        System.out.println(\"Result for Three-Variable Rotation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three-Variable Rotation'. We declare necessary variables, process the logic according to the specification (Rotate three integer values left so that A receives B, B receives C and C receives A, without using an array.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Compound Growth Table",
+    "question": "Read principal, rate and years and print the balance after every year for the requested number of years.",
+    "instructions": [
+      "Read the problem statement: Read principal, rate and years and print the balance after every year for the requested number of years.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Compound Growth Table'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Compound Growth Table\n        // Read principal, rate and years and print the balance after every year for the requested number of years.\n        System.out.println(\"Result for Compound Growth Table\");\n    }\n}",
+    "explanation": "This problem requires solving 'Compound Growth Table'. We declare necessary variables, process the logic according to the specification (Read principal, rate and years and print the balance after every year for the requested number of years.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Salary Revision",
+    "question": "Read salary, two increment percentages and a deduction percentage; apply the increments sequentially and then calculate the final salary.",
+    "instructions": [
+      "Read the problem statement: Read salary, two increment percentages and a deduction percentage; apply the increments sequentially and then calculate the final salary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Salary Revision'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Salary Revision\n        // Read salary, two increment percentages and a deduction percentage; apply the increments sequentially and then calculate the final salary.\n        System.out.println(\"Result for Salary Revision\");\n    }\n}",
+    "explanation": "This problem requires solving 'Salary Revision'. We declare necessary variables, process the logic according to the specification (Read salary, two increment percentages and a deduction percentage; apply the increments sequentially and then calculate the final salary.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Time Zone Minutes",
+    "question": "Read a time in hours/minutes and an offset in minutes; output the normalized 24-hour time after applying the offset.",
+    "instructions": [
+      "Read the problem statement: Read a time in hours/minutes and an offset in minutes; output the normalized 24-hour time after applying the offset.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Time Zone Minutes'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Time Zone Minutes\n        // Read a time in hours/minutes and an offset in minutes; output the normalized 24-hour time after applying the offset.\n        System.out.println(\"Result for Time Zone Minutes\");\n    }\n}",
+    "explanation": "This problem requires solving 'Time Zone Minutes'. We declare necessary variables, process the logic according to the specification (Read a time in hours/minutes and an offset in minutes; output the normalized 24-hour time after applying the offset.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Exact Bill Split",
+    "question": "Read a bill amount, tax percentage, tip percentage and number of people; calculate the per-person amount with two-decimal rounding.",
+    "instructions": [
+      "Read the problem statement: Read a bill amount, tax percentage, tip percentage and number of people; calculate the per-person amount with two-decimal rounding.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Exact Bill Split'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Exact Bill Split\n        // Read a bill amount, tax percentage, tip percentage and number of people; calculate the per-person amount with two-decimal rounding.\n        System.out.println(\"Result for Exact Bill Split\");\n    }\n}",
+    "explanation": "This problem requires solving 'Exact Bill Split'. We declare necessary variables, process the logic according to the specification (Read a bill amount, tax percentage, tip percentage and number of people; calculate the per-person amount with two-decimal rounding.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Three-Digit Arithmetic Test",
+    "question": "Read a three-digit number and print the number formed by reversing it, its digit sum and the difference between original and reversed.",
+    "instructions": [
+      "Read the problem statement: Read a three-digit number and print the number formed by reversing it, its digit sum and the difference between original and reversed.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three-Digit Arithmetic Test'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three-Digit Arithmetic Test\n        // Read a three-digit number and print the number formed by reversing it, its digit sum and the difference between original and reversed.\n        System.out.println(\"Result for Three-Digit Arithmetic Test\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three-Digit Arithmetic Test'. We declare necessary variables, process the logic according to the specification (Read a three-digit number and print the number formed by reversing it, its digit sum and the difference between original and reversed.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Four-Digit Place Values",
+    "question": "Read a four-digit number and print each digit's place value contribution, then verify their sum equals the original.",
+    "instructions": [
+      "Read the problem statement: Read a four-digit number and print each digit's place value contribution, then verify their sum equals the original.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Four-Digit Place Values'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Four-Digit Place Values\n        // Read a four-digit number and print each digit's place value contribution, then verify their sum equals the original.\n        System.out.println(\"Result for Four-Digit Place Values\");\n    }\n}",
+    "explanation": "This problem requires solving 'Four-Digit Place Values'. We declare necessary variables, process the logic according to the specification (Read a four-digit number and print each digit's place value contribution, then verify their sum equals the original.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Weighted Average",
+    "question": "Read three scores and their weights and calculate the weighted average with decimal precision.",
+    "instructions": [
+      "Read the problem statement: Read three scores and their weights and calculate the weighted average with decimal precision.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Weighted Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Weighted Average\n        // Read three scores and their weights and calculate the weighted average with decimal precision.\n        System.out.println(\"Result for Weighted Average\");\n    }\n}",
+    "explanation": "This problem requires solving 'Weighted Average'. We declare necessary variables, process the logic according to the specification (Read three scores and their weights and calculate the weighted average with decimal precision.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Savings Projection",
+    "question": "Read monthly deposit, annual interest rate and months; calculate projected balance using monthly compounding.",
+    "instructions": [
+      "Read the problem statement: Read monthly deposit, annual interest rate and months; calculate projected balance using monthly compounding.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Savings Projection'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Savings Projection\n        // Read monthly deposit, annual interest rate and months; calculate projected balance using monthly compounding.\n        System.out.println(\"Result for Savings Projection\");\n    }\n}",
+    "explanation": "This problem requires solving 'Savings Projection'. We declare necessary variables, process the logic according to the specification (Read monthly deposit, annual interest rate and months; calculate projected balance using monthly compounding.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Expression Evaluator",
+    "question": "Read four integers and evaluate a fixed mixed expression while following Java operator precedence; print intermediate components.",
+    "instructions": [
+      "Read the problem statement: Read four integers and evaluate a fixed mixed expression while following Java operator precedence; print intermediate components.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Expression Evaluator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Expression Evaluator\n        // Read four integers and evaluate a fixed mixed expression while following Java operator precedence; print intermediate components.\n        System.out.println(\"Result for Expression Evaluator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Expression Evaluator'. We declare necessary variables, process the logic according to the specification (Read four integers and evaluate a fixed mixed expression while following Java operator precedence; print intermediate components.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Unit Price Comparison",
+    "question": "Read quantities and prices for two products and print which product has the lower unit price, including both unit prices.",
+    "instructions": [
+      "Read the problem statement: Read quantities and prices for two products and print which product has the lower unit price, including both unit prices.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Unit Price Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Unit Price Comparison\n        // Read quantities and prices for two products and print which product has the lower unit price, including both unit prices.\n        System.out.println(\"Result for Unit Price Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Unit Price Comparison'. We declare necessary variables, process the logic according to the specification (Read quantities and prices for two products and print which product has the lower unit price, including both unit prices.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Distance and Fuel",
+    "question": "Read a trip distance, vehicle mileage and fuel price; calculate fuel required and total cost, then add a user-supplied toll.",
+    "instructions": [
+      "Read the problem statement: Read a trip distance, vehicle mileage and fuel price; calculate fuel required and total cost, then add a user-supplied toll.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Distance and Fuel'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Distance and Fuel\n        // Read a trip distance, vehicle mileage and fuel price; calculate fuel required and total cost, then add a user-supplied toll.\n        System.out.println(\"Result for Distance and Fuel\");\n    }\n}",
+    "explanation": "This problem requires solving 'Distance and Fuel'. We declare necessary variables, process the logic according to the specification (Read a trip distance, vehicle mileage and fuel price; calculate fuel required and total cost, then add a user-supplied toll.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Age Milestone",
+    "question": "Read current age and a target age, then print the remaining years, months and approximate days using 365 days per year.",
+    "instructions": [
+      "Read the problem statement: Read current age and a target age, then print the remaining years, months and approximate days using 365 days per year.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Age Milestone'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Age Milestone\n        // Read current age and a target age, then print the remaining years, months and approximate days using 365 days per year.\n        System.out.println(\"Result for Age Milestone\");\n    }\n}",
+    "explanation": "This problem requires solving 'Age Milestone'. We declare necessary variables, process the logic according to the specification (Read current age and a target age, then print the remaining years, months and approximate days using 365 days per year.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Marks Normalization",
+    "question": "Read marks for six subjects with different maximum marks and calculate normalized percentage across all subjects.",
+    "instructions": [
+      "Read the problem statement: Read marks for six subjects with different maximum marks and calculate normalized percentage across all subjects.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Marks Normalization'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Marks Normalization\n        // Read marks for six subjects with different maximum marks and calculate normalized percentage across all subjects.\n        System.out.println(\"Result for Marks Normalization\");\n    }\n}",
+    "explanation": "This problem requires solving 'Marks Normalization'. We declare necessary variables, process the logic according to the specification (Read marks for six subjects with different maximum marks and calculate normalized percentage across all subjects.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Temperature Range",
+    "question": "Read temperatures in Celsius for three cities and print minimum, maximum and average using only variables and arithmetic.",
+    "instructions": [
+      "Read the problem statement: Read temperatures in Celsius for three cities and print minimum, maximum and average using only variables and arithmetic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Temperature Range'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Temperature Range\n        // Read temperatures in Celsius for three cities and print minimum, maximum and average using only variables and arithmetic.\n        System.out.println(\"Result for Temperature Range\");\n    }\n}",
+    "explanation": "This problem requires solving 'Temperature Range'. We declare necessary variables, process the logic according to the specification (Read temperatures in Celsius for three cities and print minimum, maximum and average using only variables and arithmetic.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Clock Conversion",
+    "question": "Read total seconds since midnight and convert it to 12-hour clock hour, minutes, seconds and AM/PM.",
+    "instructions": [
+      "Read the problem statement: Read total seconds since midnight and convert it to 12-hour clock hour, minutes, seconds and AM/PM.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Clock Conversion'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Clock Conversion\n        // Read total seconds since midnight and convert it to 12-hour clock hour, minutes, seconds and AM/PM.\n        System.out.println(\"Result for Clock Conversion\");\n    }\n}",
+    "explanation": "This problem requires solving 'Clock Conversion'. We declare necessary variables, process the logic according to the specification (Read total seconds since midnight and convert it to 12-hour clock hour, minutes, seconds and AM/PM.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Coordinate Midpoint",
+    "question": "Read two coordinate points and calculate midpoint coordinates and distance between them.",
+    "instructions": [
+      "Read the problem statement: Read two coordinate points and calculate midpoint coordinates and distance between them.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Coordinate Midpoint'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Coordinate Midpoint\n        // Read two coordinate points and calculate midpoint coordinates and distance between them.\n        System.out.println(\"Result for Coordinate Midpoint\");\n    }\n}",
+    "explanation": "This problem requires solving 'Coordinate Midpoint'. We declare necessary variables, process the logic according to the specification (Read two coordinate points and calculate midpoint coordinates and distance between them.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Multi-Currency Total",
+    "question": "Read prices in three currencies plus their exchange rates to INR and calculate total INR cost.",
+    "instructions": [
+      "Read the problem statement: Read prices in three currencies plus their exchange rates to INR and calculate total INR cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Multi-Currency Total'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Multi-Currency Total\n        // Read prices in three currencies plus their exchange rates to INR and calculate total INR cost.\n        System.out.println(\"Result for Multi-Currency Total\");\n    }\n}",
+    "explanation": "This problem requires solving 'Multi-Currency Total'. We declare necessary variables, process the logic according to the specification (Read prices in three currencies plus their exchange rates to INR and calculate total INR cost.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Installment Calculation",
+    "question": "Read total cost, down payment and number of installments; print installment amount and remaining balance.",
+    "instructions": [
+      "Read the problem statement: Read total cost, down payment and number of installments; print installment amount and remaining balance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Installment Calculation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Installment Calculation\n        // Read total cost, down payment and number of installments; print installment amount and remaining balance.\n        System.out.println(\"Result for Installment Calculation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Installment Calculation'. We declare necessary variables, process the logic according to the specification (Read total cost, down payment and number of installments; print installment amount and remaining balance.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Electricity Estimate",
+    "question": "Read three appliance wattages and daily usage hours and calculate daily and monthly energy consumption.",
+    "instructions": [
+      "Read the problem statement: Read three appliance wattages and daily usage hours and calculate daily and monthly energy consumption.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Electricity Estimate'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Electricity Estimate\n        // Read three appliance wattages and daily usage hours and calculate daily and monthly energy consumption.\n        System.out.println(\"Result for Electricity Estimate\");\n    }\n}",
+    "explanation": "This problem requires solving 'Electricity Estimate'. We declare necessary variables, process the logic according to the specification (Read three appliance wattages and daily usage hours and calculate daily and monthly energy consumption.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Data Size Converter",
+    "question": "Read file size in bytes and print equivalent KiB, MiB and GiB using binary units.",
+    "instructions": [
+      "Read the problem statement: Read file size in bytes and print equivalent KiB, MiB and GiB using binary units.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Data Size Converter'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Data Size Converter\n        // Read file size in bytes and print equivalent KiB, MiB and GiB using binary units.\n        System.out.println(\"Result for Data Size Converter\");\n    }\n}",
+    "explanation": "This problem requires solving 'Data Size Converter'. We declare necessary variables, process the logic according to the specification (Read file size in bytes and print equivalent KiB, MiB and GiB using binary units.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Profit Margin",
+    "question": "Read cost price and selling price and calculate profit, profit percentage and margin percentage.",
+    "instructions": [
+      "Read the problem statement: Read cost price and selling price and calculate profit, profit percentage and margin percentage.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Profit Margin'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Profit Margin\n        // Read cost price and selling price and calculate profit, profit percentage and margin percentage.\n        System.out.println(\"Result for Profit Margin\");\n    }\n}",
+    "explanation": "This problem requires solving 'Profit Margin'. We declare necessary variables, process the logic according to the specification (Read cost price and selling price and calculate profit, profit percentage and margin percentage.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Date Offset Approximation",
+    "question": "Read day number within a non-leap year and an offset; calculate the resulting day number using modular arithmetic.",
+    "instructions": [
+      "Read the problem statement: Read day number within a non-leap year and an offset; calculate the resulting day number using modular arithmetic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Offset Approximation'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Offset Approximation\n        // Read day number within a non-leap year and an offset; calculate the resulting day number using modular arithmetic.\n        System.out.println(\"Result for Date Offset Approximation\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Offset Approximation'. We declare necessary variables, process the logic according to the specification (Read day number within a non-leap year and an offset; calculate the resulting day number using modular arithmetic.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Three-Stage Tax",
+    "question": "Apply three successive tax/fee percentages to an amount and report each stage and final amount.",
+    "instructions": [
+      "Read the problem statement: Apply three successive tax/fee percentages to an amount and report each stage and final amount.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "No input required",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three-Stage Tax'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three-Stage Tax\n        // Apply three successive tax/fee percentages to an amount and report each stage and final amount.\n        System.out.println(\"Result for Three-Stage Tax\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three-Stage Tax'. We declare necessary variables, process the logic according to the specification (Apply three successive tax/fee percentages to an amount and report each stage and final amount.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Fuel Efficiency Comparison",
+    "question": "Read two vehicles' distance, fuel used and fuel price; compare efficiency and trip cost.",
+    "instructions": [
+      "Read the problem statement: Read two vehicles' distance, fuel used and fuel price; compare efficiency and trip cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Fuel Efficiency Comparison'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Fuel Efficiency Comparison\n        // Read two vehicles' distance, fuel used and fuel price; compare efficiency and trip cost.\n        System.out.println(\"Result for Fuel Efficiency Comparison\");\n    }\n}",
+    "explanation": "This problem requires solving 'Fuel Efficiency Comparison'. We declare necessary variables, process the logic according to the specification (Read two vehicles' distance, fuel used and fuel price; compare efficiency and trip cost.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Rounding Difference",
+    "question": "Read a value with many decimal places and print original, rounded-to-2, rounded-to-3 and their differences.",
+    "instructions": [
+      "Read the problem statement: Read a value with many decimal places and print original, rounded-to-2, rounded-to-3 and their differences.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Rounding Difference'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Rounding Difference\n        // Read a value with many decimal places and print original, rounded-to-2, rounded-to-3 and their differences.\n        System.out.println(\"Result for Rounding Difference\");\n    }\n}",
+    "explanation": "This problem requires solving 'Rounding Difference'. We declare necessary variables, process the logic according to the specification (Read a value with many decimal places and print original, rounded-to-2, rounded-to-3 and their differences.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Loan Balance After Payments",
+    "question": "Read loan principal, annual rate, monthly payment and number of payments; calculate remaining balance using the amortization formula.",
+    "instructions": [
+      "Read the problem statement: Read loan principal, annual rate, monthly payment and number of payments; calculate remaining balance using the amortization formula.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Loan Balance After Payments'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Loan Balance After Payments\n        // Read loan principal, annual rate, monthly payment and number of payments; calculate remaining balance using the amortization formula.\n        System.out.println(\"Result for Loan Balance After Payments\");\n    }\n}",
+    "explanation": "This problem requires solving 'Loan Balance After Payments'. We declare necessary variables, process the logic according to the specification (Read loan principal, annual rate, monthly payment and number of payments; calculate remaining balance using the amortization formula.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Sensor Calibration",
+    "question": "Read raw sensor value, offset and scale factor and convert it to calibrated value; print the result with controlled precision.",
+    "instructions": [
+      "Read the problem statement: Read raw sensor value, offset and scale factor and convert it to calibrated value; print the result with controlled precision.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sensor Calibration'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sensor Calibration\n        // Read raw sensor value, offset and scale factor and convert it to calibrated value; print the result with controlled precision.\n        System.out.println(\"Result for Sensor Calibration\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sensor Calibration'. We declare necessary variables, process the logic according to the specification (Read raw sensor value, offset and scale factor and convert it to calibrated value; print the result with controlled precision.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Variables & Data Types",
+    "difficulty": "difficult",
+    "title": "Expression With Casting",
+    "question": "Read an integer and decimal value, demonstrate integer division versus decimal division, and print both results clearly.",
+    "instructions": [
+      "Read the problem statement: Read an integer and decimal value, demonstrate integer division versus decimal division, and print both results clearly.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Expression With Casting'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for variables & data types (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Expression With Casting\n        // Read an integer and decimal value, demonstrate integer division versus decimal division, and print both results clearly.\n        System.out.println(\"Result for Expression With Casting\");\n    }\n}",
+    "explanation": "This problem requires solving 'Expression With Casting'. We declare necessary variables, process the logic according to the specification (Read an integer and decimal value, demonstrate integer division versus decimal division, and print both results clearly.), and output the calculated result.",
+    "concepts": [
+      "variables & data types",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

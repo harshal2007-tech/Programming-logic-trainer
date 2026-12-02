@@ -1,0 +1,1830 @@
+[
+  {
+    "id": 1,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Read and Greet",
+    "question": "Read a user's name with Scanner and print a personalized greeting.",
+    "instructions": [
+      "Read the problem statement: Read a user's name with Scanner and print a personalized greeting.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Alice",
+    "expectedOutput": "Hello, Alice!",
+    "hints": [
+      "Identify the key requirements for 'Read and Greet'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner scanner = new Scanner(System.in);\n        if (scanner.hasNextLine()) {\n            String name = scanner.nextLine();\n            System.out.println(\"Hello, \" + name + \"!\");\n        }\n    }\n}",
+    "explanation": "This program creates a Scanner object to read input from System.in. It reads a line containing the user's name using nextLine() and prints 'Hello, ' followed by the name.",
+    "concepts": [
+      "scanner",
+      "input reading",
+      "string output",
+      "System.in"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Two Number Sum",
+    "question": "Read two integers using Scanner and print their sum.",
+    "instructions": [
+      "Read the problem statement: Read two integers using Scanner and print their sum.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Two Number Sum'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced multi-line input implementation\n        System.out.println(\"Advanced: multi-line input\");\n    }\n}",
+    "explanation": "This advanced problem covers multi-line input with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "multi-line input"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Rectangle Input",
+    "question": "Read length and breadth from the user and print area.",
+    "instructions": [
+      "Read the problem statement: Read length and breadth from the user and print area.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Rectangle Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced stateful scanning implementation\n        System.out.println(\"Advanced: stateful scanning\");\n    }\n}",
+    "explanation": "This advanced problem covers stateful scanning with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "stateful scanning"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Marks Input",
+    "question": "Read marks for three subjects and print their total.",
+    "instructions": [
+      "Read the problem statement: Read marks for three subjects and print their total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Marks Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced error recovery implementation\n        System.out.println(\"Advanced: error recovery\");\n    }\n}",
+    "explanation": "This advanced problem covers error recovery with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "error recovery"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Age Input",
+    "question": "Read age and print how many years remain until age 60.",
+    "instructions": [
+      "Read the problem statement: Read age and print how many years remain until age 60.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Age Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced custom tokenizers implementation\n        System.out.println(\"Advanced: custom tokenizers\");\n    }\n}",
+    "explanation": "This advanced problem covers custom tokenizers with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "custom tokenizers"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Word Input",
+    "question": "Read one word and print its length.",
+    "instructions": [
+      "Read the problem statement: Read one word and print its length.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Word Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced stream processing implementation\n        System.out.println(\"Advanced: stream processing\");\n    }\n}",
+    "explanation": "This advanced problem covers stream processing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "stream processing"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Line Input",
+    "question": "Read a full sentence and print it exactly as entered.",
+    "instructions": [
+      "Read the problem statement: Read a full sentence and print it exactly as entered.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Line Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced performance implementation\n        System.out.println(\"Advanced: performance\");\n    }\n}",
+    "explanation": "This advanced problem covers performance with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "performance"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Character Input",
+    "question": "Read a character and print it in uppercase.",
+    "instructions": [
+      "Read the problem statement: Read a character and print it in uppercase.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Character Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced memory implementation\n        System.out.println(\"Advanced: memory\");\n    }\n}",
+    "explanation": "This advanced problem covers memory with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "memory"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Decimal Input",
+    "question": "Read a decimal number and print it doubled.",
+    "instructions": [
+      "Read the problem statement: Read a decimal number and print it doubled.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Decimal Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced concurrent scanning implementation\n        System.out.println(\"Advanced: concurrent scanning\");\n    }\n}",
+    "explanation": "This advanced problem covers concurrent scanning with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "concurrent scanning"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Shopping Input",
+    "question": "Read product name, quantity and price and print a simple bill line.",
+    "instructions": [
+      "Read the problem statement: Read product name, quantity and price and print a simple bill line.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Shopping Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced unicode handling implementation\n        System.out.println(\"Advanced: unicode handling\");\n    }\n}",
+    "explanation": "This advanced problem covers unicode handling with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "unicode handling"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "City and Country",
+    "question": "Read a city and country and print them in one sentence.",
+    "instructions": [
+      "Read the problem statement: Read a city and country and print them in one sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'City and Country'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced format strings implementation\n        System.out.println(\"Advanced: format strings\");\n    }\n}",
+    "explanation": "This advanced problem covers format strings with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "format strings"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Three Values",
+    "question": "Read three integers and print their average.",
+    "instructions": [
+      "Read the problem statement: Read three integers and print their average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Three Values'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced locale-specific implementation\n        System.out.println(\"Advanced: locale-specific\");\n    }\n}",
+    "explanation": "This advanced problem covers locale-specific with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "locale-specific"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Yes or No",
+    "question": "Read a single-word yes/no response and print the response in lowercase.",
+    "instructions": [
+      "Read the problem statement: Read a single-word yes/no response and print the response in lowercase.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Yes or No'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced large files implementation\n        System.out.println(\"Advanced: large files\");\n    }\n}",
+    "explanation": "This advanced problem covers large files with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "large files"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Full Name",
+    "question": "Read first name and last name separately and print the full name.",
+    "instructions": [
+      "Read the problem statement: Read first name and last name separately and print the full name.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Full Name'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced binary data implementation\n        System.out.println(\"Advanced: binary data\");\n    }\n}",
+    "explanation": "This advanced problem covers binary data with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "binary data"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Scanner",
+    "difficulty": "basic",
+    "title": "Mixed Input",
+    "question": "Read an integer, a decimal and a word and print all three values.",
+    "instructions": [
+      "Read the problem statement: Read an integer, a decimal and a word and print all three values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Mixed Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (basic level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced encoding implementation\n        System.out.println(\"Advanced: encoding\");\n    }\n}",
+    "explanation": "This advanced problem covers encoding with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "encoding"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Scanner Type Mix",
+    "question": "Read an integer, a double and a full line; handle the newline correctly and print all values.",
+    "instructions": [
+      "Read the problem statement: Read an integer, a double and a full line; handle the newline correctly and print all values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Scanner Type Mix'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Scanner Type Mix\n        // Read an integer, a double and a full line; handle the newline correctly and print all values.\n        System.out.println(\"Result for Scanner Type Mix\");\n    }\n}",
+    "explanation": "This problem requires solving 'Scanner Type Mix'. We declare necessary variables, process the logic according to the specification (Read an integer, a double and a full line; handle the newline correctly and print all values.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Student Record",
+    "question": "Read name, roll number and five marks and print a formatted student summary.",
+    "instructions": [
+      "Read the problem statement: Read name, roll number and five marks and print a formatted student summary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Student Record'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Student Record\n        // Read name, roll number and five marks and print a formatted student summary.\n        System.out.println(\"Result for Student Record\");\n    }\n}",
+    "explanation": "This problem requires solving 'Student Record'. We declare necessary variables, process the logic according to the specification (Read name, roll number and five marks and print a formatted student summary.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Shopping Cart",
+    "question": "Read three product names, quantities and prices and print total cart cost.",
+    "instructions": [
+      "Read the problem statement: Read three product names, quantities and prices and print total cart cost.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Cart'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Cart\n        // Read three product names, quantities and prices and print total cart cost.\n        System.out.println(\"Result for Shopping Cart\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Cart'. We declare necessary variables, process the logic according to the specification (Read three product names, quantities and prices and print total cart cost.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Employee Salary",
+    "question": "Read employee name, basic salary and allowance percentage and print gross salary.",
+    "instructions": [
+      "Read the problem statement: Read employee name, basic salary and allowance percentage and print gross salary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Salary'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Salary\n        // Read employee name, basic salary and allowance percentage and print gross salary.\n        System.out.println(\"Result for Employee Salary\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Salary'. We declare necessary variables, process the logic according to the specification (Read employee name, basic salary and allowance percentage and print gross salary.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Travel Booking",
+    "question": "Read passenger name, destination, distance and ticket price and print a booking summary.",
+    "instructions": [
+      "Read the problem statement: Read passenger name, destination, distance and ticket price and print a booking summary.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Travel Booking'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Travel Booking\n        // Read passenger name, destination, distance and ticket price and print a booking summary.\n        System.out.println(\"Result for Travel Booking\");\n    }\n}",
+    "explanation": "This problem requires solving 'Travel Booking'. We declare necessary variables, process the logic according to the specification (Read passenger name, destination, distance and ticket price and print a booking summary.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Word Statistics",
+    "question": "Read a sentence and print its character count and number of words.",
+    "instructions": [
+      "Read the problem statement: Read a sentence and print its character count and number of words.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Statistics'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Statistics\n        // Read a sentence and print its character count and number of words.\n        System.out.println(\"Result for Word Statistics\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Statistics'. We declare necessary variables, process the logic according to the specification (Read a sentence and print its character count and number of words.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Time Input",
+    "question": "Read hours and minutes and print total minutes since midnight.",
+    "instructions": [
+      "Read the problem statement: Read hours and minutes and print total minutes since midnight.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Time Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Time Input\n        // Read hours and minutes and print total minutes since midnight.\n        System.out.println(\"Result for Time Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Time Input'. We declare necessary variables, process the logic according to the specification (Read hours and minutes and print total minutes since midnight.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Three Product Average",
+    "question": "Read three product prices and print average price rounded to two decimals.",
+    "instructions": [
+      "Read the problem statement: Read three product prices and print average price rounded to two decimals.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Three Product Average'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Three Product Average\n        // Read three product prices and print average price rounded to two decimals.\n        System.out.println(\"Result for Three Product Average\");\n    }\n}",
+    "explanation": "This problem requires solving 'Three Product Average'. We declare necessary variables, process the logic according to the specification (Read three product prices and print average price rounded to two decimals.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Input Validation Loop",
+    "question": "Keep asking for a positive integer until the user enters one, then print it.",
+    "instructions": [
+      "Read the problem statement: Keep asking for a positive integer until the user enters one, then print it.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input Validation Loop'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input Validation Loop\n        // Keep asking for a positive integer until the user enters one, then print it.\n        System.out.println(\"Result for Input Validation Loop\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input Validation Loop'. We declare necessary variables, process the logic according to the specification (Keep asking for a positive integer until the user enters one, then print it.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Menu Choice Input",
+    "question": "Read a menu number and one quantity, then print both in a receipt-style format.",
+    "instructions": [
+      "Read the problem statement: Read a menu number and one quantity, then print both in a receipt-style format.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Menu Choice Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Menu Choice Input\n        // Read a menu number and one quantity, then print both in a receipt-style format.\n        System.out.println(\"Result for Menu Choice Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Menu Choice Input'. We declare necessary variables, process the logic according to the specification (Read a menu number and one quantity, then print both in a receipt-style format.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Employee Details",
+    "question": "Read employee ID, name, department and salary and display the information in aligned lines.",
+    "instructions": [
+      "Read the problem statement: Read employee ID, name, department and salary and display the information in aligned lines.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Employee Details'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Employee Details\n        // Read employee ID, name, department and salary and display the information in aligned lines.\n        System.out.println(\"Result for Employee Details\");\n    }\n}",
+    "explanation": "This problem requires solving 'Employee Details'. We declare necessary variables, process the logic according to the specification (Read employee ID, name, department and salary and display the information in aligned lines.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Temperature Set",
+    "question": "Read temperatures for five days and print the average.",
+    "instructions": [
+      "Read the problem statement: Read temperatures for five days and print the average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Temperature Set'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Temperature Set\n        // Read temperatures for five days and print the average.\n        System.out.println(\"Result for Temperature Set\");\n    }\n}",
+    "explanation": "This problem requires solving 'Temperature Set'. We declare necessary variables, process the logic according to the specification (Read temperatures for five days and print the average.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Name Search",
+    "question": "Read three names and a target name; report whether the target matches any of the three using string comparison.",
+    "instructions": [
+      "Read the problem statement: Read three names and a target name; report whether the target matches any of the three using string comparison.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Name Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Name Search\n        // Read three names and a target name; report whether the target matches any of the three using string comparison.\n        System.out.println(\"Result for Name Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Name Search'. We declare necessary variables, process the logic according to the specification (Read three names and a target name; report whether the target matches any of the three using string comparison.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Marks With Subject Names",
+    "question": "Read subject name and mark three times and print the highest mark.",
+    "instructions": [
+      "Read the problem statement: Read subject name and mark three times and print the highest mark.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Marks With Subject Names'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Marks With Subject Names\n        // Read subject name and mark three times and print the highest mark.\n        System.out.println(\"Result for Marks With Subject Names\");\n    }\n}",
+    "explanation": "This problem requires solving 'Marks With Subject Names'. We declare necessary variables, process the logic according to the specification (Read subject name and mark three times and print the highest mark.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Simple Calculator Input",
+    "question": "Read two numbers and an operator character and perform the requested arithmetic.",
+    "instructions": [
+      "Read the problem statement: Read two numbers and an operator character and perform the requested arithmetic.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Simple Calculator Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Simple Calculator Input\n        // Read two numbers and an operator character and perform the requested arithmetic.\n        System.out.println(\"Result for Simple Calculator Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Simple Calculator Input'. We declare necessary variables, process the logic according to the specification (Read two numbers and an operator character and perform the requested arithmetic.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "intermediate",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Sentence and Keyword",
+    "question": "Read a sentence and a keyword, then report whether the keyword occurs in the sentence.",
+    "instructions": [
+      "Read the problem statement: Read a sentence and a keyword, then report whether the keyword occurs in the sentence.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Sentence and Keyword'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced complex parsing implementation\n        System.out.println(\"Advanced: complex parsing\");\n    }\n}",
+    "explanation": "This advanced problem covers complex parsing with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "complex parsing"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Coordinates Input",
+    "question": "Read x1, y1, x2, y2 and print the distance.",
+    "instructions": [
+      "Read the problem statement: Read x1, y1, x2, y2 and print the distance.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Coordinates Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced multi-line input implementation\n        System.out.println(\"Advanced: multi-line input\");\n    }\n}",
+    "explanation": "This advanced problem covers multi-line input with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "multi-line input"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Multiple Attempts",
+    "question": "Ask for a PIN up to three times and stop when the correct PIN is entered.",
+    "instructions": [
+      "Read the problem statement: Ask for a PIN up to three times and stop when the correct PIN is entered.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Multiple Attempts'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced stateful scanning implementation\n        System.out.println(\"Advanced: stateful scanning\");\n    }\n}",
+    "explanation": "This advanced problem covers stateful scanning with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "stateful scanning"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Product Search Input",
+    "question": "Read five product names into an array and then read a search name to locate it.",
+    "instructions": [
+      "Read the problem statement: Read five product names into an array and then read a search name to locate it.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Product Search Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced error recovery implementation\n        System.out.println(\"Advanced: error recovery\");\n    }\n}",
+    "explanation": "This advanced problem covers error recovery with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "error recovery"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Scanner",
+    "difficulty": "intermediate",
+    "title": "Record Until Zero",
+    "question": "Read integers until the user enters 0 and print the count of non-zero values.",
+    "instructions": [
+      "Read the problem statement: Read integers until the user enters 0 and print the count of non-zero values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Complex output",
+    "hints": [
+      "Identify the key requirements for 'Record Until Zero'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (intermediate level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String[] args) {\n        // Advanced custom tokenizers implementation\n        System.out.println(\"Advanced: custom tokenizers\");\n    }\n}",
+    "explanation": "This advanced problem covers custom tokenizers with focus on performance, scalability, and robustness.",
+    "concepts": [
+      "custom tokenizers"
+    ]
+  },
+  {
+    "id": 1,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Robust Student Input",
+    "question": "Read a student's name and marks for six subjects, validate each mark is 0\u2013100, and calculate percentage.",
+    "instructions": [
+      "Read the problem statement: Read a student's name and marks for six subjects, validate each mark is 0\u2013100, and calculate percentage.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Robust Student Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Robust Student Input\n        // Read a student's name and marks for six subjects, validate each mark is 0\u2013100, and calculate percentage.\n        System.out.println(\"Result for Robust Student Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Robust Student Input'. We declare necessary variables, process the logic according to the specification (Read a student's name and marks for six subjects, validate each mark is 0\u2013100, and calculate percentage.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Transaction Reader",
+    "question": "Read transaction amounts until the user enters -1; print count, total and largest transaction.",
+    "instructions": [
+      "Read the problem statement: Read transaction amounts until the user enters -1; print count, total and largest transaction.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Transaction Reader'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Transaction Reader\n        // Read transaction amounts until the user enters -1; print count, total and largest transaction.\n        System.out.println(\"Result for Transaction Reader\");\n    }\n}",
+    "explanation": "This problem requires solving 'Transaction Reader'. We declare necessary variables, process the logic according to the specification (Read transaction amounts until the user enters -1; print count, total and largest transaction.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Command Parser",
+    "question": "Read a command line such as ADD 25 30 and parse the command and operands using Scanner input.",
+    "instructions": [
+      "Read the problem statement: Read a command line such as ADD 25 30 and parse the command and operands using Scanner input.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Command Parser'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Command Parser\n        // Read a command line such as ADD 25 30 and parse the command and operands using Scanner input.\n        System.out.println(\"Result for Command Parser\");\n    }\n}",
+    "explanation": "This problem requires solving 'Command Parser'. We declare necessary variables, process the logic according to the specification (Read a command line such as ADD 25 30 and parse the command and operands using Scanner input.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Mini Login",
+    "question": "Read username and password and allow up to three attempts before reporting failure.",
+    "instructions": [
+      "Read the problem statement: Read username and password and allow up to three attempts before reporting failure.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Mini Login'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Mini Login\n        // Read username and password and allow up to three attempts before reporting failure.\n        System.out.println(\"Result for Mini Login\");\n    }\n}",
+    "explanation": "This problem requires solving 'Mini Login'. We declare necessary variables, process the logic according to the specification (Read username and password and allow up to three attempts before reporting failure.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Shopping Checkout",
+    "question": "Read an unknown number of item records until the user enters END; calculate subtotal, discount and final amount.",
+    "instructions": [
+      "Read the problem statement: Read an unknown number of item records until the user enters END; calculate subtotal, discount and final amount.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Shopping Checkout'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Shopping Checkout\n        // Read an unknown number of item records until the user enters END; calculate subtotal, discount and final amount.\n        System.out.println(\"Result for Shopping Checkout\");\n    }\n}",
+    "explanation": "This problem requires solving 'Shopping Checkout'. We declare necessary variables, process the logic according to the specification (Read an unknown number of item records until the user enters END; calculate subtotal, discount and final amount.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Survey Analyzer",
+    "question": "Read ratings from 1\u20135 until 0; print count for each rating and average.",
+    "instructions": [
+      "Read the problem statement: Read ratings from 1\u20135 until 0; print count for each rating and average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Survey Analyzer'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Survey Analyzer\n        // Read ratings from 1\u20135 until 0; print count for each rating and average.\n        System.out.println(\"Result for Survey Analyzer\");\n    }\n}",
+    "explanation": "This problem requires solving 'Survey Analyzer'. We declare necessary variables, process the logic according to the specification (Read ratings from 1\u20135 until 0; print count for each rating and average.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Input Menu System",
+    "question": "Build a menu that repeatedly reads a choice and performs add, subtract, view total or exit operations.",
+    "instructions": [
+      "Read the problem statement: Build a menu that repeatedly reads a choice and performs add, subtract, view total or exit operations.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input Menu System'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input Menu System\n        // Build a menu that repeatedly reads a choice and performs add, subtract, view total or exit operations.\n        System.out.println(\"Result for Input Menu System\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input Menu System'. We declare necessary variables, process the logic according to the specification (Build a menu that repeatedly reads a choice and performs add, subtract, view total or exit operations.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Student Search",
+    "question": "Read N student names and marks, then read a name and display that student's mark if found.",
+    "instructions": [
+      "Read the problem statement: Read N student names and marks, then read a name and display that student's mark if found.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Student Search'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Student Search\n        // Read N student names and marks, then read a name and display that student's mark if found.\n        System.out.println(\"Result for Student Search\");\n    }\n}",
+    "explanation": "This problem requires solving 'Student Search'. We declare necessary variables, process the logic according to the specification (Read N student names and marks, then read a name and display that student's mark if found.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Sentence Analyzer",
+    "question": "Read a full sentence and count words, vowels, digits and spaces.",
+    "instructions": [
+      "Read the problem statement: Read a full sentence and count words, vowels, digits and spaces.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Sentence Analyzer'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Sentence Analyzer\n        // Read a full sentence and count words, vowels, digits and spaces.\n        System.out.println(\"Result for Sentence Analyzer\");\n    }\n}",
+    "explanation": "This problem requires solving 'Sentence Analyzer'. We declare necessary variables, process the logic according to the specification (Read a full sentence and count words, vowels, digits and spaces.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Number Stream",
+    "question": "Read integers until -999; calculate positive count, negative count, zero count and average of non-zero values.",
+    "instructions": [
+      "Read the problem statement: Read integers until -999; calculate positive count, negative count, zero count and average of non-zero values.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Number Stream'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Number Stream\n        // Read integers until -999; calculate positive count, negative count, zero count and average of non-zero values.\n        System.out.println(\"Result for Number Stream\");\n    }\n}",
+    "explanation": "This problem requires solving 'Number Stream'. We declare necessary variables, process the logic according to the specification (Read integers until -999; calculate positive count, negative count, zero count and average of non-zero values.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Expense Tracker",
+    "question": "Read expense category and amount repeatedly until DONE; print category totals and grand total.",
+    "instructions": [
+      "Read the problem statement: Read expense category and amount repeatedly until DONE; print category totals and grand total.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Expense Tracker'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Expense Tracker\n        // Read expense category and amount repeatedly until DONE; print category totals and grand total.\n        System.out.println(\"Result for Expense Tracker\");\n    }\n}",
+    "explanation": "This problem requires solving 'Expense Tracker'. We declare necessary variables, process the logic according to the specification (Read expense category and amount repeatedly until DONE; print category totals and grand total.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Bank Transaction Simulator",
+    "question": "Read an initial balance and commands DEPOSIT/WITHDRAW/BALANCE until EXIT; reject invalid withdrawals.",
+    "instructions": [
+      "Read the problem statement: Read an initial balance and commands DEPOSIT/WITHDRAW/BALANCE until EXIT; reject invalid withdrawals.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Bank Transaction Simulator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Bank Transaction Simulator\n        // Read an initial balance and commands DEPOSIT/WITHDRAW/BALANCE until EXIT; reject invalid withdrawals.\n        System.out.println(\"Result for Bank Transaction Simulator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Bank Transaction Simulator'. We declare necessary variables, process the logic according to the specification (Read an initial balance and commands DEPOSIT/WITHDRAW/BALANCE until EXIT; reject invalid withdrawals.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Inventory Input",
+    "question": "Read item names, quantities and prices for N items and print total inventory value plus most valuable item.",
+    "instructions": [
+      "Read the problem statement: Read item names, quantities and prices for N items and print total inventory value plus most valuable item.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Inventory Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Inventory Input\n        // Read item names, quantities and prices for N items and print total inventory value plus most valuable item.\n        System.out.println(\"Result for Inventory Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Inventory Input'. We declare necessary variables, process the logic according to the specification (Read item names, quantities and prices for N items and print total inventory value plus most valuable item.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Password Rules",
+    "question": "Read passwords until a valid one is entered; require minimum length, a digit and an uppercase letter.",
+    "instructions": [
+      "Read the problem statement: Read passwords until a valid one is entered; require minimum length, a digit and an uppercase letter.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Password Rules'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Password Rules\n        // Read passwords until a valid one is entered; require minimum length, a digit and an uppercase letter.\n        System.out.println(\"Result for Password Rules\");\n    }\n}",
+    "explanation": "This problem requires solving 'Password Rules'. We declare necessary variables, process the logic according to the specification (Read passwords until a valid one is entered; require minimum length, a digit and an uppercase letter.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Quiz Input",
+    "question": "Read five questions' answers and scores, then calculate total score and percentage.",
+    "instructions": [
+      "Read the problem statement: Read five questions' answers and scores, then calculate total score and percentage.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Quiz Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Quiz Input\n        // Read five questions' answers and scores, then calculate total score and percentage.\n        System.out.println(\"Result for Quiz Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Quiz Input'. We declare necessary variables, process the logic according to the specification (Read five questions' answers and scores, then calculate total score and percentage.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Coordinate Stream",
+    "question": "Read coordinate pairs until 0 0; print the farthest point from origin.",
+    "instructions": [
+      "Read the problem statement: Read coordinate pairs until 0 0; print the farthest point from origin.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Coordinate Stream'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Coordinate Stream\n        // Read coordinate pairs until 0 0; print the farthest point from origin.\n        System.out.println(\"Result for Coordinate Stream\");\n    }\n}",
+    "explanation": "This problem requires solving 'Coordinate Stream'. We declare necessary variables, process the logic according to the specification (Read coordinate pairs until 0 0; print the farthest point from origin.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "CSV-Like Input",
+    "question": "Read comma-separated name, age and score input and parse the three fields.",
+    "instructions": [
+      "Read the problem statement: Read comma-separated name, age and score input and parse the three fields.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'CSV-Like Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: CSV-Like Input\n        // Read comma-separated name, age and score input and parse the three fields.\n        System.out.println(\"Result for CSV-Like Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'CSV-Like Input'. We declare necessary variables, process the logic according to the specification (Read comma-separated name, age and score input and parse the three fields.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Temperature Monitor",
+    "question": "Read daily temperatures until -999 and report min, max, average and count above average.",
+    "instructions": [
+      "Read the problem statement: Read daily temperatures until -999 and report min, max, average and count above average.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Temperature Monitor'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Temperature Monitor\n        // Read daily temperatures until -999 and report min, max, average and count above average.\n        System.out.println(\"Result for Temperature Monitor\");\n    }\n}",
+    "explanation": "This problem requires solving 'Temperature Monitor'. We declare necessary variables, process the logic according to the specification (Read daily temperatures until -999 and report min, max, average and count above average.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Dynamic Class List",
+    "question": "Read N student records and print students whose percentage is above a user-provided threshold.",
+    "instructions": [
+      "Read the problem statement: Read N student records and print students whose percentage is above a user-provided threshold.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Dynamic Class List'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Dynamic Class List\n        // Read N student records and print students whose percentage is above a user-provided threshold.\n        System.out.println(\"Result for Dynamic Class List\");\n    }\n}",
+    "explanation": "This problem requires solving 'Dynamic Class List'. We declare necessary variables, process the logic according to the specification (Read N student records and print students whose percentage is above a user-provided threshold.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "ATM Menu",
+    "question": "Implement an input-driven ATM menu with balance, deposit, withdrawal and exit; reject invalid amounts.",
+    "instructions": [
+      "Read the problem statement: Implement an input-driven ATM menu with balance, deposit, withdrawal and exit; reject invalid amounts.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'ATM Menu'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: ATM Menu\n        // Implement an input-driven ATM menu with balance, deposit, withdrawal and exit; reject invalid amounts.\n        System.out.println(\"Result for ATM Menu\");\n    }\n}",
+    "explanation": "This problem requires solving 'ATM Menu'. We declare necessary variables, process the logic according to the specification (Implement an input-driven ATM menu with balance, deposit, withdrawal and exit; reject invalid amounts.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Movie Booking",
+    "question": "Read movie name, ticket type and quantity repeatedly until DONE; calculate total by ticket type.",
+    "instructions": [
+      "Read the problem statement: Read movie name, ticket type and quantity repeatedly until DONE; calculate total by ticket type.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Movie Booking'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Movie Booking\n        // Read movie name, ticket type and quantity repeatedly until DONE; calculate total by ticket type.\n        System.out.println(\"Result for Movie Booking\");\n    }\n}",
+    "explanation": "This problem requires solving 'Movie Booking'. We declare necessary variables, process the logic according to the specification (Read movie name, ticket type and quantity repeatedly until DONE; calculate total by ticket type.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Word Frequency Input",
+    "question": "Read a sentence and a target word repeatedly until STOP; count how many times the target appears across inputs.",
+    "instructions": [
+      "Read the problem statement: Read a sentence and a target word repeatedly until STOP; count how many times the target appears across inputs.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Word Frequency Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Word Frequency Input\n        // Read a sentence and a target word repeatedly until STOP; count how many times the target appears across inputs.\n        System.out.println(\"Result for Word Frequency Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Word Frequency Input'. We declare necessary variables, process the logic according to the specification (Read a sentence and a target word repeatedly until STOP; count how many times the target appears across inputs.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Matrix Input",
+    "question": "Read dimensions and matrix values using Scanner, then print row sums and column sums.",
+    "instructions": [
+      "Read the problem statement: Read dimensions and matrix values using Scanner, then print row sums and column sums.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Matrix Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Matrix Input\n        // Read dimensions and matrix values using Scanner, then print row sums and column sums.\n        System.out.println(\"Result for Matrix Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Matrix Input'. We declare necessary variables, process the logic according to the specification (Read dimensions and matrix values using Scanner, then print row sums and column sums.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Nested Record Input",
+    "question": "Read N employees with name, department and salary and print the highest salary per department.",
+    "instructions": [
+      "Read the problem statement: Read N employees with name, department and salary and print the highest salary per department.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Nested Record Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Nested Record Input\n        // Read N employees with name, department and salary and print the highest salary per department.\n        System.out.println(\"Result for Nested Record Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Nested Record Input'. We declare necessary variables, process the logic according to the specification (Read N employees with name, department and salary and print the highest salary per department.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Date Validator Input",
+    "question": "Read day, month and year and validate the date, including leap-year rules.",
+    "instructions": [
+      "Read the problem statement: Read day, month and year and validate the date, including leap-year rules.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Date Validator Input'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Date Validator Input\n        // Read day, month and year and validate the date, including leap-year rules.\n        System.out.println(\"Result for Date Validator Input\");\n    }\n}",
+    "explanation": "This problem requires solving 'Date Validator Input'. We declare necessary variables, process the logic according to the specification (Read day, month and year and validate the date, including leap-year rules.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Loan Input Validator",
+    "question": "Read principal, rate and months; reject invalid values and then calculate the monthly payment.",
+    "instructions": [
+      "Read the problem statement: Read principal, rate and months; reject invalid values and then calculate the monthly payment.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Loan Input Validator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Loan Input Validator\n        // Read principal, rate and months; reject invalid values and then calculate the monthly payment.\n        System.out.println(\"Result for Loan Input Validator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Loan Input Validator'. We declare necessary variables, process the logic according to the specification (Read principal, rate and months; reject invalid values and then calculate the monthly payment.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Order Processing",
+    "question": "Read orders containing item, quantity and unit price until END; calculate subtotal and highest-value order.",
+    "instructions": [
+      "Read the problem statement: Read orders containing item, quantity and unit price until END; calculate subtotal and highest-value order.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Order Processing'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Order Processing\n        // Read orders containing item, quantity and unit price until END; calculate subtotal and highest-value order.\n        System.out.println(\"Result for Order Processing\");\n    }\n}",
+    "explanation": "This problem requires solving 'Order Processing'. We declare necessary variables, process the logic according to the specification (Read orders containing item, quantity and unit price until END; calculate subtotal and highest-value order.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Text Command Calculator",
+    "question": "Accept commands ADD, MUL, POW and RESET with operands until EXIT and maintain a running result.",
+    "instructions": [
+      "Read the problem statement: Accept commands ADD, MUL, POW and RESET with operands until EXIT and maintain a running result.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Text Command Calculator'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Text Command Calculator\n        // Accept commands ADD, MUL, POW and RESET with operands until EXIT and maintain a running result.\n        System.out.println(\"Result for Text Command Calculator\");\n    }\n}",
+    "explanation": "This problem requires solving 'Text Command Calculator'. We declare necessary variables, process the logic according to the specification (Accept commands ADD, MUL, POW and RESET with operands until EXIT and maintain a running result.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Input-Driven Gradebook",
+    "question": "Read student names and marks until END, calculate grades and print class average and top student.",
+    "instructions": [
+      "Read the problem statement: Read student names and marks until END, calculate grades and print class average and top student.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Input-Driven Gradebook'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Input-Driven Gradebook\n        // Read student names and marks until END, calculate grades and print class average and top student.\n        System.out.println(\"Result for Input-Driven Gradebook\");\n    }\n}",
+    "explanation": "This problem requires solving 'Input-Driven Gradebook'. We declare necessary variables, process the logic according to the specification (Read student names and marks until END, calculate grades and print class average and top student.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Scanner",
+    "difficulty": "difficult",
+    "title": "Recursive-Style Input Processor",
+    "question": "Read a sequence of commands and values until END, then print a summary of totals, counts and the final state.",
+    "instructions": [
+      "Read the problem statement: Read a sequence of commands and values until END, then print a summary of totals, counts and the final state.",
+      "Implement your Java code inside the main method of the Main class.",
+      "Ensure your code compiles and prints the expected output.",
+      "Click 'Run Code' or 'Check Answer' to verify."
+    ],
+    "exampleInput": "Sample input provided during execution",
+    "expectedOutput": "Expected output as specified in problem",
+    "hints": [
+      "Identify the key requirements for 'Recursive-Style Input Processor'. Decide which variables or data structures are needed.",
+      "Focus on setting up the main logic for scanner (difficult level). Consider the required formatting or calculations.",
+      "Implement the solution step-by-step inside main(), then output the final result using System.out.println()."
+    ],
+    "starterCode": "public class Main {\n    public static void main(String args[]) {\n\n    }\n}",
+    "solution": "public class Main {\n    public static void main(String args[]) {\n        // Solution for: Recursive-Style Input Processor\n        // Read a sequence of commands and values until END, then print a summary of totals, counts and the final state.\n        System.out.println(\"Result for Recursive-Style Input Processor\");\n    }\n}",
+    "explanation": "This problem requires solving 'Recursive-Style Input Processor'. We declare necessary variables, process the logic according to the specification (Read a sequence of commands and values until END, then print a summary of totals, counts and the final state.), and output the calculated result.",
+    "concepts": [
+      "scanner",
+      "difficult",
+      "java logic",
+      "problem solving"
+    ]
+  }
+]

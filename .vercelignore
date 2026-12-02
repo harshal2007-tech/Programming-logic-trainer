@@ -1,0 +1,28 @@
+# Vercel deploys the static frontend only. Keep source, data and build output
+# that the static build does not need out of the upload.
+.git
+.github
+node_modules
+# Railway/container files must not make Vercel treat this as a container app.
+Dockerfile
+.dockerignore
+railway.json
+railway.toml
+dist
+dist-vercel
+data
+backend
+desktop
+android
+mobile
+vendor
+tests
+test-results
+tmp
+backups
+deploy
+docs
+.env
+.env.*
+!.env.example
+*.log

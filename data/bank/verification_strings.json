@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T05:02:52.161Z",
+ "files": {
+  "cpp/strings.json": {
+   "topic": "cpp-strings",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-strings-l1-01-greeting",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-02-first-last-char",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-03-case-count",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-04-digit-count",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-05-remove-spaces",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-06-swap-adjacent",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l1-07-pluralize",
+     "status": "pass",
+     "count": 7
+    },
+    {
+     "id": "cpp-strings-l1-08-capitalize-first",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-01-substring-count",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-02-character-positions",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-03-mask-email",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-04-acronym",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-05-alternating-case",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-06-isogram",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l2-07-common-prefix",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l3-01-rle-decode",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l3-02-camel-to-snake",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l3-03-identifier-validation",
+     "status": "pass",
+     "count": 6
+    },
+    {
+     "id": "cpp-strings-l3-04-csv-sum",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-strings-l3-05-pangram",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}

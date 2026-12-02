@@ -1,0 +1,841 @@
+[
+  {
+    "id": "c-l1-01",
+    "language": "c",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Input, output and headers",
+    "practiceTopicId": "c-io",
+    "type": "mcq",
+    "prompt": "Which header must be included to use printf and scanf?",
+    "options": [
+      "<stdio.h>",
+      "<stdlib.h>",
+      "<string.h>",
+      "<math.h>"
+    ],
+    "answer": 0,
+    "explanation": "printf and scanf are declared in <stdio.h>, the standard input/output header. The other headers provide memory, string and math functions.",
+    "misconception": "Including <stdlib.h> or <string.h> does not declare printf; the compiler needs <stdio.h>.",
+    "hint": "The name stdio stands for standard input/output.",
+    "estimatedSeconds": 25,
+    "optionFeedback": [
+      "Correct. <stdio.h> declares printf and scanf.",
+      "<stdlib.h> provides functions such as malloc and free.",
+      "<string.h> provides strlen, strcmp and related string functions.",
+      "<math.h> provides functions such as sqrt and pow."
+    ]
+  },
+  {
+    "id": "c-l1-02",
+    "language": "c",
+    "level": 1,
+    "topic": "operators",
+    "topicLabel": "Characters and integer promotion",
+    "practiceTopicId": "c-operators",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "#include <stdio.h>\nint main(void) {\n    printf(\"%d\", 'A' + 1);\n    return 0;\n}",
+    "expectedOutput": "66",
+    "options": [
+      "65",
+      "66",
+      "B",
+      "A1"
+    ],
+    "answer": 1,
+    "explanation": "A character constant has an integer value. 'A' is 65 in ASCII, so 'A' + 1 is 66, and %d prints that integer.",
+    "misconception": "printf with %d prints the numeric value, not the character. %c would print the character B.",
+    "hint": "What is the ASCII value of 'A'?",
+    "estimatedSeconds": 30,
+    "optionFeedback": [
+      "65 is the value of 'A' itself, before adding 1.",
+      "Correct. 65 + 1 = 66.",
+      "B is what %c would print, but the format is %d.",
+      "A1 would require printing text, not adding an integer."
+    ]
+  },
+  {
+    "id": "c-l1-03",
+    "language": "c",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Conditional statements",
+    "practiceTopicId": "c-conditionals",
+    "type": "find_bug",
+    "prompt": "This program compiles but always prints Pass, even when score is 50. What is the bug?",
+    "code": "#include <stdio.h>\nint main(void) {\n    int score = 50;\n    if (score = 70) {\n        printf(\"Pass\");\n    }\n    return 0;\n}",
+    "options": [
+      "= assigns 70 and the result is treated as true; use ==",
+      "score must be declared const",
+      "printf needs a newline",
+      "if requires braces around every statement"
+    ],
+    "answer": 0,
+    "explanation": "The condition assigns 70 to score. The assigned value, 70, is nonzero, so C treats the condition as true. Use score == 70 to compare.",
+    "misconception": "Unlike Java, C allows an assignment inside if because any nonzero integer is a valid true condition. The compiler may warn, but the program still runs.",
+    "hint": "Look at the operator between score and 70.",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. = assigns; == compares.",
+      "const would prevent the assignment, but the real problem is the wrong operator.",
+      "A newline would only change the formatting of the output.",
+      "The braces are present and are not the cause."
+    ]
+  },
+  {
+    "id": "c-l1-04",
+    "language": "c",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "scanf and addresses",
+    "practiceTopicId": "c-io",
+    "type": "complete_code",
+    "prompt": "Choose the missing argument so scanf stores the user's number in n.",
+    "code": "int n;\nprintf(\"Enter a number: \");\nscanf(\"%d\", ____);\nprintf(\"%d\", n * 2);",
+    "options": [
+      "&n",
+      "n",
+      "*n",
+      "%n"
+    ],
+    "answer": 0,
+    "explanation": "scanf needs the address of the variable so it can store the converted value. &n gives the address of n.",
+    "misconception": "Passing n by value gives scanf a copy of its current value, not a place to write the input.",
+    "hint": "Which operator produces the address of a variable?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Correct. &n is the address where scanf writes the value.",
+      "This passes the current value of n, not its address.",
+      "*n would try to dereference n, which is not a pointer.",
+      "%n is a format specifier, not a variable."
+    ]
+  },
+  {
+    "id": "c-l1-05",
+    "language": "c",
+    "level": 1,
+    "topic": "loops",
+    "topicLabel": "For loops",
+    "practiceTopicId": "c-for",
+    "type": "dry_run",
+    "prompt": "Trace the loop. What is printed?",
+    "code": "int sum = 0;\nfor (int i = 1; i <= 7; i += 2) {\n    sum += i;\n}\nprintf(\"%d\", sum);",
+    "expectedOutput": "16",
+    "options": [
+      "16",
+      "28",
+      "9",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "i takes the values 1, 3, 5 and 7. Their sum is 16. When i becomes 9, the condition i <= 7 is false.",
+    "misconception": "The loop does not visit every number; i increases by 2 each time.",
+    "hint": "List the values of i produced by i += 2.",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. 1 + 3 + 5 + 7 = 16.",
+      "28 is the sum of 1 through 7, including even values.",
+      "9 is the sum of 1, 3 and 5, missing 7.",
+      "12 is not the sum of 1, 3, 5 and 7."
+    ]
+  },
+  {
+    "id": "c-l1-06",
+    "language": "c",
+    "level": 1,
+    "topic": "arrays",
+    "topicLabel": "Array boundaries",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "edge_case",
+    "prompt": "What does the C standard say about this access?",
+    "code": "int a[3] = {10, 20, 30};\nprintf(\"%d\", a[3]);",
+    "options": [
+      "It is undefined behavior because index 3 is outside the array",
+      "It always prints 0",
+      "It always prints 30",
+      "It is a compile-time error"
+    ],
+    "answer": 0,
+    "explanation": "Valid indexes are 0, 1 and 2. Reading a[3] accesses memory outside the array, which is undefined behavior. The program may print anything or crash.",
+    "misconception": "C does not check array bounds at runtime. Compiling successfully does not make the access safe.",
+    "hint": "How many elements exist, and what is the last valid index?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "Correct. Out-of-bounds access has undefined behavior.",
+      "Nothing guarantees that the memory after the array is zero.",
+      "30 is at index 2, not index 3.",
+      "The compiler usually accepts this; the problem appears at runtime."
+    ]
+  },
+  {
+    "id": "c-l1-07",
+    "language": "c",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Character ranges",
+    "practiceTopicId": "c-conditionals",
+    "type": "choose_logic",
+    "prompt": "Which condition is true exactly when ch is an uppercase English letter?",
+    "options": [
+      "ch == 'A' && ch == 'Z'",
+      "ch >= 'A' && ch <= 'Z'",
+      "ch >= 'a' && ch <= 'z'",
+      "ch >= 'A' || ch <= 'Z'"
+    ],
+    "answer": 1,
+    "explanation": "Characters are ordered by their character codes. The uppercase letters form the contiguous range 'A' through 'Z', so both comparisons must be true.",
+    "misconception": "Using || makes the condition true for almost every character, because most characters are either at least 'A' or at most 'Z'.",
+    "hint": "Which two comparisons must both hold?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "A character cannot be both 'A' and 'Z' at once.",
+      "Correct. This tests the full uppercase range.",
+      "This tests lowercase letters.",
+      "This is true for many characters outside A-Z because of ||."
+    ]
+  },
+  {
+    "id": "c-l1-08",
+    "language": "c",
+    "level": 1,
+    "topic": "io",
+    "topicLabel": "Input, output and expressions",
+    "practiceTopicId": "c-io",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to read one integer and print its square.",
+    "options": [
+      "1 declare n, 2 print n * n, 3 scanf into n",
+      "1 declare int n, 2 scanf(\"%d\", &n), 3 printf(\"%d\", n * n)",
+      "1 printf the square, 2 scanf into n, 3 declare n",
+      "1 scanf into n, 2 declare n, 3 print the square"
+    ],
+    "answer": 1,
+    "explanation": "The variable must be declared before its address can be passed to scanf, and the input must be read before the square can be computed.",
+    "misconception": "Computing or printing before reading uses an uninitialized value.",
+    "hint": "A variable must exist and contain the input before it can be squared.",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "The square is printed before the input is read.",
+      "Correct. Declare, read, then compute and print.",
+      "The variable is used before it is declared or read.",
+      "The variable cannot be used before its declaration."
+    ]
+  },
+  {
+    "id": "c-l1-09",
+    "language": "c",
+    "level": 1,
+    "topic": "loops",
+    "topicLabel": "Loop bodies",
+    "practiceTopicId": "c-for",
+    "type": "spot_mistake",
+    "prompt": "This program compiles and prints 11 instead of 55. Why?",
+    "code": "int i, sum = 0;\nfor (i = 1; i <= 10; i++);\n    sum += i;\nprintf(\"%d\", sum);",
+    "expectedOutput": "11",
+    "options": [
+      "printf should use %f",
+      "sum must be initialized to 1",
+      "The semicolon after for makes the loop body empty; sum += i runs once with i = 11",
+      "The loop runs only once because i starts at 1"
+    ],
+    "answer": 2,
+    "explanation": "The semicolon ends the for statement immediately, so the loop only increments i. After the loop i is 11, and the indented sum += i runs once. Removing the semicolon puts the addition inside the loop.",
+    "misconception": "Indentation does not decide what belongs to a loop in C; braces and semicolons do.",
+    "hint": "What is attached to the for statement when a semicolon follows it?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "%d is correct for an int, so the format is not the problem.",
+      "Starting sum at 1 would give 12, not 55.",
+      "Correct. The empty loop leaves i at 11 before the addition.",
+      "The loop still runs ten times; only its body is empty."
+    ]
+  },
+  {
+    "id": "c-l1-10",
+    "language": "c",
+    "level": 1,
+    "topic": "conditionals",
+    "topicLabel": "Choosing the correct logic",
+    "practiceTopicId": "c-conditionals",
+    "type": "algorithm_design",
+    "prompt": "Which approach correctly finds the largest of three int values a, b and c?",
+    "options": [
+      "Set max = a; if (b < max) max = b; if (c < max) max = c;",
+      "Set max = a; if (b > max) max = b; if (c > max) max = c;",
+      "Set max = 0; compare only a and b",
+      "Print a + b + c"
+    ],
+    "answer": 1,
+    "explanation": "Start with one real value, then replace max whenever a larger value appears. After both comparisons, max holds the largest of the three.",
+    "misconception": "Starting from 0 fails for all-negative inputs, and using < finds the smallest value instead.",
+    "hint": "Which comparison should replace the current maximum?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "The < comparisons track the smallest value, not the largest.",
+      "Correct. Each larger value replaces max.",
+      "This ignores c and uses an unsafe starting value.",
+      "The sum is not the largest value."
+    ]
+  },
+  {
+    "id": "c-l2-01",
+    "language": "c",
+    "level": 2,
+    "topic": "patterns",
+    "topicLabel": "Nested loops and patterns",
+    "practiceTopicId": "c-patterns",
+    "type": "predict_output",
+    "prompt": "What pattern does this program print? (A dot below means one space.)",
+    "code": "for (int i = 0; i < 3; i++) {\n    for (int j = 0; j < 3; j++) {\n        if (j < i) printf(\" \");\n        else printf(\"*\");\n    }\n    printf(\"\\n\");\n}",
+    "expectedOutput": "***\n **\n  *",
+    "options": [
+      "*** then *** then ***",
+      "··* then ·** then ***",
+      "*** then ·** then ··*",
+      "·* then ·** then ···"
+    ],
+    "answer": 2,
+    "explanation": "Each row prints three characters. As i grows, more of the left side becomes spaces, so the stars shift right: ***, then one space and **, then two spaces and *.",
+    "misconception": "The inner loop always runs three times. Only the number of leading spaces changes.",
+    "hint": "For each row, count how many j values are less than i.",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "This ignores the space printing entirely.",
+      "This starts with the largest shift instead of the smallest.",
+      "Correct. The stars move one place right on each row.",
+      "This reverses the direction of the shift."
+    ]
+  },
+  {
+    "id": "c-l2-02",
+    "language": "c",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Arrays and pointers",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "find_bug",
+    "prompt": "On a typical 64-bit system this prints 2 instead of 5. Why?",
+    "code": "#include <stdio.h>\nvoid showSize(int a[]) {\n    printf(\"%zu\", sizeof(a) / sizeof(a[0]));\n}\nint main(void) {\n    int a[5] = {1, 2, 3, 4, 5};\n    showSize(a);\n    return 0;\n}",
+    "options": [
+      "The array parameter decays to a pointer, so sizeof(a) is the pointer size",
+      "sizeof cannot be used with int values",
+      "The array really has only two elements",
+      "printf cannot print a size_t value"
+    ],
+    "answer": 0,
+    "explanation": "When an array is passed to a function, it decays to a pointer to its first element. Inside showSize, sizeof(a) is the size of an int pointer (8 bytes), while sizeof(a[0]) is 4, so the result is 2.",
+    "misconception": "sizeof sees the declared type of the parameter, not the original array. Pass the length as a separate argument.",
+    "hint": "What type is the parameter a inside the function?",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "Correct. The parameter is a pointer, not the full array.",
+      "sizeof works with int; the issue is the parameter type.",
+      "The caller's array has five elements; the function cannot see its size.",
+      "%zu is the correct format for size_t."
+    ]
+  },
+  {
+    "id": "c-l2-03",
+    "language": "c",
+    "level": 2,
+    "topic": "pointers",
+    "topicLabel": "Pointer arithmetic",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "int a[] = {10, 20, 30, 40};\nint *p = a + 1;\nprintf(\"%d %d\", *p, *(p + 2));",
+    "expectedOutput": "20 40",
+    "options": [
+      "20 30",
+      "30 40",
+      "10 30",
+      "20 40"
+    ],
+    "answer": 3,
+    "explanation": "a + 1 points to the second element, so *p is 20. p + 2 points two elements further, to 40, so *(p + 2) is 40.",
+    "misconception": "Pointer addition moves by elements, not by one byte. p + 2 skips two ints.",
+    "hint": "Draw the array and mark where p points.",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "p + 2 moves two positions from index 1, which is index 3.",
+      "This starts one position too far to the right.",
+      "This starts at index 0 and skips only one element.",
+      "Correct. p points at 20, and p + 2 points at 40."
+    ]
+  },
+  {
+    "id": "c-l2-04",
+    "language": "c",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "C strings",
+    "practiceTopicId": "c-strings",
+    "type": "complete_code",
+    "prompt": "Choose the expression that prints 5, the number of characters before the null terminator.",
+    "code": "#include <stdio.h>\n#include <string.h>\nint main(void) {\n    char s[] = \"hello\";\n    printf(\"%zu\", ____);\n    return 0;\n}",
+    "options": [
+      "sizeof(s)",
+      "s.length",
+      "strlen(*s)",
+      "strlen(s)"
+    ],
+    "answer": 3,
+    "explanation": "strlen counts characters up to, but not including, the terminating '\\0'. \"hello\" has five characters. sizeof(s) is 6 because it includes the null terminator.",
+    "misconception": "sizeof reports the storage size of the array, including '\\0', while strlen reports the visible string length.",
+    "hint": "Which function stops at the null terminator?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "sizeof(s) is 6 because the array also stores '\\0'.",
+      "C strings are arrays, not objects, so they have no methods.",
+      "*s is the first character, not the whole string.",
+      "Correct. strlen(\"hello\") is 5."
+    ]
+  },
+  {
+    "id": "c-l2-05",
+    "language": "c",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "Character arrays",
+    "practiceTopicId": "c-strings",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "char s[] = \"cat\";\ns[0] = 'b';\nprintf(\"%s %zu\", s, strlen(s));",
+    "expectedOutput": "bat 3",
+    "options": [
+      "cat 3",
+      "bat 4",
+      "b 3",
+      "bat 3"
+    ],
+    "answer": 3,
+    "explanation": "The array contains c, a, t and a terminating '\\0'. Replacing index 0 with 'b' gives \"bat\". strlen still counts three characters before the null.",
+    "misconception": "Changing one character does not change the length, and %s prints the whole null-terminated string.",
+    "hint": "Which character changed, and where is the null terminator?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "Index 0 was changed from c to b.",
+      "The null terminator was not removed, so the length is still 3.",
+      "%s prints all characters up to the null, not just the first one.",
+      "Correct. The string is now bat with length 3."
+    ]
+  },
+  {
+    "id": "c-l2-06",
+    "language": "c",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Array manipulation",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "choose_logic",
+    "prompt": "Which loop correctly reverses the array a of n ints in place?",
+    "options": [
+      "for (int i = 0; i <= n / 2; i++) { int t = a[i]; a[i] = a[n - i]; a[n - i] = t; }",
+      "for (int i = 0; i < n / 2; i++) { int t = a[i]; a[i] = a[n - 1 - i]; a[n - 1 - i] = t; }",
+      "for (int i = 0; i < n; i++) a[i] = a[n - 1 - i];",
+      "for (int i = 0; i < n; i++) printf(\"%d\", a[n - 1 - i]);"
+    ],
+    "answer": 1,
+    "explanation": "Swapping each pair once up to the middle reverses the array. The loop must stop at n / 2 so the pairs are not swapped back.",
+    "misconception": "Copying a[i] = a[n - 1 - i] without a temporary variable destroys the original value before it can be moved.",
+    "hint": "How many pairs need to be exchanged?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "a[n - i] is out of bounds when i is 0, and the loop goes too far.",
+      "Correct. This swaps each mirrored pair exactly once.",
+      "This overwrites values without saving them and does not swap.",
+      "This only prints the array backwards; it does not change it."
+    ]
+  },
+  {
+    "id": "c-l2-07",
+    "language": "c",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Array algorithms",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to read n integers into an array and print the largest.",
+    "options": [
+      "1 read the values, 2 declare n, 3 set max = 0, 4 print max",
+      "1 set max = a[0], 2 read n, 3 declare a[n], 4 print max",
+      "1 read n, 2 declare int a[n], 3 read a[i] in a loop, 4 set max = a[0], 5 compare the remaining values with max, 6 print max",
+      "1 print max, 2 read n, 3 read the values, 4 set max = a[0]"
+    ],
+    "answer": 2,
+    "explanation": "n must be known before the array can be created, and the array must contain values before a[0] can be used as the starting maximum.",
+    "misconception": "Starting from 0 fails when every value is negative. Starting from a[0] is safe once the array is filled.",
+    "hint": "Which value is guaranteed to exist after the input loop?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "n is used before it is read, and max starts at an unsafe value.",
+      "a[0] is read before the array is declared or filled.",
+      "Correct. Read the size, fill the array, then scan for the maximum.",
+      "The maximum is printed before the data exists."
+    ]
+  },
+  {
+    "id": "c-l2-08",
+    "language": "c",
+    "level": 2,
+    "topic": "arrays",
+    "topicLabel": "Partial initialization",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "edge_case",
+    "prompt": "What does this program print?",
+    "code": "int a[5] = {1, 2};\nprintf(\"%d\", a[4]);",
+    "expectedOutput": "0",
+    "options": [
+      "A compile error",
+      "0",
+      "2",
+      "A garbage value"
+    ],
+    "answer": 1,
+    "explanation": "When an array is partially initialized, C fills every remaining element with 0. Indexes 2, 3 and 4 all contain 0.",
+    "misconception": "Uninitialized automatic variables can hold garbage, but elements omitted from an initializer list are explicitly zero-filled.",
+    "hint": "What value does C use for the elements not listed in the initializer?",
+    "estimatedSeconds": 35,
+    "optionFeedback": [
+      "The initializer is valid and the access is inside the array.",
+      "Correct. The remaining elements are initialized to 0.",
+      "2 is stored at index 1, not index 4.",
+      "The omitted elements are zero-filled in this initialized array."
+    ]
+  },
+  {
+    "id": "c-l2-09",
+    "language": "c",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String comparison",
+    "practiceTopicId": "c-strings",
+    "type": "spot_mistake",
+    "prompt": "This program prints equal for two different strings. Why?",
+    "code": "#include <stdio.h>\n#include <string.h>\nint main(void) {\n    char s1[] = \"cat\";\n    char s2[] = \"dog\";\n    if (strcmp(s1, s2)) {\n        printf(\"equal\");\n    }\n    return 0;\n}",
+    "expectedOutput": "equal",
+    "options": [
+      "C cannot compare character arrays",
+      "The strings are actually equal",
+      "strcmp returns 0 when strings are equal and nonzero when they differ",
+      "strcmp compares only the lengths of the strings"
+    ],
+    "answer": 2,
+    "explanation": "strcmp returns 0 for equal strings. A nonzero result means the strings differ, so the condition should be strcmp(s1, s2) == 0.",
+    "misconception": "In C, 0 is false. strcmp uses 0 to mean \"no difference\", which is the opposite of what the if currently assumes.",
+    "hint": "What value does strcmp return for two identical strings?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "strcmp is the standard way to compare C strings.",
+      "cat and dog are different strings, so strcmp returns nonzero.",
+      "Correct. The condition is true when the strings differ.",
+      "strcmp compares characters lexicographically, not just lengths."
+    ]
+  },
+  {
+    "id": "c-l2-10",
+    "language": "c",
+    "level": 2,
+    "topic": "strings",
+    "topicLabel": "String algorithms",
+    "practiceTopicId": "c-strings",
+    "type": "algorithm_design",
+    "prompt": "Which approach correctly counts the vowels in a C string s?",
+    "options": [
+      "Loop from index 1 to strlen(s), skipping the first character",
+      "Compare s with \"aeiou\" using ==",
+      "Loop until '\\0'; if strchr(\"aeiouAEIOU\", s[i]) != NULL, increment count",
+      "Use strlen(s), because every character is a vowel"
+    ],
+    "answer": 2,
+    "explanation": "A C string ends at '\\0'. For each character, strchr checks whether it appears in the vowel set. The count increases only when the character is found.",
+    "misconception": "strlen gives the number of characters, not the number of vowels, and == cannot compare C strings.",
+    "hint": "How do you test whether one character belongs to a small set of letters?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "Starting at index 1 skips the first character.",
+      "== compares pointers or arrays, not the text inside them.",
+      "Correct. strchr returns NULL when the character is not a vowel.",
+      "strlen counts all characters, including consonants."
+    ]
+  },
+  {
+    "id": "c-l3-01",
+    "language": "c",
+    "level": 3,
+    "topic": "recursion",
+    "topicLabel": "Recursion",
+    "practiceTopicId": "c-recursion",
+    "type": "predict_output",
+    "prompt": "What does this program print?",
+    "code": "int sumDigits(int n) {\n    if (n == 0) return 0;\n    return n % 10 + sumDigits(n / 10);\n}\nprintf(\"%d\", sumDigits(1234));",
+    "expectedOutput": "10",
+    "options": [
+      "1234",
+      "0",
+      "4",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Each call adds the last digit and recurses on the remaining digits: 4 + 3 + 2 + 1 = 10. The base case stops when n becomes 0.",
+    "misconception": "The recursive call does not restart with 1234; n / 10 removes one digit each time.",
+    "hint": "Write the digits that n % 10 returns on each call.",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "1234 is the original number, not the digit sum.",
+      "The base case returns 0 only after all digits have been processed.",
+      "4 is only the first digit extracted.",
+      "Correct. The digits 4, 3, 2 and 1 add up to 10."
+    ]
+  },
+  {
+    "id": "c-l3-02",
+    "language": "c",
+    "level": 3,
+    "topic": "memory",
+    "topicLabel": "Dynamic memory",
+    "practiceTopicId": "c-functions",
+    "type": "find_bug",
+    "prompt": "What is wrong with this program?",
+    "code": "#include <stdio.h>\n#include <stdlib.h>\nint main(void) {\n    int *p = malloc(5 * sizeof(int));\n    p[0] = 42;\n    free(p);\n    printf(\"%d\", p[0]);\n    return 0;\n}",
+    "options": [
+      "p[0] should be written as *p[0]",
+      "free must be called twice",
+      "It reads memory after it has been freed",
+      "malloc cannot allocate space for five ints"
+    ],
+    "answer": 2,
+    "explanation": "free(p) releases the block. Using p[0] afterwards is a use-after-free, which is undefined behavior. Read or print the value before freeing the memory.",
+    "misconception": "free does not erase the pointer variable; it makes the memory invalid to use. The pointer may still hold the old address.",
+    "hint": "What does free do to the memory that p points to?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "*p[0] would be invalid syntax; p[0] is the correct element access.",
+      "Calling free twice on the same pointer would be another bug, not a fix.",
+      "Correct. Accessing freed memory is undefined behavior.",
+      "malloc(5 * sizeof(int)) allocates exactly five ints."
+    ]
+  },
+  {
+    "id": "c-l3-03",
+    "language": "c",
+    "level": 3,
+    "topic": "pointers",
+    "topicLabel": "Two-pointer algorithms",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "dry_run",
+    "prompt": "What does this program print?",
+    "code": "int a[] = {1, 2, 3, 4, 5};\nint *p = a, *q = a + 4;\nwhile (p < q) {\n    int t = *p; *p = *q; *q = t;\n    p++; q--;\n}\nprintf(\"%d %d\", a[1], a[3]);",
+    "expectedOutput": "4 2",
+    "options": [
+      "4 2",
+      "2 4",
+      "5 1",
+      "1 5"
+    ],
+    "answer": 0,
+    "explanation": "The loop swaps the two ends and moves inward, reversing the array to {5, 4, 3, 2, 1}. a[1] is 4 and a[3] is 2.",
+    "misconception": "Only the outer pair is swapped if the pointers do not move; here they move inward after every swap.",
+    "hint": "Write the array after each swap.",
+    "estimatedSeconds": 65,
+    "optionFeedback": [
+      "Correct. The array is reversed, so a[1] = 4 and a[3] = 2.",
+      "This is the original order of those two positions.",
+      "These are the values at the ends before the swaps.",
+      "This reverses the roles of the two indexes."
+    ]
+  },
+  {
+    "id": "c-l3-04",
+    "language": "c",
+    "level": 3,
+    "topic": "memory",
+    "topicLabel": "Dynamic memory",
+    "practiceTopicId": "c-functions",
+    "type": "complete_code",
+    "prompt": "Choose the line that allocates space for n integers on the heap.",
+    "code": "#include <stdlib.h>\nint *a = ____;\nif (a == NULL) return 1;",
+    "options": [
+      "calloc(sizeof(int), n * n)",
+      "int a[n]",
+      "malloc(n * sizeof(int))",
+      "malloc(n)"
+    ],
+    "answer": 2,
+    "explanation": "malloc needs the total number of bytes. n * sizeof(int) allocates room for n ints. malloc(n) allocates only n bytes, which is too small for most n.",
+    "misconception": "sizeof(int) is not always 1. The byte count must multiply the number of elements by the size of one element.",
+    "hint": "How many bytes does one int need?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This allocates n * n ints, far more than requested.",
+      "This declares a variable-length array on the stack and cannot initialize a.",
+      "Correct. n elements times sizeof(int) bytes each.",
+      "This allocates n bytes, not n ints."
+    ]
+  },
+  {
+    "id": "c-l3-05",
+    "language": "c",
+    "level": 3,
+    "topic": "functions",
+    "topicLabel": "Passing by pointer",
+    "practiceTopicId": "c-functions",
+    "type": "choose_logic",
+    "prompt": "A function must change an int variable owned by the caller. Which parameter and call are correct?",
+    "options": [
+      "void setZero(int p) { p = 0; } with setZero(x);",
+      "void setZero(int *p) { p = 0; } with setZero(&x);",
+      "void setZero(int p) { *p = 0; } with setZero(&x);",
+      "void setZero(int *p) { *p = 0; } with setZero(&x);"
+    ],
+    "answer": 3,
+    "explanation": "The function needs the caller's address, so the parameter is int *. Dereferencing p writes to the caller's variable. The call passes &x.",
+    "misconception": "Changing the local pointer p does not change the int it points to; you must change *p.",
+    "hint": "Which operator reaches the value stored at an address?",
+    "estimatedSeconds": 55,
+    "optionFeedback": [
+      "This changes only a local copy of x.",
+      "This changes the local pointer, not the value at the caller's address.",
+      "An int parameter cannot be dereferenced with *p.",
+      "Correct. p holds &x, and *p = 0 changes x."
+    ]
+  },
+  {
+    "id": "c-l3-06",
+    "language": "c",
+    "level": 3,
+    "topic": "structs",
+    "topicLabel": "Structures",
+    "practiceTopicId": "c-functions",
+    "type": "arrange_steps",
+    "prompt": "Arrange the steps to define a struct Point, create one, set its fields and print x.",
+    "options": [
+      "1 declare p, 2 define struct Point, 3 print p.x, 4 assign p.x and p.y",
+      "1 print p.x, 2 define struct Point, 3 declare p, 4 assign p.x and p.y",
+      "1 define struct Point, 2 print p.x, 3 declare p, 4 assign p.x and p.y",
+      "1 define struct Point with int x and int y, 2 declare struct Point p, 3 assign p.x and p.y, 4 print p.x"
+    ],
+    "answer": 3,
+    "explanation": "The struct type must be defined before a variable of that type can be declared. The fields must be assigned before printing them.",
+    "misconception": "Declaring a struct variable does not automatically give meaningful values to its fields.",
+    "hint": "A type must exist before a variable of that type.",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "The variable is declared before the type exists and printed before assignment.",
+      "The field is used before the type or variable exists.",
+      "The field is printed before the variable is declared or assigned.",
+      "Correct. Define the type, create a variable, assign the fields, then print."
+    ]
+  },
+  {
+    "id": "c-l3-07",
+    "language": "c",
+    "level": 3,
+    "topic": "operators",
+    "topicLabel": "Undefined behavior",
+    "practiceTopicId": "c-operators",
+    "type": "edge_case",
+    "prompt": "What does the C standard say about this integer division?",
+    "code": "int x = 10;\nint y = 0;\nprintf(\"%d\", x / y);",
+    "options": [
+      "It prints inf",
+      "It is undefined behavior; the program may crash or produce anything",
+      "It always prints 0",
+      "It raises a catchable exception"
+    ],
+    "answer": 1,
+    "explanation": "Integer division by zero is undefined behavior in C. There is no guaranteed result and no C exception to catch. The program may terminate or do something unpredictable.",
+    "misconception": "C does not define a ZeroDivisionError like Python. Checking the divisor before dividing is the programmer's responsibility.",
+    "hint": "Does C provide a runtime exception for this case?",
+    "estimatedSeconds": 40,
+    "optionFeedback": [
+      "inf is a floating-point concept, not the result of integer division by zero.",
+      "Correct. The standard does not define a result.",
+      "0 is not a guaranteed result.",
+      "C has no built-in catchable exception for integer division by zero."
+    ]
+  },
+  {
+    "id": "c-l3-08",
+    "language": "c",
+    "level": 3,
+    "topic": "arrays",
+    "topicLabel": "Off-by-one errors",
+    "practiceTopicId": "c-arrays-1d",
+    "type": "spot_mistake",
+    "prompt": "This program compiles but reads a[5], which is outside the array. Why is that a problem?",
+    "code": "int a[5] = {1, 2, 3, 4, 5};\nint sum = 0;\nfor (int i = 0; i <= 5; i++) {\n    sum += a[i];\n}\nprintf(\"%d\", sum);",
+    "options": [
+      "The valid indexes are 0 to 4; a[5] is out of bounds and the behavior is undefined",
+      "The loop should start at index 1",
+      "sum should be a float",
+      "a[5] is always 0, so the sum is always correct"
+    ],
+    "answer": 0,
+    "explanation": "An array of five elements has indexes 0 through 4. The condition i <= 5 lets i become 5, so the loop reads a[5]. The result is undefined even if it sometimes appears to work.",
+    "misconception": "Using <= with the array length is a classic off-by-one error. The condition should be i < 5.",
+    "hint": "What is the last valid index when the length is 5?",
+    "estimatedSeconds": 50,
+    "optionFeedback": [
+      "Correct. The loop must stop at i < 5.",
+      "Starting at 1 would skip a[0] and still not fix the upper bound.",
+      "The type of sum is not the cause of the out-of-bounds read.",
+      "Nothing guarantees that a[5] is 0."
+    ]
+  },
+  {
+    "id": "c-l3-09",
+    "language": "c",
+    "level": 3,
+    "topic": "strings",
+    "topicLabel": "Anagram algorithms",
+    "practiceTopicId": "c-strings",
+    "type": "algorithm_design",
+    "prompt": "Which approach checks whether two C strings are anagrams, meaning they contain the same letters with the same counts?",
+    "options": [
+      "Sort only the first string and compare it with the second",
+      "Count each letter from 'a' to 'z' in both strings, then compare the two count arrays",
+      "Compare the two strings with strcmp",
+      "Check only that both strings have the same length"
+    ],
+    "answer": 1,
+    "explanation": "Two frequency arrays record how often each letter appears. If every count matches, the strings use exactly the same letters. Equal length alone is not enough.",
+    "misconception": "strcmp checks exact order, so it rejects anagrams such as \"listen\" and \"silent\".",
+    "hint": "What information must match besides the number of characters?",
+    "estimatedSeconds": 60,
+    "optionFeedback": [
+      "Sorting only one string leaves the two orders incomparable.",
+      "Correct. Matching letter counts is the definition of an anagram.",
+      "strcmp requires the same order, not just the same letters.",
+      "Different letters can produce strings of equal length."
+    ]
+  },
+  {
+    "id": "c-l3-10",
+    "language": "c",
+    "level": 3,
+    "topic": "strings",
+    "topicLabel": "String storage",
+    "practiceTopicId": "c-strings",
+    "type": "mcq",
+    "prompt": "Which declaration creates a modifiable array of characters containing \"hi\"?",
+    "options": [
+      "char *s = \"hi\";",
+      "const char *s = \"hi\";",
+      "char s = \"hi\";",
+      "char s[] = \"hi\";"
+    ],
+    "answer": 3,
+    "explanation": "char s[] = \"hi\"; creates a local array initialized with 'h', 'i' and '\\0'. Its characters can be changed. A pointer to a string literal points to read-only storage, and modifying it is undefined behavior.",
+    "misconception": "char *s = \"hi\" looks similar, but it points at a string literal rather than owning a writable array.",
+    "hint": "Which declaration allocates an array rather than a pointer?",
+    "estimatedSeconds": 45,
+    "optionFeedback": [
+      "This points to a string literal; modifying it is undefined behavior.",
+      "This is explicitly read-only.",
+      "A single char cannot hold a two-character string.",
+      "Correct. The array owns writable characters."
+    ]
+  }
+]

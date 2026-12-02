@@ -1,0 +1,116 @@
+{
+ "startedAt": "2026-10-22T04:59:28.158Z",
+ "files": {
+  "cpp/patterns.json": {
+   "topic": "cpp-patterns",
+   "questions": 20,
+   "results": [
+    {
+     "id": "cpp-patterns-l1-01-chessboard",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-02-alphabet-square",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-03-repeated-letters",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-04-odd-number-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-05-alphabet-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-06-alternating-letter-rows",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-07-even-number-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l1-08-reverse-letter-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-01-hollow-right-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-02-solid-rhombus",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-03-hollow-pyramid",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-04-powers-of-two-triangle",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-05-floyd-letters",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-06-border-ones-grid",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l2-07-letter-pyramid",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l3-01-bowtie",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l3-02-hollow-rhombus",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l3-03-concentric-number-square",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l3-04-alphabet-diamond",
+     "status": "pass",
+     "count": 5
+    },
+    {
+     "id": "cpp-patterns-l3-05-butterfly",
+     "status": "pass",
+     "count": 5
+    }
+   ]
+  }
+ },
+ "totals": {
+  "pass": 20,
+  "fail": 0,
+  "skipped": 0
+ }
+}
