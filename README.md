@@ -1,6 +1,10 @@
 # Programming Logic Trainer
 
 <p align="center">
+  <img src="frontend/assets/plt-mark.svg" width="72" alt="Programming Logic Trainer logo">
+</p>
+
+<p align="center">
   <img src="frontend/assets/logos/java.svg" width="38" alt="Java logo">
   &nbsp;&nbsp;
   <img src="frontend/assets/logos/python.svg" width="38" alt="Python logo">
@@ -240,7 +244,7 @@ The Expo client lives in [`mobile/`](mobile/) and has its own [README](mobile/RE
 ```text
 backend/src/          Express API, auth, database, executor, content sync
 frontend/v2/          Responsive SPA: app, quiz, arena, game, audio, CSS
-frontend/assets/      Language logos and topic thumbnails
+frontend/assets/      Brand mark, language logos and topic thumbnails
 data/bank/            Main question bank, organized by language and topic
 data/quiz/            Curated quiz bank
 scripts/              Build, verification, QR, audio and deployment helpers
@@ -356,6 +360,7 @@ The project is declared under the **MIT License** in [`package.json`](package.js
 
 ## Acknowledgements
 
+- The PLT mark and wordmark are original assets for this project.
 - Language logos are from [Devicon](https://devicon.dev/) (MIT).
 - The editor is [Monaco Editor](https://microsoft.github.io/monaco-editor/).
 - The platform is built on Node.js, Express, SQLite, OpenJDK, CPython, GCC, clangd and Jedi.

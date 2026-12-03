@@ -221,7 +221,7 @@ function requireAuth() {
 /* ---------------- shell ---------------- */
 function brandHtml() {
   return `<a class="brand" href="/" data-link>
-    <span class="brand-mark">PLT</span>
+    <span class="brand-mark"><img class="brand-logo" src="/assets/plt-mark.svg" alt="" width="38" height="38" decoding="async"></span>
     <span>Programming Logic Trainer<small>Build logic · master basics</small></span>
   </a>`;
 }
@@ -741,7 +741,7 @@ async function authView(mode, token) {
   const isLogin = mode === 'login';
   app.innerHTML = `<div class="view auth-wrap">
     <div class="auth-card">
-      <a class="brand" href="/" data-link><span class="brand-mark">PLT</span><span>Programming Logic Trainer</span></a>
+      <a class="brand" href="/" data-link><span class="brand-mark"><img class="brand-logo" src="/assets/plt-mark.svg" alt="" width="38" height="38" decoding="async"></span><span>Programming Logic Trainer</span></a>
       <h1>${isLogin ? 'Welcome back' : 'Create your account'}</h1>
       <p class="sub">${isLogin ? 'Sign in to continue your progress.' : 'Free, local-first practice. No credit card, no noise.'}</p>
       <div id="auth-error" class="error-box hidden"></div>
@@ -902,7 +902,7 @@ async function dashboardView(token) {
           <div class="stat-card"><strong>${quizStats.best ? `${quizStats.best.score}/${quizStats.best.total}` : '—'}</strong><span>Best</span></div>
         </div>
         <div class="mt-2">${(quizStats.byLanguage || []).map((item) => `<div class="quiz-mode-stat"><span>${esc(item.name || LANG_NAMES[item.language] || item.language)}</span><div class="progress-track"><div class="progress-fill" style="width:${item.accuracy}%"></div></div><span class="tiny muted">${item.accuracy}%</span></div>`).join('')}</div>
-        ${quizStats.recommended ? `<div class="quiz-note mt-3"><strong>Recommended next:</strong> ${esc(quizStats.recommended.languageName)} · ${esc(quizStats.recommended.levelLabel)}${quizStats.recommended.topicLabel ? ` · ${esc(quizStats.recommended.topicLabel)}` : ''}</div>` : ''}`
+        ${quizStats.recommended ? `<div class="quiz-note mt-3"><strong>Recommended next:</strong> <span class="inline-lang-mark">${langLogoHtml(quizStats.recommended.language)}</span>${esc(quizStats.recommended.languageName)} · ${esc(quizStats.recommended.levelLabel)}${quizStats.recommended.topicLabel ? ` · ${esc(quizStats.recommended.topicLabel)}` : ''}</div>` : ''}`
         : `<div class="empty mt-2">No quiz attempts yet. Start with ten questions in Practice mode — explanations appear after each answer.</div><div class="row mt-2"><a class="btn btn-primary btn-sm" href="/quiz?language=java&level=1&mode=practice" data-link>Start a quiz</a><a class="btn btn-ghost btn-sm" href="/progress" data-link>See progress</a></div>`}
       </div>
       <div class="panel">
@@ -957,7 +957,7 @@ function buildRecommendations({ stats, byLang, continueRows, quizStats, complete
   if (weakest) {
     const done = Number(byLang.get(weakest.id)?.completed || 0);
     items.push({
-      icon: LANG_MARK[weakest.id] || '?',
+      icon: langLogoHtml(weakest.id),
       title: `Build ${weakest.name} fundamentals`,
       body: `${done} of ${weakest.questions} exercises complete. Level 1 topics are the fastest way to a streak.`,
       href: `/l/${weakest.id}`,
@@ -970,7 +970,7 @@ function buildRecommendations({ stats, byLang, continueRows, quizStats, complete
     const query = new URLSearchParams({ language: recommended.language, level: String(recommended.level), mode: 'practice' });
     if (recommended.topic) query.set('topic', recommended.topic);
     items.push({
-      icon: LANG_MARK[recommended.language] || '▶',
+      icon: langLogoHtml(recommended.language),
       title: `Next quiz: ${recommended.languageName} · ${recommended.levelLabel}`,
       body: recommended.reason,
       href: `/quiz?${query.toString()}`,
@@ -3413,7 +3413,10 @@ function renderQuizSetup(token, error = '') {
         <div class="mt-2">${quizStatsHtml(stats)}</div>
         ${recommended ? `<div class="quiz-recommend-card mt-3">
           <span class="eyebrow">Recommended next</span>
-          <strong>${esc(recommended.languageName)} · ${esc(recommended.levelLabel)}${recommended.topicLabel ? ` · ${esc(recommended.topicLabel)}` : ''}</strong>
+          <div class="quiz-recommend-head">
+            <span class="lang-mark ${LANG_CLASS[recommended.language] || 'lang-c'}">${langLogoHtml(recommended.language)}</span>
+            <strong>${esc(recommended.languageName)} · ${esc(recommended.levelLabel)}${recommended.topicLabel ? ` · ${esc(recommended.topicLabel)}` : ''}</strong>
+          </div>
           <p>${esc(recommended.reason)}</p>
           <button class="btn btn-ghost btn-sm" type="button" id="quiz-use-recommended">Use this setup</button>
         </div>` : ''}
@@ -3793,7 +3796,10 @@ function quizRecommendedHtml(recommended, options = {}) {
   if (recommended.topic) query.set('topic', recommended.topic);
   return `<div class="quiz-recommend-card">
     <span class="eyebrow">Recommended next</span>
-    <strong>${esc(recommended.languageName)} · ${esc(recommended.levelLabel)}${recommended.topicLabel ? ` · ${esc(recommended.topicLabel)}` : ''}</strong>
+    <div class="quiz-recommend-head">
+      <span class="lang-mark ${LANG_CLASS[recommended.language] || 'lang-c'}">${langLogoHtml(recommended.language)}</span>
+      <strong>${esc(recommended.languageName)} · ${esc(recommended.levelLabel)}${recommended.topicLabel ? ` · ${esc(recommended.topicLabel)}` : ''}</strong>
+    </div>
     <p>${esc(recommended.reason)}</p>
     <div class="row wrap mt-2">
       <a class="btn btn-primary btn-sm" href="/quiz?${query.toString()}" data-link>Start recommended quiz</a>

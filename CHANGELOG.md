@@ -4,6 +4,15 @@ All notable changes to Programming Logic Trainer are recorded here. The format f
 
 ## [Unreleased]
 
+### Added
+
+- New original PLT brand mark and wordmark used in the header, auth screens, footer, favicon and README.
+- Official Java, Python, C and C++ logos in the remaining dashboard and quiz recommendation badges.
+
+### Changed
+
+- Refreshed the landing-page screenshots to show the current brand mark and language logos.
+
 ### Planned
 
 - Run the Linux staging validation and deploy the Phase 2 execution hardening after approval.

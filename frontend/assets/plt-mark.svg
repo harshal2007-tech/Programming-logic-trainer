@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="plt-mark-title">
+  <title id="plt-mark-title">Programming Logic Trainer</title>
+  <defs>
+    <linearGradient id="plt-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A22"/>
+      <stop offset="1" stop-color="#070A0D"/>
+    </linearGradient>
+    <linearGradient id="plt-edge" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7B7"/>
+      <stop offset=".55" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="plt-text" x1="21" y1="21" x2="43" y2="43" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D1FAE5"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#plt-bg)" stroke="url(#plt-edge)" stroke-width="3"/>
+  <path d="M14.5 23.5 10 32l4.5 8.5" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+  <path d="M49.5 23.5 54 32l-4.5 8.5" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+  <text x="32" y="38.5" text-anchor="middle" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="17.5" font-weight="800" letter-spacing=".4" fill="url(#plt-text)">PLT</text>
+  <path d="M26.5 45.5h11" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+</svg>
